@@ -1,6 +1,6 @@
 {
   "week": "2026-W48",
-  "checkedAt": "2026-11-27T12:24:48.866Z",
+  "checkedAt": "2026-11-28T15:33:05.268Z",
   "coverageVersion": "2026-10-22.50",
   "jurisdictions": [
     {
@@ -47,8 +47,8 @@
       "code": "AZ",
       "name": "Azerbaijan",
       "sourceScope": "AZ",
-      "status": "checked-major-or-short-update-candidates-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "east",
       "candidateFindings": 1
@@ -57,8 +57,8 @@
       "code": "BA",
       "name": "Bosnia and Herzegovina",
       "sourceScope": "BA",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-no-material-development-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "balkans",
       "candidateFindings": 0
@@ -97,8 +97,8 @@
       "code": "CH",
       "name": "Switzerland",
       "sourceScope": "CH",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "ch-li",
       "candidateFindings": 2
@@ -121,7 +121,7 @@
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "cz",
-      "candidateFindings": 4
+      "candidateFindings": 6
     },
     {
       "code": "DE",
@@ -137,8 +137,8 @@
       "code": "DK",
       "name": "Denmark",
       "sourceScope": "DK",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "nordics",
       "candidateFindings": 3
@@ -147,11 +147,11 @@
       "code": "EE",
       "name": "Estonia",
       "sourceScope": "EE",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "baltics",
-      "candidateFindings": 4
+      "candidateFindings": 5
     },
     {
       "code": "ES",
@@ -181,14 +181,14 @@
       "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "fr",
-      "candidateFindings": 2
+      "candidateFindings": 5
     },
     {
       "code": "GE",
       "name": "Georgia",
       "sourceScope": "GE",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "east",
       "candidateFindings": 1
@@ -251,14 +251,14 @@
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "it",
-      "candidateFindings": 2
+      "candidateFindings": 3
     },
     {
       "code": "KZ",
       "name": "Kazakhstan (European transport scope)",
       "sourceScope": "KZ",
-      "status": "checked-no-material-development-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "east",
       "candidateFindings": 0
@@ -407,8 +407,8 @@
       "code": "RS",
       "name": "Serbia",
       "sourceScope": "RS",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "balkans",
       "candidateFindings": 6
@@ -467,8 +467,8 @@
       "code": "TR",
       "name": "Türkiye (European transport scope)",
       "sourceScope": "TR",
-      "status": "checked-no-material-development-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "east",
       "candidateFindings": 0
