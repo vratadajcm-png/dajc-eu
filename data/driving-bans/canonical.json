@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "dataset_version": "2026-11-28.r8-new-year-eves-pt.geo50",
+ "dataset_version": "2026-11-29.r9-daily-bg-ro.geo50",
  "window": {
   "from": "2026-09-01",
   "to": "2026-12-31"
@@ -471,14 +471,17 @@
     "bg-api",
     "bg-api-2026-09-16",
     "bg-api-2026-draft",
-    "cesmad-bg-2026"
+    "cesmad-bg-2026",
+    "bg-api-2026-11-28-weather",
+    "bg-api-2026-11-29-weather"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [
     "BG_FINAL_2026_ANNUAL_ORDER_TEXT_NOT_RETRIEVED",
     "BG_ADHOC_WEEKEND_ORDERS_ANNOUNCED_AT_SHORT_NOTICE",
     "BG_HEAT_RESTRICTIONS_CONDITION_TRIGGERED",
-    "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED"
+    "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED",
+    "BG_WINTER_WEATHER_HGV_RESTRICTIONS_ACTIVE_FROM_2026_11_28_NO_END_TIME_NOT_EVENT_ENCODED"
    ],
    "scope_checks": {
     "weekend": {
@@ -551,7 +554,7 @@
      "note": "Not reviewed from a primary source in this sweep."
     }
    },
-   "notes": "Corrected in this sweep: missing 18 and 22 September Independence Day restrictions."
+   "notes": "Corrected in this sweep: missing 18 and 22 September Independence Day restrictions. Daily review 2026-11-29.r9: API official messages of 28 Nov 19:25 and 29 Nov 08:04 (via BTA, primary) report weather-triggered restrictions of trucks >12t (incl. AM Trakia, Hemus and Struma in Sofia district, AM Struma in Pernik district, I-1 Botevgrad-Mezdra, Hemus km 71-102, mountain passes) without end date/time; recorded as condition-triggered evidence, not as calendar events. traffic.api.bg/api.bg not reachable from the review environment."
   },
   "ES": {
    "verification_state": "UNVERIFIED",
@@ -3971,19 +3974,25 @@
    "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
   },
   "RO": {
-   "verification_state": "UNVERIFIED",
+   "verification_state": "SOURCE_UNAVAILABLE",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
    "last_checked": "2026-09-26T15:25:00.000Z",
    "last_verified": null,
    "source_ids": [
-    "ro-cnair-note"
+    "ro-cnair-note",
+    "ro-cnair-dn7-2026-11-29-newsromania",
+    "ro-cnair-dn7-2026-11-26-ziuacargo",
+    "ro-cnair-dn7-2026-11-26-oradesibiu"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [
     "RO_CNAIR_HOLIDAY_ORDERS_PRIMARY_TEXT_NOT_RETRIEVED",
     "RO_HEAT_RESTRICTIONS_CONDITION_TRIGGERED",
-    "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED"
+    "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED",
+    "RO_CNAIR_AND_LEGISLATIE_JUST_RO_UNREACHABLE_2026_11_29",
+    "RO_DN7_2026_11_29_12_01_SECONDARY_EVIDENCE_ONLY_NOT_EVENT_ENCODED",
+    "RO_ORDER_1249_132_2018_ANNEX_2_EXEMPTIONS_NOT_RETRIEVED"
    ],
    "scope_checks": {
     "weekend": {
@@ -4047,7 +4056,7 @@
      "note": ""
     }
    },
-   "notes": "CNAIR publishes ad-hoc holiday/weekend restrictions under Order MT-MAI 1249/132/2018; primary texts for the span were not retrieved."
+   "notes": "CNAIR publishes ad-hoc holiday/weekend restrictions under Order MT-MAI 1249/132/2018; primary texts for the span were not retrieved. Daily review 2026-11-29.r9: cnadnr.ro, legislatie.just.ro and mt.ro were unreachable (connection reset/HTTP 503); cnair.ro is not the CNAIR site. Three independent press reports relay a CNAIR notice: DN7 Pitesti (DN7/DN7C) - Ramnicu Valcea - Vestem (DN7/DN1), both directions, MTMA >7.5t except vehicles exclusively for passenger transport, 29 Nov 2026 18:00-22:00 and 30 Nov-1 Dec 2026 06:00-22:00 (Europe/Bucharest), Order MT-MAI 1249-132/2018 Annex 1; Annex 2 exemptions not retrieved. Secondary evidence only (cross-check), not encoded as rules or events."
   },
   "RU": {
    "verification_state": "UNVERIFIED",
@@ -5442,6 +5451,61 @@
    "retrieval_method": "direct-retrieval",
    "findings": "Art. 234(1): mandatory holidays include 1, 8 and 25 December.",
    "content_sha256": "bf0b778d994f07bc323f90d0770da5ed91c84d6d31a933682e13df6d007a48de"
+  },
+  {
+   "source_id": "bg-api-2026-11-28-weather",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256721-api-poetapno-shte-se-ogranichava-dvizhenieto-na-kamioni-nad-12-t-po-patni-uchas",
+   "authority": "Bulgarian Road Infrastructure Agency (API), official message via BTA (Art. 5(1)(3) and (3) BTA Act)",
+   "role": "PRIMARY",
+   "version": "28 November 2026 19:25",
+   "checked_at": "2026-11-29T06:29:37.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "d580da1368203dd7fbf1aa7f0cd71937fd1dd638aef3155ba259656314d1721c",
+   "findings": "Weather-triggered, phased restriction of trucks >12t in Northern Bulgaria; at issue time restricted on I-1 Botevgrad-Mezdra and AM Hemus km 71-102 (Lovech district). No end date/time stated."
+  },
+  {
+   "source_id": "bg-api-2026-11-29-weather",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256788-api-snegovalezhi-i-silen-vyatar-uslozhnyavat-patnata-obstanovka-v-stranata-1062",
+   "authority": "Bulgarian Road Infrastructure Agency (API), official message via BTA (Art. 5(1)(3) and (3) BTA Act)",
+   "role": "PRIMARY",
+   "version": "29 November 2026 08:04",
+   "checked_at": "2026-11-29T06:29:39.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "ec74729c26dbc1280d087ce2a81800cc2ec455e20cb2a7bad4631fcdc83a421d",
+   "findings": "Temporary weather restrictions for trucks >12t on many motorway and national-road sections, especially Stara Planina and Rhodope passes; trucks >12t banned on all sections of AM Trakia, Hemus and Struma in Sofia district and on AM Struma in Pernik district; trailers/semi-trailers restricted on Rozhen, Prevala and Pechinsko passes and Dospat-Batak; Varna-Dobrich closed. No end date/time stated."
+  },
+  {
+   "source_id": "ro-cnair-dn7-2026-11-29-newsromania",
+   "url": "https://newsromania.net/stiri/restrictii-circulatie-camioane-dn7-29-noiembrie-1-decembrie-2026/",
+   "authority": "News Romania (press) relaying a CNAIR notice",
+   "role": "SECONDARY",
+   "version": "28 November 2026",
+   "checked_at": "2026-11-29T06:29:04.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "ea10a75092dacbb887b922131038c8ddd48c9f812e0ab962daba47358bb989d5",
+   "findings": "CNAIR per Order MT-MAI 1249-132/2018: DN7 Pitesti (DN7/DN7C) - Ramnicu Valcea - Vestem (DN7/DN1), both directions, MTMA >7.5t except vehicles exclusively for passenger transport; 29 Nov 2026 18:00-22:00, 30 Nov and 1 Dec 2026 06:00-22:00."
+  },
+  {
+   "source_id": "ro-cnair-dn7-2026-11-26-ziuacargo",
+   "url": "https://www.ziuacargo.ro/cargo/actualitate/restrictii-pe-dn7-in-minivacanta-de-ziua-nationala-261538.html/",
+   "authority": "Ziua Cargo (trade press) relaying CNAIR",
+   "role": "SECONDARY",
+   "version": "26 November 2026",
+   "checked_at": "2026-11-29T06:29:07.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "1c0fa309d06de26aabf3954c21e9aa0db9f117fe5e5e805ea0e3f7a35004636c",
+   "findings": "Same DN7 sector and hours (29 Nov 18:00-22:00; 30 Nov and 1 Dec 06:00-22:00), Annex 1 of Order MT-MAI 1249-132/2018."
+  },
+  {
+   "source_id": "ro-cnair-dn7-2026-11-26-oradesibiu",
+   "url": "https://www.oradesibiu.ro/2026/11/26/restrictii-pentru-camioane-si-tir-uri-pe-valea-oltului-de-sfantul-andrei-si-ziua-nationala/",
+   "authority": "Ora de Sibiu (regional press) relaying CNAIR",
+   "role": "SECONDARY",
+   "version": "26 November 2026",
+   "checked_at": "2026-11-29T06:29:06.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "8035b403af889dc12119deb326dca38ed2fd75759617663f3c96717beeaad2c8",
+   "findings": "Same DN7 sector, dates and >7.5t threshold; passenger-only vehicles exempt."
   }
  ],
  "rule_profiles": {
@@ -15435,6 +15499,23 @@
    ],
    "evidence_log": "data/driving-bans/source-reviews/2026-11-28-new-year-eves-pt.json",
    "notes": "Audit 28 Nov 2026: New Year eve bans starting 31 Dec were missing in jurisdictions marked complete for December; Porto VCI December reviewed. window.to and jurisdiction last_checked/last_verified unchanged."
+  },
+  {
+   "review_id": "2026-11-29.r9-daily-bg-ro",
+   "reviewed_at": "2026-11-29T06:35:00.000Z",
+   "kind": "TARGETED_PRIMARY_REVIEW",
+   "full_registry_sweep": false,
+   "period": {
+    "from": "2026-11-29",
+    "to": "2026-12-01"
+   },
+   "full_scope_jurisdictions": [],
+   "individual_rule_jurisdictions": [
+    "BG",
+    "RO"
+   ],
+   "evidence_log": "data/driving-bans/source-reviews/2026-11-29-daily-bg-ro.json",
+   "notes": "Daily targeted review (not the Thursday sweep). BG weather-triggered >12t restrictions recorded as primary condition evidence; RO DN7 29 Nov-1 Dec recorded as secondary cross-check evidence only (primary unreachable; RO SOURCE_UNAVAILABLE). window.to and jurisdiction last_checked/last_verified unchanged."
   }
  ]
 }
