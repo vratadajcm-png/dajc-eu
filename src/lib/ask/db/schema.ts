@@ -62,15 +62,17 @@ export const metrics = askSchema.table('metrics', {
 
 // New official URLs for human review (§47.2 step 8). URLs only - no user,
 // no question, no e-mail. Nothing here is ever written into data/.
+// One row per URL and topic: a page found for tolls and later for driving
+// bans must still reach the Driving Bans hand-off (topic = 'driving_ban').
 export const reviewQueue = askSchema.table('review_queue', {
-  url: text('url').primaryKey(),
+  url: text('url').notNull(),
   jurisdiction: text('jurisdiction'),
   topic: text('topic').notNull(),
   firstSeen: date('first_seen').notNull(),
   lastSeen: date('last_seen').notNull(),
   seenCount: integer('seen_count').notNull().default(1),
   status: text('status').notNull().default('NEW'),
-});
+}, (table) => [primaryKey({ columns: [table.url, table.topic] })]);
 
 export const rateEvents = askSchema.table('rate_events', {
   id: bigserial('id', { mode: 'number' }).primaryKey(),

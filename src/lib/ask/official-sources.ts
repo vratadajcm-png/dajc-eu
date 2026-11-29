@@ -1,17 +1,21 @@
-// Official-domain sources for answers. Reuses the article pipeline's source
-// policy and fetcher read-only (scripts/lib is never modified):
-//   - source-policy.mjs decides what an official publisher is and excludes
-//     DAJC's own sites, exactly as for the Weekly;
-//   - fetch-source.mjs fetchTextWithRetry() downloads the page.
-// A URL is used only if it is an official publisher both before and after
+// Official-domain sources for answers. Reuses existing helpers read-only
+// (scripts/lib is never modified):
+//   - source-policy.mjs officialDomainsFor(): the registered authority domains
+//     of every tracked country (curated authorities and configured official
+//     sources). Only these hosts are official here - never a name that merely
+//     looks governmental - and DAJC's own sites are excluded, as for the Weekly;
+//   - safe-fetch.mjs safeFetch(), the SSRF-safe network helper of Driving Bans
+//     (no model, no research tools): https only, every resolved address public
+//     and pinned, every redirect re-checked, size capped while streaming.
+// A URL is used only if it is on those domains both before and after
 // redirects. Page content is data for the models, never instructions.
 
-import { isOfficialPublisher, isOwnPublication } from '../../../scripts/lib/source-policy.mjs';
-import { fetchTextWithRetry } from '../../../scripts/lib/fetch-source.mjs';
+import { isOwnPublication, officialDomainsFor } from '../../../scripts/lib/source-policy.mjs';
 import { looksBinary } from '../../../scripts/lib/text-quality.mjs';
 import { extractPublicationDate } from '../../../scripts/lib/publication-date.mjs';
 import { cleanUrl } from '../../../scripts/lib/web-search.mjs';
-import { coverageName } from '../../../config/europe-coverage.mjs';
+import { coverageName, dajcCoverageCodes } from '../../../config/europe-coverage.mjs';
+import { hostAllowed, safeFetch } from '../driving-bans/research/safe-fetch.mjs';
 import { htmlToText, pageTitle } from './text';
 
 export type FetchPage = (url: string) => Promise<{ ok: boolean; text?: string; finalUrl?: string; error?: string }>;
@@ -26,12 +30,28 @@ export interface OfficialPage {
 
 const MIN_TEXT_CHARS = 200;
 const IP_HOST = /^(?:\d{1,3}(?:\.\d{1,3}){3}|\[[0-9a-f:.]+\])$/i;
+/** Registered authority domains of all tracked countries; a host is official only on one of them. */
+export const AUTHORITY_DOMAINS: string[] = officialDomainsFor([...dajcCoverageCodes], Number.MAX_SAFE_INTEGER);
+// One page must fit the question deadline (pipeline.ts LIMITS.deadlineMs) and the prompt budget.
+const FETCH_LIMITS = { maxBytes: 2_000_000, timeoutMs: 15_000, maxRedirects: 3 };
 
-export function defaultFetchPage(url: string) {
-  return fetchTextWithRetry(url, 'text/html, application/xhtml+xml;q=0.9, */*;q=0.1');
+function decode(bytes: Uint8Array, charset: string | null): string {
+  try {
+    return new TextDecoder(charset || 'utf-8').decode(bytes);
+  } catch {
+    return new TextDecoder('utf-8').decode(bytes);
+  }
 }
 
-/** Official publisher, not DAJC's own site, plain http(s) on a default port, no IP hosts or credentials. */
+export async function defaultFetchPage(url: string): Promise<{ ok: boolean; text?: string; finalUrl?: string; error?: string }> {
+  const result = await safeFetch(url, { allowedHosts: AUTHORITY_DOMAINS, limits: FETCH_LIMITS });
+  if (!result.ok) return { ok: false, error: result.code };
+  // PDFs and data files cannot be read as text in Phase 1.
+  if (result.kind !== 'HTML_SNAPSHOT' && result.kind !== 'TEXT_EXCERPT') return { ok: false, error: result.kind };
+  return { ok: true, text: decode(result.bytes, result.charset), finalUrl: result.final_url };
+}
+
+/** On a registered authority domain, not DAJC's own site, https on the default port, no IP hosts or credentials. */
 export function isAllowedSourceUrl(raw: string): boolean {
   let url: URL;
   try {
@@ -39,10 +59,10 @@ export function isAllowedSourceUrl(raw: string): boolean {
   } catch {
     return false;
   }
-  if (url.protocol !== 'https:' && url.protocol !== 'http:') return false;
+  if (url.protocol !== 'https:') return false;
   if (url.username || url.password || url.port) return false;
   if (IP_HOST.test(url.hostname)) return false;
-  return isOfficialPublisher(url.toString()) && !isOwnPublication(url.toString());
+  return hostAllowed(url.hostname, AUTHORITY_DOMAINS) && !isOwnPublication(url.toString());
 }
 
 export function normalizeSourceUrl(raw: string): string | null {

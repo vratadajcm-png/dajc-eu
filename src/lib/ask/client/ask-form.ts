@@ -179,7 +179,8 @@ export function initAskForm(root: HTMLElement | null = document.querySelector('[
       const data = await res.json();
       if (!data.ok) throw new Error('status');
       if (!data.available) say(s('budgetReached'));
-      show(signIn, !data.signedIn && !loginToken);
+      // The e-mail form hides only while a link is waiting to be confirmed, so an expired link or a sign-out can request a new one.
+      show(signIn, !data.signedIn && confirm.hidden);
       show(askSection, Boolean(data.signedIn));
       askSection.querySelector('button[type="submit"]')?.toggleAttribute('disabled', !data.available || data.remaining === 0);
       if (data.signedIn) remaining.textContent = data.remaining === 0 ? s('limitReached', { limit: data.limit }) : s('remaining', { n: data.remaining, limit: data.limit });

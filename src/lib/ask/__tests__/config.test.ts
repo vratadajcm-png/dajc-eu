@@ -76,12 +76,18 @@ describe('Ask DAJC AI is off by default', () => {
     const result = readAskConfig({ ...FULL_ENV, [research]: FULL_ENV[ask] });
     expect(result.ok).toBe(false);
     expect(!result.ok && result.problems.join(' ')).toContain(`${ask} must be a separate key from ${research}`);
+    // Whitespace does not make a copied key a different one: the config trims what it uses.
+    const padded = readAskConfig({ ...FULL_ENV, [ask]: `${FULL_ENV[ask]}  `, [research]: ` ${FULL_ENV[ask]}` });
+    expect(padded.ok).toBe(false);
   });
 
   it('rejects invalid pricing, budgets and limits', () => {
     expect(getAskConfig({ ...FULL_ENV, DAJC_ASK_PRICING_USD: '{"answer":1}' })).toBeNull();
     expect(getAskConfig({ ...FULL_ENV, DAJC_ASK_MONTHLY_BUDGET_EUR: '-5' })).toBeNull();
     expect(getAskConfig({ ...FULL_ENV, DAJC_ASK_DAILY_QUERY_LIMIT: '0' })).toBeNull();
+    // The approved free model allows at most three questions a day.
+    expect(getAskConfig({ ...FULL_ENV, DAJC_ASK_DAILY_QUERY_LIMIT: '4' })).toBeNull();
+    expect(getAskConfig({ ...FULL_ENV, DAJC_ASK_DAILY_QUERY_LIMIT: '2' })?.dailyQueryLimit).toBe(2);
     expect(getAskConfig({ ...FULL_ENV, DAJC_ASK_PUBLIC_ORIGIN: 'http://www.dajc.eu' })).toBeNull();
     expect(getAskConfig({ ...FULL_ENV, DAJC_ASK_EMAIL_PEPPER: 'short' })).toBeNull();
   });

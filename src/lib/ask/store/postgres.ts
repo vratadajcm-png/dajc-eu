@@ -63,12 +63,16 @@ export class PostgresAskStore implements AskStore {
 
   async hitRateLimit(bucketKey: string, windowSeconds: number, max: number, now: Date) {
     const since = new Date(now.getTime() - windowSeconds * 1000);
-    const [{ count }] = await this.db.select({ count: sql<number>`count(*)::int` })
-      .from(rateEvents)
-      .where(and(eq(rateEvents.bucketKey, bucketKey), gte(rateEvents.createdAt, since)));
-    // Recorded even when denied, so hammering a refused route keeps it refused.
-    await this.db.insert(rateEvents).values({ bucketKey, createdAt: now });
-    return count < max;
+    // Count and insert under one per-bucket lock, so concurrent requests cannot all see a count below the limit.
+    return this.db.transaction(async (tx) => {
+      await tx.execute(sql`select pg_advisory_xact_lock(hashtext(${`dajc_ask:rate:${bucketKey}`}))`);
+      const [{ count }] = await tx.select({ count: sql<number>`count(*)::int` })
+        .from(rateEvents)
+        .where(and(eq(rateEvents.bucketKey, bucketKey), gte(rateEvents.createdAt, since)));
+      // Recorded even when denied, so hammering a refused route keeps it refused.
+      await tx.insert(rateEvents).values({ bucketKey, createdAt: now });
+      return count < max;
+    });
   }
 
   async getDailyUsage(userId: string, day: string) {
@@ -151,11 +155,24 @@ export class PostgresAskStore implements AskStore {
   }
 
   async enqueueReviewUrls(entries: ReviewQueueEntry[]) {
-    if (entries.length === 0) return;
-    const values = sql.join(entries.map((e) => sql`(${e.url.slice(0, 2000)}, ${e.jurisdiction}, ${e.topic}, ${e.day}, ${e.day})`), sql`, `);
+    // One row per stored (url, topic): two URLs redirecting to the same page, or truncated to the same
+    // prefix, must not hit the same row twice in one upsert (PostgreSQL rejects that).
+    const grouped = new Map<string, { url: string; jurisdiction: string | null; topic: string; day: string; seen: number }>();
+    for (const e of entries) {
+      const url = e.url.slice(0, 2000);
+      const key = JSON.stringify([url, e.topic]);
+      const existing = grouped.get(key);
+      if (existing) {
+        existing.seen += 1;
+        existing.jurisdiction ??= e.jurisdiction;
+      } else grouped.set(key, { url, jurisdiction: e.jurisdiction, topic: e.topic, day: e.day, seen: 1 });
+    }
+    if (grouped.size === 0) return;
+    const values = sql.join([...grouped.values()].map((e) => sql`(${e.url}, ${e.jurisdiction}, ${e.topic}, ${e.day}, ${e.day}, ${e.seen})`), sql`, `);
     await this.db.execute(sql`
-      insert into ${reviewQueue} as q (url, jurisdiction, topic, first_seen, last_seen) values ${values}
-      on conflict (url) do update set last_seen = excluded.last_seen, seen_count = q.seen_count + 1`);
+      insert into ${reviewQueue} as q (url, jurisdiction, topic, first_seen, last_seen, seen_count) values ${values}
+      on conflict (url, topic) do update set last_seen = excluded.last_seen, seen_count = q.seen_count + excluded.seen_count,
+        jurisdiction = coalesce(q.jurisdiction, excluded.jurisdiction)`);
   }
 
   async purgeExpired(now: Date) {
