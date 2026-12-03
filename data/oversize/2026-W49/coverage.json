@@ -1,6 +1,6 @@
 {
   "week": "2026-W49",
-  "checkedAt": "2026-11-30T17:35:02.569Z",
+  "checkedAt": "2026-12-03T05:45:45.859Z",
   "coverageVersion": "2026-10-22.50",
   "jurisdictions": [
     {
@@ -37,8 +37,8 @@
       "code": "AT",
       "name": "Austria",
       "sourceScope": "AT",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "at",
       "candidateFindings": 1
@@ -71,7 +71,7 @@
       "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "benelux",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "BG",
@@ -101,7 +101,7 @@
       "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "ch-li",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "CY",
@@ -117,11 +117,11 @@
       "code": "CZ",
       "name": "Czechia",
       "sourceScope": "CZ",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "cz",
-      "candidateFindings": 1
+      "candidateFindings": 2
     },
     {
       "code": "DE",
@@ -131,7 +131,7 @@
       "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "de",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "DK",
@@ -141,14 +141,14 @@
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "nordics",
-      "candidateFindings": 2
+      "candidateFindings": 4
     },
     {
       "code": "EE",
       "name": "Estonia",
       "sourceScope": "EE",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "baltics",
       "candidateFindings": 3
@@ -157,11 +157,11 @@
       "code": "ES",
       "name": "Spain",
       "sourceScope": "ES",
-      "status": "checked-no-material-development-found",
+      "status": "checked-major-or-short-update-candidates-found",
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "iberia",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "FI",
@@ -207,11 +207,11 @@
       "code": "HR",
       "name": "Croatia",
       "sourceScope": "HR",
-      "status": "checked-no-material-development-found",
+      "status": "checked-major-or-short-update-candidates-found",
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "si-hr",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "HU",
@@ -227,8 +227,8 @@
       "code": "IE",
       "name": "Ireland",
       "sourceScope": "IE",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "uk-ie",
       "candidateFindings": 2
@@ -297,11 +297,11 @@
       "code": "LV",
       "name": "Latvia",
       "sourceScope": "LV",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "baltics",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "MC",
@@ -361,7 +361,7 @@
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "benelux",
-      "candidateFindings": 1
+      "candidateFindings": 2
     },
     {
       "code": "NO",
@@ -377,8 +377,8 @@
       "code": "PL",
       "name": "Poland",
       "sourceScope": "PL",
-      "status": "checked-major-or-short-update-candidates-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "pl",
       "candidateFindings": 1
@@ -397,18 +397,18 @@
       "code": "RO",
       "name": "Romania",
       "sourceScope": "RO",
-      "status": "checked-no-material-development-found",
+      "status": "checked-major-or-short-update-candidates-found",
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "ro-bg-md",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "RS",
       "name": "Serbia",
       "sourceScope": "RS",
-      "status": "checked-no-material-development-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "balkans",
       "candidateFindings": 0
@@ -417,8 +417,8 @@
       "code": "RU",
       "name": "Russia (European transport scope)",
       "sourceScope": "RU",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-no-material-development-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "east",
       "candidateFindings": 0
@@ -427,11 +427,11 @@
       "code": "SE",
       "name": "Sweden",
       "sourceScope": "SE",
-      "status": "checked-no-material-development-found",
+      "status": "checked-major-or-short-update-candidates-found",
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "nordics",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "SI",
