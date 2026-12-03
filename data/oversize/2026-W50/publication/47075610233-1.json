@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "attemptId": "47075610233-1",
+  "targetWeek": "2026-W50",
+  "state": "EDITORIAL_REJECTED",
+  "sourceFingerprint": "2ab82a1b2cd98f4ccf5f9b47959dd1ff882a1b4d8bb0890c6dd6fe80131e4c2b",
+  "lifecycle": [
+    {
+      "state": "PREPARING"
+    },
+    {
+      "state": "GENERATED"
+    },
+    {
+      "state": "EDITORIAL_REJECTED",
+      "attempt": 1
+    },
+    {
+      "state": "REPAIRING",
+      "at": "2026-12-03T09:25:01.318Z",
+      "attempt": 2
+    },
+    {
+      "state": "EDITORIAL_REJECTED",
+      "at": "2026-12-03T09:25:38.923Z",
+      "attempt": 2
+    },
+    {
+      "state": "REPAIRING",
+      "at": "2026-12-03T09:25:38.924Z",
+      "attempt": 3
+    },
+    {
+      "state": "NO_QUALIFIED_CONTENT",
+      "at": "2026-12-03T09:25:48.799Z",
+      "attempt": 3
+    },
+    {
+      "state": "EDITORIAL_REJECTED"
+    }
+  ],
+  "recovery": {
+    "manifest": {
+      "articlePath": "src/content/news/eu-oversize/eu-oversize-weekly-2026-w50.md",
+      "initialSha256": "30b941ab1bf516f63cd3fee3a162fd2c48349298f4a5fab6b42884f7be5c7a2c",
+      "maxAttempts": 3,
+      "attempts": [
+        {
+          "attempt": 1,
+          "state": "EDITORIAL_REJECTED",
+          "sha256": "30b941ab1bf516f63cd3fee3a162fd2c48349298f4a5fab6b42884f7be5c7a2c",
+          "review": {
+            "verdict": "reject",
+            "blockingReasons": [
+              "The RDW page (dated 20 August 2026) says the 2027 amounts are not yet officially established and would be published in the Staatscourant in September. The article presents the 2.6% rise and the 20.6 and 4.0 eurocent/km rates as settled and omits this caveat. That is a missing legal nuance on a high-impact rate claim.",
+              "The RDW evidence is nearly four months older than the edition date. The article does not say the rates were provisional when RDW published them, and nothing in the evidence confirms the Staatscourant publication.",
+              "The claim that the step-up at the turn of the year is 'much larger than 2.6%' is the article's own inference. The source gives no discounted-versus-2027 rate comparison.",
+              "The Ireland item gives no heavy-vehicle (HGV) rates or categories. The excerpt is also truncated mid-sentence on the PPP HGV increases, and the TII page has no publication date. The operational value for the 3.5 t-and-above tachograph audience is therefore weakly evidenced."
+            ],
+            "sourceChecks": [
+              {
+                "url": "https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027",
+                "supported": false,
+                "reason": "The 2.6% rise, the example rates, the 22.3% discount from 1 September to 31 December 2026 and the per-km payment since 1 July are all in the text. However, the source says the 2027 amounts are not yet officially established, pending Staatscourant publication in September. The article omits this and presents the rates as confirmed."
+              },
+              {
+                "url": "https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/",
+                "supported": true,
+                "reason": "The official TII page supports the claims made: 3.6% CPI, increases from 1 January 2027, TII board approval, the two public toll roads and eight PPP schemes, and increases for all M50 categories. The excerpt is truncated and the page has no publication date, but the article's statements stay within what is shown."
+              }
+            ]
+          }
+        },
+        {
+          "attempt": 2,
+          "state": "EDITORIAL_REJECTED",
+          "mode": "correct-claims",
+          "allSourcesRejected": false,
+          "correctedSourceUrls": [
+            "https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027"
+          ],
+          "excludedSourceUrls": [],
+          "editorialFeedback": [
+            "Correct the report citing https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027 strictly to its evidence: The 2.6% rise, the example rates, the 22.3% discount from 1 September to 31 December 2026 and the per-km payment since 1 July are all in the text. However, the source says the 2027 amounts are not yet officially established, pending Staatscourant publication in September. The article omits this and presents the rates as confirmed.",
+            "The RDW page (dated 20 August 2026) says the 2027 amounts are not yet officially established and would be published in the Staatscourant in September. The article presents the 2.6% rise and the 20.6 and 4.0 eurocent/km rates as settled and omits this caveat. That is a missing legal nuance on a high-impact rate claim.",
+            "The RDW evidence is nearly four months older than the edition date. The article does not say the rates were provisional when RDW published them, and nothing in the evidence confirms the Staatscourant publication.",
+            "The claim that the step-up at the turn of the year is 'much larger than 2.6%' is the article's own inference. The source gives no discounted-versus-2027 rate comparison.",
+            "The Ireland item gives no heavy-vehicle (HGV) rates or categories. The excerpt is also truncated mid-sentence on the PPP HGV increases, and the TII page has no publication date. The operational value for the 3.5 t-and-above tachograph audience is therefore weakly evidenced."
+          ],
+          "blockingReasons": [
+            "The RDW page (dated 20 August 2026) says the 2027 amounts are not yet officially established and would be published in the Staatscourant in September. The article presents the 2.6% rise and the 20.6 and 4.0 eurocent/km rates as settled and omits this caveat. That is a missing legal nuance on a high-impact rate claim.",
+            "The RDW evidence is nearly four months older than the edition date. The article does not say the rates were provisional when RDW published them, and nothing in the evidence confirms the Staatscourant publication.",
+            "The claim that the step-up at the turn of the year is 'much larger than 2.6%' is the article's own inference. The source gives no discounted-versus-2027 rate comparison.",
+            "The Ireland item gives no heavy-vehicle (HGV) rates or categories. The excerpt is also truncated mid-sentence on the PPP HGV increases, and the TII page has no publication date. The operational value for the 3.5 t-and-above tachograph audience is therefore weakly evidenced."
+          ],
+          "startedAt": "2026-12-03T09:25:01.318Z",
+          "sha256": "aef80a38c6380b792be84587d3094bf52b54ea5f819a7e3440c2ff988de4151e",
+          "error": "Command failed: /opt/hostedtoolcache/node/22.23.5/x64/bin/node scripts/claude-weekly-review.mjs src/content/news/eu-oversize/eu-oversize-weekly-2026-w50.md",
+          "completedAt": "2026-12-03T09:25:38.923Z",
+          "review": {
+            "verdict": "reject",
+            "blockingReasons": [
+              "The only source is an RDW notice dated 20 August 2026, more than three months before the 4 December 2026 publication date. The evidence shows no new development in the edition week, so this is an outdated event rather than fresh news.",
+              "The edition itself admits the 2027 amounts were 'not yet officially established' and that Staatscourant publication, expected in September, is unconfirmed. Presenting the 2027 rates and the 2.6% rise as operational facts rests on a pre-publication notice that should long since have been resolved.",
+              "The audience threshold is not stated. 'Trucks liable for the Dutch vrachtwagenheffing' does not give the weight threshold relevant to the 3.5 t-and-above tachograph audience. The evidence only shows an example above 32,000 kg and says the discount applies to 'all trucks', so the legal scope cannot be validated.",
+              "The edition is dated 4 December 2026 but claims to cover 7-13 December 2026. The only item is an August announcement with effect from January 2027, so it adds nothing for the stated week. It also carries no oversize or special transport content."
+            ],
+            "sourceChecks": [
+              {
+                "url": "https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027",
+                "supported": true,
+                "reason": "The official RDW page, fetched in full, supports the individual figures: a 2.6% rise from 1 January 2027, 20.6 and 4.0 eurocent/km examples, a 22.3% discount from 1 September to 31 December 2026 for all trucks, per-km payment since 1 July, and the caveat that the amounts are not yet officially established. The source is stale and does not define the weight scope, so it cannot carry a fresh lead report."
+              }
+            ]
+          }
+        },
+        {
+          "attempt": 3,
+          "state": "NO_QUALIFIED_CONTENT",
+          "mode": "correct-claims",
+          "allSourcesRejected": false,
+          "correctedSourceUrls": [],
+          "excludedSourceUrls": [],
+          "editorialFeedback": [
+            "The only source is an RDW notice dated 20 August 2026, more than three months before the 4 December 2026 publication date. The evidence shows no new development in the edition week, so this is an outdated event rather than fresh news.",
+            "The edition itself admits the 2027 amounts were 'not yet officially established' and that Staatscourant publication, expected in September, is unconfirmed. Presenting the 2027 rates and the 2.6% rise as operational facts rests on a pre-publication notice that should long since have been resolved.",
+            "The audience threshold is not stated. 'Trucks liable for the Dutch vrachtwagenheffing' does not give the weight threshold relevant to the 3.5 t-and-above tachograph audience. The evidence only shows an example above 32,000 kg and says the discount applies to 'all trucks', so the legal scope cannot be validated.",
+            "The edition is dated 4 December 2026 but claims to cover 7-13 December 2026. The only item is an August announcement with effect from January 2027, so it adds nothing for the stated week. It also carries no oversize or special transport content.",
+            "Correct the report citing https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027 strictly to its evidence: The 2.6% rise, the example rates, the 22.3% discount from 1 September to 31 December 2026 and the per-km payment since 1 July are all in the text. However, the source says the 2027 amounts are not yet officially established, pending Staatscourant publication in September. The article omits this and presents the rates as confirmed.",
+            "The RDW page (dated 20 August 2026) says the 2027 amounts are not yet officially established and would be published in the Staatscourant in September. The article presents the 2.6% rise and the 20.6 and 4.0 eurocent/km rates as settled and omits this caveat. That is a missing legal nuance on a high-impact rate claim.",
+            "The RDW evidence is nearly four months older than the edition date. The article does not say the rates were provisional when RDW published them, and nothing in the evidence confirms the Staatscourant publication.",
+            "The claim that the step-up at the turn of the year is 'much larger than 2.6%' is the article's own inference. The source gives no discounted-versus-2027 rate comparison.",
+            "The Ireland item gives no heavy-vehicle (HGV) rates or categories. The excerpt is also truncated mid-sentence on the PPP HGV increases, and the TII page has no publication date. The operational value for the 3.5 t-and-above tachograph audience is therefore weakly evidenced."
+          ],
+          "blockingReasons": [
+            "The only source is an RDW notice dated 20 August 2026, more than three months before the 4 December 2026 publication date. The evidence shows no new development in the edition week, so this is an outdated event rather than fresh news.",
+            "The edition itself admits the 2027 amounts were 'not yet officially established' and that Staatscourant publication, expected in September, is unconfirmed. Presenting the 2027 rates and the 2.6% rise as operational facts rests on a pre-publication notice that should long since have been resolved.",
+            "The audience threshold is not stated. 'Trucks liable for the Dutch vrachtwagenheffing' does not give the weight threshold relevant to the 3.5 t-and-above tachograph audience. The evidence only shows an example above 32,000 kg and says the discount applies to 'all trucks', so the legal scope cannot be validated.",
+            "The edition is dated 4 December 2026 but claims to cover 7-13 December 2026. The only item is an August announcement with effect from January 2027, so it adds nothing for the stated week. It also carries no oversize or special transport content."
+          ],
+          "startedAt": "2026-12-03T09:25:38.924Z",
+          "error": "No verified report remains after removing rejected content; edition blocked without padding",
+          "completedAt": "2026-12-03T09:25:48.799Z"
+        }
+      ],
+      "outcome": "BLOCKED",
+      "error": "No verified report remains after removing rejected content; edition blocked without padding"
+    },
+    "versions": [
+      {
+        "name": "attempt-1.md",
+        "candidateMarkdown": "---\ntitle: \"EU Oversize Weekly: Dutch truck charge: 22.3% discount ends 31 December, rates rise 2.6% on 1 January 2027 | 7-13 December 2026\"\ndescription: \"European road freight briefing for 7-13 December 2026 in Netherlands and Ireland. Reports: Dutch truck charge: 22.3% discount ends 31 December, rates rise 2.6% on 1 January 2027; Ireland: toll increases from 1 January 2027, including M50 and Dublin Port Tunnel.\"\nslug: \"eu-oversize-weekly-2026-w50\"\ncategory: \"eu-oversize\"\npublishedAt: 2026-12-04T11:00:00.000Z\ntargetWeek: \"2026-W50\"\npreparedAt: \"2026-12-03T09:24:15.232Z\"\nscheduledPublicationAt: \"2026-12-04T11:00:00.000Z\"\nlanguage: \"en\"\nauthor: \"DAJC\"\nstatus: \"published\"\nsources:\n  - name: \"RDW\"\n    url: \"https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027\"\n  - name: \"Transport Infrastructure Ireland\"\n    url: \"https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/\"\n---\n\n## Intro\n\nThis edition covers the week of 7-13 December 2026 and reports developments for commercial road freight in Netherlands and Ireland, with priority for heavy, oversize and special transport. Reports: Dutch truck charge: 22.3% discount ends 31 December, rates rise 2.6% on 1 January 2027; Ireland: toll increases from 1 January 2027, including M50 and Dublin Port Tunnel.\n\n## Lead reports\n\n### Dutch truck charge: 22.3% discount ends 31 December, rates rise 2.6% on 1 January 2027 (Netherlands)\n\nRDW states that the per-kilometre truck charge (vrachtwagenheffing) rises by 2.6% on 1 January 2027, in line with Dutch inflation. The most common diesel truck (Euro 6, over 32,000 kg) will pay 20.6 eurocent per km. An electric truck of the same weight class will pay 4.0 eurocent per km. The temporary 22.3% reduction, introduced because of high fuel costs, applies to all trucks from 1 September to 31 December 2026 and is not extended in the supplied source.\n\n**Category:** Operational development  \n**Outlook:** takes effect 2027-01-01, after the week covered by this edition  \n**Where:** Netherlands: national per-kilometre truck charge. Owners have paid per kilometre driven since 1 July.  \n**Affected vehicles:** Trucks liable for the Dutch vrachtwagenheffing. Rates depend on emission class and weight class. The examples given are Euro 6 diesel over 32,000 kg and an electric truck of the same weight class. Check the RDW rate tables for other classes.  \n**When:** Temporary 22.3% discount: 1 September to 31 December 2026. New rates: from 1 January 2027.\n\n**Impact:** From 1 January 2027, Dutch charge costs per kilometre rise by 2.6%, and the 22.3% discount no longer applies. The step-up from the discounted level at the turn of the year is therefore much larger than 2.6%. Quotes, surcharge clauses and cost-per-km calculations for Dutch legs need updating.\n\n**Recommended action:** Check the 2027 rates for each vehicle class at www.vrachtwagenheffing.nl/bedragen. Update tariff sheets and index or toll-surcharge clauses before 1 January 2027. Tell customers on Dutch routes about the end of the discount.\n\n**Exemptions/conditions:** None stated in the supplied source. The 22.3% discount applies to all trucks until 31 December 2026. Applicability to special or abnormal transport is not stated, so confirm with RDW.\n\n*Source: [RDW](https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027)*\n\n## Rest of Europe: sourced operational reports\n\n### Ireland: toll increases from 1 January 2027, including M50 and Dublin Port Tunnel\n\nTransport Infrastructure Ireland states that, following CPI inflation of 3.6% (August 2025 to August 2026), certain toll rates on the National Road Network will increase from 1 January 2027. The TII board approved the increases for the two public toll roads, the M50 Toll and the Dublin Port Tunnel, and for the eight PPP concession schemes. On the M50, all vehicle categories will see an increase.\n\n**Outlook: takes effect 2027-01-01 · Where: Ireland: M50 Toll and Dublin Port Tunnel (TII-operated), plus the eight PPP toll roads on the National Road Network. · When: From 1 January 2027.**\n\n**Operator action:** Look up the 2027 rate for your vehicle category on each toll road you use in the TII toll rate charts. Adjust tariffs and toll-pass-through clauses before 1 January 2027.\n\n*Source: [Transport Infrastructure Ireland](https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/)*\n\n## Operator checklist\n\n- Netherlands: Check the 2027 rates for each vehicle class at www.vrachtwagenheffing.nl/bedragen. Update tariff sheets and index or toll-surcharge clauses before 1 January 2027. Tell customers on Dutch routes about the end of the discount.\n- Ireland: Look up the 2027 rate for your vehicle category on each toll road you use in the TII toll rate charts. Adjust tariffs and toll-pass-through clauses before 1 January 2027.\n\n## Sources\n\n- [RDW](https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027)\n- [Transport Infrastructure Ireland](https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/)\n\n## Next EU Oversize Weekly\n\nFriday, 11 December 2026 at 12:00 CET.\n"
+      },
+      {
+        "name": "attempt-2.md",
+        "candidateMarkdown": "---\ntitle: \"EU Oversize Weekly: Dutch vrachtwagenheffing: 2027 rates from 1 January, temporary 22.3% discount ends 31 December 2026 | 7-13 December 2026\"\ndescription: \"European road freight briefing for 7-13 December 2026 in Netherlands. Reports: Dutch vrachtwagenheffing: 2027 rates from 1 January, temporary 22.3% discount ends 31 December 2026.\"\nslug: \"eu-oversize-weekly-2026-w50\"\ncategory: \"eu-oversize\"\npublishedAt: 2026-12-04T11:00:00.000Z\ntargetWeek: \"2026-W50\"\npreparedAt: \"2026-12-03T09:25:01.386Z\"\nscheduledPublicationAt: \"2026-12-04T11:00:00.000Z\"\nlanguage: \"en\"\nauthor: \"DAJC\"\nstatus: \"published\"\nsources:\n  - name: \"RDW\"\n    url: \"https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027\"\n---\n\n## Intro\n\nThis edition covers the week of 7-13 December 2026 and reports developments for commercial road freight in Netherlands, with priority for heavy, oversize and special transport. Reports: Dutch vrachtwagenheffing: 2027 rates from 1 January, temporary 22.3% discount ends 31 December 2026.\n\n## Lead reports\n\n### Dutch vrachtwagenheffing: 2027 rates from 1 January, temporary 22.3% discount ends 31 December 2026 (Netherlands)\n\nRDW reported on 20 August 2026 that the per-kilometre truck charge rises by 2.6% on 1 January 2027, in line with Dutch inflation. As examples it gives 20.6 eurocent/km for a EURO 6 diesel truck above 32,000 kg and 4.0 eurocent/km for an electric truck in the same weight class. From 1 September to 31 December 2026 a temporary 22.3% reduction applies to all trucks. RDW also notes that truck owners have paid per kilometre driven since 1 July. RDW's page said the 2027 amounts were not yet officially established when it was published, pending publication in the Staatscourant, which it expected in September. This edition has no confirmation of that publication, so treat the 2027 figures as RDW's announced amounts until checked against the official table.\n\n**Category:** Operational development  \n**Outlook:** takes effect 2027-01-01, after the week covered by this edition  \n**Where:** Netherlands, national truck charge (vrachtwagenheffing)  \n**Affected vehicles:** Trucks liable for the Dutch vrachtwagenheffing. The rate depends on emission class and weight. The examples cover a EURO 6 diesel truck above 32,000 kg and an electric truck of the same weight class. The 22.3% discount applies to all trucks until 31 December 2026.  \n**When:** Temporary 22.3% discount from 1 September to 31 December 2026; new annual rates from 1 January 2027.\n\n**Impact:** The discount ends at the turn of the year and the 2027 rates apply from 1 January. Quotes, contracts and cost calculations for Dutch operations in 2027 need updating. The 2.6% increase and the example rates are RDW's figures from August 2026, subject to the caveat above.\n\n**Recommended action:** Check the current rate table on www.vrachtwagenheffing.nl/bedragen for your vehicles' emission class and weight class. Update tariffs and any toll or fuel surcharge clauses for Dutch work from 1 January 2027, and confirm that the official Staatscourant amounts match the RDW examples.\n\n**Exemptions/conditions:** The evidence supplied states no exemptions. It does not address oversize or abnormal transport.\n\n*Source: [RDW](https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027)*\n\n## Operator checklist\n\n- Netherlands: Check the current rate table on www.vrachtwagenheffing.nl/bedragen for your vehicles' emission class and weight class. Update tariffs and any toll or fuel surcharge clauses for Dutch work from 1 January 2027, and confirm that the official Staatscourant amounts match the RDW examples.\n\n## Sources\n\n- [RDW](https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027)\n\n## Next EU Oversize Weekly\n\nFriday, 11 December 2026 at 12:00 CET.\n"
+      }
+    ]
+  },
+  "articlePath": "src/content/news/eu-oversize/eu-oversize-weekly-2026-w50.md",
+  "sha256": "30b941ab1bf516f63cd3fee3a162fd2c48349298f4a5fab6b42884f7be5c7a2c",
+  "runUrl": "https://github.com/vratadajcm-png/dajc-eu/actions/runs/47075610233",
+  "preparedAt": "2026-12-03T09:25:50.133Z",
+  "candidateMarkdown": "---\ntitle: \"EU Oversize Weekly: Dutch truck charge: 22.3% discount ends 31 December, rates rise 2.6% on 1 January 2027 | 7-13 December 2026\"\ndescription: \"European road freight briefing for 7-13 December 2026 in Netherlands and Ireland. Reports: Dutch truck charge: 22.3% discount ends 31 December, rates rise 2.6% on 1 January 2027; Ireland: toll increases from 1 January 2027, including M50 and Dublin Port Tunnel.\"\nslug: \"eu-oversize-weekly-2026-w50\"\ncategory: \"eu-oversize\"\npublishedAt: 2026-12-04T11:00:00.000Z\ntargetWeek: \"2026-W50\"\npreparedAt: \"2026-12-03T09:24:15.232Z\"\nscheduledPublicationAt: \"2026-12-04T11:00:00.000Z\"\nlanguage: \"en\"\nauthor: \"DAJC\"\nstatus: \"published\"\nsources:\n  - name: \"RDW\"\n    url: \"https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027\"\n  - name: \"Transport Infrastructure Ireland\"\n    url: \"https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/\"\n---\n\n## Intro\n\nThis edition covers the week of 7-13 December 2026 and reports developments for commercial road freight in Netherlands and Ireland, with priority for heavy, oversize and special transport. Reports: Dutch truck charge: 22.3% discount ends 31 December, rates rise 2.6% on 1 January 2027; Ireland: toll increases from 1 January 2027, including M50 and Dublin Port Tunnel.\n\n## Lead reports\n\n### Dutch truck charge: 22.3% discount ends 31 December, rates rise 2.6% on 1 January 2027 (Netherlands)\n\nRDW states that the per-kilometre truck charge (vrachtwagenheffing) rises by 2.6% on 1 January 2027, in line with Dutch inflation. The most common diesel truck (Euro 6, over 32,000 kg) will pay 20.6 eurocent per km. An electric truck of the same weight class will pay 4.0 eurocent per km. The temporary 22.3% reduction, introduced because of high fuel costs, applies to all trucks from 1 September to 31 December 2026 and is not extended in the supplied source.\n\n**Category:** Operational development  \n**Outlook:** takes effect 2027-01-01, after the week covered by this edition  \n**Where:** Netherlands: national per-kilometre truck charge. Owners have paid per kilometre driven since 1 July.  \n**Affected vehicles:** Trucks liable for the Dutch vrachtwagenheffing. Rates depend on emission class and weight class. The examples given are Euro 6 diesel over 32,000 kg and an electric truck of the same weight class. Check the RDW rate tables for other classes.  \n**When:** Temporary 22.3% discount: 1 September to 31 December 2026. New rates: from 1 January 2027.\n\n**Impact:** From 1 January 2027, Dutch charge costs per kilometre rise by 2.6%, and the 22.3% discount no longer applies. The step-up from the discounted level at the turn of the year is therefore much larger than 2.6%. Quotes, surcharge clauses and cost-per-km calculations for Dutch legs need updating.\n\n**Recommended action:** Check the 2027 rates for each vehicle class at www.vrachtwagenheffing.nl/bedragen. Update tariff sheets and index or toll-surcharge clauses before 1 January 2027. Tell customers on Dutch routes about the end of the discount.\n\n**Exemptions/conditions:** None stated in the supplied source. The 22.3% discount applies to all trucks until 31 December 2026. Applicability to special or abnormal transport is not stated, so confirm with RDW.\n\n*Source: [RDW](https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027)*\n\n## Rest of Europe: sourced operational reports\n\n### Ireland: toll increases from 1 January 2027, including M50 and Dublin Port Tunnel\n\nTransport Infrastructure Ireland states that, following CPI inflation of 3.6% (August 2025 to August 2026), certain toll rates on the National Road Network will increase from 1 January 2027. The TII board approved the increases for the two public toll roads, the M50 Toll and the Dublin Port Tunnel, and for the eight PPP concession schemes. On the M50, all vehicle categories will see an increase.\n\n**Outlook: takes effect 2027-01-01 · Where: Ireland: M50 Toll and Dublin Port Tunnel (TII-operated), plus the eight PPP toll roads on the National Road Network. · When: From 1 January 2027.**\n\n**Operator action:** Look up the 2027 rate for your vehicle category on each toll road you use in the TII toll rate charts. Adjust tariffs and toll-pass-through clauses before 1 January 2027.\n\n*Source: [Transport Infrastructure Ireland](https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/)*\n\n## Operator checklist\n\n- Netherlands: Check the 2027 rates for each vehicle class at www.vrachtwagenheffing.nl/bedragen. Update tariff sheets and index or toll-surcharge clauses before 1 January 2027. Tell customers on Dutch routes about the end of the discount.\n- Ireland: Look up the 2027 rate for your vehicle category on each toll road you use in the TII toll rate charts. Adjust tariffs and toll-pass-through clauses before 1 January 2027.\n\n## Sources\n\n- [RDW](https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027)\n- [Transport Infrastructure Ireland](https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/)\n\n## Next EU Oversize Weekly\n\nFriday, 11 December 2026 at 12:00 CET.\n",
+  "review": {
+    "verdict": "reject",
+    "blockingReasons": [
+      "The RDW page (dated 20 August 2026) says the 2027 amounts are not yet officially established and would be published in the Staatscourant in September. The article presents the 2.6% rise and the 20.6 and 4.0 eurocent/km rates as settled and omits this caveat. That is a missing legal nuance on a high-impact rate claim.",
+      "The RDW evidence is nearly four months older than the edition date. The article does not say the rates were provisional when RDW published them, and nothing in the evidence confirms the Staatscourant publication.",
+      "The claim that the step-up at the turn of the year is 'much larger than 2.6%' is the article's own inference. The source gives no discounted-versus-2027 rate comparison.",
+      "The Ireland item gives no heavy-vehicle (HGV) rates or categories. The excerpt is also truncated mid-sentence on the PPP HGV increases, and the TII page has no publication date. The operational value for the 3.5 t-and-above tachograph audience is therefore weakly evidenced."
+    ],
+    "sourceChecks": [
+      {
+        "url": "https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027",
+        "supported": false,
+        "reason": "The 2.6% rise, the example rates, the 22.3% discount from 1 September to 31 December 2026 and the per-km payment since 1 July are all in the text. However, the source says the 2027 amounts are not yet officially established, pending Staatscourant publication in September. The article omits this and presents the rates as confirmed."
+      },
+      {
+        "url": "https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/",
+        "supported": true,
+        "reason": "The official TII page supports the claims made: 3.6% CPI, increases from 1 January 2027, TII board approval, the two public toll roads and eight PPP schemes, and increases for all M50 categories. The excerpt is truncated and the page has no publication date, but the article's statements stay within what is shown."
+      }
+    ]
+  },
+  "reason": "Independent editorial rejection"
+}
