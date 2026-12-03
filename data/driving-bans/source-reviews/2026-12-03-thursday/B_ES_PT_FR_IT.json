@@ -1,0 +1,630 @@
+{
+ "group": "B_ES_PT_FR_IT",
+ "reviewed_at": "2026-12-03",
+ "horizon": "2026-12-03..2027-12-03",
+ "retrievals": [
+  {
+   "evidence_id": "B-ES-01",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1255",
+   "authority": "BOE / DGT Resolución 14 ene 2026",
+   "role": "PRIMARY",
+   "document_version": "BOE-A-2026-1255 publ. 20/01/2026, in force 30/01/2026; byte-identical to 19/20 Nov retrievals",
+   "retrieved_utc": "2026-12-03T05:50:29Z",
+   "http_status": 200,
+   "sha256": "15c4c06f5694b30de8b13ceaf5d8ea6a5efe65bbf01e14d05d56199a0804553a",
+   "finding": "Disposición final única: valid 2026, prorogued until the 2027 DGT resolution enters into force, EXCEPT 'restricciones por fechas concretas' of Annexes I, II, V, VI, VIII. Annex II is split into a) 'Restricciones en periodos genéricos' (incl. N-230 Benabarre(km64.1)-Santoréns(116.1)/Buira(119.5)-Bonansa(120.9)/Ginaste(133.6)-Aneto(149.2) every Friday Jan-Mar and 4-18 Dec 17-24 towards France, except trips to driver's residence/vehicle domicile/company base; every Sunday Jan-Mar and 6-27 Dec 13-20 towards Benabarre) and b) 'Restricciones por fechas' (dated rows; last December rows: Thu 24 and 31 Dec N-230 17-24 towards France). Annex V 1.º common ADR/ACC rule: Sundays and national/regional holidays 08-24; Wed/Thu eves of national holidays 16-24; consecutive-holiday rule.",
+   "applicability": "ES excl. Catalonia, Basque Country, Navarra; >7,500 kg MMA/MMC, ACC vehicles, special vehicles (Annex II); ADR orange-panel and ACC vehicles (Annex V)"
+  },
+  {
+   "evidence_id": "B-ES-02",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-1255",
+   "authority": "BOE metadata",
+   "role": "PRIMARY",
+   "document_version": "XML metadata incl. 'referencias posteriores'",
+   "retrieved_utc": "2026-12-03T05:50:32Z",
+   "http_status": 200,
+   "sha256": "289b6eec1baaf35dca00b9becb01894748175a5036c7955337f92897cda4412d",
+   "finding": "Posteriores still only BOE-A-2026-13892 (mod. Annexes I,II,IV,VIII, 16 Jun 2026), BOE-A-2026-7127 and BOE-A-2026-4377 (corrections). No correction/modification since 18 Nov 2026. vigencia_agotada=N.",
+   "applicability": "ES national"
+  },
+  {
+   "evidence_id": "B-ES-03",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/datosabiertos/api/boe/sumario/{20261118..20261203}",
+   "authority": "BOE open-data daily summaries",
+   "role": "PRIMARY",
+   "document_version": "Summaries 18,19,20,21,23,24,25,26,27,28,30 Nov, 1,2 Dec 2026 (200); 22,29 Nov (Sundays) and 3 Dec 404 at ~05:50Z (not yet published)",
+   "retrieved_utc": "2026-12-03T05:50:40Z",
+   "http_status": 200,
+   "sha256": {
+    "20261118.json": "9cb3f7bbbf52881646a6b1bca23934fa4b73902523426f5c724e906d115efea0",
+    "20261119.json": "2926f1f4bab45222d5921cc40297ec5b6a01a3e1feeb10906c7ae2e7494f4d5f",
+    "20261120.json": "cf065bb7418f24dd5fc93a6ab87908091ffd79d58a930d7f098ce497398de506",
+    "20261121.json": "ecc1c9334560f843b21ac48f6c69d5e1dc9eb6fe39e061686eb9ff0d96d23dd3",
+    "20261122.json": "af8a60024ae378ae0f96e823639c937abe9f147b4446f362d95211ad85dc2bc6",
+    "20261123.json": "15293dd39d54fb29470956c70c0850ade2219a7768d25a22c66a1504e49e21fb",
+    "20261124.json": "1b21623297a16d65d1628953c0272620668e4654bf69191694588e268017ffc7",
+    "20261125.json": "c470cf0d1a4dc3bccc46dabfb10f2ae02351fdb5f12b7aa6335c9dc56c1bbe19",
+    "20261126.json": "1c2b2e4e3c148ef80ff42c1ba7503b7189429de390cabb30bff83d34f17c3f8a",
+    "20261127.json": "b6c52c67dade315ba9c4f3feb2a8149e43d3aa9e3718a351751c3697cfd663c2",
+    "20261128.json": "2537e92f4ae9478958356914ab2550f4affa4ba29f1d4fdb7a993ef642336dc5",
+    "20261129.json": "af8a60024ae378ae0f96e823639c937abe9f147b4446f362d95211ad85dc2bc6",
+    "20261130.json": "8ff90a4686cbbf297206f17fcae629623d44cf6ed71067a10a628002b642b2a6",
+    "20261201.json": "984083041848e9ad55a73ae70037b59ef5d5c12156000ab64d87788c8ec6630f",
+    "20261202.json": "d53033d78cffb988e55cd1ae494d992e9e5f01fdfe2e232dd0da44a560b30f51",
+    "20261203.json": "af8a60024ae378ae0f96e823639c937abe9f147b4446f362d95211ad85dc2bc6"
+   },
+   "finding": "Title scan (tráfico/circulación/transporte de mercancías/carreteras): no DGT 2027 'medidas especiales de regulación de tráfico' resolution, no Basque/Catalan/Navarra traffic restriction resolution, no correction of BOE-A-2026-1255/2625/6095/2147. Only DGT procurement notices and BOE-A-2026-25158 (DGT service charter).",
+   "applicability": "ES all"
+  },
+  {
+   "evidence_id": "B-ES-04",
+   "jurisdiction": "ES",
+   "url": "https://www.dgt.es/conoce-el-estado-del-trafico/restricciones-a-la-circulacion/",
+   "authority": "DGT (Ministerio del Interior)",
+   "role": "PRIMARY",
+   "document_version": "page retrieved 2026-12-03; now links 'Restricciones diciembre y enero 2027' (previous Nov-Dec file replaced)",
+   "retrieved_utc": "2026-12-03T05:52:40Z",
+   "http_status": 200,
+   "sha256": "e0b2cef584ce0ca7f0330d6497e98d9b44f3e9a5a672bbe4288fdff680810b95",
+   "finding": "DGT publishes an official Dec 2026 + Jan 2027 restriction calendar; still references only the 2026 resolution annexes (no 2027 resolution).",
+   "applicability": "ES national"
+  },
+  {
+   "evidence_id": "B-ES-05",
+   "jurisdiction": "ES",
+   "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/estado-del-trafico/restricciones/2026/Restricciones_Diciembre-2026_Enero-2027.xlsx",
+   "authority": "DGT",
+   "role": "PRIMARY",
+   "document_version": "DGT xlsx sheets 'Diciembre-2026','Enero-2027'",
+   "retrieved_utc": "2026-12-03T05:52:46Z",
+   "http_status": 200,
+   "sha256": "bab910b75e6b302edf4990f8329c909df328388987a928a3fc43279401a8a5c4",
+   "finding": "Dec 2026 Annex II: 72 row x date combinations, identical (road, start PK, date, hours) to the 72 encoded es-a2-2026-12-* occurrences. Dec ADR/ACC (Annex V): 6 Dec 08-15 all CCAA + 15-24 Baleares, Canarias, Castilla-La Mancha, Galicia, C. Valenciana; 8, 13, 20, 27 Dec 08-24; 24 Dec 16-24; 25 Dec 08-15 all + 15-24 all except Baleares; 31 Dec 16-24. Jan 2027 Annex II (DGT applies the prorogued generic-period rows): N-230 Benabarre->Aneto towards France 17-24 on Fri 1, 8, 15, 22, 29 Jan (with residence/base exemption); N-230 Aneto->Benabarre 13-20 on Sun 3, 10, 17, 24, 31 Jan. No other Annex II rows in Jan 2027. Jan 2027 ADR/ACC: 1, 3, 6, 10, 17, 24, 31 Jan 08-24 all CCAA.",
+   "applicability": "ES excl. CAT/PV/NA; Annex II >7.5 t / ACC / special vehicles / agricultural & works machinery without ACC; Annex V ADR + ACC"
+  },
+  {
+   "evidence_id": "B-ES-CAT-01",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6095",
+   "authority": "BOE / Generalitat de Catalunya, Resolución ISP/300/2026 (DOGC; BOE)",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 2 Nov / 19-20 Nov retrievals",
+   "retrieved_utc": "2026-12-03T05:50:31Z",
+   "http_status": 200,
+   "sha256": "a78de69c053889b3ac3731b822a0ea39f2f7770bb3a1b04696f8c68dbd43e08a",
+   "finding": "Point 4: effects to 31 Dec 2026, then automatically prorogued until the 2027 resolution takes effect 'con la aplicación análoga que corresponda por fechas'. Annex A winter Pyrenees network (N-145, C-14, N-260): Saturdays 3/01-28/03 and 28/11-26/12 M (10-14); Sundays and holidays 4/01-29/03 and 6/12-27/12 T (17-22). Annex A has no Christmas/New Year/Reyes rows for the international or Barcelona networks. 7.1 Aran (N-230 PK116-187 Bausen, C-28 PK23-34; >7,500 kg): Reyes Tue 6/01 13-20 towards Lleida; Jan-Mar Fridays 17-24 towards France; Jan-Mar Sundays 13-20 towards Lleida; Dec Fridays 4-18/12 17-24 France; Dec Sundays 13-20 Lleida; Tue 8/12 13-20 Lleida; Thu 24/12 and 31/12 17-24 France. 7.2 exemptions incl. residence/base on winter Fridays and ATP perishables >=50% load. 2.1/3.1 special transport and ADR: Wed/Thu holiday eves 16-24; Sundays and holidays 8-24; consecutive-holiday rule. 8.1 >26 t permanent N-II/N-240/N-340 sections; 9.1 C-153 Olot.",
+   "applicability": "Catalonia interurban network"
+  },
+  {
+   "evidence_id": "B-ES-CAT-02",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-6095",
+   "authority": "BOE metadata",
+   "role": "PRIMARY",
+   "document_version": "posteriores",
+   "retrieved_utc": "2026-12-03T05:53:45Z",
+   "http_status": 200,
+   "sha256": "607662fe2cc5f5bb0713655fb638ee0490b0b3f9bccc75a1cb7a079885e3efa1",
+   "finding": "Only later reference: BOE-A-2026-16758 (ISP/1933/2026, Annexes A and D from 26 Jun 2026). No new modification.",
+   "applicability": "Catalonia"
+  },
+  {
+   "evidence_id": "B-ES-CAT-03",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16758",
+   "authority": "BOE / ISP/1933/2026",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 20 Nov",
+   "retrieved_utc": "2026-12-03T05:50:31Z",
+   "http_status": 200,
+   "sha256": "b3f58a469f5237adbba3033ecf248383bf1e7905276a81f0e5c27e1e7f66bfb8",
+   "finding": "Unchanged (N-II Montgat-Can Bartolí Saturdays/Sundays rows already encoded).",
+   "applicability": "Catalonia"
+  },
+  {
+   "evidence_id": "B-ES-CAT-04",
+   "jurisdiction": "ES",
+   "url": "https://transit.gencat.cat/ca/informacio-viaria/professionals-transport/mesures-especials/",
+   "authority": "Servei Català de Trànsit",
+   "role": "PRIMARY",
+   "document_version": "retrieved 2026-12-03 (hash differs from 19 Nov; content still cites ISP/300/2026, ISP/1933/2026, ISP/2853/2026 only)",
+   "retrieved_utc": "2026-12-03T05:52:34Z",
+   "http_status": 200,
+   "sha256": "6d2c4431792c43e5b2facd3668acf725c1eff9438d2c154dfa412f74c6fc6542",
+   "finding": "No 2027 Catalan restriction resolution referenced.",
+   "applicability": "Catalonia"
+  },
+  {
+   "evidence_id": "B-ES-CAT-05",
+   "jurisdiction": "ES",
+   "url": "https://transit.gencat.cat/ca/informacio-viaria/professionals-transport/mesures-especials/consulta-restriccions/",
+   "authority": "Servei Català de Trànsit",
+   "role": "PRIMARY",
+   "document_version": "retrieved 2026-12-03",
+   "retrieved_utc": "2026-12-03T05:52:35Z",
+   "http_status": 200,
+   "sha256": "55322529401f3829d97fab8b613fcc353f23db85d28b24cf03e4a38a063c2fdc",
+   "finding": "Still cites 2026 instruments only; no 2027 resolution.",
+   "applicability": "Catalonia"
+  },
+  {
+   "evidence_id": "B-ES-CAT-06",
+   "jurisdiction": "ES",
+   "url": "https://transit.gencat.cat/web/.content/documents/informacio-viaria/d-2026-calendari-operacions-especials-proves-esportives-i-esdeveniments.pdf",
+   "authority": "Servei Català de Trànsit",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 19 Nov",
+   "retrieved_utc": "2026-12-03T05:52:36Z",
+   "http_status": 200,
+   "sha256": "973095a27837a82d4268cae36710a07420ee2c41e2c247b30c03bf87bd7c505e",
+   "finding": "2026 calendar unchanged; a 2027 calendar at the analogous URL returns 404 (see source_failures).",
+   "applicability": "Catalonia"
+  },
+  {
+   "evidence_id": "B-ES-PV-01",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2625",
+   "authority": "BOE / Gobierno Vasco Dirección de Tráfico, Resolución 9 ene 2026",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 2/19/20 Nov",
+   "retrieved_utc": "2026-12-03T05:50:30Z",
+   "http_status": 200,
+   "sha256": "0d5117bf4b26b550d3c28b4f149a0a942e7e22e02d426948a2791ab2bb5aa098",
+   "finding": "Final provision: valid all 2026, prorogued until 2027 resolution 'con excepción de las restricciones por fechas concretas de los anexos I y II'. Annex II 2.º 'Fechas específicas' (>7,500 kg): item 1 towards Cantabria (A-8 km119.5-139.21, N-634 km107-120.69, BI-3724 km120.69-128.12, BI-734 km128.12-136.14) 17-21 on 4 Dec, 11-14 on 5 Dec and on '2 de enero de 2027'; item 2 towards Bilbao (same roads reversed) 16-21 on 6 and 8 Dec and '6 de enero de 2027'. 2.1 ADR orange panel and 4.1 ACC vehicles: Sundays and holidays (whole CAPV) 08-24; eves of holidays not Saturday 16-24 (recurring, prorogued). Annex II 1.º summer period only 6 Jun-6 Sep.",
+   "applicability": "Basque Country (CAPV)"
+  },
+  {
+   "evidence_id": "B-ES-PV-02",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-2625",
+   "authority": "BOE metadata",
+   "role": "PRIMARY",
+   "document_version": "no 'posteriores' section",
+   "retrieved_utc": "2026-12-03T05:53:44Z",
+   "http_status": 200,
+   "sha256": "62f38b575d06bed04e051bead7081d4bdab3d87956c3d782ac10ab18c72888f6",
+   "finding": "No correction or modification.",
+   "applicability": "Basque Country"
+  },
+  {
+   "evidence_id": "B-ES-PV-03",
+   "jurisdiction": "ES",
+   "url": "https://www.euskadi.eus/contenidos/informacion/fechas_restringidas/es_def/adjuntos/2026/7500kg_es_26.pdf",
+   "authority": "Gobierno Vasco (euskadi.eus) - official summary leaflet of the 2026 resolution",
+   "role": "PRIMARY",
+   "document_version": "2026 leaflet (authority publication, not the legal text)",
+   "retrieved_utc": "2026-12-03T05:56:33Z",
+   "http_status": 200,
+   "sha256": "97c6ffe40e45d4d544161444c19f2c5b63bd42fd5e6161e928e885ca3d98c6a2",
+   "finding": "Authority's own leaflet lists 4 Dec, 5 Dec, 2 Jan 2027 (towards Cantabria) and 6 Dec, 8 Dec, 6 Jan 2027 16-21 (towards Bilbao) - i.e. the Basque traffic authority presents the two January 2027 dates as applicable, despite the prorogation exclusion wording.",
+   "applicability": "Basque Country"
+  },
+  {
+   "evidence_id": "B-ES-NA-01",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2147",
+   "authority": "BOE / Gobierno de Navarra Servicio de Tráfico, Resolución 24E/2025 (BON+BOE 30/01/2026)",
+   "role": "PRIMARY",
+   "document_version": "BOE-A-2026-2147",
+   "retrieved_utc": "2026-12-03T05:53:42Z",
+   "http_status": 200,
+   "sha256": "662c0fe2dd2f3f0ffc284169ab682563c2cadbfc2483d15e8963faedbfe3d4b0",
+   "finding": "Effects all 2026 and until the 2027 Navarra resolution is approved, except date-specific restrictions of Annexes I and II. Annex II (>7,500 kg) 2026 dated rows only Jan-Oct local events (none in Dec 2026; Jan 2026 Ituren/Zubieta carnival 26-27 Jan NA-170 km19.19-30.1 09-18 is date-specific, so not carried to 2027). Point 2: 4+ axle goods vehicles in transit banned all year 00-24 on N-121-C PK1.85-4.00 towards Tarazona (transit to La Rioja via AP-68 towards Logroño). Annex VIII: every day 00-24 MMA>7.5 t: NA-8607 PK0 Pueyo-4.73 Tafalla (ascending), NA-8607 PK4.68-6.51 Tafalla (descending), NA-8608 PK0-1.44 Tafalla (descending), with access/residence/rest/repair exemptions. Annex VI ADR/ACC: Sundays and national/regional holidays 08-24; Wed/Thu eves of national holidays 16-24; consecutive-holiday rule; specific dates incl. Thu 3 Dec 2026; C: escorted special transports banned every Fri 15:00-Sun 24:00.",
+   "applicability": "Comunidad Foral de Navarra"
+  },
+  {
+   "evidence_id": "B-ES-NA-02",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-2147",
+   "authority": "BOE metadata",
+   "role": "PRIMARY",
+   "document_version": "no 'posteriores'",
+   "retrieved_utc": "2026-12-03T05:53:43Z",
+   "http_status": 200,
+   "sha256": "a3c333ea3a549a0c674c13f1db5481a0eb7a8263ece04329241db364a56d48e5",
+   "finding": "No modification/correction recorded (BOE-A-2026-16018 eclipse 12 Aug 2026 is a separate, expired instrument - SECONDARY lead via search, not re-read).",
+   "applicability": "Navarra"
+  },
+  {
+   "evidence_id": "B-PT-01",
+   "jurisdiction": "PT",
+   "url": "https://files.diariodarepublica.pt/1s/2026/07/14703/0000200005.pdf",
+   "authority": "Diário da República - Decreto-Lei n.º 155-A/2026 (Supl. 1.ª série n.º 147, 31-07-2026)",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 19/28 Nov",
+   "retrieved_utc": "2026-12-03T05:54:03Z",
+   "http_status": 200,
+   "sha256": "466c269ef65fcc7a32fec367922cb0d334503b267e43f8868f0c774742698f84",
+   "finding": "Art.2(1): HGV banned on VCI Porto on 'dias úteis' 07:00-21:00; art.2(3) HGV = gross >3,500 kg, >=3 axles, first-axle height >=1.1 m, goods; exceptions art.2(4)-(5) (Porto/V.N. Gaia load/unload with platform habilitation art.3; IMT special transit authorisation; State/municipal vehicles). Art.6 in force 15 Sep 2026. No sunset/expiry clause: regime continues in 2027 (registry valid_to 2026-12-31 is a window bound, not a legal end).",
+   "applicability": "Porto VCI (A1/IC1, A20/IC23, A28/IC1, A44/IC23 sections)"
+  },
+  {
+   "evidence_id": "B-PT-02",
+   "jurisdiction": "PT",
+   "url": "https://files.diariodarepublica.pt/1s/2019/08/16600/0007000073.pdf",
+   "authority": "Diário da República - Portaria n.º 281/2019 (original text; amended by Portaria 163/2021, consolidated official text not retrievable)",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 19 Nov",
+   "retrieved_utc": "2026-12-03T05:54:04Z",
+   "http_status": 200,
+   "sha256": "57c0b8f60fb55e8f5039091e30b7f784c4f9c620687d2fbf326c7b892e6176f1",
+   "finding": "Recurring law: art.2 ADR tank vehicles banned 00-24 Sundays and national holidays on whole mainland network; art.3 tank and other orange-panel HGV banned 18-21 on Fridays, Sundays, national holidays and eves of national holidays on listed roads (EN6, EN10, EN14, IC1, EN209, EN1, EN101, IC4/EN125, EN125); art.4 Mondays 07-10 (not Jul/Aug) inbound Lisbon/Porto access roads; art.5 Ponte 25 de Abril only 02-05; art.6 tunnels; art.7 exceptions. Dec 2026 dates: Sundays + national holidays 1, 8, 25 Dec; eves 30 Nov, 7, 24, 31 Dec. Jan 2027: 1 Jan + Sundays. (computed from text + national holiday list; 163/2021 changes UNVERIFIED from official source).",
+   "applicability": "PT mainland, ADR orange-panel HGV"
+  },
+  {
+   "evidence_id": "B-PT-03",
+   "jurisdiction": "PT",
+   "url": "https://www.ansr.pt/",
+   "authority": "ANSR",
+   "role": "PRIMARY",
+   "document_version": "homepage 2026-12-03",
+   "retrieved_utc": "2026-12-03T05:54:07Z",
+   "http_status": 200,
+   "sha256": "a1898867f02b7daddd39292ef40c4252f25d4f6e88e6e537b056bf939b0ba56b",
+   "finding": "No Christmas/New Year HGV circulation-restriction despacho announced on homepage (only Christmas campaign news). Not a NO_BAN finding.",
+   "applicability": "PT"
+  },
+  {
+   "evidence_id": "B-FR-01",
+   "jurisdiction": "FR",
+   "url": "https://www.bison-fute.gouv.fr/IMG/pdf/Arrete_joe_20210424_0097_0037.pdf",
+   "authority": "JORF 24 Apr 2021 texte 37 - Arrêté du 16 avril 2021 (official JO PDF hosted by Bison Futé)",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 19/20 Nov",
+   "retrieved_utc": "2026-12-03T05:54:33Z",
+   "http_status": 200,
+   "sha256": "7e9a0a0c19f06e8721367681c9289c03eac6be1181d023237a9a22acf954d26c",
+   "finding": "Art.1 permanent: >7.5 t PTAC goods vehicles banned on whole network Saturdays and eves of public holidays from 22:00 until 22:00 Sundays and public holidays. Art.3 Île-de-France sections (A6A/A6B, A106, A6 to RN104, A10 to RN20, A13 to Orgeval, A12 to RN10): Paris->province Fri 16-21, holiday eves 16-22, Sat 10-18, Sun/holidays 22-24; province->Paris Sun/holidays 22-24, Mon or day after holiday 06-10; art.4 exemptions not applicable to art.3. Derived Jan 2027: Thu 31 Dec 22:00 - Fri 1 Jan 22:00; Sat 2 Jan 22:00 - Sun 3 Jan 22:00 and every weekend; IdF 1 Jan (Fri & holiday) Paris->province 16-21 and 22-24, province->Paris 22-24; Sat 2 Jan Paris->province 10-18 and province->Paris 06-10 (day after holiday).",
+   "applicability": "Metropolitan France"
+  },
+  {
+   "evidence_id": "B-FR-02",
+   "jurisdiction": "FR",
+   "url": "https://www.bison-fute.gouv.fr/IMG/pdf/joe_arrete_interdictions_complementaires_TRM_2026.pdf",
+   "authority": "JORF 8 Jan 2026 texte 28 - Arrêté du 26 décembre 2025 (2026 complementary)",
+   "role": "PRIMARY",
+   "document_version": "byte-identical",
+   "retrieved_utc": "2026-12-03T05:54:34Z",
+   "http_status": 200,
+   "sha256": "ba7ed529d2dafb414bfbc12c8aa2238730ed6f7be883ee68894fa7b40525db54",
+   "finding": "2026 only: AURA winter Saturdays 7,14,21,28 Feb and 7 Mar; summer 11,18,25 Jul, 1, 8 Aug. No December 2026 or January dates.",
+   "applicability": "Metropolitan France"
+  },
+  {
+   "evidence_id": "B-FR-03",
+   "jurisdiction": "FR",
+   "url": "https://www.bison-fute.gouv.fr/regime-general,10852.html",
+   "authority": "Bison Futé (Ministère chargé des transports)",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 19 Nov (sha b04c820f...)",
+   "retrieved_utc": "2026-12-03T05:54:32Z",
+   "http_status": 200,
+   "sha256": "b04c820f64f59d25bfd88b6639130769c223fe34b6ea17dae0fe2318f783ecbb",
+   "finding": "Lists arrêté 16 Apr 2021, arrêté 26 Dec 2025 (2026) and arrêté 23 Feb 2026 (2026 children-transport days) only. No 2027 complementary arrêté.",
+   "applicability": "Metropolitan France"
+  },
+  {
+   "evidence_id": "B-IT-01",
+   "jurisdiction": "IT",
+   "url": "https://prefettura.interno.gov.it/sites/default/files/26/2025-12/calendario-circolazione-anno-2026_firmato.pdf",
+   "authority": "Prefettura di Asti decree implementing MIT DM 12 Dec 2025 n.325 (signed copy)",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 19 Nov",
+   "retrieved_utc": "2026-12-03T05:54:58Z",
+   "http_status": 200,
+   "sha256": "c9b15eed82e1adc047af7e70d26976064aba48bfce88aa8c032f4cfa618118fd",
+   "finding": "Art.2 calendar 'giorni dell'anno 2026': December 6 (Sun), 8 (Tue), 13, 20 (Sun), 25 (Fri), 26 (Sat), 27 (Sun), all 09:00-22:00. Calendar-year only: no entries for 1 or 6 Jan 2027. Art.3 vehicles from abroad: start postponed 4 h. Art.12 ADR class 1 and 7 also Sat/Sun 23 May-6 Sep 2026.",
+   "applicability": "IT national, goods vehicles >7.5 t"
+  },
+  {
+   "evidence_id": "B-IT-02",
+   "jurisdiction": "IT",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2025/12/31/25A07055/sg",
+   "authority": "Gazzetta Ufficiale SG n.302 31 Dec 2025",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 19 Nov",
+   "retrieved_utc": "2026-12-03T05:54:57Z",
+   "http_status": 200,
+   "sha256": "dbfed1a63de72c9adcbdfbba1916b5ad0275f8ec24c02900d9fbddac8d7bb914",
+   "finding": "DM 12 Dec 2025 n.325 publication entry (2026).",
+   "applicability": "IT"
+  },
+  {
+   "evidence_id": "B-IT-03",
+   "jurisdiction": "IT",
+   "url": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta={2026-11-18..2026-12-02}&numeroGazzetta={269..281}&elenco30giorni=true",
+   "authority": "Gazzetta Ufficiale - Serie Generale summaries",
+   "role": "PRIMARY",
+   "document_version": "GU SG n.269-281 (18 Nov - 2 Dec 2026)",
+   "retrieved_utc": "2026-12-03T05:56:00Z",
+   "http_status": 200,
+   "sha256": {
+    "269.html": "3f330b468bd3f167d41280a2ef05710e4c1c605cacf8eac62eb4da1ce0ef63f2",
+    "270.html": "e964c11bc187bd0a227bf64eb6e81e55b2aeecc2c485f71f514b13629f224b8a",
+    "271.html": "f5151395ab24ee749fd5d0efae82b59115bdc2fbeb10c0dee0f4795ce60c7124",
+    "272.html": "6ed1d8824f203eaa05250d45eaa1d4158bf99c6f35c3418024a418200c66295c",
+    "273.html": "25956a03f938d6c4ad91911f2937c1759e4e68c90b95ebbee232990d576079fd",
+    "274.html": "1f004db8678e8867dffe4b21714363c318dc8643bf6af6b2fd536462ea6c8bec",
+    "275.html": "3f784fa2bc5ec02254e6be91eee6e04bdd2795a3d2dc94ec5682328dcb28b172",
+    "276.html": "ed7c21b34ae7a953539a7104c35a9077911adedb451a0abbc78899dff536d32d",
+    "277.html": "750c218162506759bd0b8950f07e20886e1104f65e8392515a071933706d3d3a",
+    "278.html": "15576fae756cc2034ac35f849535e92a6ee488b6ea05953f3a34e396fd1c6453",
+    "279.html": "f12a9bef8cd6ade5719eb1d517a377c735e63a3aed685de172ccf6e1064651c1",
+    "280.html": "455647260e6722302a12e198eedbf46cd5fc35842274174a6e08c1d47c2e68cb",
+    "281.html": "b654413b1e80916a118125993b9019d4a26cb3c067822454c019e1b0b6a4bef5"
+   },
+   "finding": "No MIT decree on 2027 heavy-vehicle circulation calendar. MIT items: DM 5 Nov 2026 'Prescrizioni per il trasporto su strada di materiali radioattivi (Classe 7 ADR)' (GU n.272, 21 Nov 2026 - not reviewed in substance, lead only); DM 20 Nov 2026 NCC e-service sheet; others unrelated.",
+   "applicability": "IT"
+  },
+  {
+   "evidence_id": "B-IT-04",
+   "jurisdiction": "IT",
+   "url": "https://www.mit.gov.it/",
+   "authority": "Ministero delle Infrastrutture e dei Trasporti",
+   "role": "PRIMARY",
+   "document_version": "homepage 2026-12-03 (now reachable; failed on 19 Nov)",
+   "retrieved_utc": "2026-12-03T05:55:01Z",
+   "http_status": 200,
+   "sha256": "323951ca71109249f3cd24524aaf55626301dc8890797ff924d2cae5a3a89101",
+   "finding": "Homepage still features 'Mezzi pesanti: calendario 2026 dei divieti di circolazione stradale'; no 2027 calendar.",
+   "applicability": "IT"
+  }
+ ],
+ "findings": [
+  {
+   "jurisdiction": "ES",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "DGT Annex II December: all 72 row x date occurrences match the encoded es-a2-2026-12-* rules exactly (DGT official xlsx + BOE text). No BOE correction since 18 Nov.",
+   "evidence_ids": [
+    "B-ES-01",
+    "B-ES-02",
+    "B-ES-03",
+    "B-ES-05"
+   ],
+   "encoded_in_registry": "yes: es-a2-2026-12-* (64 rules)"
+  },
+  {
+   "jurisdiction": "ES",
+   "month": "2026-12",
+   "type": "NEW_BAN",
+   "summary": "Annex V ADR/ACC December dates (6 Dec 08-15 all + 15-24 five CCAA; 8, 13, 20, 27 Dec 08-24; 24 Dec 16-24; 25 Dec 08-15 all, 15-24 except Baleares; 31 Dec 16-24) per DGT xlsx - still not encoded (known gap).",
+   "evidence_ids": [
+    "B-ES-01",
+    "B-ES-05"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "ES",
+   "month": "2027-01",
+   "type": "NEW_BAN",
+   "summary": "January 2027 under prorogation (no DGT 2027 resolution in BOE to 2 Dec). DGT itself applies Annex II a) generic-period rows: N-230 Benabarre->Aneto towards France 17-24 on Fri 1, 8, 15, 22, 29 Jan (residence/base exemption); N-230 Aneto->Benabarre 13-20 on Sun 3, 10, 17, 24, 31 Jan. Annex II b) dated rows lapse on 31 Dec 2026. Annex V ADR/ACC: 1, 3, 6, 10, 17, 24, 31 Jan 08-24 (+31 Dec 16-24). Annex VII permanent rows continue (registry valid_to 2026-12-31 must be extended under prorogation, not by assumption).",
+   "evidence_ids": [
+    "B-ES-01",
+    "B-ES-04",
+    "B-ES-05"
+   ],
+   "encoded_in_registry": "no (es-a7-* end 2026-12-31; no Jan N-230 rules)"
+  },
+  {
+   "jurisdiction": "ES",
+   "month": "2027-01",
+   "type": "AWAITING_PUBLICATION",
+   "summary": "DGT 2027 resolution not published (BOE summaries 18 Nov-2 Dec; DGT page). 2026 resolution was published 20 Jan and in force 30 Jan 2026, so a 2027 resolution could take effect within late January 2027; any new dated rows would then apply.",
+   "evidence_ids": [
+    "B-ES-03",
+    "B-ES-04"
+   ],
+   "encoded_in_registry": "n/a"
+  },
+  {
+   "jurisdiction": "ES-CT",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "ISP/300/2026 (+ISP/1933/2026) unchanged; December Inmaculada, Pyrenees winter Saturdays/Sundays-holidays, Aran 7.1 rows match encoded rules. No 2027 Catalan resolution.",
+   "evidence_ids": [
+    "B-ES-CAT-01",
+    "B-ES-CAT-02",
+    "B-ES-CAT-03",
+    "B-ES-CAT-04",
+    "B-ES-CAT-05",
+    "B-ES-CAT-06"
+   ],
+   "encoded_in_registry": "yes: es-cat-*, es-cat-aran-*"
+  },
+  {
+   "jurisdiction": "ES-CT",
+   "month": "2027-01",
+   "type": "NEW_BAN",
+   "summary": "Automatic prorogation 'con la aplicación análoga que corresponda por fechas' implies January 2027 analogues: Aran 7.1 Fridays (1, 8, 15, 22, 29 Jan) 17-24 towards France; Sundays (3, 10, 17, 24, 31 Jan) 13-20 towards Lleida; Reyes Wed 6 Jan 13-20 towards Lleida; Pyrenees winter network (N-145, C-14, N-260) Saturdays 10-14 and Sundays/holidays 17-22 from early January; N-II Montgat-Can Bartolí weekly rows, >26 t N-II/N-240/N-340 and C-153 permanent rows continue. Exact start of the Jan winter Pyrenees period (2 Jan or 9 Jan; inclusion of 1 Jan) is an analogy question - OWNER_DECISION_REQUIRED; SCT has published no 2027 calendar (404).",
+   "evidence_ids": [
+    "B-ES-CAT-01",
+    "B-ES-CAT-04",
+    "B-ES-CAT-06"
+   ],
+   "encoded_in_registry": "no (all es-cat rules end 2026-12-31 or earlier)"
+  },
+  {
+   "jurisdiction": "ES-PV",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "BOE-A-2026-2625 unchanged; Dec rows (4, 5, 6, 8 Dec) match encoded es-bas-a2-2026-12-*. ADR/ACC Sunday/holiday regime (2.1, 4.1) still not encoded.",
+   "evidence_ids": [
+    "B-ES-PV-01",
+    "B-ES-PV-02"
+   ],
+   "encoded_in_registry": "yes (Annex II); no (2.1/4.1)"
+  },
+  {
+   "jurisdiction": "ES-PV",
+   "month": "2027-01",
+   "type": "UNKNOWN",
+   "summary": "Annex II explicitly lists Sat 2 Jan 2027 11-14 (towards Cantabria) and Wed 6 Jan 2027 16-21 (towards Bilbao), but the final provision excludes date-specific Annex II restrictions from the prorogation. The Basque Government's own official leaflet lists both January dates as restriction days (supports applicability). OWNER_DECISION_REQUIRED: encode 2 and 6 Jan 2027 on the basis of the express text + authority leaflet? Safe option: encode with legal note. ADR/ACC Sundays/holidays 08-24 and eves 16-24 (incl. 31 Dec, 5 Jan) recurring and prorogued.",
+   "evidence_ids": [
+    "B-ES-PV-01",
+    "B-ES-PV-03"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "ES-NA",
+   "month": "2026-12",
+   "type": "NEW_BAN",
+   "summary": "Navarra (outside DGT scope) is not encoded at all: N-121-C PK1.85-4.00 towards Tarazona 4+ axle transit ban every day; NA-8607/NA-8608 Tafalla >7.5 t every day; ADR/ACC Sundays/holidays 08-24, Wed/Thu national-holiday eves 16-24, plus 3 Dec 2026 (Día de Navarra) specific date; escorted special transports Fri 15:00-Sun 24:00 weekly. No >7.5 t Annex II dated rows in December.",
+   "evidence_ids": [
+    "B-ES-NA-01",
+    "B-ES-NA-02"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "ES-NA",
+   "month": "2027-01",
+   "type": "NEW_BAN",
+   "summary": "Permanent/recurring Navarra rules continue under prorogation (Annex II dated rows excluded; Jan 2026 Ituren/Zubieta carnival dates do not carry). No 2027 Navarra resolution seen in BOE.",
+   "evidence_ids": [
+    "B-ES-NA-01",
+    "B-ES-03"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "PT",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "DL 155-A/2026 unchanged; VCI working days 07-21 excluding 1, 8, 25 Dec as encoded. Portaria 281/2019 ADR regime still not encoded (known gap). No Christmas/New Year HGV restriction despacho found (IMT site behind Incapsula, ANSR homepage no notice) - UNKNOWN, not NO_BAN.",
+   "evidence_ids": [
+    "B-PT-01",
+    "B-PT-02",
+    "B-PT-03"
+   ],
+   "encoded_in_registry": "yes: pt-vci-porto; no: ADR"
+  },
+  {
+   "jurisdiction": "PT",
+   "month": "2027-01",
+   "type": "CHANGED",
+   "summary": "DL 155-A/2026 has no sunset: VCI ban continues on working days in Jan 2027 (excluding 1 Jan national holiday). Registry pt-vci-porto valid_to 2026-12-31 should be extended. Whether 24/31 Dec government 'tolerância de ponto' affects 'dias úteis' is UNVERIFIED (not a legal holiday).",
+   "evidence_ids": [
+    "B-PT-01"
+   ],
+   "encoded_in_registry": "partly: pt-vci-porto (ends 2026-12-31)"
+  },
+  {
+   "jurisdiction": "FR",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Arrêté 16 Apr 2021 and 2026 complementary arrêté unchanged; Christmas and New Year's Eve rules encoded correctly.",
+   "evidence_ids": [
+    "B-FR-01",
+    "B-FR-02",
+    "B-FR-03"
+   ],
+   "encoded_in_registry": "yes: fr-weekend, fr-holiday-2026-12-25, fr-holiday-2027-01-01, fr-idf-*"
+  },
+  {
+   "jurisdiction": "FR",
+   "month": "2027-01",
+   "type": "NEW_BAN",
+   "summary": "Base regime is permanent law: weekends Sat 22:00-Sun 22:00 throughout Jan 2027; IdF 1 Jan Paris->province 16-21 (Friday) and 22-24, province->Paris 1 Jan 22-24 and Sat 2 Jan 06-10, Paris->province Sat 2 Jan 10-18. Weekly fr-weekend/fr-idf-* rules end 2026-12-31 and no IdF 1-2 Jan occurrences encoded. 2027 complementary arrêté not published (2026 one had no January dates) - complementary days AWAITING_PUBLICATION.",
+   "evidence_ids": [
+    "B-FR-01",
+    "B-FR-02",
+    "B-FR-03"
+   ],
+   "encoded_in_registry": "partly: fr-holiday-2027-01-01, fr-idf-out-eve-2026-12-31 only"
+  },
+  {
+   "jurisdiction": "IT",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "DM 325/2025 December dates 6, 8, 13, 20, 25, 26, 27 Dec 09-22 match it-sundays-holidays-dec-2026.",
+   "evidence_ids": [
+    "B-IT-01",
+    "B-IT-02"
+   ],
+   "encoded_in_registry": "yes: it-sundays-holidays-dec-2026"
+  },
+  {
+   "jurisdiction": "IT",
+   "month": "2027-01",
+   "type": "AWAITING_PUBLICATION",
+   "summary": "2026 decree covers 'anno 2026' only; no 1 or 6 Jan 2027 coverage. No 2027 MIT calendar decree in GU SG 18 Nov-2 Dec or on mit.gov.it. (2026 decree: signed 12 Dec 2025, GU 31 Dec 2025.)",
+   "evidence_ids": [
+    "B-IT-01",
+    "B-IT-03",
+    "B-IT-04"
+   ],
+   "encoded_in_registry": "no"
+  }
+ ],
+ "month_status": {
+  "ES": {
+   "2026-12": "VERIFIED for DGT Annex II + CAT + PV Annex II (match); INCOMPLETE: Annex V ADR/ACC, PV 2.1/4.1, Navarra not encoded",
+   "2027-01": "PROROGATION of 2026 resolutions: DGT Jan calendar published by DGT (N-230 Fri/Sun + ADR dates) - not encoded; CAT by analogy (owner decision on Pyrenees start); PV 2/6 Jan OWNER_DECISION; new 2027 resolutions AWAITING_PUBLICATION (could take effect late Jan)",
+   "2027-02..2027-12": "MIXED: generic/permanent rows (Annex II a), Annex V common, Annex VII, CAT permanent/N-II, NA permanent) continue under prorogation until 2027 resolutions; all date-specific rows AWAITING_PUBLICATION (DGT, CAT, PV, NA 2027 resolutions)"
+  },
+  "PT": {
+   "2026-12": "VERIFIED for VCI Porto; ADR Portaria 281/2019 not encoded; holiday despachos UNKNOWN (IMT unavailable)",
+   "2027-01": "VCI continues (no sunset) - registry window must extend; ADR recurring law",
+   "2027-02..2027-12": "RECURRING_LAW_PROMULGATED (DL 155-A/2026, Portaria 281/2019); ad-hoc holiday despachos UNKNOWN"
+  },
+  "FR": {
+   "2026-12": "VERIFIED (NO_CHANGE)",
+   "2027-01": "Base regime derivable (RECURRING_LAW_PROMULGATED); complementary 2027 arrêté AWAITING_PUBLICATION (2026 precedent: no January dates)",
+   "2027-02..2027-12": "MIXED: arrêté 16 Apr 2021 recurring; AURA winter Saturdays (Feb/Mar) and summer Saturdays AWAITING_PUBLICATION"
+  },
+  "IT": {
+   "2026-12": "VERIFIED (NO_CHANGE)",
+   "2027-01": "AWAITING_PUBLICATION (MIT 2027 calendar decree)",
+   "2027-02..2027-12": "AWAITING_PUBLICATION"
+  }
+ },
+ "source_failures": [
+  {
+   "url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261203",
+   "error": "HTTP 404 at 05:50Z (summary not yet published; 22 and 29 Nov are Sundays, also 404)"
+  },
+  {
+   "url": "https://transit.gencat.cat/web/.content/documents/informacio-viaria/d-2027-calendari-operacions-especials-proves-esportives-i-esdeveniments.pdf",
+   "error": "HTTP 404 (no 2027 SCT calendar at analogous URL)"
+  },
+  {
+   "url": "https://www.imt-ip.pt/ and https://www.imt-ip.pt/rodoviario/transporte-de-mercadorias-perigosas/",
+   "error": "HTTP 200 but Incapsula bot-protection stub (212 bytes); not bypassed -> SOURCE_UNAVAILABLE"
+  },
+  {
+   "url": "https://diariodarepublica.pt (search / consolidated Portaria 281/2019)",
+   "error": "JavaScript-only application; not retrievable by direct request; Portaria 163/2021 consolidated text UNVERIFIED"
+  },
+  {
+   "url": "https://www.legifrance.gouv.fr/search/jorf?query=interdictions complémentaires de circulation 2027",
+   "error": "HTTP 403 (bot protection) - not bypassed"
+  },
+  {
+   "url": "https://www.bison-fute.gouv.fr/IMG/pdf/joe_arrete_interdictions_complementaires_TRM_2027.pdf",
+   "error": "HTTP 404 (guessed analogous URL; no 2027 arrêté)"
+  },
+  {
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/interdictions-circulation-poids-lourds",
+   "error": "HTTP 404"
+  },
+  {
+   "url": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio (first attempt with non-canonical parameters)",
+   "error": "WAF 'Request Rejected' page; canonical links then retrieved (n.270, 271, 278 needed one retry after connection reset)"
+  },
+  {
+   "url": "GU SG 3 Dec 2026, BOE 3 Dec 2026",
+   "error": "Not yet published at retrieval time; re-check required"
+  }
+ ],
+ "owner_decisions": [
+  "ES-PV: Apply Annex II dates 2 Jan 2027 (11-14 towards Cantabria) and 6 Jan 2027 (16-21 towards Bilbao)? Text lists them expressly; final provision excludes dated rows from prorogation; Basque leaflet lists them. Safe option: encode as applicable with legal note (fail-closed for drivers). A: encode; B: mark UNKNOWN until 2027 resolution.",
+  "ES-CT: January 2027 analogue of winter Pyrenees Saturdays/Sundays-holidays period ('del 3/01' / 'del 4/01' in 2026) - start 2 Jan or first full weekend, and whether 1 Jan and 6 Jan (holidays) are included. Safe option: include from 1-3 Jan incl. holidays."
+ ],
+ "notes": "No repository files edited. Secondary lead (not relied upon): WebSearch result trans.info on Navarra eclipse ban (expired)."
+}
