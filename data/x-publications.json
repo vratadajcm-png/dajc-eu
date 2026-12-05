@@ -30,11 +30,11 @@
       "publishedAt": "2026-11-06T19:26:12.019Z"
     },
     "eu-oversize-weekly-2026-w50": {
-      "approvedText": "Serbia: Pančevo Bridge ban on goods vehicles over 12 t is being policed with inspections and cameras. Why it matters: routing for heavy loads. Read the full EU Oversize Weekly: https://www.dajc.eu/news/eu-oversize/eu-oversize-weekly-2026-w50",
-      "status": "pending",
+      "status": "published",
       "sourceUrl": "https://www.dajc.eu/news/eu-oversize/eu-oversize-weekly-2026-w50",
-      "reservedByRunId": "47565898597",
-      "reservedAt": "2026-12-05T20:31:33.994Z"
+      "postId": "6b1474ac6f7991d6c5de11f1",
+      "postUrl": null,
+      "publishedAt": "2026-12-05T20:31:41.581Z"
     }
   }
 }
