@@ -147,7 +147,9 @@ describe('Official seeds for the 2027 review', () => {
     expect(de.known[0]).toMatchObject({ source_id: 'seed:de-balm-sunday-holiday-ban', origin: 'OFFICIAL_SEED', role: 'PRIMARY' });
     expect(de.known.filter((item: any) => item.origin === 'REGISTRY').map((item: any) => item.source_id).slice(0, 2)).toEqual(['de-stvo30', 'de-ferienreisev']);
     const cz = target('CZ');
-    expect(cz.known.map((item: any) => item.source_id)).toEqual(['cz-361', 'cz-245']);
+    // Registry identities only, including the e-Sbírka versions in force on 1 Jan 2027 re-read on 2026-12-08.
+    expect(cz.known.map((item: any) => item.source_id)).toEqual(['cz-361', 'cz-245', 'cz-361-esb-2027-01-01', 'cz-245-esb-2027-01-01']);
+    expect(cz.known.every((item: any) => item.origin === 'REGISTRY')).toBe(true);
     expect(cz.allowedHosts).toContain('e-sbirka.gov.cz');
     // A seed never takes over a registry identity that points at the same page.
     const duplicate = { ...structuredClone(seed(catalog, 'seed:de-balm-sunday-holiday-ban')), source_id: 'seed:de-stvo30-copy', url: canonicalDrivingBans.sources.find((s: any) => s.source_id === 'de-stvo30').url };

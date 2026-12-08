@@ -8,6 +8,17 @@ export const restrictionClassOf = rule => rule.restriction_class ?? 'LEGAL_DRIVI
 const isLegalBan = rule => restrictionClassOf(rule) === 'LEGAL_DRIVING_BAN';
 /** Public status of each calendar-month portion of the rolling horizon. */
 export const MONTH_STATES = ['VERIFIED', 'PARTIAL', 'UNVERIFIED', 'AWAITING_OFFICIAL_PUBLICATION'];
+/**
+ * Legal nature of a rule. PERMANENT_LAW and REGIONAL_RULE are standing law: they may be open-ended
+ * (valid_to null, with a validity_basis) and must never get an artificial 31 December end.
+ * ANNUAL_REGULATION is a per-year instrument (calendar decree, annual resolution); it may be open-ended only
+ * while an express prorogation clause keeps it in force. TEMPORARY_RESTRICTION always has an end date.
+ * Publication is bounded by review_window (what was verified), never by the legal validity alone.
+ */
+export const LEGAL_NATURES = Object.freeze(['PERMANENT_LAW', 'ANNUAL_REGULATION', 'REGIONAL_RULE', 'TEMPORARY_RESTRICTION']);
+const OPEN_END = '9999-12-31';
+/** Last legal day of a rule; an open-ended rule (valid_to null) has no legal end date. */
+export const ruleEnd = rule => rule.valid_to ?? OPEN_END;
 export const SCOPE_CHECKS = ['weekend', 'holidays', 'holiday_eves', 'seasonal', 'summer_winter', 'regional', 'corridors', 'directional', 'night', 'weight_specific', 'special_calendar', 'exceptional'];
 const DAY = 86400000;
 const assert = (condition, message) => { if (!condition) throw new Error(message); };
@@ -17,6 +28,16 @@ export function isDate(value) {
 export function shiftDate(date, days) {
   assert(isDate(date) && Number.isInteger(days), 'Invalid date arithmetic');
   return new Date(Date.parse(`${date}T00:00:00Z`) + days * DAY).toISOString().slice(0, 10);
+}
+/**
+ * Operational horizon: Prague-local today through the last day of the next calendar month. A jurisdiction's
+ * verification state is judged on this span; every month of the rolling 12-month outlook keeps its own status.
+ */
+export function operationalHorizon(window) {
+  assert(isDate(window?.from), 'Invalid operational horizon');
+  const [year, month] = window.from.split('-').map(Number);
+  const nextMonthEnd = new Date(Date.UTC(year, month + 1, 0)).toISOString().slice(0, 10);
+  return { from: window.from, to: window.to && window.to < nextMonthEnd ? window.to : nextMonthEnd };
 }
 /** Rolling planning horizon: Prague-local today through the same calendar date next year, inclusive.
  *  On 29 February the anniversary is clamped to 28 February in non-leap years.
@@ -119,7 +140,11 @@ export function validateCanonical(data, identities) {
     assert(VERIFICATION_STATES.includes(rule.verification_state), 'Invalid rule verification state');
     assert(RESTRICTION_CLASSES.includes(restrictionClassOf(rule)), `Invalid restriction class ${rule.ban_id}`);
     assert(['ACTIVE','CANCELLED','SUPERSEDED'].includes(rule.status), 'Invalid rule lifecycle');
-    assert(isDate(rule.valid_from) && isDate(rule.valid_to) && rule.valid_from <= rule.valid_to, `Invalid rule period ${rule.ban_id}`);
+    // legal_nature is optional for legacy imports; every production rule carries it (production.test.ts).
+    assert(rule.legal_nature === undefined || LEGAL_NATURES.includes(rule.legal_nature), `Invalid legal nature ${rule.ban_id}`);
+    assert(isDate(rule.valid_from) && (rule.valid_to === null
+      ? LEGAL_NATURES.includes(rule.legal_nature) && rule.legal_nature !== 'TEMPORARY_RESTRICTION' && typeof rule.validity_basis === 'string' && rule.validity_basis.trim().length > 0
+      : isDate(rule.valid_to) && rule.valid_from <= rule.valid_to), `Invalid rule period ${rule.ban_id}`);
     assert(validTimezone(rule.timezone), `Invalid timezone ${rule.ban_id}`);
     assert(validUrl(rule.source_url) && rule.source_authority && rule.source_version, `Missing provenance ${rule.ban_id}`);
     assert(rule.vehicle_scope && validWeight(rule.weight_threshold) && rule.exceptional_relevance && Array.isArray(rule.exceptions) && Array.isArray(rule.roads) && Array.isArray(rule.regions) && Array.isArray(rule.supersedes), `Missing scope ${rule.ban_id}`);
@@ -162,7 +187,7 @@ export function validateCanonical(data, identities) {
       assert(row.no_ban_evidence?.length || row.ban_state !== 'NO_BAN', `Missing explicit NO_BAN evidence ${row.jurisdiction}`);
       if (row.ban_state === 'NO_BAN') assert(row.no_ban_evidence.every(e => sources.get(e.source_id)?.role === 'PRIMARY' && includesWindow(e.period, data.window) && e.explicit_no_ban === true && e.finding && e.reviewed_by), `Invalid NO_BAN evidence ${row.jurisdiction}`);
     }
-    if (row.ban_state === 'HAS_BAN') assert(data.rules.some(r => r.jurisdiction === row.jurisdiction && isLegalBan(r) && r.status === 'ACTIVE' && r.verification_state === 'PRIMARY_VERIFIED' && r.valid_to >= data.window.from && r.valid_from <= data.window.to), `HAS_BAN without verified rule ${row.jurisdiction}`);
+    if (row.ban_state === 'HAS_BAN') assert(data.rules.some(r => r.jurisdiction === row.jurisdiction && isLegalBan(r) && r.status === 'ACTIVE' && r.verification_state === 'PRIMARY_VERIFIED' && ruleEnd(r) >= data.window.from && r.valid_from <= data.window.to), `HAS_BAN without verified rule ${row.jurisdiction}`);
   }
   return true;
 }
@@ -185,7 +210,7 @@ export function expandRules(data, window) {
     for (const occurrence of dates) {
       const day = occurrence.date;
       // Never extend a verified rule beyond the specifically reviewed date window.
-      if (day < rule.review_window.from || day > rule.review_window.to || day < rule.valid_from || day > rule.valid_to || (s.excluded_dates || []).includes(day)) continue;
+      if (day < rule.review_window.from || day > rule.review_window.to || day < rule.valid_from || day > ruleEnd(rule) || (s.excluded_dates || []).includes(day)) continue;
       let endDate = shiftDate(day, s.end_day_offset), endTime = s.end_time;
       if (endTime === '24:00') { endDate = shiftDate(endDate, 1); endTime = '00:00'; }
       const start = localToUtc(day, s.start_time, rule.timezone, s.disambiguation || 'reject');
@@ -205,6 +230,7 @@ export function expandRules(data, window) {
 export function snapshot(data, identities, now = new Date()) {
   validateCanonical(data, identities);
   const window = publicationWindow(now);
+  const horizon = operationalHorizon(window);
   const events = expandRules(data, window);
   // A rolling year may cross legal instruments that have not yet been issued.
   // Keep the horizon visible but never extend legal verification or infer NO_BAN.
@@ -212,7 +238,9 @@ export function snapshot(data, identities, now = new Date()) {
     // A jurisdiction is verified only within its own reviewed span: the dataset window, optionally ended earlier by
     // reviewed_through. Extending the dataset window for one country must not verify the others.
     const reviewedSpan = { from: data.window.from, to: row.reviewed_through || data.window.to };
-    const staleWindow = !includesWindow(reviewedSpan, window);
+    // Verification is judged on the operational horizon (current and next month), not on the 12-month outlook:
+    // annual instruments for later months are often not yet issued, which must not void a verified present.
+    const staleWindow = !includesWindow(reviewedSpan, horizon);
     const rules = events.filter(e => e.jurisdiction === row.jurisdiction);
     const monthly_coverage = [];
     for (let monthStart = window.from.slice(0, 7) + '-01'; monthStart <= window.to;) {
@@ -228,13 +256,19 @@ export function snapshot(data, identities, now = new Date()) {
       monthly_coverage.push({ ...period, coverage_complete: verified, verification_state: verified ? 'PRIMARY_VERIFIED' : 'UNVERIFIED', status, event_count, ...(awaited ? { awaiting_publication: awaited.instrument } : {}) });
       monthStart = shiftDate(monthEnd, 1);
     }
-    const canKeepNoBan = !staleWindow && row.ban_state === 'NO_BAN' && row.verification_state === 'PRIMARY_VERIFIED';
+    // NO_BAN is the dangerous claim: it must cover the whole 12-month outlook, not only the operational horizon.
+    const outlookReviewed = includesWindow(reviewedSpan, window);
+    const canKeepNoBan = !staleWindow && outlookReviewed && row.ban_state === 'NO_BAN' && row.verification_state === 'PRIMARY_VERIFIED';
     assert(!(canKeepNoBan && rules.length), `NO_BAN conflicts with an actual ban ${row.jurisdiction}`);
     const failures = [...row.coverage_failures];
     if (staleWindow) failures.push('ACTIVE_WINDOW_NOT_REVERIFIED');
-    return { ...row, period: { from: window.from, to: window.to }, monthly_coverage, ban_state: rules.length ? 'HAS_BAN' : canKeepNoBan ? 'NO_BAN' : 'UNKNOWN', verification_state: row.verification_state === 'SOURCE_UNAVAILABLE' ? 'SOURCE_UNAVAILABLE' : staleWindow ? 'UNVERIFIED' : row.verification_state, coverage_complete: !staleWindow && row.coverage_complete, coverage_failures: [...new Set(failures)], event_count: rules.length, last_verified: row.last_verified };
+    const verifiedMonths = monthly_coverage.filter(m => m.status === 'VERIFIED');
+    let verifiedThrough = null;
+    for (const m of monthly_coverage) { if (m.status !== 'VERIFIED') break; verifiedThrough = m.to; }
+    const outlook = { months: monthly_coverage.length, verified_months: verifiedMonths.length, months_with_events: monthly_coverage.filter(m => m.event_count > 0).length, verified_through: verifiedThrough };
+    return { ...row, period: { from: window.from, to: window.to }, reviewed_span: reviewedSpan, monthly_coverage, outlook, ban_state: rules.length ? 'HAS_BAN' : canKeepNoBan ? 'NO_BAN' : 'UNKNOWN', verification_state: row.verification_state === 'SOURCE_UNAVAILABLE' ? 'SOURCE_UNAVAILABLE' : staleWindow ? 'UNVERIFIED' : row.verification_state, coverage_complete: !staleWindow && row.coverage_complete, coverage_failures: [...new Set(failures)], event_count: rules.length, last_verified: row.last_verified };
   });
-  return { schema_version: 1, coverage_version: COVERAGE_VERSION, geographic_scope: geographicScopePolicy, dataset_version: data.dataset_version, generated_at: now.toISOString(), window, jurisdictions, events, upcoming_events: events.filter(e => e.ends_at > now.toISOString()), sources: data.sources, complete: jurisdictions.every(r => r.coverage_complete) };
+  return { schema_version: 1, coverage_version: COVERAGE_VERSION, geographic_scope: geographicScopePolicy, dataset_version: data.dataset_version, generated_at: now.toISOString(), window, operational_horizon: horizon, jurisdictions, events, upcoming_events: events.filter(e => e.ends_at > now.toISOString()), sources: data.sources, complete: jurisdictions.every(r => r.coverage_complete) };
 }
 const esc = value => String(value ?? '').replaceAll('\\','\\\\').replaceAll('\r','').replaceAll('\n','\\n').replaceAll(';','\\;').replaceAll(',','\\,');
 const stamp = value => value.replaceAll('-','').replaceAll(':','').replace(/\.\d{3}Z$/, 'Z');
@@ -250,7 +284,7 @@ export function toIcs(view, { countries = [], type = 'all', upcoming = true } = 
   assert(countries.every(c => valid.has(c)), 'Unknown jurisdiction');
   const events = (upcoming ? view.upcoming_events : view.events).filter(e => (!countries.length || countries.includes(e.jurisdiction)) && (type !== 'general' || e.restriction_types.includes('general')));
   const selected = view.jurisdictions.filter(r => !countries.length || countries.includes(r.jurisdiction));
-  const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//DAJC//Canonical Driving Bans//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:DAJC HGV Driving Bans',`X-DAJC-WINDOW:${view.window.from}/${view.window.to}`,`X-DAJC-DATASET:${esc(view.dataset_version)}`,`X-DAJC-COVERAGE-VERSION:${COVERAGE_VERSION}`,`X-DAJC-JURISDICTIONS:${esc(selected.map(r => r.jurisdiction).join(','))}`,`X-DAJC-EVENT-SCOPE:${upcoming ? 'UPCOMING' : 'WHOLE-WINDOW'}`,`X-DAJC-COVERAGE-COMPLETE:${selected.length > 0 && selected.every(r => r.coverage_complete) ? 'TRUE':'FALSE'}`,`X-DAJC-UNKNOWN:${esc(selected.filter(r => r.ban_state === 'UNKNOWN').map(r => r.jurisdiction).join(','))}`,'X-WR-CALDESC:Verified ban events only. Missing events are NOT evidence of no ban. Consult the DAJC coverage status and official sources.','REFRESH-INTERVAL;VALUE=DURATION:PT1H','X-PUBLISHED-TTL:PT1H'];
+  const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//DAJC//Canonical Driving Bans//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:DAJC HGV Driving Bans',`X-DAJC-WINDOW:${view.window.from}/${view.window.to}`,...(view.operational_horizon ? [`X-DAJC-COVERAGE-HORIZON:${view.operational_horizon.from}/${view.operational_horizon.to}`] : []),`X-DAJC-DATASET:${esc(view.dataset_version)}`,`X-DAJC-COVERAGE-VERSION:${COVERAGE_VERSION}`,`X-DAJC-JURISDICTIONS:${esc(selected.map(r => r.jurisdiction).join(','))}`,`X-DAJC-EVENT-SCOPE:${upcoming ? 'UPCOMING' : 'WHOLE-WINDOW'}`,`X-DAJC-COVERAGE-COMPLETE:${selected.length > 0 && selected.every(r => r.coverage_complete) ? 'TRUE':'FALSE'}`,`X-DAJC-UNKNOWN:${esc(selected.filter(r => r.ban_state === 'UNKNOWN').map(r => r.jurisdiction).join(','))}`,'X-WR-CALDESC:Verified ban events only. Missing events are NOT evidence of no ban. Consult the DAJC coverage status and official sources.','REFRESH-INTERVAL;VALUE=DURATION:PT1H','X-PUBLISHED-TTL:PT1H'];
   for (const e of events) {
     const description = [`Local time: ${e.date} ${e.start_time} to ${e.end_date} ${e.end_time} (${e.timezone})`, `Vehicles: ${e.vehicle_scope}`, `Weight condition: ${JSON.stringify(e.weight_threshold)}`, `Roads: ${e.roads.join('; ')}`, `Regions: ${e.regions.join('; ')}`, `Direction: ${e.direction}`, `Exceptions: ${e.exceptions.join('; ')}`, `ADR: ${e.adr_relevance}`, `Exceptional transport: ${e.exceptional_relevance}`, `Legal basis: ${e.legal_basis}`, `Authority: ${e.source_authority}`, `Verified: ${e.verified_at}`, `Version: ${e.source_version}`, e.notes, 'Coverage may be incomplete. Check permits and current official instructions.'].join('\n');
     lines.push('BEGIN:VEVENT',`UID:${esc(e.uid)}`,`DTSTAMP:${stamp(e.verified_at)}`,`LAST-MODIFIED:${stamp(e.verified_at)}`,`SEQUENCE:${e.sequence}`,`DTSTART:${stamp(e.starts_at)}`,`DTEND:${stamp(e.ends_at)}`,`SUMMARY:${esc(`${e.jurisdiction} — ${e.title}`)}`,`DESCRIPTION:${esc(description)}`,`URL:${e.source_url}`,`X-DAJC-TIMEZONE:${e.timezone}`,`X-DAJC-VERIFICATION:${e.verification_state}`,'STATUS:CONFIRMED','TRANSP:TRANSPARENT','END:VEVENT');
@@ -264,7 +298,7 @@ export function calendarRules(data) {
   return data.rules.filter(r => r.verification_state === 'PRIMARY_VERIFIED' && r.status === 'ACTIVE' && isLegalBan(r) && !retired.has(r.ban_id)).map(r => ({ ...r, id: r.ban_id, country: r.jurisdiction, countryName: data.jurisdictions.find(j => j.jurisdiction === r.jurisdiction)?.name || r.jurisdiction, sourceUrl: r.source_url, sourceName: r.source_authority, legalBasis: r.legal_basis, vehicleScope: r.vehicle_scope, routeScope: `${r.roads.join('; ')}; ${r.regions.join('; ')}; ${r.direction}`, exemptionNotes: r.exceptions.join('; '), restrictionTypes: r.restriction_types, lastVerified: r.verified_at.slice(0,10), kind: 'canonical-rule', suppressFromWeeklyAfter: '2026-09-01', resolve(weekStart, weekEnd) {
     const from = weekStart.toISOString().slice(0,10), to = weekEnd.toISOString().slice(0,10);
     const row = data.jurisdictions.find(j => j.jurisdiction === r.jurisdiction);
-    const complete = row?.coverage_complete && row.verification_state === 'PRIMARY_VERIFIED' && includesWindow(row.period, {from, to});
+    const complete = row?.coverage_complete && row.verification_state === 'PRIMARY_VERIFIED' && includesWindow({ from: row.period.from, to: row.reviewed_through || row.period.to }, {from, to});
     return { maintenanceError: complete ? undefined : 'Jurisdiction-wide coverage is incomplete for this period; consult canonical coverage states.', occurrences: expandRules({rules:[r]}, {from,to}).map(e => ({title:e.title, validFrom:e.date, validTo: e.source_end_time === '24:00' ? shiftDate(e.end_date,-1) : e.end_date, startsAt:e.starts_at, endsAt:e.ends_at, uid:e.uid, timeWindow:`${e.date} ${e.start_time} – ${e.end_date} ${e.end_time} (${e.timezone})`, whatChanged:e.notes, impact:e.vehicle_scope, recommendedAction:'Verify current source, vehicle applicability and permit conditions before departure.'})) };
   }}));
 }
