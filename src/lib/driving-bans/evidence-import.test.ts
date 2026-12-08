@@ -180,7 +180,9 @@ describe('manual evidence import', () => {
     expect(REVIEW_STATES).toEqual(['IMPORTED', 'VALIDATED', 'REVIEW_REQUIRED', 'APPROVED', 'READY_FOR_CANONICAL_UPDATE', 'REJECTED', 'CONFLICT', 'INSUFFICIENT_EVIDENCE']);
   });
 
-  it('CLI works end to end on a separate store and refuses the canonical directory', () => {
+  // Six separate Node processes, each hydrating the full canonical registry: about 5 s on a loaded CI runner,
+  // so the default 5 s limit made this end-to-end test flaky. The assertions are unchanged.
+  it('CLI works end to end on a separate store and refuses the canonical directory', { timeout: 30_000 }, () => {
     const store = temp('dajc-cli-store-');
     const cli = (...args: string[]) => JSON.parse(execFileSync(process.execPath, ['scripts/driving-bans-evidence.mjs', ...args, '--store', store, '--clock', '2026-10-27T12:00:00Z'], { encoding: 'utf8' }));
     const imported = cli('import', 'tests/fixtures/driving-bans-evidence/demo/submission.json');
