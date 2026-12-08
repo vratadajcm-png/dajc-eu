@@ -7,7 +7,7 @@ Platí od r10 (8. 12. 2026). Kód:
 - `scripts/driving-bans-registry-guard.mjs`
 - `scripts/driving-bans-writer-lock.mjs`
 
-## 1. Brána: aktuální a příští měsíc odděleně
+## 1. Brána: aktuální a příští měsíc odděleně, následující měsíc před hranicí
 
 Výstup je `npm run driving-bans:audit -- --mode full --max-sweep-age-days 8 --schedule '17 9 * * 4'`.
 Ten zapíše `artifacts/driving-bans/gate.json` a `gate.md`, shrnutí `summary.gate`
@@ -25,15 +25,24 @@ Měsíc dostane jeden stav pro celý registr (50 jurisdikcí):
 Pro každý měsíc jsou v gate.json i seznamy jurisdikcí podle stavu, počet událostí
 a známé mezery (`coverage_failures`).
 
+Proč tři měsíce: jurisdikce je veřejně ověřená, jen když její zkontrolované období
+pokrývá operační horizont, tedy dnešek až konec příštího měsíce. Příští měsíc je
+proto nutný vždy. Prvního dne příštího měsíce horizont sahá už o měsíc dál. Ten
+následující měsíc (`following_month`) proto musí být zkontrolovaný před hranicí,
+jinak všechny dotčené jurisdikce 1. dne spadnou do UNVERIFIED. Ověřené události
+zůstávají zveřejněné.
+
 Výsledek:
 
 - **FAIL** (exit 3), když platí aspoň jedno z:
   1. nejdéle nekontrolovaná jurisdikce má `last_checked` starší než 8 dní, nebo
      kontrola není známa k času běhu;
   2. aktuální měsíc je `STALE`;
-  3. příští měsíc je `STALE` a začíná do 7 dní (poslední čtvrtek před ním).
-- **WARN** (anotace `::warning`): příští měsíc ještě není zkontrolovaný, ale do
-  jeho začátku zbývá víc než 7 dní (`review_due`).
+  3. příští měsíc je `STALE` (je uvnitř veřejného horizontu, takže jde o výpadek už teď);
+  4. následující měsíc je `STALE` a příští měsíc začíná do 7 dní (poslední čtvrtek
+     před hranicí, `--boundary-due-days`).
+- **WARN** (anotace `::warning`): následující měsíc ještě není zkontrolovaný a příští
+  měsíc začíná do 14 dní (`review_due`, `--boundary-warn-days`).
 - **PASS**: jinak. `PARTIAL` sám bránu neshodí. Je to poctivý stav se zapsanými
   mezerami.
 
@@ -45,9 +54,15 @@ Jurisdikce, jejíž jediná ověřená pravidla právně skončila, se do brány
 
 Na současných datech (r10) to vychází takto:
 
-- 10., 17. a 24. 12. a 31. 12. 2026: PASS, pokud proběhne čtvrteční kontrola.
-- 18. 2. 2027: WARN, protože březen ještě není zkontrolovaný.
-- 25. 2. 2027: FAIL, pokud březen do té doby nebude zkontrolovaný.
+- 10., 17., 24. a 31. 12. 2026 a 7. a 14. 1. 2027: PASS, pokud proběhne čtvrteční kontrola.
+- 21. 1. 2027: WARN, protože březen ještě není zkontrolovaný a 1. 2. ho horizont zahrne.
+- 28. 1. 2027: FAIL, pokud březen do té doby nebude zkontrolovaný. Bez kontroly by
+  1. 2. 2027 všech 9 ověřených jurisdikcí (CH, CZ, HR, HU, LI, LU, PL, SI, SK)
+  spadlo do UNVERIFIED.
+- 4. 2. 2027 a dál: FAIL (`NEXT_MONTH_NOT_REVIEWED`), dokud březen nebude zkontrolovaný.
+
+Test `a gate that does not fail never lets a verified jurisdiction drop at a month
+boundary before the next run` to hlídá na skutečných datech.
 
 ## 2. Zpožděný běh
 

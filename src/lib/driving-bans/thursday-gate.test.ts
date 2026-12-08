@@ -43,25 +43,49 @@ describe('Thursday gate: current and next month separately', () => {
     const g = gateAt('2026-12-10T09:40:00Z', {}, withChecks('2026-12-10T06:00:00.000Z'));
     expect(g.current_month).toMatchObject({ month: '2026-12', state: 'PARTIAL' });
     expect(g.current_month.verified).toEqual(expect.arrayContaining(['CH', 'CZ', 'FR', 'HR', 'HU', 'IT', 'LI', 'LU', 'PL', 'SI', 'SK']));
-    expect(g.next_month).toMatchObject({ month: '2027-01', state: 'PARTIAL', due: false, days_until_start: 22, review_due: [] });
+    expect(g.next_month).toMatchObject({ month: '2027-01', state: 'PARTIAL', days_until_start: 22, stale: [] });
     expect(g.next_month.awaiting_official_publication).toEqual(['AT', 'BG', 'ES', 'FR', 'IT']);
+    expect(g.following_month).toMatchObject({ month: '2027-02', state: 'PARTIAL', days_until_boundary: 22, due: false, warn: false, stale: [] });
     expect(g.result).toBe('PASS');
     expect(g.sweep.stale).toBe(false);
   });
 
-  it('18 Feb 2027: March is not reviewed yet for the verified nine, DE and PT: WARN (review due)', () => {
-    const g = gateAt('2027-02-18T09:40:00Z', {}, withChecks('2027-02-18T06:00:00.000Z'));
-    expect(g.next_month).toMatchObject({ month: '2027-03', due: false, days_until_start: 11 });
-    expect(g.next_month.review_due).toEqual(expect.arrayContaining(['CH', 'CZ', 'DE', 'PL', 'PT', 'SK']));
+  it('21 Jan 2027: from 1 Feb the public horizon reaches March, which is not reviewed yet: WARN', () => {
+    const g = gateAt('2027-01-21T09:40:00Z', {}, withChecks('2027-01-21T06:00:00.000Z'));
+    expect(g.next_month).toMatchObject({ month: '2027-02', stale: [] });
+    expect(g.following_month).toMatchObject({ month: '2027-03', days_until_boundary: 11, due: false, warn: true });
+    expect(g.following_month.review_due).toEqual(expect.arrayContaining(['CH', 'CZ', 'DE', 'PL', 'PT', 'SK']));
+    expect(g.warnings.join()).toMatch(/FOLLOWING_MONTH_REVIEW_DUE 2027-03/);
     expect(g.result).toBe('WARN');
   });
 
-  it('25 Feb 2027, last Thursday before March: an unreviewed March fails', () => {
-    const g = gateAt('2027-02-25T09:30:00Z', {}, withChecks('2027-02-25T06:00:00.000Z'));
-    expect(g.next_month).toMatchObject({ month: '2027-03', state: 'STALE', due: true });
-    expect(g.next_month.stale).toEqual(expect.arrayContaining(['CH', 'CZ', 'HR', 'HU', 'LI', 'LU', 'PL', 'SI', 'SK']));
+  it('28 Jan 2027, last Thursday before 1 Feb: an unreviewed March fails before the verified nine drop', () => {
+    const g = gateAt('2027-01-28T09:30:00Z', {}, withChecks('2027-01-28T06:00:00.000Z'));
+    expect(g.following_month).toMatchObject({ month: '2027-03', state: 'STALE', due: true });
+    expect(g.following_month.stale).toEqual(expect.arrayContaining(['CH', 'CZ', 'HR', 'HU', 'LI', 'LU', 'PL', 'SI', 'SK']));
     expect(g.result).toBe('FAIL');
-    expect(g.reasons.join()).toMatch(/NEXT_MONTH_NOT_REVIEWED_BEFORE_START 2027-03/);
+    expect(g.reasons.join()).toMatch(/FOLLOWING_MONTH_NOT_REVIEWED_BEFORE_BOUNDARY 2027-03/);
+  });
+
+  it('4 Feb 2027: March is inside the public horizon; unreviewed it is already an outage (FAIL)', () => {
+    const g = gateAt('2027-02-04T09:30:00Z', {}, withChecks('2027-02-04T06:00:00.000Z'));
+    expect(g.next_month).toMatchObject({ month: '2027-03', state: 'STALE' });
+    expect(g.reasons.join()).toMatch(/NEXT_MONTH_NOT_REVIEWED 2027-03/);
+    expect(g.result).toBe('FAIL');
+  });
+
+  it('a gate that does not fail never lets a verified jurisdiction drop at a month boundary before the next run', { timeout: 30_000 }, () => {
+    const verifiedAt = (at: string) => new Set(snapshot(structuredClone(canonicalDrivingBans), coverage, new Date(at)).jurisdictions.filter((j: any) => j.verification_state === 'PRIMARY_VERIFIED').map((j: any) => j.jurisdiction));
+    const failedBeforeDrop: string[] = [];
+    for (const day of ['2026-12-24', '2026-12-31', '2027-01-28']) {
+      const g = gateAt(`${day}T09:40:00Z`, {}, withChecks(`${day}T06:00:00.000Z`));
+      const before = verifiedAt(`${day}T09:40:00Z`), after = verifiedAt(`${g.next_month.from}T12:00:00Z`);
+      const dropped = [...before].filter(code => !after.has(code));
+      if (dropped.length) { expect(g.result).toBe('FAIL'); failedBeforeDrop.push(day); }
+      else expect(g.result).not.toBe('FAIL');
+    }
+    // On the real r10 data the only such boundary is 1 Feb 2027 (March not yet reviewed).
+    expect(failedBeforeDrop).toEqual(['2027-01-28']);
   });
 
   it('a run delayed into 1 Jan 2027 still evaluates December/January of its 31 Dec slot', () => {

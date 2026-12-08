@@ -18,7 +18,7 @@ export function formatDrivingBansAlert({ repo, runId, kind, monitorMarkdown = ''
   const lines = [
     `Latest evidence: ${run}`, '',
     kind === 'gate'
-      ? 'The Thursday technical gate failed (stale sweep, an unreviewed current month or an unreviewed next month before it starts, lint or tests). Driving Bans stay fail-closed: unverified periods are shown as UNKNOWN, never NO_BAN.'
+      ? 'The Thursday technical gate failed (stale sweep, an unreviewed current or next month, an unreviewed following month in the last week before the public horizon reaches it, lint or tests). Driving Bans stay fail-closed: unverified periods are shown as UNKNOWN, never NO_BAN.'
       : 'The official-source monitor found changed official documents or degraded retrieval. Nothing in the registry was changed; last reviewed data stays in force.',
     '', ...String(monitorMarkdown || '').split('\n').slice(0, 120).map((line) => line.slice(0, 600)), '',
     'Required next step: legal review of the listed sources through the canonical registry PR gate. A green workflow alone is not legal verification.',

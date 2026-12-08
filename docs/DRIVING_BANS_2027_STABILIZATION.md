@@ -75,7 +75,7 @@ Poznámky k tabulce:
 | 31. 12. 2026 | 24 | 689 | 9 |
 | 1. 1. 2027 | 8 | 673 | 9 |
 | 2. 1. 2027 | **0** | 646 | 9 |
-| 1. 2. 2027 | **0** | 209 | 0 (fail-closed; události z ověřeného února zůstávají) |
+| 1. 2. 2027 | **0** | 209 | 0, pokud březen nebude do 31. 1. zkontrolovaný (fail-closed; události z ověřeného února zůstávají; brána to hlásí jako FAIL už 28. 1.) |
 
 `main` by od 2. 1. 2027 zveřejňoval prázdný kalendář pro všech 50 jurisdikcí. To
 byl hlášený výpadek a tato větev mu brání.
@@ -141,7 +141,8 @@ nový zdroj se sha256, přesné pravidlo a nový `reviewed_through`.
 
 ## 6. Další postup pro zbytek roku 2027
 
-1. Březen 2027 do čtvrtka 25. 2. 2027 (CH a LI hlásí PARTIAL už teď):
+1. Březen 2027 do čtvrtka 28. 1. 2027, protože od 1. 2. ho zahrne veřejný horizont
+   (brána: WARN 21. 1., FAIL 28. 1.; CH a LI hlásí PARTIAL už teď):
    - Velikonoce 28.–29. 3.,
    - Velký pátek 26. 3. (CH, AT, DE regionálně, SK, CZ),
    - AT Lueg.

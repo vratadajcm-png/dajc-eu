@@ -2,6 +2,11 @@
  * Thursday technical gate for the canonical Driving Bans registry: the current and the next month are evaluated
  * separately; the rolling 12-month outlook is reported as a metric only. Read-only: never fetches or interprets law,
  * never refreshes timestamps and never produces NO_BAN.
+ *
+ * A jurisdiction is publicly verified only while its reviewed span covers the operational horizon (today .. end of
+ * next month). So the next month is always required, and on the first day of the next month the horizon already
+ * reaches the month after it: that following month must be reviewed before the boundary (WARN within
+ * boundaryWarnDays, FAIL within boundaryDueDays), or every affected jurisdiction drops to UNVERIFIED on the 1st.
  */
 import assert from 'node:assert/strict';
 import { includesWindow, isDate, ruleEnd, shiftDate } from './core.mjs';
@@ -75,23 +80,30 @@ function classifyMonth(view, data, period, { canBeStale }) {
 /**
  * @param {any} view  snapshot evaluated at the scheduled slot (its window and operational horizon define the months)
  * @param {any} data  hydrated canonical registry
- * @param {{runAt: Date, slot?: Date, maxSweepAgeDays?: number, nextMonthDueDays?: number}} options
+ * @param {{runAt: Date, slot?: Date, maxSweepAgeDays?: number, boundaryDueDays?: number, boundaryWarnDays?: number}} options
  *   runAt: wall clock of the run (only checks recorded at or before it count as fresh);
- *   slot: scheduled slot the run belongs to (defaults to runAt)
+ *   slot: scheduled slot the run belongs to (defaults to runAt);
+ *   boundaryDueDays / boundaryWarnDays: days before the next month starts from which an unreviewed following month
+ *   fails / warns (defaults 7 and 14: the last Thursday before the boundary fails, the one before warns)
  */
-export function evaluateThursdayGate(view, data, { runAt, slot = runAt, maxSweepAgeDays = 8, nextMonthDueDays = 7 }) {
+export function evaluateThursdayGate(view, data, { runAt, slot = runAt, maxSweepAgeDays = 8, boundaryDueDays = 7, boundaryWarnDays = 14 }) {
   assert(Number.isFinite(runAt?.getTime?.()) && Number.isFinite(slot?.getTime?.()) && slot.getTime() <= runAt.getTime(), 'Invalid gate clocks');
-  assert(Number.isFinite(maxSweepAgeDays) && maxSweepAgeDays > 0 && Number.isInteger(nextMonthDueDays) && nextMonthDueDays >= 0, 'Invalid gate limits');
+  assert(Number.isFinite(maxSweepAgeDays) && maxSweepAgeDays > 0 && Number.isInteger(boundaryDueDays) && boundaryDueDays >= 0 && Number.isInteger(boundaryWarnDays) && boundaryWarnDays >= boundaryDueDays, 'Invalid gate limits');
   const horizon = view.operational_horizon;
   assert(isDate(horizon?.from) && isDate(horizon?.to), 'Snapshot without operational horizon');
   const currentPeriod = { from: horizon.from, to: monthEnd(horizon.from) };
   const nextPeriod = { from: shiftDate(currentPeriod.to, 1), to: monthEnd(shiftDate(currentPeriod.to, 1)) };
-  // Only the slot's own Prague-local date decides whether the next month is due: a run delayed past midnight or
-  // past a month boundary must not move the evaluated period.
+  assert(nextPeriod.to === horizon.to, 'Operational horizon must end with the next month');
+  const followingPeriod = { from: shiftDate(nextPeriod.to, 1), to: monthEnd(shiftDate(nextPeriod.to, 1)) };
+  // Only the slot's own date decides how close the boundary is: a run delayed past midnight or past a month boundary
+  // must not move the evaluated period.
   const daysToNextMonth = Math.round((Date.parse(`${nextPeriod.from}T00:00:00Z`) - Date.parse(`${horizon.from}T00:00:00Z`)) / DAY);
-  const nextDue = daysToNextMonth <= nextMonthDueDays;
+  const followingDue = daysToNextMonth <= boundaryDueDays;
+  const followingWarn = daysToNextMonth <= boundaryWarnDays;
   const current = classifyMonth(view, data, currentPeriod, { canBeStale: true });
-  const next = { ...classifyMonth(view, data, nextPeriod, { canBeStale: nextDue }), days_until_start: daysToNextMonth, due: nextDue };
+  // The next month is part of today's public operational horizon: an unreviewed next month is already an outage.
+  const next = { ...classifyMonth(view, data, nextPeriod, { canBeStale: true }), days_until_start: daysToNextMonth };
+  const following = { ...classifyMonth(view, data, followingPeriod, { canBeStale: followingDue }), days_until_boundary: daysToNextMonth, warn_from_days: boundaryWarnDays, fail_from_days: boundaryDueDays, due: followingDue, warn: followingWarn };
   // Sweep freshness: the least recently checked jurisdiction decides, and a check recorded after the run is unknown.
   const checks = view.jurisdictions.map(j => (j.last_checked && Date.parse(j.last_checked) <= runAt.getTime()) ? j.last_checked : null);
   const unknownChecks = view.jurisdictions.filter((_, i) => checks[i] === null).map(j => j.jurisdiction);
@@ -106,14 +118,15 @@ export function evaluateThursdayGate(view, data, { runAt, slot = runAt, maxSweep
   const reasons = [];
   if (sweep.stale) reasons.push(sweep.oldest_jurisdiction_check ? `SWEEP_STALE: oldest jurisdiction check ${sweep.oldest_check_age_days} days old (limit ${maxSweepAgeDays})` : `SWEEP_STALE: no check known at run time for ${unknownChecks.join(',')}`);
   if (current.state === 'STALE') reasons.push(`CURRENT_MONTH_NOT_REVIEWED ${current.month}: ${current.stale.join(',')}`);
-  if (next.state === 'STALE') reasons.push(`NEXT_MONTH_NOT_REVIEWED_BEFORE_START ${next.month} (${daysToNextMonth} days): ${next.stale.join(',')}`);
-  const warnings = next.review_due.length ? [`NEXT_MONTH_REVIEW_DUE ${next.month} in ${daysToNextMonth} days: ${next.review_due.join(',')}`] : [];
+  if (next.state === 'STALE') reasons.push(`NEXT_MONTH_NOT_REVIEWED ${next.month} (inside the public horizon): ${next.stale.join(',')}`);
+  if (following.state === 'STALE') reasons.push(`FOLLOWING_MONTH_NOT_REVIEWED_BEFORE_BOUNDARY ${following.month} (horizon reaches it in ${daysToNextMonth} days): ${following.stale.join(',')}`);
+  const warnings = followingWarn && following.review_due.length ? [`FOLLOWING_MONTH_REVIEW_DUE ${following.month}: the horizon reaches it in ${daysToNextMonth} days: ${following.review_due.join(',')}`] : [];
   return {
     result: reasons.length ? 'FAIL' : warnings.length ? 'WARN' : 'PASS',
     reasons, warnings,
     evaluated_slot: slot.toISOString(), run_at: runAt.toISOString(), delay_minutes: Math.round((runAt.getTime() - slot.getTime()) / 60000),
     dataset_version: view.dataset_version,
-    current_month: current, next_month: next, sweep,
+    current_month: current, next_month: next, following_month: following, sweep,
     outlook_metric: { note: 'Metric only: later months often await annual instruments; never a gate condition and never NO_BAN.', months: outlook },
     legal_review_performed: false,
   };
@@ -127,7 +140,8 @@ export function renderGateMarkdown(gate) {
     `- Dataset: ${gate.dataset_version}`,
     `- Oldest jurisdiction check: ${gate.sweep.oldest_jurisdiction_check ?? 'unknown'} (${gate.sweep.oldest_check_age_days ?? '–'} days, limit ${gate.sweep.max_age_days})`, '',
     '| Month | State | Verified | Partial | Awaiting publication | Unverified | Stale | Review due |', '|---|---|---|---|---|---|---|---|',
-    line(gate.current_month), line(gate.next_month), '',
+    line(gate.current_month), line(gate.next_month), line(gate.following_month), '',
+    `Following month ${gate.following_month.month}: the public horizon reaches it in ${gate.following_month.days_until_boundary} days (WARN from ${gate.following_month.warn_from_days}, FAIL from ${gate.following_month.fail_from_days} days before).`, '',
     ...gate.reasons.map(r => `- FAIL: ${r}`), ...gate.warnings.map(w => `- WARN: ${w}`), '',
     'Outlook (metric only): ' + gate.outlook_metric.months.map(m => `${m.month} ${m.verified}V/${m.partial}P/${m.awaiting_official_publication}A`).join(', '), '',
     '> Technical gate only. No legal source was fetched; UNKNOWN is never NO_BAN.',

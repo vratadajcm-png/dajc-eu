@@ -26,6 +26,7 @@ export function drivingBansStatus(data, coverage, now) {
     gate: { result: gate.result, reasons: gate.reasons, warnings: gate.warnings },
     current_month: month(gate.current_month),
     next_month: { ...month(gate.next_month), days_until_start: gate.next_month.days_until_start },
+    following_month: { ...month(gate.following_month), days_until_boundary: gate.following_month.days_until_boundary, review_required_now: gate.following_month.due },
     verified_jurisdictions: verified.map(j => j.jurisdiction),
     verified_through: Object.fromEntries(verified.map(j => [j.jurisdiction, j.reviewed_span.to])),
     verified_rules: data.rules.filter(r => r.status === 'ACTIVE' && r.verification_state === 'PRIMARY_VERIFIED').length,

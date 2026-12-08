@@ -63,7 +63,7 @@ save('coverage.csv','\uFEFF'+[headers,...rows].map(row=>row.map(cell).join(','))
 save('audit-report.html',renderAuditHtml(summary,report));
 // Thursday gate: current and next month separately; the 12-month outlook is a metric only.
 const maxAge=option('--max-sweep-age-days',null);
-const gate=evaluateThursdayGate(view,canonicalDrivingBans,{runAt:clock,slot,maxSweepAgeDays:maxAge===null?8:Number(maxAge),nextMonthDueDays:Number(option('--next-month-due-days','7'))});
+const gate=evaluateThursdayGate(view,canonicalDrivingBans,{runAt:clock,slot,maxSweepAgeDays:maxAge===null?8:Number(maxAge),boundaryDueDays:Number(option('--boundary-due-days','7')),boundaryWarnDays:Number(option('--boundary-warn-days','14'))});
 summary.gate={result:gate.result,reasons:gate.reasons,warnings:gate.warnings,evaluated_slot:gate.evaluated_slot,current_month:{month:gate.current_month.month,state:gate.current_month.state,counts:gate.current_month.counts},next_month:{month:gate.next_month.month,state:gate.next_month.state,counts:gate.next_month.counts,review_due:gate.next_month.review_due},oldest_check_age_days:gate.sweep.oldest_check_age_days};
 save('gate.json',gate);save('gate.md',renderGateMarkdown(gate));save('summary.json',summary);
 console.log(JSON.stringify(summary,null,2));
