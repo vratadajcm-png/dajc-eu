@@ -3,6 +3,9 @@
 // known primary authorities for priority and attribution.
 import { oversizeSources } from '../../config/oversize-sources/index.mjs';
 import { officialAuthorityDomains } from '../../config/official-authority-domains.mjs';
+// DAJC official-source registry (law gazettes/legal databases, official publishers only). Reused, not duplicated:
+// it fills the official-first pass for a jurisdiction that has no curated or configured authority domain.
+import { officialLegalHosts } from '../../config/driving-ban-sources/official-legal-sources.mjs';
 
 export const MIN_PRIMARY_ITEMS_BEFORE_FALLBACK = 3;
 export const PRIMARY_TIER = 'official';
@@ -39,6 +42,9 @@ for (const source of oversizeSources) {
 for (const domains of Object.values(officialAuthorityDomains)) {
   for (const domain of domains) knownAuthorities.add(domain);
 }
+for (const hosts of Object.values(officialLegalHosts)) {
+  for (const host of hosts) knownAuthorities.add(host);
+}
 
 /**
  * Official authority domains for the given coverage codes, for the
@@ -49,10 +55,13 @@ for (const domains of Object.values(officialAuthorityDomains)) {
 export function officialDomainsFor(codes = [], max = 20) {
   const ordered = [];
   for (const code of codes) ordered.push(...(officialAuthorityDomains[code] || []));
+  const covered = new Set(codes.filter((code) => (officialAuthorityDomains[code] || []).length));
   for (const code of codes) {
     const police = new Set(oversizeSources.filter((s) => s.country === code && s.type === 'police').flatMap((s) => [s.url, s.feedUrl]).filter(Boolean).map(hostOf));
-    for (const host of sourceHostsByCode.get(code) || []) if (!police.has(host)) ordered.push(host);
+    for (const host of sourceHostsByCode.get(code) || []) if (!police.has(host)) { ordered.push(host); covered.add(code); }
   }
+  // Every tracked jurisdiction gets at least one official domain: its official law gazette from the registry.
+  for (const code of codes) if (!covered.has(code)) ordered.push(...(officialLegalHosts[code] || []));
   const unique = [...new Set(ordered)];
   const kept = unique.filter((d) => !unique.some((other) => other !== d && d.endsWith('.' + other)));
   return kept.slice(0, max);

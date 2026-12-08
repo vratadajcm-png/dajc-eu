@@ -237,7 +237,7 @@ try {
   const bodyFile = path.join(temporary, 'body.md');
   const openPr = (env, releasedUnattended) => {
     const state = receipt ? 'EDITORIAL_APPROVED' : editorialState;
-    writeFileSync(bodyFile, `EU Oversize Weekly ${week}: ${state}.\n\n${receipt ? 'Claude approved the exact article bytes; protected application and news CI must pass before merge. The site releases it at its Friday 12:00 Europe/Prague slot.' : 'Publication is BLOCKED. The rejected/unreviewed article is archived only as JSON evidence; no article route is included. A replacement requires new source verification and independent approval.'}\n\nAudit: ${auditPath}\nAttempt: ${attemptId}\nSHA-256: ${audit.sha256}\n\n<!-- DAJC_WEEKLY_STATE:${state} -->\n<!-- DAJC_WEEKLY_ATTEMPT:${attemptId} -->\n<!-- DAJC_WEEKLY_SOURCES:${sourceFingerprint} -->\n${receipt ? '<!-- DAJC_WEEKLY_LIFECYCLE:CI_PENDING -->\n' : ''}${!receipt && structuredEditorialVeto ? '\n' + REJECTION_MARKER + '\n' : ''}`);
+    writeFileSync(bodyFile, `EU Oversize Weekly ${week}: ${state}.\n\n${receipt ? 'Claude approved the exact article bytes; protected application and news CI must pass before merge. The site releases it at its Friday 13:00 Europe/Prague slot.' : 'Publication is BLOCKED. The rejected/unreviewed article is archived only as JSON evidence; no article route is included. A replacement requires new source verification and independent approval.'}\n\nAudit: ${auditPath}\nAttempt: ${attemptId}\nSHA-256: ${audit.sha256}\n\n<!-- DAJC_WEEKLY_STATE:${state} -->\n<!-- DAJC_WEEKLY_ATTEMPT:${attemptId} -->\n<!-- DAJC_WEEKLY_SOURCES:${sourceFingerprint} -->\n${receipt ? '<!-- DAJC_WEEKLY_LIFECYCLE:CI_PENDING -->\n' : ''}${!receipt && structuredEditorialVeto ? '\n' + REJECTION_MARKER + '\n' : ''}`);
     const args = ['pr', 'create', '--repo', repository, '--base', 'main', '--head', branch, '--title', decision.message, '--body-file', bodyFile];
     if (finalArticle && !receipt) args.push('--draft');
     return execFileSync('gh', args, { encoding: 'utf8', env }).trim();
@@ -270,7 +270,7 @@ try {
   summary(`### EU Oversize Weekly - prepared\n\n${prUrl}\n\n${unattended ? 'Claude-approved: the release step merges it after required CI.' : autoMerge ? 'Claude-approved, but opened by github-actions[bot]: approve the pending workflows and merge to publish. Article published this run: **no**.' : 'Publication BLOCKED. Candidate bytes and reasons are archived in a draft PR without any public article route. Article published this run: **no**.'}`);
   // The workflow's release step merges an approved edition once the required
   // checks pass, within the main ruleset (owner decision, 24 October 2026:
-  // the Weekly publishes autonomously every Friday at 12:00).
+  // the Weekly publishes autonomously every Friday at 13:00 Europe/Prague).
   if (process.env.GITHUB_OUTPUT) {
     appendFileSync(process.env.GITHUB_OUTPUT, `pr_url=${prUrl}\npr_head=${prHead}\nstate=${editorialState}\naudit_path=${auditPath}\nauto_merge=${autoMerge ? 'true' : 'false'}\nunattended=${unattended ? 'true' : 'false'}\n`);
   }

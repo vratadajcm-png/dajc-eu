@@ -155,7 +155,11 @@ describe('approved geographic scope and data preservation', () => {
     expect(targetedSourceReview.full_registry_sweep).toBe(false);
     expect(targetedSourceReview.calendar_rules_updated).toBe(false);
     expect(targetedSourceReview.jurisdictions.every(row=>row.remaining.length && row.sources.every(source=>source.role==='PRIMARY'))).toBe(true);
-    expect(active.jurisdiction_reviews.UK.last_checked).toBeNull();
+    // UK was only checked by the 3 Dec 2026 sweep (quick official-source pass): a check is recorded, never a verification.
+    expect(active.jurisdiction_reviews.UK.last_checked).toBe('2026-12-03T06:05:00.000Z');
+    expect(active.jurisdiction_reviews.UK.last_verified).toBeNull();
+    expect(active.jurisdiction_reviews.UK.coverage_complete).toBe(false);
+    expect(active.jurisdiction_reviews.UK.ban_state).not.toBe('NO_BAN');
   });
 
   it('partitions discovery into the approved registry exactly once and scopes official sources', () => {
@@ -191,7 +195,9 @@ describe('approved geographic scope and data preservation', () => {
       expect(summary.geographic_changes.removed_jurisdictions).toHaveLength(54);
       expect(summary.external_source_review_performed).toBe(false);
       expect(summary.selected_jurisdictions).toEqual(expected);
-      expect(summary.sweep_age_days).toBeGreaterThan(8);
+      // No check recorded at or before the clock counts as fresh (null = no sweep known at that time).
+      expect(summary.sweep_age_days === null || summary.sweep_age_days > 8).toBe(true);
+      expect(summary.last_full_registry_sweep).toBeNull();
       expect(JSON.parse(readFileSync(join(root,'verification-plan.json'),'utf8')).jurisdictions.map(row=>row.jurisdiction)).toEqual(expected);
       expect(JSON.parse(readFileSync(join(root,'targeted-source-review.json'),'utf8')).full_registry_sweep).toBe(false);
       const summaryPath = join(root,'summary.json');

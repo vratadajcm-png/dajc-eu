@@ -349,14 +349,18 @@ Vercel's standard Astro defaults.
 
 ## Weekly synthesis (Friday pipeline)
 
-The public release is **Friday at 12:00 Europe/Prague**.
+The public release is **Friday at 13:00 Europe/Prague** (from the W51 edition,
+11 December 2026; editions up to W50 kept their historical 12:00 slot). The
+one schedule lives in `PUBLICATION_SCHEDULE` in
+`scripts/lib/next-publication.mjs`; the generator, the idempotency check, the
+watchdog and the public verification all read it.
 
-### Thursday preparation, Friday 12:00 release
+### Thursday preparation, Friday 13:00 release
 
 GitHub delivers this repository's scheduled runs hours late (about four
 hours since late August 2026: Friday "10:00 UTC" crons started around
 14:00 UTC, and the W38/W39 editions only went out thanks to hand-made
-emergency workflows). Any design that needs a runner *at* 12:00 is
+emergency workflows). Any design that needs a runner *at* 13:00 is
 therefore unreliable, and redundant crons don't help because they all share
 the same delayed scheduler.
 
@@ -366,25 +370,39 @@ The pipeline is split instead:
    early morning, with Thursday retries, a Friday-early retry and the
    independent `watchdog-weekly-oversize.yml` (Thursday evening, Friday
    early). The generator writes the article with
-   `publishedAt` = the Friday 12:00 Europe/Prague instant as a UTC timestamp
-   (e.g. `2026-09-25T10:00:00.000Z`, CET/CEST handled by
+   `publishedAt` = the Friday 13:00 Europe/Prague instant as a UTC timestamp
+   (e.g. `2026-12-11T12:00:00.000Z`, CET/CEST handled by
    `publicationSlotFor()` in `scripts/lib/next-publication.mjs`). It opens a
    PR. A Claude-approved edition is merged by the workflow once the PR's
    required CI passes, unattended when the PR is opened with
    `DAJC_WEEKLY_PR_TOKEN`; any other PR, and every PR without that token,
    waits for the owner to approve its pending workflows and merge it before
-   Friday noon. Only that merge deploys the article to production. The findings behind the edition are
+   Friday 13:00. Only that merge deploys the article to production. The findings behind the edition are
    saved on `automation/oversize-data` as well, so closing a rejected PR does
-   not lose them. After the slot (Friday 13:37 CEST / 12:37 CET, Saturday) the
+   not lose them. After the slot (Friday 13:37 CET / 14:37 CEST, Saturday) the
    watchdog fails while the edition PR, including a `-retry-<run>` PR, is
    still unmerged, and while an edition PR of a past week remains open.
-2. **Release (Friday 12:00, no job involved).** The homepage, `/news` and
+   Retained rejection archives - draft PRs carrying
+   `DAJC_WEEKLY_STATE:EDITORIAL_REJECTED` (or `BLOCKED`) and no approval
+   marker - are evidence, not unresolved editions: they never block the
+   watchdog or the public verification (`isArchivedRejection()` in
+   `scripts/lib/publish-gate.mjs`).
+
+   The release step (`scripts/merge-reviewed-weekly.mjs`) first waits up to
+   15 minutes for GitHub to *create* the required `application-validate` and
+   `news-validate` checks (the W50 merge failed with "Cannot read main
+   required checks" seconds after the PR opened), then for them to pass. It
+   merges only the approved head (`--match-head-commit`), never with
+   `--admin`, and still refuses a branch whose required checks never appear.
+   The run reports "verified delivery" only when the separate public
+   verification step succeeded.
+2. **Release (Friday 13:00, no job involved).** The homepage, `/news` and
    `/news/eu-oversize/<slug>` are rendered on demand (`prerender = false`)
    and filter with `isNewsEntryPublic()` (`src/config/news.ts`): an article
    is shown only once `publishedAt` has passed. Before that the article URL
    returns 404. Responses are CDN-cached with
    `s-maxage=60, stale-while-revalidate=60`, so the edition appears within
-   about two minutes of 12:00.
+   about two minutes of 13:00.
 
 If the quality gate rejects the edition, publication stops. A structured
 Claude veto can trigger the bounded recovery described below. A late edition
@@ -467,7 +485,7 @@ approval marker and expected current PR head, then uses GitHub's atomic
 For an explicit late repair, use `node scripts/generate-weekly-article.mjs
 --target-week 2026-W47` or set `OVERSIZE_TARGET_WEEK=2026-W47` through the
 workflow input. The shared `edition-plan.mjs` validates real ISO weeks and
-calculates the original Friday noon in Europe/Prague across CET/CEST. It reads
+calculates the original Friday release instant in Europe/Prague across CET/CEST. It reads
 the original preparation-week findings together with refreshed current-week
 findings. It excludes source publications later than the covered week. Covered
 week, scheduled slot, real preparation and observed public availability remain
@@ -479,7 +497,7 @@ the canonical direct article URL, a single `/news` card and a single RSS item.
 The headline, publication date and citations must match. Before the release
 slot those public surfaces must omit the article. By default it verifies the
 latest due edition: the previous Friday's edition on Monday–Thursday, then the
-new edition from Friday 12:00 Prague. `--target-week YYYY-Www` or
+new edition from its Friday release slot (13:00 Prague from 11 December 2026). `--target-week YYYY-Www` or
 `OVERSIZE_TARGET_WEEK` pins a check to a specific edition. The separate cheap
 idempotency checker uses `OVERSIZE_CHECK_MODE=watchdog` for due-week selection.
 
@@ -709,7 +727,7 @@ Optional repository variables: `CLAUDE_CLASSIFIER_MODEL` (default
 `claude-haiku-5-5`), `CLAUDE_REVIEW_MODEL` (default `claude-sonnet-5-5`) and
 `DAJC_WEEKLY_AUTO_MERGE=false` (switches off the autonomous Friday release:
 since 24 October 2026 a Claude-approved final edition is merged by the
-workflow after required CI and goes public at Friday 12:00 Europe/Prague). `OPENAI_API_KEY` is no
+workflow after required CI and goes public at Friday 13:00 Europe/Prague). `OPENAI_API_KEY` is no
 longer used and can be deleted.
 
 Set it under repository Settings -> Secrets and variables -> Actions ->
@@ -735,7 +753,7 @@ gh workflow run publish-weekly-oversize.yml -f dry_run=true        # safe test, 
 Or from the GitHub UI: Actions tab -> select the workflow -> "Run
 workflow" (the `dry_run` checkbox is there for `publish-weekly-oversize.yml`).
 A manual real run prepares the same reviewed PR as Thursday: after approval
-and merge before Friday 12:00 Europe/Prague, the article stays hidden until
+and merge before Friday 13:00 Europe/Prague, the article stays hidden until
 then; a later merge makes it public on deploy. Only the PR/data persistence step is gated on
 `dry_run`.
 

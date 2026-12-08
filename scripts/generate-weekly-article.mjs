@@ -156,7 +156,7 @@ async function main() {
   const now = process.env.OVERSIZE_NOW ? new Date(process.env.OVERSIZE_NOW) : new Date();
   const thisWeek = isoWeekLabel(now);
 
-  // The article is prepared ahead of its Friday 12:00 Europe/Prague slot
+  // The article is prepared ahead of its Friday Europe/Prague release slot (13:00 from W51)
   // (normally on Thursday) and carries that slot as `publishedAt`; the site
   // only shows it from that instant on. The target week is the one after the
   // publication Friday, whatever day this run happens on.
@@ -173,7 +173,7 @@ async function main() {
   console.log(`EU Oversize Weekly generator - ${now.toISOString()}`);
   console.log(`Reading findings from ISO week: ${thisWeek}`);
   console.log(`${preview ? 'Publishing PREVIEW for' : 'Publishing for upcoming week'}: ${nextWeekLabel} (${weekRangeLabel})`);
-  if (!preview) console.log(`Public from: ${publicationSlot.toISOString()} (Friday 12:00 Europe/Prague)`);
+  if (!preview) console.log(`Public from: ${publicationSlot.toISOString()} (Friday release slot, Europe/Prague)`);
   console.log(mock ? 'Mode: MOCK (no Claude call, no cost)' : 'Mode: LIVE (calls the Claude API)');
   if (dryRun) {
     console.log('DRY RUN: will generate, validate and build the article, then discard it - nothing will be committed.');

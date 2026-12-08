@@ -26,6 +26,11 @@ const temp: string[] = [];
 const tempDir = (prefix: string) => { const dir = mkdtempSync(join(tmpdir(), prefix)); temp.push(dir); return dir; };
 afterAll(() => { for (const dir of temp) rmSync(dir, { recursive: true, force: true }); });
 
+// The CZ fixtures model exactly two registry sources (Act 361/2000 and Act 245/2000); later production re-reads of
+// other versions must not change the scenario.
+const scenarioCanonical = () => { const data: any = structuredClone(rawCanonical); data.jurisdiction_reviews.CZ.source_ids = ['cz-361', 'cz-245']; return data; };
+// Registry completeness is read from the registry; a research run never changes it.
+const registryComplete = () => getDrivingBansSnapshot(NOW).jurisdictions.filter((row: any) => row.coverage_complete).length;
 type Brain = { extract: (ctx: any) => any; verify?: (ctx: any) => any; search?: (ctx: any) => any };
 const scripted = (map: Record<string, any>, extra: Partial<Brain> = {}): Brain => ({
   extract: ({ key, provider }) => { const entry = map[key]; return typeof entry === 'function' ? entry(provider) : entry ?? extraction([], { document_relevance: 'NOT_RELEVANT' }); },
@@ -37,7 +42,7 @@ function setup({ pages = {}, dns = {}, brain, failures = {}, env = testEnv(), st
   const ai = createMockAiFetch({ brain, failures });
   const web = fixtureWeb(pages, { dns, clock: () => NOW });
   const orchestrator = createOrchestrator({ providers: createProviders({ env, fetchFn: ai.fetchFn }), routes: routesFromEnv(env), limits: limitsFromEnv(env), ledger: createLedger({ clock: () => NOW }), clock: () => NOW, sleep: async () => {} });
-  const run = (jurisdictions: string[], extra: any = {}) => runResearch({ jurisdictions, window: WINDOW, now: NOW, rawCanonical: structuredClone(rawCanonical), snapshot: getDrivingBansSnapshot(NOW), catalogEntries: [], authorityDomains: officialAuthorityDomains, orchestrator, fetchDocument: web.fetchDocument, store: research, useSearch: false, ...extra });
+  const run = (jurisdictions: string[], extra: any = {}) => runResearch({ jurisdictions, window: WINDOW, now: NOW, rawCanonical: scenarioCanonical(), snapshot: getDrivingBansSnapshot(NOW), catalogEntries: [], authorityDomains: officialAuthorityDomains, orchestrator, fetchDocument: web.fetchDocument, store: research, useSearch: false, ...extra });
   return { store: research, ai, web, orchestrator, run };
 }
 const html = (body: string) => ({ body, type: 'text/html; charset=utf-8' });
@@ -85,7 +90,7 @@ describe('research run: official documents to drafts (scenarios 1, 2, 6, 7)', ()
     expect(report.ai_analysis).toMatchObject({ status: 'OK', documents_analyzed: 2 });
     expect(report.independent_check).toMatchObject({ performed: 1, agreed: 1, disagreed: 0 });
     expect(report.legal_verification).toMatchObject({ status: 'NOT_PERFORMED_BY_AI', drafts_awaiting_human_review: 1 });
-    expect(report.registry_completeness).toMatchObject({ tracked: 50, coverage_complete: 0 }); // the future full-year horizon is not yet legally reviewed
+    expect(report.registry_completeness).toMatchObject({ tracked: 50, coverage_complete: registryComplete() }); // read from the registry, never raised by AI
     expect(report.statement).toMatch(/1 of 1 requested jurisdictions processed \(50 tracked\).*not a legal verification/);
     expect(report.calls.every((call: any) => !('user' in call) && !('system' in call))).toBe(true);
     expect(report.cost_usd).toBeGreaterThan(0);
@@ -352,7 +357,7 @@ describe('outage, budget and repeated runs (scenarios 16, 17, 18)', () => {
     expect(docOutcome(report, URLS.measure).outcome).toBe('NOT_ANALYZED_BUDGET');
     expect(report.drafts).toEqual([]);
     expect(report.technical.status).toBe('COMPLETED_WITH_AI_STOPPED');
-    expect(report.registry_completeness.coverage_complete).toBe(0); // AI cannot fill gaps in unissued future law
+    expect(report.registry_completeness.coverage_complete).toBe(registryComplete()); // AI cannot fill gaps in unissued future law
     expect(report.jurisdictions_processed).toBe(2);
     expect(context.ai.log.length).toBe(0);
   });

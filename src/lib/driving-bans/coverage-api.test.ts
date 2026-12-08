@@ -7,7 +7,8 @@ import { officialDrivingBansView } from './public-view.mjs';
 
 afterEach(() => vi.useRealTimers());
 describe('actual JSON and ICS route contract', () => {
-  it('exports only officially verified scopes for the rolling 12-month window, with unchanged UTC event times', async () => {
+  // Renders the full 12-month JSON and ICS twice over the whole registry (over 4 s on a loaded CI runner).
+  it('exports only officially verified scopes for the rolling 12-month window, with unchanged UTC event times', { timeout: 30_000 }, async () => {
     vi.useFakeTimers(); vi.setSystemTime(new Date('2026-10-22T10:00:00Z'));
     const response = await jsonGet({} as any);
     const json = await response.json();

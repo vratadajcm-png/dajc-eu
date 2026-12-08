@@ -17,7 +17,7 @@ The official account is [@DAJCeu](https://x.com/DAJCeu). This integration publis
 
 ## Scheduling and release gate
 
-The article is committed on Thursday but becomes public only on Friday **12:00 Europe/Prague**. This separate workflow checks on Friday 13:17 and 17:23 and Saturday 10:37 **Europe/Prague** (GitHub schedules may be delayed). It requires a matching `published` article in `src/content/news/eu-oversize/`, checks its `publishedAt` matches the Friday release and is not in the future, then verifies the public HTTPS article URL serves HTML. It only sends the current edition (not historical backfill), using `POST https://api.x.com/2/tweets` with OAuth 1.0a user context. Before sending, `GET /2/users/me` must identify `@DAJCeu`; this read may also incur API charges. An absent or unavailable article never triggers a post.
+The article is committed on Thursday but becomes public only on Friday **13:00 Europe/Prague** (12:00 until the W50 edition). This separate workflow checks on Friday 13:17 and 17:23 and Saturday 10:37 **Europe/Prague** (GitHub schedules may be delayed). It requires a matching `published` article in `src/content/news/eu-oversize/`, checks its `publishedAt` matches the Friday release and is not in the future, then verifies the public HTTPS article URL serves HTML. It only sends the current edition (not historical backfill), using `POST https://api.x.com/2/tweets` with OAuth 1.0a user context. Before sending, `GET /2/users/me` must identify `@DAJCeu`; this read may also incur API charges. An absent or unavailable article never triggers a post.
 
 ## Preventing duplicates and handling errors
 

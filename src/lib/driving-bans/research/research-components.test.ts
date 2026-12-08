@@ -204,6 +204,10 @@ describe('safe retrieval (SSRF, size, type)', () => {
     expect(await fetchWith(page('MZ', 'application/x-msdownload'))).toMatchObject({ availability: 'REJECTED', code: 'CONTENT_TYPE_NOT_ALLOWED' });
     expect(await fetchWith(page('<html>', 'application/pdf'))).toMatchObject({ availability: 'REJECTED', code: 'NOT_A_PDF' });
     expect(await fetchWith(page('%PDF-1.7 ...', 'application/pdf'))).toMatchObject({ ok: true, kind: 'PDF' });
+    // Official gazette storage that serves PDFs as a generic binary type (GR ΦΕΚ): accepted only with the PDF signature.
+    expect(await fetchWith(page('%PDF-1.4 ...', 'application/octet-stream'))).toMatchObject({ ok: true, kind: 'PDF', content_type: 'application/octet-stream', content_type_sniffed: 'application/pdf' });
+    expect(await fetchWith(page('MZ\u0090\u0000', 'application/octet-stream'))).toMatchObject({ availability: 'REJECTED', code: 'CONTENT_TYPE_NOT_ALLOWED' });
+    expect(await fetchWith(page('<html>', 'binary/octet-stream'))).toMatchObject({ availability: 'REJECTED', code: 'CONTENT_TYPE_NOT_ALLOWED' });
     expect(await fetchWith(page('a\u0000b', 'text/plain'))).toMatchObject({ availability: 'REJECTED', code: 'BINARY_TEXT' });
     expect(await fetchWith(page('Service down', 'text/html', 503))).toMatchObject({ ok: false, availability: 'SOURCE_UNAVAILABLE', http_status: 503 });
     const network = await safeFetch('https://www.mdcr.gov.cz/x', { allowedHosts: allowed, resolve: async () => [{ address: '93.184.216.34', family: 4 }], transport: async () => { throw new Error('ECONNRESET'); } });

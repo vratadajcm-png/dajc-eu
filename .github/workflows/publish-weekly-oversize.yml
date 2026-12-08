@@ -1,10 +1,11 @@
 name: Publish Weekly Oversize Article
 
-# The article is PREPARED on Thursday and RELEASED on Friday at 12:00
+# The article is PREPARED on Thursday and RELEASED on Friday at 13:00
 # Europe/Prague by the site itself: the generator writes that instant into
 # `publishedAt`, and the on-demand news pages only show an article once
 # `publishedAt` has passed (src/config/news.ts isNewsEntryPublic). Nothing has
-# to run at 12:00.
+# to run at 13:00. Editions up to W50 (4 December 2026) kept their 12:00 slot;
+# the single schedule lives in scripts/lib/next-publication.mjs.
 #
 # Why: GitHub delivers scheduled runs of this repository hours late (about
 # four hours since late August 2026), which made every Friday-noon cron -
@@ -23,8 +24,8 @@ on:
     - cron: '17 3 * * 4'  # Thursday 05:17 CEST / 04:17 CET - preparation
     - cron: '17 9 * * 4'  # Thursday retry
     - cron: '17 15 * * 4' # Thursday retry
-    - cron: '17 3 * * 5'  # Friday early retry, still ahead of 12:00 even if delayed
-    - cron: '17 10 * * 5' # Friday recovery (published immediately)
+    - cron: '17 3 * * 5'  # Friday early retry, still ahead of 13:00 even if delayed
+    - cron: '17 10 * * 5' # Friday recovery (shown from 13:00, or at once when later)
     - cron: '17 6 * * 6'  # Saturday catch-up
   workflow_dispatch:
     inputs:
@@ -85,7 +86,7 @@ jobs:
       # not used. The final edition publishes autonomously (owner decision,
       # 24 October 2026): once Claude approves it source by source and the
       # required checks pass, the release step merges it, and the site shows
-      # it from Friday 12:00 Europe/Prague. Set the repository variable
+      # it from Friday 13:00 Europe/Prague. Set the repository variable
       # DAJC_WEEKLY_AUTO_MERGE=false to require a human merge again.
       DAJC_AUTONOMOUS_WEEKLY: ${{ vars.DAJC_WEEKLY_AUTO_MERGE != 'false' && '1' || '0' }}
       OVERSIZE_PREVIEW: ${{ github.event.inputs.preview == 'true' && '1' || '' }}
@@ -189,6 +190,18 @@ jobs:
         if: steps.trigger.outputs.should_run == 'true' && steps.publish-needed.outputs.needed == 'true'
         run: npm ci
 
+      # Official legal texts frequently exist as PDF only (e.g. Monitor Polski).
+      # Install a deterministic text extractor before paid research/review;
+      # never use AI or unverified media claims as an alternative to the PDF.
+      - name: Ensure official PDF evidence extractor
+        if: steps.trigger.outputs.should_run == 'true' && steps.publish-needed.outputs.needed == 'true'
+        run: |
+          if ! command -v pdftotext >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+          command -v pdftotext
+
       - name: Load latest monitoring data
         if: steps.trigger.outputs.should_run == 'true' && steps.publish-needed.outputs.needed == 'true'
         run: node scripts/automation-data.mjs load findings
@@ -286,7 +299,7 @@ jobs:
       # counts only the PR's pull_request CI, which GitHub holds for approval
       # on a PR opened by github-actions[bot] (W45, 29 October 2026), so an
       # unattended release needs the PR opened with DAJC_WEEKLY_PR_TOKEN.
-      # The article is public from its Friday 12:00 Europe/Prague slot. A
+      # The article is public from its Friday 13:00 Europe/Prague slot. A
       # failed check leaves the PR for a human.
       - name: Release the approved edition after required checks
         if: steps.gate.outputs.auto_merge == 'true'
@@ -297,7 +310,10 @@ jobs:
           UNATTENDED: ${{ steps.gate.outputs.unattended }}
         run: node scripts/merge-reviewed-weekly.mjs
 
+      # The only step that may report "verified delivery": it checks the
+      # production deployment, the article page, the /news card and RSS.
       - name: Verify production deployment and public release
+        id: verify
         if: (steps.gate.outputs.auto_merge == 'true' && steps.gate.outputs.unattended == 'true') || steps.resume.outcome == 'success'
         timeout-minutes: 12
         env:
@@ -317,7 +333,7 @@ jobs:
       # without this step a missing edition would stay silent. Thursday runs
       # only warn (later retries refresh the data and try again); from the
       # Friday-early retry on - and on manual runs - a still-missing edition
-      # fails the run so GitHub e-mails the owner before the 12:00 release.
+      # fails the run so GitHub e-mails the owner before the 13:00 release.
       - name: Alert when no edition was produced
         if: steps.trigger.outputs.should_run == 'true' && steps.publish-needed.outputs.needed == 'true' && steps.trigger.outputs.preview != 'true'
         shell: bash
@@ -360,12 +376,16 @@ jobs:
           echo "Preview: ${{ steps.trigger.outputs.preview || 'false' }}"
           if [ "${{ steps.trigger.outputs.should_run }}" != "true" ]; then
             echo "Outcome: intentional no-op."
+          elif [ "${{ steps.verify.outcome }}" = "success" ]; then
+            echo "Outcome: approved edition merged through protected CI; production deployment, article, /news and RSS delivery verified."
           elif [ "${{ steps.resume.outcome }}" = "success" ]; then
-            echo "Outcome: resumed protected merge of the approved PR and verified delivery without paid generation."
+            echo "Outcome: resumed protected merge of the approved PR without paid generation; public delivery NOT verified (verification ${{ steps.verify.outcome || 'not run' }})."
+          elif [ -n "${{ steps.verify.outcome }}" ] && [ "${{ steps.verify.outcome }}" != "skipped" ]; then
+            echo "Outcome: release attempted, but public delivery verification ${{ steps.verify.outcome }}; the edition is NOT confirmed public."
           elif [ "${{ steps.publish-needed.outputs.needed }}" = "false" ]; then
             echo "Outcome: article already exists or its PR awaits review; no generation repeated."
           elif [ "${{ job.status }}" = "success" ]; then
-            echo "Outcome: preparation completed. Claude-approved final article can auto-merge only through protected GitHub CI."
+            echo "Outcome: preparation completed; no public delivery was verified in this run. A Claude-approved final article can auto-merge only through protected GitHub CI."
           else
             echo "Outcome: publication pipeline failed; inspect the failed step above."
           fi

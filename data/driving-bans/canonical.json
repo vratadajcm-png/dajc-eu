@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "dataset_version": "2026-11-28.r8-new-year-eves-pt.geo50",
+ "dataset_version": "2026-12-08.r10-jan-feb-2027.geo50",
  "window": {
   "from": "2026-09-01",
-  "to": "2026-12-31"
+  "to": "2027-02-28"
  },
  "coverage_authority": "config/europe-coverage.mjs",
  "jurisdiction_reviews": {
@@ -11,7 +11,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-10-27T11:20:00.000Z",
+   "last_checked": "2026-12-03T05:51:30.000Z",
    "last_verified": null,
    "source_ids": [
     "at-stvo42",
@@ -26,14 +26,19 @@
     "at-igl-a12",
     "at-general",
     "wko-at",
-    "cesmad-at-regional-2026"
+    "cesmad-at-regional-2026",
+    "at-stvo42-2026-12-08",
+    "at-stvo42-ris-api-2027-01-31",
+    "at-ftrg-2026-12-08",
+    "at-igl-a12-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [
     "AT_LAENDER_SECONDARY_ROAD_ORDERS_NOT_ENUMERATED",
     "AT_TYROL_SECTORAL_BAN_GOODS_LIST_NOT_ENCODED",
     "EXCEPTIONAL_TRANSPORT_PERMIT_REGIME_NOT_REVIEWED",
-    "AT_LUEG_A10_ROUTE_ORDINANCES_NOT_REVIEWED_FOR_DECEMBER_2026"
+    "AT_LUEG_A10_ROUTE_ORDINANCES_NOT_REVIEWED_FOR_DECEMBER_2026",
+    "AT_A12_A13_EXIT_BANS_OVER_12M_LENGTH_NOT_ENCODED"
    ],
    "scope_checks": {
     "weekend": {
@@ -129,7 +134,7 @@
      "note": "Special-transport permit conditions (KFG §101(5)) are permit-specific; not reviewed."
     }
    },
-   "notes": "Corrected in this sweep: missing 26 October national-holiday ban; Tyrol A12 IG-L night ban (summer and winter regime) added. Review 2026-10-27: §42 StVO (BGBl. I 17/2026), Feiertagsruhegesetz, IG-L A12 §3 and BGBl II 77/2026 re-read via RIS open data; weekend, holiday, night and A12 winter rules extended through 31 Dec. The weekend/night rules had published windows ending 31 Oct.",
+   "notes": "Corrected in this sweep: missing 26 October national-holiday ban; Tyrol A12 IG-L night ban (summer and winter regime) added. Review 2026-10-27: §42 StVO (BGBl. I 17/2026), Feiertagsruhegesetz, IG-L A12 §3 and BGBl II 77/2026 re-read via RIS open data; weekend, holiday, night and A12 winter rules extended through 31 Dec. The weekend/night rules had published windows ending 31 Oct. 2026-12-08.r10: §42 StVO (version in force 31 Jan 2027), Feiertagsruhegesetz and IG-L A12 re-read; weekend/night rules made open-ended, 1 and 6 Jan 2027 added, A12 winter holiday exclusions fixed for 1 Jan, 6 Jan and 29 Mar 2027. Lueg 2027 winter ordinance not yet published (AWAITING), so January-March 2027 stay incomplete.",
    "review_log": [
     {
      "review_id": "2026-10-27.r4-nov-dec-priority",
@@ -139,6 +144,24 @@
       "to": "2026-12-31"
      },
      "scope": "INDIVIDUAL_RULES_ONLY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:51:30.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
+    }
+   ],
+   "reviewed_through": "2026-12-31",
+   "awaiting_publication": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-03-31",
+     "instrument": "A10 Lueg-Brücke winter Saturday ordinance 2027 (2026: BGBl. II 338/2025 as amended, Saturdays 10 Jan - 14 Mar)"
     }
    ]
   },
@@ -146,11 +169,12 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-10-27T11:20:00.000Z",
-   "last_verified": "2026-10-27T11:20:00.000Z",
+   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "li-vrv",
-    "trafficban-li"
+    "trafficban-li",
+    "li-vrv-v59-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -158,84 +182,96 @@
     "weekend": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "li-vrv"
+      "li-vrv",
+      "li-vrv-v59-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "holidays": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "li-vrv"
+      "li-vrv",
+      "li-vrv-v59-2026-12-08"
      ],
-     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 1 Nov (Sunday), 8, 25 and 26 Dec."
+     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 1 Nov (Sunday), 8, 25 and 26 Dec. 2026-12-08: Jan-Feb 2027 reviewed (VRV version 59): 1 and 6 Jan 00:00-24:00; no February holiday."
     },
     "holiday_eves": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "li-vrv"
+      "li-vrv",
+      "li-vrv-v59-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "seasonal": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "li-vrv"
+      "li-vrv",
+      "li-vrv-v59-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "summer_winter": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "li-vrv"
+      "li-vrv",
+      "li-vrv-v59-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "regional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "li-vrv"
+      "li-vrv",
+      "li-vrv-v59-2026-12-08"
      ],
      "note": "Art. 89 applies nationwide incl. transit. Scope = statutory national/regional calendars. Individually signposted local restrictions (municipal/road-sign bans) are not enumerated by DAJC and must be checked on route."
     },
     "corridors": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "li-vrv"
+      "li-vrv",
+      "li-vrv-v59-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "directional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "li-vrv"
+      "li-vrv",
+      "li-vrv-v59-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "night": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "li-vrv"
+      "li-vrv",
+      "li-vrv-v59-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "weight_specific": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "li-vrv"
+      "li-vrv",
+      "li-vrv-v59-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "special_calendar": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "li-vrv"
+      "li-vrv",
+      "li-vrv-v59-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "exceptional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "li-vrv"
+      "li-vrv",
+      "li-vrv-v59-2026-12-08"
      ],
      "note": "Art. 90(2)(d): exceptional vehicles/transports need a Sunday/night permit."
     }
@@ -250,18 +286,30 @@
       "to": "2026-12-31"
      },
      "scope": "FULL_SCOPE_PRIMARY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:55:05.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "FULL_SCOPE_JAN_FEB_2027"
     }
-   ]
+   ],
+   "reviewed_through": "2027-02-28"
   },
   "LU": {
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-10-27T11:20:00.000Z",
-   "last_verified": "2026-10-27T11:20:00.000Z",
+   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "lu-police",
-    "lu-police-2026-11-28"
+    "lu-police-2026-11-28",
+    "lu-police-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -269,84 +317,96 @@
     "weekend": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "lu-police"
+      "lu-police",
+      "lu-police-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "holidays": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "lu-police"
+      "lu-police",
+      "lu-police-2026-12-08"
      ],
-     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 1 Nov (Sunday), 11 Nov (FR-bound), 25 Dec (both), 26 Dec (DE-bound)."
+     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 1 Nov (Sunday), 11 Nov (FR-bound), 25 Dec (both), 26 Dec (DE-bound). 2026-12-08: Jan-Feb 2027 reviewed: New Year transit restrictions already encoded; 6 Jan not a ban day; nothing in February."
     },
     "holiday_eves": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "lu-police"
+      "lu-police",
+      "lu-police-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "seasonal": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "lu-police"
+      "lu-police",
+      "lu-police-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "summer_winter": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "lu-police"
+      "lu-police",
+      "lu-police-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "regional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "lu-police"
+      "lu-police",
+      "lu-police-2026-12-08"
      ],
      "note": "Transit restriction applies nationally by direction. Scope = statutory national/regional calendars. Individually signposted local restrictions (municipal/road-sign bans) are not enumerated by DAJC and must be checked on route."
     },
     "corridors": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "lu-police"
+      "lu-police",
+      "lu-police-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "directional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "lu-police"
+      "lu-police",
+      "lu-police-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "night": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "lu-police"
+      "lu-police",
+      "lu-police-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "weight_specific": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "lu-police"
+      "lu-police",
+      "lu-police-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "special_calendar": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "lu-police"
+      "lu-police",
+      "lu-police-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "exceptional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "lu-police"
+      "lu-police",
+      "lu-police-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     }
@@ -370,14 +430,25 @@
       "to": "2026-12-31"
      },
      "scope": "INDIVIDUAL_RULES_ONLY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:50:51.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "FULL_SCOPE_JAN_FEB_2027"
     }
-   ]
+   ],
+   "reviewed_through": "2027-02-28"
   },
   "ME": {
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-09-26T15:25:00.000Z",
+   "last_checked": "2026-12-03T05:58:57.000Z",
    "last_verified": null,
    "source_ids": [
     "me-police",
@@ -459,26 +530,38 @@
      "note": "Not reviewed from a primary source in this sweep."
     }
    },
-   "notes": "Individual seasonal order verified. No full statutory review for November."
+   "notes": "Individual seasonal order verified. No full statutory review for November.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:58:57.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "BG": {
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-09-26T15:25:00.000Z",
+   "last_checked": "2026-12-03T06:01:28.000Z",
    "last_verified": null,
    "source_ids": [
     "bg-api",
     "bg-api-2026-09-16",
     "bg-api-2026-draft",
-    "cesmad-bg-2026"
+    "cesmad-bg-2026",
+    "bg-api-2026-11-28-weather",
+    "bg-api-2026-11-29-weather"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [
     "BG_FINAL_2026_ANNUAL_ORDER_TEXT_NOT_RETRIEVED",
     "BG_ADHOC_WEEKEND_ORDERS_ANNOUNCED_AT_SHORT_NOTICE",
     "BG_HEAT_RESTRICTIONS_CONDITION_TRIGGERED",
-    "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED"
+    "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED",
+    "BG_WINTER_WEATHER_HGV_RESTRICTIONS_ACTIVE_FROM_2026_11_28_NO_END_TIME_NOT_EVENT_ENCODED",
+    "BG_III_801_TRAILER_BAN_TO_2027_04_30_NOT_ENCODED"
    ],
    "scope_checks": {
     "weekend": {
@@ -551,13 +634,28 @@
      "note": "Not reviewed from a primary source in this sweep."
     }
    },
-   "notes": "Corrected in this sweep: missing 18 and 22 September Independence Day restrictions."
+   "notes": "Corrected in this sweep: missing 18 and 22 September Independence Day restrictions. Daily review 2026-11-29.r9: API official messages of 28 Nov 19:25 and 29 Nov 08:04 (via BTA, primary) report weather-triggered restrictions of trucks >12t (incl. AM Trakia, Hemus and Struma in Sofia district, AM Struma in Pernik district, I-1 Botevgrad-Mezdra, Hemus km 71-102, mountain passes) without end date/time; recorded as condition-triggered evidence, not as calendar events. traffic.api.bg/api.bg not reachable from the review environment.",
+   "reviewed_through": "2026-12-31",
+   "awaiting_publication": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-12-31",
+     "instrument": "API order on 2027 holiday restrictions for vehicles >12 t"
+    }
+   ],
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T06:01:28.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "ES": {
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-11-02T15:20:00.000Z",
+   "last_checked": "2026-12-03T05:56:33.000Z",
    "last_verified": null,
    "source_ids": [
     "es-boe",
@@ -572,7 +670,12 @@
     "es-boe-2026-11-20",
     "es-cat-isp-300-2026-11-20",
     "cat-labour-holidays-2026",
-    "es-bas-2026-11-20"
+    "es-bas-2026-11-20",
+    "es-boe-2026-12-08",
+    "es-dgt-restricciones-2026-12-2027-01",
+    "es-cat-isp-300-2026-2026-12-08",
+    "es-cat-sct-2026-12-08",
+    "es-bas-2026-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [
@@ -581,7 +684,11 @@
     "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED",
     "ES_CATALONIA_EUROMODULAR_SPECIAL_AND_ADR_RESTRICTIONS_NOT_ENCODED",
     "ES_BASQUE_ADR_AND_SPECIAL_TRANSPORT_RESTRICTIONS_NOT_ENCODED",
-    "ES_CATALONIA_ANNUAL_ROW_DIRECTION_NOT_INTERPRETED"
+    "ES_CATALONIA_ANNUAL_ROW_DIRECTION_NOT_INTERPRETED",
+    "ES_PV_JANUARY_2027_DATED_ROWS_UNKNOWN_PROROGATION_EXCLUDES_CONCRETE_DATES",
+    "ES_CAT_PYRENEES_ARAN_JANUARY_2027_ANALOGOUS_APPLICATION_NOT_DETERMINABLE",
+    "ES_NAVARRA_RESOLUTION_24E_2025_NOT_ENCODED",
+    "ES_ANNEX_V_ADR_JANUARY_2027_DAYS_NOT_EVENT_ENCODED"
    ],
    "scope_checks": {
     "weekend": {
@@ -676,7 +783,7 @@
      "note": "Annex V restrictions for complementary-authorisation vehicles not encoded as events."
     }
    },
-   "notes": "Corrected in this sweep: previous data held only 14 October rows; the full Annex II tables (6 Sep, 8-12 Oct, 30 Oct-2 Nov, 27-29 Nov) are now encoded and the 14 legacy rows are SUPERSEDED. Review 2026-11-02.r5-es-de-targeted: BOE-A-2026-1255 Annex II November rows re-read and matched 44/44; Annex VII, Catalonia (ISP/300/2026) and Basque Country (BOE-A-2026-2625) November general-goods restrictions added. December 2026 not reviewed. Review 2026-11-20.r7-es-dec-cat-bas: December 2026 Annex II (72 row-dates, 63 rules), Catalonia (Annex A La Inmaculada, Pyrenees winter Sundays/holidays, Aran 7.1) and Basque Country (Annex II items 1-2) general-goods rows encoded; Annex VII and Catalan permanent rules re-read.",
+   "notes": "Corrected in this sweep: previous data held only 14 October rows; the full Annex II tables (6 Sep, 8-12 Oct, 30 Oct-2 Nov, 27-29 Nov) are now encoded and the 14 legacy rows are SUPERSEDED. Review 2026-11-02.r5-es-de-targeted: BOE-A-2026-1255 Annex II November rows re-read and matched 44/44; Annex VII, Catalonia (ISP/300/2026) and Basque Country (BOE-A-2026-2625) November general-goods restrictions added. December 2026 not reviewed. Review 2026-11-20.r7-es-dec-cat-bas: December 2026 Annex II (72 row-dates, 63 rules), Catalonia (Annex A La Inmaculada, Pyrenees winter Sundays/holidays, Aran 7.1) and Basque Country (Annex II items 1-2) general-goods rows encoded; Annex VII and Catalan permanent rules re-read. 2026-12-08.r10: BOE-A-2026-1255 prorogation clause and DGT January 2027 list re-read: Annex VII and Catalan permanent/N-II rows continue (open-ended, published through 31 Jan 2027), N-230 January rows added. Basque dated January rows and Catalan Pyrenees/Aran January rows are UNKNOWN (concrete-date rows excluded from the prorogation; analogous application not determinable) and are NOT encoded - UNKNOWN is not \"no ban\".",
    "review_log": [
     {
      "review_id": "2026-11-02.r5-es-de-targeted",
@@ -695,6 +802,24 @@
       "to": "2026-12-31"
      },
      "scope": "INDIVIDUAL_RULES_ONLY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:56:33.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
+    }
+   ],
+   "reviewed_through": "2026-12-31",
+   "awaiting_publication": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-12-31",
+     "instrument": "DGT resolution on special traffic-regulation measures for 2027 (BOE); Catalan and Basque 2027 resolutions"
     }
    ]
   },
@@ -702,7 +827,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-11-02T15:13:00.000Z",
+   "last_checked": "2026-12-03T05:54:29.000Z",
    "last_verified": null,
    "source_ids": [
     "de-stvo30",
@@ -715,7 +840,9 @@
     "de-nrw-lowwater-oct2026",
     "trafficban-de-lowwater-oct2026",
     "saarnews-sl-lowwater-oct2026",
-    "de-vmk-2026-10-beschluss-8-6"
+    "de-vmk-2026-10-beschluss-8-6",
+    "de-stvo-2026-12-08",
+    "de-ferienreisev-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [
@@ -818,7 +945,7 @@
      "note": "Temporary Länder low-water exemptions (Sep/Oct 2026) only partly primary-verified: BW, RP, NRW through 31 Oct and BE/BB ended 30 Sep are verified; Saarland and other Länder, and RP GST/44t scope after 30 Sep, are open."
     }
    },
-   "notes": "Federal §30 StVO Sunday/holiday ban remains primary verified and published. Germany is downgraded from full PRIMARY_VERIFIED because temporary Länder low-water exemptions (targeted review 30 Sep, NRW rechecked 1 Oct 2026) are not fully verified. Exemptions do not remove the ban for other traffic. Review 2026-10-27: §30 StVO re-read; 25-26 Dec added. No official extension of the Länder low-water exemptions beyond 31 Oct was found (secondary search only), so exemption scope for November-December remains open. Review 2026-11-02.r5-es-de-targeted: low-water exemptions after 31 Oct 2026 remain unverified (VMK proposal to 20 Dec; NRW decree reported by dpa only). No rule changed.",
+   "notes": "Federal §30 StVO Sunday/holiday ban remains primary verified and published. Germany is downgraded from full PRIMARY_VERIFIED because temporary Länder low-water exemptions (targeted review 30 Sep, NRW rechecked 1 Oct 2026) are not fully verified. Exemptions do not remove the ban for other traffic. Review 2026-10-27: §30 StVO re-read; 25-26 Dec added. No official extension of the Länder low-water exemptions beyond 31 Oct was found (secondary search only), so exemption scope for November-December remains open. Review 2026-11-02.r5-es-de-targeted: low-water exemptions after 31 Oct 2026 remain unverified (VMK proposal to 20 Dec; NRW decree reported by dpa only). No rule changed. 2026-12-08.r10: §30 StVO and Ferienreiseverordnung re-read; Sunday rule open-ended and 1 Jan 2027 added; 6 Jan is not a §30(4) day. Low-water exemption failures remain.",
    "review_log": [
     {
      "review_id": "2026-10-27.r4-nov-dec-priority",
@@ -837,20 +964,33 @@
       "to": "2026-11-30"
      },
      "scope": "INDIVIDUAL_RULES_ONLY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:54:29.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
     }
-   ]
+   ],
+   "reviewed_through": "2027-02-28"
   },
   "FR": {
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-10-27T11:20:00.000Z",
+   "last_checked": "2026-12-03T05:54:34.000Z",
    "last_verified": "2026-10-27T11:20:00.000Z",
    "source_ids": [
     "fr-arrete-2021",
     "fr-arrete-2026",
     "fr-bison-fute",
-    "fr-arrete-hydrocarbures-20260924"
+    "fr-arrete-hydrocarbures-20260924",
+    "fr-arrete-2021-2026-12-08",
+    "fr-arrete-2026-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -941,7 +1081,7 @@
      "note": "Convois exceptionnels: additionally prohibited from Saturday/eve 12:00 to Monday/day-after 06:00 (Bison Futé; permit conditions prevail). Not encoded as separate events. Temporary hydrocarbon-delivery derogation until 12 Oct 2026 10:00 (NOR TRAT2625304A) encoded as an exception; ban events unchanged."
     }
    },
-   "notes": "Metropolitan France. Overseas territories are outside active monitoring and do not inherit metropolitan rules.",
+   "notes": "Metropolitan France. Overseas territories are outside active monitoring and do not inherit metropolitan rules. 2026-12-08.r10: arrêté 2021 re-read; weekend and Île-de-France rules open-ended; 1-2 Jan 2027 IdF holiday rules added. The 2027 complementary arrêté is not yet published, so January 2027 onwards is AWAITING_OFFICIAL_PUBLICATION.",
    "review_log": [
     {
      "review_id": "2026-10-27.r4-nov-dec-priority",
@@ -951,6 +1091,24 @@
       "to": "2026-12-31"
      },
      "scope": "FULL_SCOPE_PRIMARY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:54:34.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
+    }
+   ],
+   "reviewed_through": "2026-12-31",
+   "awaiting_publication": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-12-31",
+     "instrument": "Arrêté fixant le calendrier des interdictions complémentaires de circulation des véhicules de transport de marchandises pour 2027"
     }
    ]
   },
@@ -958,11 +1116,12 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-10-27T11:20:00.000Z",
+   "last_checked": "2026-12-03T05:56:00.000Z",
    "last_verified": "2026-10-27T11:20:00.000Z",
    "source_ids": [
     "it-calendar-asti",
-    "it-dm-2026"
+    "it-dm-2026",
+    "it-calendar-2026-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -1062,7 +1221,7 @@
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     }
    },
-   "notes": "San Marino and Vatican traffic is assimilated to domestic Italian traffic under art.3(4); those jurisdictions are reviewed separately.",
+   "notes": "San Marino and Vatican traffic is assimilated to domestic Italian traffic under art.3(4); those jurisdictions are reviewed separately. 2026-12-08.r10: only the 2026 calendar (DM 325/2025) is published; the 2027 decree is awaited. No 2027 date is published or inferred.",
    "review_log": [
     {
      "review_id": "2026-10-27.r4-nov-dec-priority",
@@ -1072,6 +1231,24 @@
       "to": "2026-12-31"
      },
      "scope": "FULL_SCOPE_PRIMARY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:56:00.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
+    }
+   ],
+   "reviewed_through": "2026-12-31",
+   "awaiting_publication": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-12-31",
+     "instrument": "Decreto MIT sul calendario 2027 delle limitazioni alla circolazione fuori dai centri abitati dei veicoli >7,5 t"
     }
    ]
   },
@@ -1079,10 +1256,11 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-10-27T11:20:00.000Z",
-   "last_verified": "2026-10-27T11:20:00.000Z",
+   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
-    "ch-vrv"
+    "ch-vrv",
+    "ch-vrv-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -1090,84 +1268,96 @@
     "weekend": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "ch-vrv"
+      "ch-vrv",
+      "ch-vrv-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "holidays": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "ch-vrv"
+      "ch-vrv",
+      "ch-vrv-2026-12-08"
      ],
-     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 25 Dec (Fri) is a ban day; 26 Dec 2026 is not (Art. 91(1) Monday/Friday rule)."
+     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 25 Dec (Fri) is a ban day; 26 Dec 2026 is not (Art. 91(1) Monday/Friday rule). 2026-12-08: Jan-Feb 2027 reviewed (VRV Stand 1 Oct 2026): 1 Jan 00:00-24:00; no February holiday."
     },
     "holiday_eves": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "ch-vrv"
+      "ch-vrv",
+      "ch-vrv-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "seasonal": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "ch-vrv"
+      "ch-vrv",
+      "ch-vrv-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "summer_winter": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "ch-vrv"
+      "ch-vrv",
+      "ch-vrv-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "regional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "ch-vrv"
+      "ch-vrv",
+      "ch-vrv-2026-12-08"
      ],
      "note": "Cantons can only disapply an Art.91 holiday not celebrated locally. Scope = statutory national/regional calendars. Individually signposted local restrictions (municipal/road-sign bans) are not enumerated by DAJC and must be checked on route."
     },
     "corridors": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "ch-vrv"
+      "ch-vrv",
+      "ch-vrv-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "directional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "ch-vrv"
+      "ch-vrv",
+      "ch-vrv-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "night": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "ch-vrv"
+      "ch-vrv",
+      "ch-vrv-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "weight_specific": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "ch-vrv"
+      "ch-vrv",
+      "ch-vrv-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "special_calendar": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "ch-vrv"
+      "ch-vrv",
+      "ch-vrv-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "exceptional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "ch-vrv"
+      "ch-vrv",
+      "ch-vrv-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     }
@@ -1182,18 +1372,31 @@
       "to": "2026-12-31"
      },
      "scope": "FULL_SCOPE_PRIMARY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:54:39.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "FULL_SCOPE_JAN_FEB_2027"
     }
-   ]
+   ],
+   "reviewed_through": "2027-02-28"
   },
   "CZ": {
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-10-27T11:20:00.000Z",
-   "last_verified": "2026-10-27T11:20:00.000Z",
+   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "cz-361",
-    "cz-245"
+    "cz-245",
+    "cz-361-esb-2027-01-01",
+    "cz-245-esb-2027-01-01"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -1202,7 +1405,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "cz-361",
-      "cz-245"
+      "cz-245",
+      "cz-361-esb-2027-01-01",
+      "cz-245-esb-2027-01-01"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1210,22 +1415,28 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "cz-361",
-      "cz-245"
+      "cz-245",
+      "cz-361-esb-2027-01-01",
+      "cz-245-esb-2027-01-01"
      ],
-     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 17 Nov, 24, 25 and 26 Dec are days of rest (13:00-22:00)."
+     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 17 Nov, 24, 25 and 26 Dec are days of rest (13:00-22:00). 2026-12-08: Jan-Feb 2027 reviewed (Act 361/2000 version 2027-01-01, Act 245/2000): 1 Jan 13:00-22:00; no February holiday."
     },
     "holiday_eves": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "cz-361",
-      "cz-245"
+      "cz-245",
+      "cz-361-esb-2027-01-01",
+      "cz-245-esb-2027-01-01"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "seasonal": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "cz-361"
+      "cz-361",
+      "cz-361-esb-2027-01-01",
+      "cz-245-esb-2027-01-01"
      ],
      "note": "Friday/Saturday summer ban limited to 1 Jul-31 Aug."
     },
@@ -1233,14 +1444,18 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "cz-361",
-      "cz-245"
+      "cz-245",
+      "cz-361-esb-2027-01-01",
+      "cz-245-esb-2027-01-01"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "regional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "cz-361"
+      "cz-361",
+      "cz-361-esb-2027-01-01",
+      "cz-245-esb-2027-01-01"
      ],
      "note": "National rule. Scope = statutory national/regional calendars. Individually signposted local restrictions (municipal/road-sign bans) are not enumerated by DAJC and must be checked on route."
     },
@@ -1248,7 +1463,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "cz-361",
-      "cz-245"
+      "cz-245",
+      "cz-361-esb-2027-01-01",
+      "cz-245-esb-2027-01-01"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1256,7 +1473,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "cz-361",
-      "cz-245"
+      "cz-245",
+      "cz-361-esb-2027-01-01",
+      "cz-245-esb-2027-01-01"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1264,7 +1483,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "cz-361",
-      "cz-245"
+      "cz-245",
+      "cz-361-esb-2027-01-01",
+      "cz-245-esb-2027-01-01"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1272,7 +1493,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "cz-361",
-      "cz-245"
+      "cz-245",
+      "cz-361-esb-2027-01-01",
+      "cz-245-esb-2027-01-01"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1280,14 +1503,18 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "cz-361",
-      "cz-245"
+      "cz-245",
+      "cz-361-esb-2027-01-01",
+      "cz-245-esb-2027-01-01"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "exceptional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "cz-361"
+      "cz-361",
+      "cz-361-esb-2027-01-01",
+      "cz-245-esb-2027-01-01"
      ],
      "note": "§43(1) covers special vehicles >7.5t. §43(2) (special/animal-drawn vehicles wider than 600 mm on class I roads, 15 Apr-30 Sep) concerns non-HGV special vehicles and is not encoded."
     }
@@ -1302,18 +1529,31 @@
       "to": "2026-12-31"
      },
      "scope": "FULL_SCOPE_PRIMARY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:51:21.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "FULL_SCOPE_JAN_FEB_2027"
     }
-   ]
+   ],
+   "reviewed_through": "2027-02-28"
   },
   "SK": {
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-10-27T11:20:00.000Z",
-   "last_verified": "2026-10-27T11:20:00.000Z",
+   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "sk-8",
-    "sk-241"
+    "sk-241",
+    "sk-8-2027-01-01",
+    "sk-241-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -1322,29 +1562,37 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "sk-8",
-      "sk-241"
+      "sk-241",
+      "sk-8-2027-01-01",
+      "sk-241-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "holidays": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "sk-241"
+      "sk-241",
+      "sk-8-2027-01-01",
+      "sk-241-2026-12-08"
      ],
-     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: Christmas block 24-27 Dec ends on Sunday 27 Dec; no extra ban day outside the Sunday rule."
+     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: Christmas block 24-27 Dec ends on Sunday 27 Dec; no extra ban day outside the Sunday rule. 2026-12-08: Jan-Feb 2027 reviewed (Act 8/2009 version 2027-01-01, Act 241/1993): 1 and 6 Jan 06:00-22:00; no February day of rest."
     },
     "holiday_eves": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "sk-8",
-      "sk-241"
+      "sk-241",
+      "sk-8-2027-01-01",
+      "sk-241-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "seasonal": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "sk-8"
+      "sk-8",
+      "sk-8-2027-01-01",
+      "sk-241-2026-12-08"
      ],
      "note": "Saturday/first-rest-day summer ban limited to 1 Jul-31 Aug."
     },
@@ -1352,7 +1600,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "sk-8",
-      "sk-241"
+      "sk-241",
+      "sk-8-2027-01-01",
+      "sk-241-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1360,7 +1610,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "sk-8",
-      "sk-241"
+      "sk-241",
+      "sk-8-2027-01-01",
+      "sk-241-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1368,7 +1620,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "sk-8",
-      "sk-241"
+      "sk-241",
+      "sk-8-2027-01-01",
+      "sk-241-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1376,7 +1630,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "sk-8",
-      "sk-241"
+      "sk-241",
+      "sk-8-2027-01-01",
+      "sk-241-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1384,7 +1640,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "sk-8",
-      "sk-241"
+      "sk-241",
+      "sk-8-2027-01-01",
+      "sk-241-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1392,7 +1650,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "sk-8",
-      "sk-241"
+      "sk-241",
+      "sk-8-2027-01-01",
+      "sk-241-2026-12-08"
      ],
      "note": "§39(4)-(5): permanent restriction for goods vehicles/combinations >12t on class III roads except listed local access; not a time-based ban and outside the motorway/expressway/class I scope of §39(1)."
     },
@@ -1400,7 +1660,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "sk-8",
-      "sk-241"
+      "sk-241",
+      "sk-8-2027-01-01",
+      "sk-241-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1408,7 +1670,9 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "sk-8",
-      "sk-241"
+      "sk-241",
+      "sk-8-2027-01-01",
+      "sk-241-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     }
@@ -1423,19 +1687,31 @@
       "to": "2026-12-31"
      },
      "scope": "FULL_SCOPE_PRIMARY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:51:33.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "FULL_SCOPE_JAN_FEB_2027"
     }
-   ]
+   ],
+   "reviewed_through": "2027-02-28"
   },
   "PL": {
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-10-27T11:20:00.000Z",
-   "last_verified": "2026-10-27T11:20:00.000Z",
+   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "pl-2423",
     "pl-1110",
-    "pl-holidays-2025"
+    "pl-holidays-2025",
+    "pl-2423-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -1443,7 +1719,8 @@
     "weekend": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "pl-2423"
+      "pl-2423",
+      "pl-2423-2026-12-08"
      ],
      "note": "No general Sunday ban; Fri/Sat/Sun only during school summer holidays (ended 30 Aug 2026)."
     },
@@ -1452,16 +1729,18 @@
      "evidence_ids": [
       "pl-2423",
       "pl-1110",
-      "pl-holidays-2025"
+      "pl-holidays-2025",
+      "pl-2423-2026-12-08"
      ],
-     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 1 and 11 Nov, 25 and 26 Dec; 24 Dec is not a ban day."
+     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 1 and 11 Nov, 25 and 26 Dec; 24 Dec is not a ban day. 2026-12-08: Jan-Feb 2027 reviewed: 1 Jan 08:00-22:00 only; 6 Jan not a ban day; nothing in February."
     },
     "holiday_eves": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "pl-2423",
       "pl-1110",
-      "pl-holidays-2025"
+      "pl-holidays-2025",
+      "pl-2423-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1469,7 +1748,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "pl-2423",
-      "pl-1110"
+      "pl-1110",
+      "pl-2423-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1477,7 +1757,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "pl-2423",
-      "pl-1110"
+      "pl-1110",
+      "pl-2423-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1485,7 +1766,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "pl-2423",
-      "pl-1110"
+      "pl-1110",
+      "pl-2423-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1493,7 +1775,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "pl-2423",
-      "pl-1110"
+      "pl-1110",
+      "pl-2423-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1501,7 +1784,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "pl-2423",
-      "pl-1110"
+      "pl-1110",
+      "pl-2423-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1509,14 +1793,16 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "pl-2423",
-      "pl-1110"
+      "pl-1110",
+      "pl-2423-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "weight_specific": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "pl-2423"
+      "pl-2423",
+      "pl-2423-2026-12-08"
      ],
      "note": ">12t preserved (not >7.5t)."
     },
@@ -1524,7 +1810,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "pl-2423",
-      "pl-1110"
+      "pl-1110",
+      "pl-2423-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1532,7 +1819,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "pl-2423",
-      "pl-1110"
+      "pl-1110",
+      "pl-2423-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     }
@@ -1547,21 +1835,33 @@
       "to": "2026-12-31"
      },
      "scope": "FULL_SCOPE_PRIMARY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:50:51.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "FULL_SCOPE_JAN_FEB_2027"
     }
-   ]
+   ],
+   "reviewed_through": "2027-02-28"
   },
   "HU": {
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-10-27T11:20:00.000Z",
-   "last_verified": "2026-10-27T11:20:00.000Z",
+   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "hu-190",
     "hu-act-2026-72",
     "hu-mt",
     "hu-190-2026-11-28",
-    "hu-mt-2026-11-28"
+    "hu-mt-2026-11-28",
+    "hu-190-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -1570,7 +1870,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
-      "hu-mt"
+      "hu-mt",
+      "hu-190-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1579,22 +1880,25 @@
      "evidence_ids": [
       "hu-190",
       "hu-mt",
-      "hu-act-2026-72"
+      "hu-act-2026-72",
+      "hu-190-2026-12-08"
      ],
-     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026; corrected 2026-11-19.r6-thursday-hu-fr-gr (2026-11-19): 1 Nov (Sunday); 24, 25 and 26 Dec are public holidays (24 Dec since Act LXXII of 2026, in force 14 Nov 2026) -> continuous ban 23 Dec 22:00 to 27 Dec 22:00."
+     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026; corrected 2026-11-19.r6-thursday-hu-fr-gr (2026-11-19): 1 Nov (Sunday); 24, 25 and 26 Dec are public holidays (24 Dec since Act LXXII of 2026, in force 14 Nov 2026) -> continuous ban 23 Dec 22:00 to 27 Dec 22:00. 2026-12-08: Jan-Feb 2027 reviewed: 31 Dec 22:00 - 1 Jan 22:00 (already encoded); no February holiday."
     },
     "holiday_eves": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
-      "hu-mt"
+      "hu-mt",
+      "hu-190-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "seasonal": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "hu-190"
+      "hu-190",
+      "hu-190-2026-12-08"
      ],
      "note": "Summer regime (Sat 15:00) ended 31 Aug; winter EURO3+ international exemption from 4 Nov noted."
     },
@@ -1602,7 +1906,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
-      "hu-mt"
+      "hu-mt",
+      "hu-190-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1610,7 +1915,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
-      "hu-mt"
+      "hu-mt",
+      "hu-190-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1618,7 +1924,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
-      "hu-mt"
+      "hu-mt",
+      "hu-190-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1626,7 +1933,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
-      "hu-mt"
+      "hu-mt",
+      "hu-190-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1634,7 +1942,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
-      "hu-mt"
+      "hu-mt",
+      "hu-190-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1642,7 +1951,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
-      "hu-mt"
+      "hu-mt",
+      "hu-190-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1650,7 +1960,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
-      "hu-mt"
+      "hu-mt",
+      "hu-190-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1658,7 +1969,8 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
-      "hu-mt"
+      "hu-mt",
+      "hu-190-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     }
@@ -1682,22 +1994,38 @@
       "to": "2026-12-31"
      },
      "scope": "INDIVIDUAL_RULES_ONLY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:50:51.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "FULL_SCOPE_JAN_FEB_2027"
     }
-   ]
+   ],
+   "reviewed_through": "2027-02-28"
   },
   "SI": {
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-10-27T11:20:00.000Z",
-   "last_verified": "2026-10-27T11:20:00.000Z",
+   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "si-odredba-2011",
     "si-odredba-2021",
     "si-promet",
     "si-odredba-2025",
     "si-zpdpd",
-    "si-zpdpd-i"
+    "si-zpdpd-i",
+    "si-odredba-2011-2026-12-08",
+    "si-odredba-2021-2026-12-08",
+    "si-odredba-2025-2026-12-08",
+    "si-zpdpd-i-2026-12-08",
+    "si-zpdpd-g-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -1707,7 +2035,12 @@
      "evidence_ids": [
       "si-odredba-2011",
       "si-odredba-2021",
-      "si-promet"
+      "si-promet",
+      "si-odredba-2011-2026-12-08",
+      "si-odredba-2021-2026-12-08",
+      "si-odredba-2025-2026-12-08",
+      "si-zpdpd-i-2026-12-08",
+      "si-zpdpd-g-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1718,9 +2051,14 @@
       "si-odredba-2021",
       "si-promet",
       "si-zpdpd",
-      "si-zpdpd-i"
+      "si-zpdpd-i",
+      "si-odredba-2011-2026-12-08",
+      "si-odredba-2021-2026-12-08",
+      "si-odredba-2025-2026-12-08",
+      "si-zpdpd-i-2026-12-08",
+      "si-zpdpd-g-2026-12-08"
      ],
-     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 1 Nov (Sunday), 25 and 26 Dec."
+     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 1 Nov (Sunday), 25 and 26 Dec. 2026-12-08: Jan-Feb 2027 reviewed: 1, 2 Jan and 8 Feb 08:00-22:00."
     },
     "holiday_eves": {
      "state": "PRIMARY_VERIFIED",
@@ -1729,7 +2067,12 @@
       "si-odredba-2021",
       "si-promet",
       "si-zpdpd",
-      "si-zpdpd-i"
+      "si-zpdpd-i",
+      "si-odredba-2011-2026-12-08",
+      "si-odredba-2021-2026-12-08",
+      "si-odredba-2025-2026-12-08",
+      "si-zpdpd-i-2026-12-08",
+      "si-zpdpd-g-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1738,14 +2081,24 @@
      "evidence_ids": [
       "si-odredba-2011",
       "si-odredba-2021",
-      "si-promet"
+      "si-promet",
+      "si-odredba-2011-2026-12-08",
+      "si-odredba-2021-2026-12-08",
+      "si-odredba-2025-2026-12-08",
+      "si-zpdpd-i-2026-12-08",
+      "si-zpdpd-g-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "summer_winter": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "si-odredba-2011"
+      "si-odredba-2011",
+      "si-odredba-2011-2026-12-08",
+      "si-odredba-2021-2026-12-08",
+      "si-odredba-2025-2026-12-08",
+      "si-zpdpd-i-2026-12-08",
+      "si-zpdpd-g-2026-12-08"
      ],
      "note": "Art.5 winter-condition ban (non-motorway roads, trailers/ADR/exceptional) is condition-triggered, not calendar-encoded."
     },
@@ -1754,7 +2107,12 @@
      "evidence_ids": [
       "si-odredba-2011",
       "si-odredba-2021",
-      "si-promet"
+      "si-promet",
+      "si-odredba-2011-2026-12-08",
+      "si-odredba-2021-2026-12-08",
+      "si-odredba-2025-2026-12-08",
+      "si-zpdpd-i-2026-12-08",
+      "si-zpdpd-g-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1764,7 +2122,12 @@
       "si-odredba-2011",
       "si-odredba-2021",
       "si-promet",
-      "si-odredba-2025"
+      "si-odredba-2025",
+      "si-odredba-2011-2026-12-08",
+      "si-odredba-2021-2026-12-08",
+      "si-odredba-2025-2026-12-08",
+      "si-zpdpd-i-2026-12-08",
+      "si-zpdpd-g-2026-12-08"
      ],
      "note": "Art. 5.a (Uradni list RS 67/2025): dynamic, section- and time-limited HGV restrictions on motorways/expressways during congestion, announced live by the motorway operator; not a calendar ban and not enumerated by DAJC. promet.si was unreachable on 2026-10-27; the December review relies on the gazette texts."
     },
@@ -1773,7 +2136,12 @@
      "evidence_ids": [
       "si-odredba-2011",
       "si-odredba-2021",
-      "si-promet"
+      "si-promet",
+      "si-odredba-2011-2026-12-08",
+      "si-odredba-2021-2026-12-08",
+      "si-odredba-2025-2026-12-08",
+      "si-zpdpd-i-2026-12-08",
+      "si-zpdpd-g-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1782,7 +2150,12 @@
      "evidence_ids": [
       "si-odredba-2011",
       "si-odredba-2021",
-      "si-promet"
+      "si-promet",
+      "si-odredba-2011-2026-12-08",
+      "si-odredba-2021-2026-12-08",
+      "si-odredba-2025-2026-12-08",
+      "si-zpdpd-i-2026-12-08",
+      "si-zpdpd-g-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1791,7 +2164,12 @@
      "evidence_ids": [
       "si-odredba-2011",
       "si-odredba-2021",
-      "si-promet"
+      "si-promet",
+      "si-odredba-2011-2026-12-08",
+      "si-odredba-2021-2026-12-08",
+      "si-odredba-2025-2026-12-08",
+      "si-zpdpd-i-2026-12-08",
+      "si-zpdpd-g-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1800,7 +2178,12 @@
      "evidence_ids": [
       "si-odredba-2011",
       "si-odredba-2021",
-      "si-promet"
+      "si-promet",
+      "si-odredba-2011-2026-12-08",
+      "si-odredba-2021-2026-12-08",
+      "si-odredba-2025-2026-12-08",
+      "si-zpdpd-i-2026-12-08",
+      "si-zpdpd-g-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1808,7 +2191,12 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "si-odredba-2011",
-      "si-odredba-2025"
+      "si-odredba-2025",
+      "si-odredba-2011-2026-12-08",
+      "si-odredba-2021-2026-12-08",
+      "si-odredba-2025-2026-12-08",
+      "si-zpdpd-i-2026-12-08",
+      "si-zpdpd-g-2026-12-08"
      ],
      "note": "Art.5 winter-condition ban also covers exceptional transports; 5.a congestion measures (2025)."
     }
@@ -1823,21 +2211,34 @@
       "to": "2026-12-31"
      },
      "scope": "FULL_SCOPE_PRIMARY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:55:29.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "FULL_SCOPE_JAN_FEB_2027"
     }
-   ]
+   ],
+   "reviewed_through": "2027-02-28"
   },
   "HR": {
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-10-27T11:20:00.000Z",
-   "last_verified": "2026-10-27T11:20:00.000Z",
+   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "hr-naredba",
     "hr-hak",
     "hr-blagdani",
     "hr-naredba-2026-11-28",
-    "hr-blagdani-2026-11-28"
+    "hr-blagdani-2026-11-28",
+    "hr-naredba-2026-12-08",
+    "hr-blagdani-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -1845,7 +2246,9 @@
     "weekend": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "hr-naredba"
+      "hr-naredba",
+      "hr-naredba-2026-12-08",
+      "hr-blagdani-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
@@ -1853,78 +2256,100 @@
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hr-naredba",
-      "hr-blagdani"
+      "hr-blagdani",
+      "hr-naredba-2026-12-08",
+      "hr-blagdani-2026-12-08"
      ],
-     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 18 Nov, 25 and 26 Dec; Christmas last-day restriction moves to Sunday 27 Dec."
+     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026: 18 Nov, 25 and 26 Dec; Christmas last-day restriction moves to Sunday 27 Dec. 2026-12-08: Jan-Feb 2027 reviewed (Naredba point II): Sun 3 Jan 12:00-23:00, 5 Jan 15:00-23:00, 6 Jan 14:00-23:00; nothing in February."
     },
     "holiday_eves": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hr-naredba",
-      "hr-blagdani"
+      "hr-blagdani",
+      "hr-naredba-2026-12-08",
+      "hr-blagdani-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "seasonal": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "hr-naredba"
+      "hr-naredba",
+      "hr-naredba-2026-12-08",
+      "hr-blagdani-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "summer_winter": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "hr-naredba"
+      "hr-naredba",
+      "hr-naredba-2026-12-08",
+      "hr-blagdani-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "regional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "hr-naredba"
+      "hr-naredba",
+      "hr-naredba-2026-12-08",
+      "hr-blagdani-2026-12-08"
      ],
      "note": "Coastal/Istrian/D2 roads encoded. Permanent Pravilnik route-use limits for >7.5t (HAK) are non-calendar. Scope = statutory national/regional calendars. Individually signposted local restrictions (municipal/road-sign bans) are not enumerated by DAJC and must be checked on route."
     },
     "corridors": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "hr-naredba"
+      "hr-naredba",
+      "hr-naredba-2026-12-08",
+      "hr-blagdani-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "directional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "hr-naredba"
+      "hr-naredba",
+      "hr-naredba-2026-12-08",
+      "hr-blagdani-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "night": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "hr-naredba"
+      "hr-naredba",
+      "hr-naredba-2026-12-08",
+      "hr-blagdani-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "weight_specific": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "hr-naredba"
+      "hr-naredba",
+      "hr-naredba-2026-12-08",
+      "hr-blagdani-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "special_calendar": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "hr-naredba"
+      "hr-naredba",
+      "hr-naredba-2026-12-08",
+      "hr-blagdani-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     },
     "exceptional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
-      "hr-naredba"
+      "hr-naredba",
+      "hr-naredba-2026-12-08",
+      "hr-blagdani-2026-12-08"
      ],
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     }
@@ -1948,19 +2373,31 @@
       "to": "2026-12-31"
      },
      "scope": "INDIVIDUAL_RULES_ONLY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:50:51.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "FULL_SCOPE_JAN_FEB_2027"
     }
-   ]
+   ],
+   "reviewed_through": "2027-02-28"
   },
   "PT": {
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-09-26T15:25:00.000Z",
+   "last_checked": "2026-12-03T05:54:07.000Z",
    "last_verified": null,
    "source_ids": [
     "pt-dl-155a-2026",
     "pt-dl-155a-2026-11-28",
-    "pt-lei-8-2016"
+    "pt-lei-8-2016",
+    "pt-dl-155a-2026-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [
@@ -2034,7 +2471,7 @@
      "note": "Not reviewed from a primary source in this sweep."
     }
    },
-   "notes": "New corridor ban from 15 Sep 2026 found and encoded; the rest of the national regime is not yet primary-reviewed. Review 2026-11-28.r8-new-year-eves-pt: Porto VCI December re-read; 1, 8 and 25 Dec excluded.",
+   "notes": "New corridor ban from 15 Sep 2026 found and encoded; the rest of the national regime is not yet primary-reviewed. Review 2026-11-28.r8-new-year-eves-pt: Porto VCI December re-read; 1, 8 and 25 Dec excluded. 2026-12-08.r10: DL 155-A/2026 re-read; VCI rule open-ended (no end date), 1 Jan 2027 excluded as a holiday.",
    "review_log": [
     {
      "review_id": "2026-11-28.r8-new-year-eves-pt",
@@ -2044,23 +2481,36 @@
       "to": "2026-12-31"
      },
      "scope": "INDIVIDUAL_RULES_ONLY"
+    },
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:54:07.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
     }
-   ]
+   ],
+   "reviewed_through": "2027-02-28"
   },
   "GR": {
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-09-26T15:25:00.000Z",
+   "last_checked": "2026-12-03T05:53:11.000Z",
    "last_verified": null,
    "source_ids": [
-    "gr-fek-912b-2026"
+    "gr-fek-912b-2026",
+    "gr-fek-912b-2026-2026-12-08"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [
     "GR_PERMANENT_2017_DECISION_B3769_NETWORK_NOT_REVIEWED",
     "GR_EXCEPTIONAL_TRANSPORT_REGIME_NOT_REVIEWED",
-    "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED"
+    "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED",
+    "GR_PERMANENT_2017_DECISION_B3769_TABLES_NOT_ENCODED"
    ],
    "scope_checks": {
     "weekend": {
@@ -2144,13 +2594,33 @@
      "note": "Not reviewed from a primary source in this sweep."
     }
    },
-   "notes": "All ΦΕΚ Β΄ 912/2026 entries in the span encoded (>3.5t). Article 1(2) keeps a separate permanent >3.5t ban under decision Β΄ 3769/2017, not yet reviewed."
+   "notes": "All ΦΕΚ Β΄ 912/2026 entries in the span encoded (>3.5t). Article 1(2) keeps a separate permanent >3.5t ban under decision Β΄ 3769/2017, not yet reviewed. 2026-12-08.r10: ΦΕΚ Β΄ 912/2026 B8(δ)-(στ) encoded for 1, 3 and 6 Jan 2027; reviewed through 31 Jan 2027. February onwards awaits the 2027 KYA.",
+   "reviewed_through": "2027-01-31",
+   "awaiting_publication": [
+    {
+     "from": "2027-02-01",
+     "to": "2027-12-31",
+     "instrument": "ΚΥΑ 2027 on holiday-period restrictions for goods vehicles >3.5 t"
+    }
+   ],
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:53:11.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-08.r10-jan-feb-2027",
+     "reviewed_at": "2026-12-08T01:00:00.000Z",
+     "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
+    }
+   ]
   },
   "AL": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T06:01:00.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2220,13 +2690,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T06:01:00.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "AD": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:21.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2296,13 +2774,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:21.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "AM": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:21.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2372,13 +2858,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:21.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "AZ": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T06:01:00.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2448,13 +2942,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T06:01:00.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "BY": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:22.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2524,13 +3026,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:22.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "BE": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:56:07.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2600,13 +3110,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:56:07.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "BA": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T06:01:00.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2676,13 +3194,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T06:01:00.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "CY": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T06:00:59.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2752,13 +3278,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T06:00:59.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "DK": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:23.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2828,13 +3362,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:23.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "EE": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:23.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2904,13 +3446,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:23.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "FI": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:24.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2980,13 +3530,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:24.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "GE": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T06:00:59.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3056,13 +3614,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T06:00:59.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "IS": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:24.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3132,13 +3698,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:24.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "IE": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:25.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3208,13 +3782,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:25.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "KZ": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:25.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3284,13 +3866,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:25.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "XK": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:56.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3360,13 +3950,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:56.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "LV": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:57.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3436,13 +4034,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:57.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "LT": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:57.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3512,13 +4118,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:57.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "MT": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:57.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3588,13 +4202,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:57.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "MD": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:58.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3664,13 +4286,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:58.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "MC": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:58.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3740,13 +4370,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:58.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "NL": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:57:57.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3816,13 +4454,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:57:57.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "MK": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:59.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3892,13 +4538,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:59.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "NO": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:59.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3968,22 +4622,36 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:59.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "RO": {
-   "verification_state": "UNVERIFIED",
+   "verification_state": "SOURCE_UNAVAILABLE",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-09-26T15:25:00.000Z",
+   "last_checked": "2026-12-03T05:56:39.000Z",
    "last_verified": null,
    "source_ids": [
-    "ro-cnair-note"
+    "ro-cnair-note",
+    "ro-cnair-dn7-2026-11-29-newsromania",
+    "ro-cnair-dn7-2026-11-26-ziuacargo",
+    "ro-cnair-dn7-2026-11-26-oradesibiu"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [
     "RO_CNAIR_HOLIDAY_ORDERS_PRIMARY_TEXT_NOT_RETRIEVED",
     "RO_HEAT_RESTRICTIONS_CONDITION_TRIGGERED",
-    "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED"
+    "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED",
+    "RO_CNAIR_AND_LEGISLATIE_JUST_RO_UNREACHABLE_2026_11_29",
+    "RO_DN7_2026_11_29_12_01_SECONDARY_EVIDENCE_ONLY_NOT_EVENT_ENCODED",
+    "RO_ORDER_1249_132_2018_ANNEX_2_EXEMPTIONS_NOT_RETRIEVED"
    ],
    "scope_checks": {
     "weekend": {
@@ -4047,13 +4715,21 @@
      "note": ""
     }
    },
-   "notes": "CNAIR publishes ad-hoc holiday/weekend restrictions under Order MT-MAI 1249/132/2018; primary texts for the span were not retrieved."
+   "notes": "CNAIR publishes ad-hoc holiday/weekend restrictions under Order MT-MAI 1249/132/2018; primary texts for the span were not retrieved. Daily review 2026-11-29.r9: cnadnr.ro, legislatie.just.ro and mt.ro were unreachable (connection reset/HTTP 503); cnair.ro is not the CNAIR site. Three independent press reports relay a CNAIR notice: DN7 Pitesti (DN7/DN7C) - Ramnicu Valcea - Vestem (DN7/DN1), both directions, MTMA >7.5t except vehicles exclusively for passenger transport, 29 Nov 2026 18:00-22:00 and 30 Nov-1 Dec 2026 06:00-22:00 (Europe/Bucharest), Order MT-MAI 1249-132/2018 Annex 1; Annex 2 exemptions not retrieved. Secondary evidence only (cross-check), not encoded as rules or events.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:56:39.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "RU": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T05:59:59.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4123,13 +4799,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T05:59:59.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "SM": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T06:00:00.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4199,13 +4883,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T06:00:00.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "RS": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T06:00:00.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4275,13 +4967,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T06:00:00.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "SE": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T06:00:01.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4351,13 +5051,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T06:00:01.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "TR": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T06:00:38.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4427,13 +5135,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T06:00:38.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "UA": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T06:01:00.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4503,13 +5219,21 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T06:01:00.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   },
   "UK": {
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": null,
+   "last_checked": "2026-12-03T06:05:00.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4579,7 +5303,15 @@
      "note": ""
     }
    },
-   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding."
+   "notes": "No primary-source review completed in this sweep. Not a NO_BAN finding.",
+   "reviewed_through": "2026-12-31",
+   "review_log": [
+    {
+     "review_id": "2026-12-03.thursday-sweep",
+     "reviewed_at": "2026-12-03T06:05:00.000Z",
+     "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    }
+   ]
   }
  },
  "sources": [
@@ -5442,6 +6174,413 @@
    "retrieval_method": "direct-retrieval",
    "findings": "Art. 234(1): mandatory holidays include 1, 8 and 25 December.",
    "content_sha256": "bf0b778d994f07bc323f90d0770da5ed91c84d6d31a933682e13df6d007a48de"
+  },
+  {
+   "source_id": "bg-api-2026-11-28-weather",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256721-api-poetapno-shte-se-ogranichava-dvizhenieto-na-kamioni-nad-12-t-po-patni-uchas",
+   "authority": "Bulgarian Road Infrastructure Agency (API), official message via BTA (Art. 5(1)(3) and (3) BTA Act)",
+   "role": "PRIMARY",
+   "version": "28 November 2026 19:25",
+   "checked_at": "2026-11-29T06:29:37.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "d580da1368203dd7fbf1aa7f0cd71937fd1dd638aef3155ba259656314d1721c",
+   "findings": "Weather-triggered, phased restriction of trucks >12t in Northern Bulgaria; at issue time restricted on I-1 Botevgrad-Mezdra and AM Hemus km 71-102 (Lovech district). No end date/time stated."
+  },
+  {
+   "source_id": "bg-api-2026-11-29-weather",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256788-api-snegovalezhi-i-silen-vyatar-uslozhnyavat-patnata-obstanovka-v-stranata-1062",
+   "authority": "Bulgarian Road Infrastructure Agency (API), official message via BTA (Art. 5(1)(3) and (3) BTA Act)",
+   "role": "PRIMARY",
+   "version": "29 November 2026 08:04",
+   "checked_at": "2026-11-29T06:29:39.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "ec74729c26dbc1280d087ce2a81800cc2ec455e20cb2a7bad4631fcdc83a421d",
+   "findings": "Temporary weather restrictions for trucks >12t on many motorway and national-road sections, especially Stara Planina and Rhodope passes; trucks >12t banned on all sections of AM Trakia, Hemus and Struma in Sofia district and on AM Struma in Pernik district; trailers/semi-trailers restricted on Rozhen, Prevala and Pechinsko passes and Dospat-Batak; Varna-Dobrich closed. No end date/time stated."
+  },
+  {
+   "source_id": "ro-cnair-dn7-2026-11-29-newsromania",
+   "url": "https://newsromania.net/stiri/restrictii-circulatie-camioane-dn7-29-noiembrie-1-decembrie-2026/",
+   "authority": "News Romania (press) relaying a CNAIR notice",
+   "role": "SECONDARY",
+   "version": "28 November 2026",
+   "checked_at": "2026-11-29T06:29:04.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "ea10a75092dacbb887b922131038c8ddd48c9f812e0ab962daba47358bb989d5",
+   "findings": "CNAIR per Order MT-MAI 1249-132/2018: DN7 Pitesti (DN7/DN7C) - Ramnicu Valcea - Vestem (DN7/DN1), both directions, MTMA >7.5t except vehicles exclusively for passenger transport; 29 Nov 2026 18:00-22:00, 30 Nov and 1 Dec 2026 06:00-22:00."
+  },
+  {
+   "source_id": "ro-cnair-dn7-2026-11-26-ziuacargo",
+   "url": "https://www.ziuacargo.ro/cargo/actualitate/restrictii-pe-dn7-in-minivacanta-de-ziua-nationala-261538.html/",
+   "authority": "Ziua Cargo (trade press) relaying CNAIR",
+   "role": "SECONDARY",
+   "version": "26 November 2026",
+   "checked_at": "2026-11-29T06:29:07.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "1c0fa309d06de26aabf3954c21e9aa0db9f117fe5e5e805ea0e3f7a35004636c",
+   "findings": "Same DN7 sector and hours (29 Nov 18:00-22:00; 30 Nov and 1 Dec 06:00-22:00), Annex 1 of Order MT-MAI 1249-132/2018."
+  },
+  {
+   "source_id": "ro-cnair-dn7-2026-11-26-oradesibiu",
+   "url": "https://www.oradesibiu.ro/2026/11/26/restrictii-pentru-camioane-si-tir-uri-pe-valea-oltului-de-sfantul-andrei-si-ziua-nationala/",
+   "authority": "Ora de Sibiu (regional press) relaying CNAIR",
+   "role": "SECONDARY",
+   "version": "26 November 2026",
+   "checked_at": "2026-11-29T06:29:06.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "8035b403af889dc12119deb326dca38ed2fd75759617663f3c96717beeaad2c8",
+   "findings": "Same DN7 sector, dates and >7.5t threshold; passenger-only vehicles exempt."
+  },
+  {
+   "source_id": "at-stvo42-2026-12-08",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276972/NOR40276972.html",
+   "authority": "Rechtsinformationssystem des Bundes (RIS OGD)",
+   "role": "PRIMARY",
+   "version": "StVO 1960 §42 as last amended by BGBl. I Nr. 17/2026 (in force 24.04.2026); retrieved 2026-12-08T00:34:36Z",
+   "checked_at": "2026-12-08T00:34:36.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "4c503a577d1d4d8abba8ca4d6c1579c35e68aa89dc875ab0f4c82375438dbd80",
+   "findings": "§42(1)-(2): Saturdays 15:00-24:00 and Sundays/statutory holidays 00:00-22:00 (lorries with trailer >3.5 t; lorries, articulated vehicles and self-propelled machines >7.5 t). No expiry provision."
+  },
+  {
+   "source_id": "at-stvo42-ris-api-2027-01-31",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2027-01-31",
+   "authority": "Rechtsinformationssystem des Bundes (RIS API v2.6)",
+   "role": "PRIMARY",
+   "version": "StVO 1960 §42, consolidated version in force on 2027-01-31 (FassungVom=2027-01-31); retrieved 2026-12-08T00:34:35Z",
+   "checked_at": "2026-12-08T00:34:35.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286",
+   "findings": "Version in force on 31 Jan 2027 is byte-identical to the 3 Dec 2026 retrieval: no amendment of §42 announced for January 2027."
+  },
+  {
+   "source_id": "at-ftrg-2026-12-08",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40213432/NOR40213432.html",
+   "authority": "Rechtsinformationssystem des Bundes (RIS OGD)",
+   "role": "PRIMARY",
+   "version": "Feiertagsruhegesetz 1957 §1 as last amended by BGBl. I Nr. 22/2019; retrieved 2026-12-08T00:34:37Z",
+   "checked_at": "2026-12-08T00:34:37.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "cedeb99c1758c8eaa336055fa78b45405a314784f2610dbf9ef4eb0307069b1e",
+   "findings": "Statutory holidays include 1 January (Neujahr) and 6 January (Heilige Drei Könige); no February holiday."
+  },
+  {
+   "source_id": "at-igl-a12-2026-12-08",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Landesnormen/LTI40045051/LTI40045051.html",
+   "authority": "Rechtsinformationssystem des Bundes (RIS OGD, Landesrecht Tirol)",
+   "role": "PRIMARY",
+   "version": "IG-L A12 ordinance LGBl. Nr. 64/2010 as last amended by LGBl. Nr. 121/2020, §3; retrieved 2026-12-08T00:34:37Z",
+   "checked_at": "2026-12-08T00:34:37.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "33df425d965d38a28d1775d6567dff943a39bb132bc7c12cd1c1ea605f159ccc",
+   "findings": "§3(1)(b): 1 Nov - 30 Apr, working days 20:00-05:00, Sundays and statutory holidays 23:00-05:00 (A12 km 6.35 Langkampfen - km 90.00 Zirl, >7.5 t, not pure electric/hydrogen)."
+  },
+  {
+   "source_id": "de-stvo-2026-12-08",
+   "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s367/2024-12-11/1/deu/2026-04-01/regelungstext-1.html",
+   "authority": "Bundesministerium der Justiz (NeuRIS test phase, official consolidated federal law)",
+   "role": "PRIMARY",
+   "version": "StVO 2013, consolidated version 2026-04-01; retrieved 2026-12-08T00:34:39Z",
+   "checked_at": "2026-12-08T00:34:39.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "f959c4c5b08c15dea62f014530abdb7568ab5f085f464ebfe237cb35cacb184c",
+   "findings": "§30(3)-(4): Sundays and the listed nationwide holidays 00:00-22:00 (>7.5 t and lorries with trailers); 6 January is not in the closed list of §30(4)."
+  },
+  {
+   "source_id": "de-ferienreisev-2026-12-08",
+   "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1985/s774/2026-06-17/1/deu/2026-06-23/regelungstext-1.html",
+   "authority": "Bundesministerium der Justiz (NeuRIS test phase)",
+   "role": "PRIMARY",
+   "version": "Ferienreiseverordnung, consolidated version 2026-06-23; retrieved 2026-12-08T00:34:40Z",
+   "checked_at": "2026-12-08T00:34:40.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "401b952d70d223c70e303141f8bab79256e70caf41da21fe2c80460789d3f5a6",
+   "findings": "Saturday holiday-traffic ban limited to 1 July - 31 August; no January/February effect."
+  },
+  {
+   "source_id": "ch-vrv-2026-12-08",
+   "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de/html/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20261001-de-html.html",
+   "authority": "Fedlex (Swiss federal law)",
+   "role": "PRIMARY",
+   "version": "VRV SR 741.11, Stand am 1. Oktober 2026; retrieved 2026-12-08T00:34:41Z",
+   "checked_at": "2026-12-08T00:34:41.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "d8772688f6736f3fd393c14e5cc4bafe0609f081717369345db25cd290544139",
+   "findings": "Art. 91: Sunday ban on all Sundays and on Neujahr (1 Jan) among other holidays; night ban 22:00-05:00; Art. 91a exceptions as in force since 1 Jul 2026 (AS 2026 226)."
+  },
+  {
+   "source_id": "li-vrv-v59-2026-12-08",
+   "url": "https://www.gesetze.li/konso/pdf/1978019000?version=59",
+   "authority": "Gesetzesdatenbank des Fürstentums Liechtenstein (gesetze.li)",
+   "role": "PRIMARY",
+   "version": "VRV LR 741.11, consolidated version 59 (Fassung 01.11.2026); retrieved 2026-12-08T00:34:42Z",
+   "checked_at": "2026-12-08T00:34:42.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "36e39da89f51f671d8fda03f98e7529b392e1be356b31c5ec0defac9b1432338",
+   "findings": "Art. 89(1): Sundays and the holidays Neujahr, Heilige Drei Könige, ... (1 and 6 January in Jan-Feb); Art. 89(2) night ban 22:00-05:00. Art. 89 unchanged since LGBl. 2022 Nr. 88."
+  },
+  {
+   "source_id": "es-boe-2026-12-08",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1255",
+   "authority": "Agencia Estatal Boletín Oficial del Estado",
+   "role": "PRIMARY",
+   "version": "BOE-A-2026-1255 (Resolución de 14 de enero de 2026, DGT), consolidated text; retrieved 2026-12-08T00:34:45Z",
+   "checked_at": "2026-12-08T00:34:45.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "15c4c06f5694b30de8b13ceaf5d8ea6a5efe65bbf01e14d05d56199a0804553a",
+   "findings": "Disposición final única: in force during 2026 and prorogued until the 2027 resolution enters into force, EXCEPT restrictions for concrete dates in Annexes I, II, V, VI and VIII. Generic periodic Annex II rows and Annex VII continue."
+  },
+  {
+   "source_id": "es-dgt-restricciones-2026-12-2027-01",
+   "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/estado-del-trafico/restricciones/2026/Restricciones_Diciembre-2026_Enero-2027.xlsx",
+   "authority": "Dirección General de Tráfico (official restrictions list)",
+   "role": "PRIMARY",
+   "version": "Restricciones Diciembre 2026 - Enero 2027 (xlsx), sheet Enero-2027; retrieved 2026-12-08T00:49:01Z",
+   "checked_at": "2026-12-08T00:49:01.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "bab910b75e6b302edf4990f8329c909df328388987a928a3fc43279401a8a5c4",
+   "findings": "January 2027 under the prorogation: N-230 towards France Fridays 1, 8, 15, 22, 29 Jan 17:00-24:00 (residence/base exception); N-230 towards Benabarre Sundays 3, 10, 17, 24, 31 Jan 13:00-20:00; ADR/special transport days 1, 3, 6, 10, 17, 24, 31 Jan (not event-encoded)."
+  },
+  {
+   "source_id": "es-cat-isp-300-2026-2026-12-08",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6095",
+   "authority": "Agencia Estatal Boletín Oficial del Estado (DOGC text)",
+   "role": "PRIMARY",
+   "version": "BOE-A-2026-6095 (Resolución ISP/300/2026); retrieved 2026-12-08T00:34:45Z",
+   "checked_at": "2026-12-08T00:34:45.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "a78de69c053889b3ac3731b822a0ea39f2f7770bb3a1b04696f8c68dbd43e08a",
+   "findings": "Sections 8-9 permanent restrictions and section 1.1 N-II weekend rows continue; January 2027 Pyrenees/Aran dated rows apply only \"by analogy\" and are not determinable from the text."
+  },
+  {
+   "source_id": "es-cat-sct-2026-12-08",
+   "url": "https://transit.gencat.cat/ca/informacio-viaria/professionals-transport/mesures-especials/consulta-restriccions/",
+   "authority": "Servei Català de Trànsit",
+   "role": "PRIMARY",
+   "version": "Consulta de restriccions (dynamic page) retrieved 2026-12-08; retrieved 2026-12-08T00:49:02Z",
+   "checked_at": "2026-12-08T00:49:02.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "c21d2907d359347b76f337ab0fbd49b1a0824490692ff429126bc2e6a20ac512",
+   "findings": "No 2027 Catalan restriction calendar published; current measures continue."
+  },
+  {
+   "source_id": "es-bas-2026-2026-12-08",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2625",
+   "authority": "Agencia Estatal Boletín Oficial del Estado (BOPV text)",
+   "role": "PRIMARY",
+   "version": "BOE-A-2026-2625 (Basque Country 2026 resolution); retrieved 2026-12-08T00:34:46Z",
+   "checked_at": "2026-12-08T00:34:46.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "0d5117bf4b26b550d3c28b4f149a0a942e7e22e02d426948a2791ab2bb5aa098",
+   "findings": "January 2027 dated Annex II rows (2 Jan, 6 Jan) are concrete-date restrictions; whether the prorogation covers them is not determinable from the text (UNKNOWN, not encoded)."
+  },
+  {
+   "source_id": "pt-dl-155a-2026-2026-12-08",
+   "url": "https://files.diariodarepublica.pt/1s/2026/07/14703/0000200005.pdf",
+   "authority": "Diário da República",
+   "role": "PRIMARY",
+   "version": "Decreto-Lei 155-A/2026 (PDF); retrieved 2026-12-08T00:34:46Z",
+   "checked_at": "2026-12-08T00:34:46.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "466c269ef65fcc7a32fec367922cb0d334503b267e43f8868f0c774742698f84",
+   "findings": "Porto VCI working-day ban 07:00-21:00 in force from 15 Sep 2026 without an end date (art. 6)."
+  },
+  {
+   "source_id": "fr-arrete-2021-2026-12-08",
+   "url": "https://www.bison-fute.gouv.fr/IMG/pdf/Arrete_joe_20210424_0097_0037.pdf",
+   "authority": "Bison Futé (official JORF PDF)",
+   "role": "PRIMARY",
+   "version": "Arrêté du 16 avril 2021, JORF 24 avril 2021 texte 37; retrieved 2026-12-08T00:34:48Z",
+   "checked_at": "2026-12-08T00:34:48.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "7e9a0a0c19f06e8721367681c9289c03eac6be1181d023237a9a22acf954d26c",
+   "findings": "Art. 1 general ban (Saturday 22:00 - Sunday 22:00; eve of holiday 22:00 - holiday 22:00) and art. 3 Île-de-France regime are standing rules without expiry."
+  },
+  {
+   "source_id": "fr-arrete-2026-2026-12-08",
+   "url": "https://www.bison-fute.gouv.fr/IMG/pdf/joe_arrete_interdictions_complementaires_TRM_2026.pdf",
+   "authority": "Bison Futé (official JORF PDF)",
+   "role": "PRIMARY",
+   "version": "Arrêté du 26 décembre 2025 (complementary bans 2026); retrieved 2026-12-08T00:34:49Z",
+   "checked_at": "2026-12-08T00:34:49.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "ba7ed529d2dafb414bfbc12c8aa2238730ed6f7be883ee68894fa7b40525db54",
+   "findings": "Covers 2026 only; the 2027 complementary arrêté is not yet published (AWAITING_OFFICIAL_PUBLICATION)."
+  },
+  {
+   "source_id": "it-calendar-2026-2026-12-08",
+   "url": "https://prefettura.interno.gov.it/sites/default/files/26/2025-12/calendario-circolazione-anno-2026_firmato.pdf",
+   "authority": "Prefettura / Ministero dell'Interno (signed DM calendar)",
+   "role": "PRIMARY",
+   "version": "DM 12 December 2025 n. 325, calendar 2026; retrieved 2026-12-08T00:34:50Z",
+   "checked_at": "2026-12-08T00:34:50.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "c9b15eed82e1adc047af7e70d26976064aba48bfce88aa8c032f4cfa618118fd",
+   "findings": "Covers 2026 only; the 2027 decree is not yet published (AWAITING_OFFICIAL_PUBLICATION)."
+  },
+  {
+   "source_id": "cz-361-esb-2027-01-01",
+   "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F361%2F2027-01-01",
+   "authority": "e-Sbírka (Ministerstvo vnitra ČR)",
+   "role": "PRIMARY",
+   "version": "Act 361/2000 Sb. version effective 2027-01-01; retrieved 2026-12-08T00:34:51Z",
+   "checked_at": "2026-12-08T00:34:51.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "c86c8d2b55d6059491f7cac2ca99f53ec396375143e633332eaa6b2d542be276",
+   "findings": "§43(1): Sundays and public holidays 13:00-22:00 (>7.5 t and N >3.5 t with trailer); summer Friday/Saturday ban limited to 1 Jul - 31 Aug. Unchanged by 222/2026 Sb."
+  },
+  {
+   "source_id": "cz-245-esb-2027-01-01",
+   "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F245%2F2027-01-01",
+   "authority": "e-Sbírka (Ministerstvo vnitra ČR)",
+   "role": "PRIMARY",
+   "version": "Act 245/2000 Sb. version effective 2027-01-01; retrieved 2026-12-08T00:34:53Z",
+   "checked_at": "2026-12-08T00:34:53.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "d3e6dddb53c077cb432c53d0001312ec99263dfb290837503e85bf00e9e5e184",
+   "findings": "1 January is a state holiday; no public holiday in February."
+  },
+  {
+   "source_id": "sk-8-2027-01-01",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/20270101.html",
+   "authority": "Slov-Lex (Ministerstvo spravodlivosti SR)",
+   "role": "PRIMARY",
+   "version": "Act 8/2009 Z.z. consolidation effective 2027-01-01; retrieved 2026-12-08T00:34:54Z",
+   "checked_at": "2026-12-08T00:34:54.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "a7f23168dca8e11126d2fe71ff238569ce0ae2111cf3521a1af9dc165197cd56",
+   "findings": "§39(1)(b): Sundays and days of rest 06:00-22:00 (>7.5 t and N1 with trailer); 2027 change limited to §39(7)."
+  },
+  {
+   "source_id": "sk-241-2026-12-08",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20261029.html",
+   "authority": "Slov-Lex (Ministerstvo spravodlivosti SR)",
+   "role": "PRIMARY",
+   "version": "Act 241/1993 Z.z. consolidation effective 2026-10-29; retrieved 2026-12-08T00:34:55Z",
+   "checked_at": "2026-12-08T00:34:55.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "fcbc7050cd2121800e71ec6813c9a42860e71703b89d42854a457f287506bbc5",
+   "findings": "§1-§2: 1 January (state holiday) and 6 January (day of rest) in Jan-Feb; no February day of rest."
+  },
+  {
+   "source_id": "pl-2423-2026-12-08",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/2423/text.pdf",
+   "authority": "Sejm RP (ELI API, Dziennik Ustaw)",
+   "role": "PRIMARY",
+   "version": "Dz.U. 2023 poz. 2423 (Regulation of 31 July 2007), official PDF; retrieved 2026-12-08T00:34:56Z",
+   "checked_at": "2026-12-08T00:34:56.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "9721dda73d1b45b6300f3e636b9db37504908cd8d4c54c2f5092b6bdb3f5457a",
+   "findings": "§2(1)(a): 1 January 08:00-22:00 (>12 t); §2(2) eve restriction covers only §2(1)(b)-(j), so none on 31 December; 6 January is not listed."
+  },
+  {
+   "source_id": "hu-190-2026-12-08",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2008-190-20-22",
+   "authority": "Nemzeti Jogszabálytár",
+   "role": "PRIMARY",
+   "version": "Govt. Decree 190/2008 consolidated state; retrieved 2026-12-08T00:34:58Z",
+   "checked_at": "2026-12-08T00:34:58.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "7545a8f13fe033b96cb554b24abbed0a545e92828c618f852e7378d955054182",
+   "findings": "§2(1): weekly Saturday 22:00 - Sunday 22:00 and holiday 22:00 (eve) - 22:00; 1 January is the only Jan-Feb holiday (encoded as hu-holiday-2027-01-01)."
+  },
+  {
+   "source_id": "si-odredba-2011-2026-12-08",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2011075.pdf",
+   "authority": "PISRS (Uradni list RS)",
+   "role": "PRIMARY",
+   "version": "Odredba o omejitvi prometa, UL RS 75/2011; retrieved 2026-12-08T00:35:02Z",
+   "checked_at": "2026-12-08T00:35:02.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "6e5ba06ca07d57c8f5e2c3bb1bec3ca44846e1c6aa740246e06ac7554c036a35",
+   "findings": "Art. 2: ban on Sundays and work-free days 08:00-22:00 for goods vehicles >7.5 t."
+  },
+  {
+   "source_id": "si-odredba-2021-2026-12-08",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2021195.pdf",
+   "authority": "PISRS (Uradni list RS)",
+   "role": "PRIMARY",
+   "version": "Amendment UL RS 195/2021; retrieved 2026-12-08T00:35:11Z",
+   "checked_at": "2026-12-08T00:35:11.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "82610c38e1bfb7c8014eaf9c066e97d3d6ec806c6955c1dadb9a3fbe496bfb4d",
+   "findings": "Amendment re-read; Art. 2 hours unchanged."
+  },
+  {
+   "source_id": "si-odredba-2025-2026-12-08",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2025067.pdf",
+   "authority": "PISRS (Uradni list RS)",
+   "role": "PRIMARY",
+   "version": "Amendment UL RS 67/2025; retrieved 2026-12-08T00:35:13Z",
+   "checked_at": "2026-12-08T00:35:13.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "d2ab806be48b83e04a284967cb376328f863a53582531c3f11dc456d0271b05a",
+   "findings": "Supplement re-read; no Jan-Feb change."
+  },
+  {
+   "source_id": "si-zpdpd-i-2026-12-08",
+   "url": "https://pisrs.si/api/uradni-list/objava/u20261567.pdf",
+   "authority": "PISRS (Uradni list RS)",
+   "role": "PRIMARY",
+   "version": "ZPDPD-I, UL RS 1567/2026; retrieved 2026-12-08T00:35:14Z",
+   "checked_at": "2026-12-08T00:35:14.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "e9b77caa3961e54775dd00485f6a71ede2e7661c275be7b81ee9927a58775a76",
+   "findings": "Holiday law amendment re-read; 1 and 2 January and 8 February (Prešernov dan) remain work-free days."
+  },
+  {
+   "source_id": "si-zpdpd-g-2026-12-08",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2016083.pdf",
+   "authority": "PISRS (Uradni list RS)",
+   "role": "PRIMARY",
+   "version": "ZPDPD-G, UL RS 83/2016; retrieved 2026-12-08T00:35:32Z",
+   "checked_at": "2026-12-08T00:35:32.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "2a1451a41bae938b5018aea12b6b3b07d5caa040fe024d67de39283b5e8e0277",
+   "findings": "Restores 2 January as a work-free day."
+  },
+  {
+   "source_id": "hr-naredba-2026-12-08",
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2009_06_64_1440.html",
+   "authority": "Narodne novine",
+   "role": "PRIMARY",
+   "version": "Naredba NN 64/2009; retrieved 2026-12-08T00:35:33Z",
+   "checked_at": "2026-12-08T00:35:33.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "f75154ae352c28ea66da76712b81d1aefe99d2228aa702595226418b193e6ff5",
+   "findings": "Point II: eve of a holiday 15:00-23:00, last day of a holiday 14:00-23:00; if the holiday falls on Friday or Saturday the ban applies on Sunday 12:00-23:00. Point III: D2 Sundays 06:00-22:00."
+  },
+  {
+   "source_id": "hr-blagdani-2026-12-08",
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html",
+   "authority": "Narodne novine",
+   "role": "PRIMARY",
+   "version": "Zakon o blagdanima NN 110/2019; retrieved 2026-12-08T00:35:34Z",
+   "checked_at": "2026-12-08T00:35:34.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "543574a11b6e7e4c9a968ddc26e5ddb802e765f5e0d890186b9a7ca837a3b4bc",
+   "findings": "Art. 1: 1 January (Nova godina) and 6 January (Bogojavljenje) are holidays; none in February."
+  },
+  {
+   "source_id": "lu-police-2026-12-08",
+   "url": "https://police.public.lu/en/legislation/code-de-la-route/routiers-poids-lourds1.html",
+   "authority": "Police Grand-Ducale",
+   "role": "PRIMARY",
+   "version": "Heavy goods vehicles page (Grand-Ducal regulation of 19 July 1997); retrieved 2026-12-08T00:35:35Z",
+   "checked_at": "2026-12-08T00:35:35.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "8f3700b16add41fe3b2ebb247fcf551e900ba6b1de4d331c14b07453c462bc0c",
+   "findings": "Weekly transit restrictions towards France and Germany unchanged; New Year encoded; 6 January is not a ban day."
+  },
+  {
+   "source_id": "gr-fek-912b-2026-2026-12-08",
+   "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260200912.pdf",
+   "authority": "Εθνικό Τυπογραφείο (ΦΕΚ)",
+   "role": "PRIMARY",
+   "version": "ΦΕΚ Β΄ 912/18.02.2026 (ΚΥΑ Δ30/Δ5α/27316); retrieved 2026-12-08T00:35:37Z",
+   "checked_at": "2026-12-08T00:35:37.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "31404788b69181136c1e4715dfb53aec864bc2e3d36fd502ddc6e3301ee150b3",
+   "findings": "B8(δ) Fri 1 Jan 2027 16:00-22:00 Chapter A1; B8(ε) Sun 3 Jan 2027 15:00-21:00 Chapter A2; B8(στ) Wed 6 Jan 2027 15:00-21:00 Chapter A2 (>3.5 t)."
   }
  ],
  "rule_profiles": {
@@ -5489,7 +6628,8 @@
     "A13 Brenner",
     "A14 Rheintal/Walgau"
    ],
-   "source_version": "BGBl II 338/2025 as amended by 70/2026; sections 1 and 2"
+   "source_version": "BGBl II 338/2025 as amended by 70/2026; sections 1 and 2",
+   "legal_nature": "TEMPORARY_RESTRICTION"
   },
   "at-calendar": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -5530,7 +6670,8 @@
     "value": 7500,
     "unit": "kg",
     "applies_to": "maximum authorised mass of goods vehicle / combination"
-   }
+   },
+   "legal_nature": "ANNUAL_REGULATION"
   },
   "at-a10": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -5572,7 +6713,8 @@
     "value": 7500,
     "unit": "kg",
     "applies_to": "maximum authorised mass of goods vehicle / combination"
-   }
+   },
+   "legal_nature": "ANNUAL_REGULATION"
   },
   "at-night": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -5601,7 +6743,10 @@
    "evidence_ids": [
     "at-stvo42",
     "at-ftrg",
-    "at-general"
+    "at-general",
+    "at-stvo42-2026-12-08",
+    "at-stvo42-ris-api-2027-01-31",
+    "at-ftrg-2026-12-08"
    ],
    "timezone": "Europe/Vienna",
    "legal_basis": "StVO 1960 section 42(6)",
@@ -5614,7 +6759,8 @@
    },
    "roads": [
     "Austrian road network"
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "at-weekend": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -5645,7 +6791,10 @@
    "evidence_ids": [
     "at-stvo42",
     "at-ftrg",
-    "at-general"
+    "at-general",
+    "at-stvo42-2026-12-08",
+    "at-stvo42-ris-api-2027-01-31",
+    "at-ftrg-2026-12-08"
    ],
    "timezone": "Europe/Vienna",
    "legal_basis": "StVO 1960 section 42(1)-(2)",
@@ -5668,7 +6817,8 @@
    },
    "roads": [
     "Austrian road network"
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "li-standing": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -5694,9 +6844,10 @@
    "exceptional_relevance": "Also relevant to exceptional/oversize goods vehicles within the stated category; the individual transport permit and route conditions remain mandatory.",
    "notes": "This is an individually reviewed restriction, not a claim of complete jurisdiction-wide coverage.",
    "jurisdiction": "LI",
-   "source_id": "li-vrv",
+   "source_id": "li-vrv-v59-2026-12-08",
    "evidence_ids": [
-    "li-vrv"
+    "li-vrv",
+    "li-vrv-v59-2026-12-08"
    ],
    "timezone": "Europe/Vaduz",
    "legal_basis": "VRV (LR 741.11) Art. 89",
@@ -5729,7 +6880,8 @@
    },
    "roads": [
     "Liechtenstein road network"
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "lu-transit": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -5757,7 +6909,8 @@
    "jurisdiction": "LU",
    "source_id": "lu-police",
    "evidence_ids": [
-    "lu-police"
+    "lu-police",
+    "lu-police-2026-12-08"
    ],
    "timezone": "Europe/Luxembourg",
    "legal_basis": "Grand-Ducal regulation of 19 July 1997; official police guidance",
@@ -5770,7 +6923,8 @@
    },
    "roads": [
     "Luxembourg transit road network"
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "me-season": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -5808,7 +6962,8 @@
     "value": 7500,
     "unit": "kg",
     "applies_to": "maximum authorised mass of goods vehicle / combination"
-   }
+   },
+   "legal_nature": "ANNUAL_REGULATION"
   },
   "bg-holiday": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -5851,7 +7006,8 @@
     "AM Trakia",
     "AM Hemus: Sofia km 0 to I-4 connection km 87",
     "AM Struma and I-1 in Blagoevgrad district, including Simitli km 376-Kresna km 402"
-   ]
+   ],
+   "legal_nature": "ANNUAL_REGULATION"
   },
   "es-annex2": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -5882,7 +7038,9 @@
     "es-boe",
     "es-correction-feb",
     "es-correction-mar",
-    "es-amendment-jun"
+    "es-amendment-jun",
+    "es-boe-2026-12-08",
+    "es-dgt-restricciones-2026-12-2027-01"
    ],
    "timezone": "Europe/Madrid",
    "legal_basis": "DGT 2026 resolution B.1.1 / B.3.1, Annex II",
@@ -5892,7 +7050,8 @@
     "value": 7500,
     "unit": "kg",
     "applies_to": "maximum authorised mass of goods vehicle / combination"
-   }
+   },
+   "legal_nature": "ANNUAL_REGULATION"
   },
   "at-igl": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -5916,7 +7075,9 @@
    "jurisdiction": "AT",
    "source_id": "at-igl-a12",
    "evidence_ids": [
-    "at-igl-a12"
+    "at-igl-a12",
+    "at-igl-a12-2026-12-08",
+    "at-ftrg-2026-12-08"
    ],
    "timezone": "Europe/Vienna",
    "legal_basis": "Tyrol IG-L ordinance LGBl. 64/2010 as amended, sections 3-4",
@@ -5936,7 +7097,8 @@
     "Euro VI (NOx <= 0.4 g/kWh, IG-L marking) only when the core-zone/extended-zone origin-destination conditions of section 4(1)(h) are met, or when only km 72-90 Ampass-Zirl is used.",
     "Vehicles individually approved and marked under IG-L section 14(3)-(4)."
    ],
-   "notes": "Regional environmental night ban. Weekday = Monday-Saturday. The regime is determined by the evening on which the night begins."
+   "notes": "Regional environmental night ban. Weekday = Monday-Saturday. The regime is determined by the evening on which the night begins.",
+   "legal_nature": "REGIONAL_RULE"
   },
   "de-sunday": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -5966,7 +7128,9 @@
     "de-rp-lowwater-aug2026",
     "de-rp-gst-aug2026",
     "de-berlin-brandenburg-lowwater-sep2026",
-    "de-nrw-lowwater-oct2026"
+    "de-nrw-lowwater-oct2026",
+    "de-stvo-2026-12-08",
+    "de-ferienreisev-2026-12-08"
    ],
    "legal_basis": "StVO §30(3)-(4)",
    "vehicle_scope": "Trucks (Lkw) with MAM >7.5t and trailers behind trucks, for commercial goods carriage incl. related empty runs.",
@@ -5996,7 +7160,8 @@
     "North Rhine-Westphalia: the low-water exception from the Sunday/holiday ban is extended through 31 October 2026 (official notice 28 September 2026); no Großraum-/Schwertransport inclusion is stated.",
     "Berlin and Brandenburg: the joint low-water exception (incl. Großraum- und Schwertransporte) was confirmed only through 30 September 2026; continuation is not assumed.",
     "Saarland: a 28 September extension through 31 October 2026 is reported by secondary sources only; primary text not yet verified — do not rely on it without the Land order."
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "fr-general": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6021,7 +7186,9 @@
    "evidence_ids": [
     "fr-arrete-2021",
     "fr-arrete-2026",
-    "fr-arrete-hydrocarbures-20260924"
+    "fr-arrete-hydrocarbures-20260924",
+    "fr-arrete-2021-2026-12-08",
+    "fr-arrete-2026-2026-12-08"
    ],
    "legal_basis": "Arrêté du 16 avril 2021, art. 1",
    "vehicle_scope": "Goods vehicles/combinations >7.5t GVW (specialised and agricultural vehicles of annex II excluded).",
@@ -6039,7 +7206,8 @@
     "Art.4: livestock/perishables (>= half load), harvest collection, event/fair/market vehicles, press, removals of offices/factories, air freight under AWB, and other listed categories; prefectoral temporary derogations (Art.5).",
     "Art.4 exemptions do NOT apply to the Ile-de-France Art.3 restrictions.",
     "Temporary national derogation (Arrêté du 24 septembre 2026, NOR TRAT2625304A): until Monday 12 October 2026 10:00 the bans of articles 1-3 of the 16 April 2021 arrêté (incl. Île-de-France) do not apply to goods vehicles >7.5t carrying hydrocarbon products to service stations, nor to their empty return; transport documents must be on board or immediately accessible. All other traffic remains banned."
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "fr-idf": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6065,7 +7233,8 @@
    "source_id": "fr-arrete-2021",
    "evidence_ids": [
     "fr-arrete-2021",
-    "fr-arrete-hydrocarbures-20260924"
+    "fr-arrete-hydrocarbures-20260924",
+    "fr-arrete-2021-2026-12-08"
    ],
    "legal_basis": "Arrêté du 16 avril 2021, art. 3",
    "vehicle_scope": "Goods vehicles/combinations >7.5t GVW (specialised and agricultural vehicles of annex II excluded).",
@@ -6087,7 +7256,8 @@
    "exceptions": [
     "No Art.4 exemptions apply to Art.3.",
     "Temporary national derogation (Arrêté du 24 septembre 2026, NOR TRAT2625304A): until Monday 12 October 2026 10:00 the bans of articles 1-3 of the 16 April 2021 arrêté (incl. Île-de-France) do not apply to goods vehicles >7.5t carrying hydrocarbon products to service stations, nor to their empty return; transport documents must be on board or immediately accessible. All other traffic remains banned."
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "it-calendar": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6128,7 +7298,8 @@
    "exceptions": [
     "Art.3: +4h start deferral for vehicles arriving from abroad; end brought forward 2h for vehicles going abroad (documented). Arts 4-5 Sardinia/Sicily deferrals; Art.6 intermodal terminals/ports; Arts 7-8 listed exempt categories; prefectoral derogations (Arts 9-11).",
     "Isolated road tractors returning to base or to hitch a semi-trailer are not subject to the calendar (art.1(6))."
-   ]
+   ],
+   "legal_nature": "ANNUAL_REGULATION"
   },
   "ch-standing": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6151,7 +7322,8 @@
    "timezone": "Europe/Zurich",
    "source_id": "ch-vrv",
    "evidence_ids": [
-    "ch-vrv"
+    "ch-vrv",
+    "ch-vrv-2026-12-08"
    ],
    "legal_basis": "VRV Art. 91",
    "vehicle_scope": "Heavy motor vehicles (>3.5t, VTS Art.10(2)), commercial tractors/work vehicles, articulated vehicles >5t, vehicles towing a trailer >3.5t.",
@@ -6186,9 +7358,11 @@
    ],
    "direction": "Both directions",
    "exceptions": [
-    "Art. 91a: passenger transport, agricultural/forestry vehicles, emergency services and military, Swiss Post universal service, perishable foods (<= 30 days), slaughter animals/sport horses, cut flowers, newspapers, blood donation units, specified zero-emission vehicles up to 4250 kg / 5750 kg.",
+    "Art. 91a(1) VRV (Stand 1 Oct 2026): passenger transport; agricultural/forestry vehicles; vehicles towing a semi-trailer with a residential body; fire service, civil protection, ambulance, police, customs and military journeys and disaster relief; commercial tractors/motor carts used exclusively for agricultural/forestry journeys; Swiss Post universal-service journeys; foodstuffs that are not deep-frozen, UHT-treated or sterilised and have a use-by period of at most 30 days; live animals; easily perishable goods that must be consumed, processed or stored within a day; daily newspapers and current TV reporting; tracked vehicles for piste preparation and tracked vehicles up to 3.5 t supplying places off passable roads; blood-donation vehicles; specified zero-emission heavy vehicles up to 4250 kg / articulated vehicles up to 5750 kg; construction and maintenance of roads, rail, telecommunications, energy and water infrastructure and care of public space.",
+    "Art. 91a(2)-(3): assistance after accidents, breakdowns and operational failures and winter-service journeys; for (f)-(j) a quarter of the load volume may carry other goods and an empty run of at most 30 minutes may precede or follow.",
     "Other urgent journeys need a Sunday/night permit (Art. 92)."
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "cz-standing": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6212,7 +7386,9 @@
    "source_id": "cz-361",
    "evidence_ids": [
     "cz-361",
-    "cz-245"
+    "cz-245",
+    "cz-361-esb-2027-01-01",
+    "cz-245-esb-2027-01-01"
    ],
    "legal_basis": "Act 361/2000 Sb. §43(1)(a)",
    "vehicle_scope": "Lorries, special-purpose and special vehicles >7.5t; the same >3.5t when towing a trailer.",
@@ -6240,7 +7416,8 @@
    "exceptions": [
     "§43(3): combined transport to/from nearest terminal, seasonal agricultural transport, road works, perishable goods (>= half load volume), live animals, fuel supply to filling stations, loading/unloading aircraft/ships/wagons within 100 km, post, related empty runs, disasters, armed/emergency services, temperature-sensitive chemicals, driver training, utility repairs.",
     "§43(5)-(6): regional office / ministry exemptions."
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "sk-standing": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6264,7 +7441,9 @@
    "source_id": "sk-8",
    "evidence_ids": [
     "sk-8",
-    "sk-241"
+    "sk-241",
+    "sk-8-2027-01-01",
+    "sk-241-2026-12-08"
    ],
    "legal_basis": "Act 8/2009 Z.z. §39(1)(b)",
    "vehicle_scope": "Motor vehicles >7.5t MAM; motor vehicles >3.5t MAM towing a trailer.",
@@ -6292,7 +7471,8 @@
    "direction": "Both directions",
    "exceptions": [
     "§39(3): listed exemptions incl. buses/campers, armed and rescue services, medical supply, combined transport and loading/unloading of ships/wagons/aircraft, fuel supply to filling stations, perishables, live animals and other listed categories."
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "pl-standing": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6317,7 +7497,8 @@
    "evidence_ids": [
     "pl-2423",
     "pl-1110",
-    "pl-holidays-2025"
+    "pl-holidays-2025",
+    "pl-2423-2026-12-08"
    ],
    "legal_basis": "Regulation of 31 July 2007 §2 (Dz.U. 2023 poz. 2423, as amended by Dz.U. 2026 poz. 1110)",
    "vehicle_scope": "Vehicles and combinations with MAM >12t (buses excluded).",
@@ -6333,7 +7514,8 @@
    "direction": "Both directions",
    "exceptions": [
     "§3: police/emergency/military, road construction, live animals, milk/grain collection, press, medicines, post, continuous-production supply, orange-plated ADR loads, listed perishables, concrete, waste, combined transport, coal/fuel, agricultural vehicles, Polish-based vehicles returning from abroad, vehicles within 50 km of the border crossing, and (from 21 Aug 2026) military-equipment and driver-training vehicles."
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "hu-standing": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6357,7 +7539,8 @@
    "source_id": "hu-190",
    "evidence_ids": [
     "hu-190",
-    "hu-mt"
+    "hu-mt",
+    "hu-190-2026-12-08"
    ],
    "legal_basis": "Govt. Decree 190/2008 §2(1)(b)",
    "vehicle_scope": "Trucks, tractors, slow vehicles and combinations with MAM >7.5t.",
@@ -6374,7 +7557,8 @@
    "exceptions": [
     "§5: armed/emergency services, recovery, municipal services, flowers, harvest/feed, live animals and listed fresh foods, event equipment, driver training, related empty runs, critical-entity services; combined transport (§5(2)); permits under §4.",
     "§2(3): from 4 November to 1 March the restriction does not apply to international-traffic trucks of environmental class >= 7 (EURO 3)."
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "si-standing": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6402,7 +7586,12 @@
     "si-promet",
     "si-odredba-2025",
     "si-zpdpd",
-    "si-zpdpd-i"
+    "si-zpdpd-i",
+    "si-odredba-2011-2026-12-08",
+    "si-odredba-2021-2026-12-08",
+    "si-odredba-2025-2026-12-08",
+    "si-zpdpd-i-2026-12-08",
+    "si-zpdpd-g-2026-12-08"
    ],
    "legal_basis": "Odredba (UL RS 75/11, 195/21, 67/25) Art. 2",
    "vehicle_scope": "Goods vehicles and combinations with MAM >7,500 kg.",
@@ -6418,7 +7607,8 @@
    "direction": "Both directions",
    "exceptions": [
     "Art. 6: campers built on N2 chassis and 28 listed purposes (emergencies, road maintenance, towing, media, fuel to filling stations, humanitarian aid, post, combined rail/ferry legs, harvest, milk, live animals, refrigerated perishables, cut flowers, waste collection and others) incl. related empty runs."
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "hr-season": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6442,7 +7632,9 @@
    "source_id": "hr-naredba",
    "evidence_ids": [
     "hr-naredba",
-    "hr-blagdani"
+    "hr-blagdani",
+    "hr-naredba-2026-12-08",
+    "hr-blagdani-2026-12-08"
    ],
    "legal_basis": "Naredba NN 64/2009 point II",
    "vehicle_scope": "Goods vehicles >7.5t or longer than 14 m, tractors, work machines, slow vehicles (<40 km/h) and driver-training vehicles.",
@@ -6477,7 +7669,8 @@
    "direction": "Both directions",
    "exceptions": [
     "Point IV: priority/escorted vehicles, police/army, road/utility maintenance, post/press, media, drinking-water tankers, emergency material, concrete/asphalt/fuel, listed perishables, live animals (last three not on D2), police-permitted vehicles."
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "hr-d2": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6501,7 +7694,9 @@
    "source_id": "hr-naredba",
    "evidence_ids": [
     "hr-naredba",
-    "hr-blagdani"
+    "hr-blagdani",
+    "hr-naredba-2026-12-08",
+    "hr-blagdani-2026-12-08"
    ],
    "legal_basis": "Naredba NN 64/2009 point III",
    "vehicle_scope": "Goods vehicles >7.5t with or without trailer.",
@@ -6517,7 +7712,8 @@
    "direction": "Both directions",
    "exceptions": [
     "Local residents/companies of the D2 zone and the point IV concrete/asphalt/fuel, perishables and live-animal vehicles when supplying that section."
-   ]
+   ],
+   "legal_nature": "PERMANENT_LAW"
   },
   "pt-vci": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6544,7 +7740,8 @@
    "source_id": "pt-dl-155a-2026-11-28",
    "evidence_ids": [
     "pt-dl-155a-2026-11-28",
-    "pt-lei-8-2016"
+    "pt-lei-8-2016",
+    "pt-dl-155a-2026-2026-12-08"
    ],
    "legal_basis": "Decreto-Lei 155-A/2026 art. 2",
    "vehicle_scope": "Goods vehicles >3,500 kg gross weight with three or more axles and height at the first axle >= 1.1 m.",
@@ -6578,7 +7775,8 @@
     "Art.2(4): vehicles with origin/destination in Porto or Vila Nova de Gaia for loading/unloading, if enabled on the platform (art.3); vehicles with an IMT special transit authorisation.",
     "Art.2(5): State and Porto/Gaia municipal vehicles."
    ],
-   "notes": "Alternative: A41/IC24 CREP is toll-free for these vehicles (art.5). Working days exclude public holidays (5 Oct 2026). Review 2026-11-28.r8-new-year-eves-pt: reviewed span extended to 31 Dec 2026 after re-reading DL 155-A/2026 and the national holiday list."
+   "notes": "Alternative: A41/IC24 CREP is toll-free for these vehicles (art.5). Working days exclude public holidays (5 Oct 2026). Review 2026-11-28.r8-new-year-eves-pt: reviewed span extended to 31 Dec 2026 after re-reading DL 155-A/2026 and the national holiday list.",
+   "legal_nature": "PERMANENT_LAW"
   },
   "gr-kya": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6601,7 +7799,8 @@
    "timezone": "Europe/Athens",
    "source_id": "gr-fek-912b-2026",
    "evidence_ids": [
-    "gr-fek-912b-2026"
+    "gr-fek-912b-2026",
+    "gr-fek-912b-2026-2026-12-08"
    ],
    "legal_basis": "ΚΥΑ Δ30/Δ5α/27316 (ΦΕΚ Β΄ 912/2026)",
    "vehicle_scope": "All goods vehicles with maximum permitted weight >3.5t.",
@@ -6629,7 +7828,8 @@
    "exceptions": [
     "Section C: road assistance, ELTA, press distribution, vehicles carrying live animals or ATP perishables (>= 10% payload), refrigerated fresh produce/table olives, fire-fighting water/fuel, utilities on emergency repair, medical oxygen, emergency vehicles, motorway concessionaires, military and other listed categories.",
     "Police directors may suspend or extend the measures locally (Article 1(3))."
-   ]
+   ],
+   "legal_nature": "ANNUAL_REGULATION"
   },
   "es-annex7": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6657,7 +7857,9 @@
    "source_id": "es-boe-2026-11-20",
    "evidence_ids": [
     "es-boe-2026-11-20",
-    "es-boe-2026-11-02"
+    "es-boe-2026-11-02",
+    "es-boe-2026-12-08",
+    "es-dgt-restricciones-2026-12-2027-01"
    ],
    "legal_basis": "DGT 2026 resolution D.2.1, Annex VII",
    "vehicle_scope": "Goods vehicles/combinations as stated per section (MMA >7,500 kg or 4 or more axles).",
@@ -6666,7 +7868,8 @@
     "value": 7500,
     "unit": "kg",
     "applies_to": "maximum authorised mass of goods vehicle / combination"
-   }
+   },
+   "legal_nature": "ANNUAL_REGULATION"
   },
   "es-cat-2026": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6699,7 +7902,9 @@
     "es-cat-isp-300-2026-11-20",
     "es-cat-isp-300-2026",
     "es-cat-isp-1933-2026",
-    "es-cat-sct-2026"
+    "es-cat-sct-2026",
+    "es-cat-isp-300-2026-2026-12-08",
+    "es-cat-sct-2026-12-08"
    ],
    "legal_basis": "Resolución ISP/300/2026, section 1.1 and Annex A (as amended by ISP/1933/2026)",
    "vehicle_scope": "Goods vehicles/combinations above 7,500 kg MMA/MMC.",
@@ -6708,7 +7913,8 @@
     "value": 7500,
     "unit": "kg",
     "applies_to": "maximum authorised mass of goods vehicle / combination"
-   }
+   },
+   "legal_nature": "REGIONAL_RULE"
   },
   "es-cat-permanent-2026": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6739,7 +7945,9 @@
    "evidence_ids": [
     "es-cat-isp-300-2026-11-20",
     "es-cat-isp-300-2026",
-    "es-cat-sct-2026"
+    "es-cat-sct-2026",
+    "es-cat-isp-300-2026-2026-12-08",
+    "es-cat-sct-2026-12-08"
    ],
    "legal_basis": "Resolución ISP/300/2026, sections 8 and 9",
    "vehicle_scope": "Goods vehicles/combinations as stated per section.",
@@ -6748,7 +7956,8 @@
     "value": 26000,
     "unit": "kg",
     "applies_to": "goods vehicle / combination mass (section 8.1: más de 26 toneladas)"
-   }
+   },
+   "legal_nature": "REGIONAL_RULE"
   },
   "es-bas-2026": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6788,7 +7997,8 @@
     "value": 7500,
     "unit": "kg",
     "applies_to": "maximum authorised mass of goods vehicle / combination"
-   }
+   },
+   "legal_nature": "REGIONAL_RULE"
   },
   "es-cat-aran-2026": {
    "verification_state": "PRIMARY_VERIFIED",
@@ -6828,7 +8038,8 @@
     "value": 7500,
     "unit": "kg",
     "applies_to": "maximum authorised mass of goods vehicle / combination"
-   }
+   },
+   "legal_nature": "REGIONAL_RULE"
   }
  },
  "rules": [
@@ -6995,26 +8206,27 @@
    "profile": "at-night",
    "title": "Night driving restriction",
    "valid_from": "2026-08-31",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "daily",
     "start_time": "22:00",
     "end_time": "05:00",
     "end_day_offset": 1
    },
-   "validity_note": "Published verified window, not the commencement/expiry of the standing law.",
    "review_window": {
     "from": "2026-08-31",
-    "to": "2026-12-31"
+    "to": "2027-02-28"
    },
-   "sequence": 1
+   "sequence": 2,
+   "validity_basis": "StVO 1960 §42(6) is standing federal law without an expiry date (RIS version in force 2027-01-31 re-read 2026-12-08).",
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "at-saturday",
    "profile": "at-weekend",
    "title": "Saturday driving restriction",
    "valid_from": "2026-09-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "15:00",
@@ -7024,15 +8236,20 @@
      6
     ]
    },
-   "validity_note": "Published verified window, not legal commencement/expiry.",
-   "sequence": 2
+   "sequence": 3,
+   "validity_basis": "StVO 1960 §42(1)-(2) is standing federal law without an expiry date (RIS version in force 2027-01-31 re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "at-sunday",
    "profile": "at-weekend",
    "title": "Sunday driving restriction",
    "valid_from": "2026-09-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "00:00",
@@ -7042,34 +8259,40 @@
      0
     ]
    },
-   "validity_note": "Published verified window. Holiday enumeration is not certified complete.",
-   "sequence": 2
+   "sequence": 3,
+   "validity_basis": "StVO 1960 §42(1)-(2) is standing federal law without an expiry date (RIS version in force 2027-01-31 re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "li-night",
    "profile": "li-standing",
    "title": "Night driving restriction",
    "valid_from": "2026-08-31",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "daily",
     "start_time": "22:00",
     "end_time": "05:00",
     "end_day_offset": 1
    },
-   "validity_note": "Published verified window, not legal commencement/expiry.",
    "review_window": {
     "from": "2026-08-31",
-    "to": "2026-12-31"
+    "to": "2027-02-28"
    },
-   "sequence": 1
+   "sequence": 2,
+   "validity_basis": "VRV LR 741.11 Art. 89 is standing law without an expiry date (version 59 re-read 2026-12-08).",
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "li-sunday",
    "profile": "li-standing",
    "title": "Sunday driving restriction",
    "valid_from": "2026-09-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "00:00",
@@ -7079,15 +8302,20 @@
      0
     ]
    },
-   "validity_note": "Published verified window. Separate public-holiday coverage remains incomplete.",
-   "sequence": 1
+   "sequence": 2,
+   "validity_basis": "VRV LR 741.11 Art. 89 is standing law without an expiry date (version 59 re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "lu-france-weekend",
    "profile": "lu-transit",
    "title": "France-bound weekend transit restriction",
    "valid_from": "2026-09-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "21:30",
@@ -7098,14 +8326,20 @@
     ]
    },
    "direction": "Transit toward France",
-   "sequence": 1
+   "sequence": 2,
+   "validity_basis": "Grand-Ducal regulation of 19 July 1997 is standing law without an expiry date (Police Grand-Ducale page re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "lu-germany-weekend",
    "profile": "lu-transit",
    "title": "Germany-bound weekend transit restriction",
    "valid_from": "2026-09-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "23:30",
@@ -7116,7 +8350,13 @@
     ]
    },
    "direction": "Transit toward Germany",
-   "sequence": 1
+   "sequence": 2,
+   "validity_basis": "Grand-Ducal regulation of 19 July 1997 is standing law without an expiry date (Police Grand-Ducale page re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "lu-germany-unity-2026",
@@ -7750,15 +8990,19 @@
     "excluded_dates": [
      "2026-12-08",
      "2026-12-25",
-     "2026-12-26"
+     "2026-12-26",
+     "2027-01-01",
+     "2027-01-06",
+     "2027-03-29"
     ]
    },
-   "sequence": 1,
-   "notes": "Statutory holidays are excluded from the working-day 20:00 start; see the holiday-night rule.",
+   "sequence": 2,
+   "notes": "Statutory holidays are excluded from the working-day 20:00 start; see the holiday-night rules. 2026-12-08: 1 and 6 Jan 2027 and Easter Monday 29 Mar 2027 excluded (previously only the December 2026 holidays were, so those nights would have started at 20:00).",
    "review_window": {
     "from": "2026-09-01",
-    "to": "2026-12-31"
-   }
+    "to": "2027-02-28"
+   },
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "at-igl-a12-winter-sunday-2026",
@@ -7774,7 +9018,13 @@
     "weekdays": [
      0
     ]
-   }
+   },
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "at-igl-a12-winter-holiday-2026-12",
@@ -7970,7 +9220,7 @@
    "profile": "de-sunday",
    "title": "Sunday driving ban",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "00:00",
@@ -7979,7 +9229,14 @@
     "weekdays": [
      0
     ]
-   }
+   },
+   "validity_basis": "StVO §30(3) is standing federal law without an expiry date (consolidated text re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 2,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "de-holiday-2026-10-03",
@@ -8067,7 +9324,7 @@
    "profile": "fr-general",
    "title": "Weekend driving ban (Saturday 22:00 - Sunday 22:00)",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "22:00",
@@ -8076,7 +9333,14 @@
     "weekdays": [
      6
     ]
-   }
+   },
+   "validity_basis": "Arrêté du 16 avril 2021 art. 1 is a standing regulation without an expiry date (re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 2,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "fr-holiday-2026-11-11",
@@ -8123,7 +9387,7 @@
    "profile": "fr-idf",
    "title": "Ile-de-France Paris-province Friday restriction",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "16:00",
@@ -8134,14 +9398,21 @@
     ]
    },
    "direction": "Paris to province",
-   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II a) vendredis"
+   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II a) vendredis",
+   "validity_basis": "Arrêté du 16 avril 2021 art. 3 is a standing regulation without an expiry date (re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 2,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "fr-idf-out-saturday",
    "profile": "fr-idf",
    "title": "Ile-de-France Paris-province Saturday restriction",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "10:00",
@@ -8152,14 +9423,21 @@
     ]
    },
    "direction": "Paris to province",
-   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II a) samedis"
+   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II a) samedis",
+   "validity_basis": "Arrêté du 16 avril 2021 art. 3 is a standing regulation without an expiry date (re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 2,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "fr-idf-out-sunday",
    "profile": "fr-idf",
    "title": "Ile-de-France Paris-province Sunday evening restriction",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "22:00",
@@ -8170,7 +9448,14 @@
     ]
    },
    "direction": "Paris to province",
-   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II a) dimanches"
+   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II a) dimanches",
+   "validity_basis": "Arrêté du 16 avril 2021 art. 3 is a standing regulation without an expiry date (re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 2,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "fr-idf-out-eve-2026",
@@ -8266,7 +9551,7 @@
    "profile": "fr-idf",
    "title": "Ile-de-France province-Paris Sunday evening restriction",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "22:00",
@@ -8277,14 +9562,21 @@
     ]
    },
    "direction": "Province to Paris",
-   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II b) dimanches"
+   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II b) dimanches",
+   "validity_basis": "Arrêté du 16 avril 2021 art. 3 is a standing regulation without an expiry date (re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 2,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "fr-idf-in-monday",
    "profile": "fr-idf",
    "title": "Ile-de-France province-Paris Monday morning restriction",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "06:00",
@@ -8295,7 +9587,14 @@
     ]
    },
    "direction": "Province to Paris",
-   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II b) lundis"
+   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II b) lundis",
+   "validity_basis": "Arrêté du 16 avril 2021 art. 3 is a standing regulation without an expiry date (re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 2,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "fr-idf-in-holiday-2026",
@@ -8511,20 +9810,27 @@
    "profile": "ch-standing",
    "title": "Night driving ban",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "daily",
     "start_time": "22:00",
     "end_time": "05:00",
     "end_day_offset": 1
-   }
+   },
+   "validity_basis": "VRV SR 741.11 Art. 91 is standing federal law without an expiry date (Stand 1 Oct 2026 re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "ch-sunday",
    "profile": "ch-standing",
    "title": "Sunday driving ban",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "00:00",
@@ -8533,7 +9839,14 @@
     "weekdays": [
      0
     ]
-   }
+   },
+   "validity_basis": "VRV SR 741.11 Art. 91 is standing federal law without an expiry date (Stand 1 Oct 2026 re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "ch-holidays-2026-12",
@@ -8560,7 +9873,7 @@
    "profile": "cz-standing",
    "title": "Sunday driving ban",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "13:00",
@@ -8569,7 +9882,14 @@
     "weekdays": [
      0
     ]
-   }
+   },
+   "validity_basis": "Act 361/2000 Sb. §43 is standing law without an expiry date (version effective 2027-01-01 re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "cz-holidays-2026-autumn",
@@ -8631,7 +9951,7 @@
    "profile": "sk-standing",
    "title": "Sunday driving ban",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "06:00",
@@ -8640,7 +9960,14 @@
     "weekdays": [
      0
     ]
-   }
+   },
+   "validity_basis": "Act 8/2009 Z.z. §39 is standing law without an expiry date (consolidation effective 2027-01-01 re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "pl-holidays-2026-11",
@@ -8717,7 +10044,7 @@
    "profile": "hu-standing",
    "title": "Weekend driving ban (Saturday 22:00 - Sunday 22:00)",
    "valid_from": "2026-09-01",
-   "valid_to": "2027-06-30",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "22:00",
@@ -8726,7 +10053,14 @@
     "weekdays": [
      6
     ]
-   }
+   },
+   "validity_basis": "Govt. Decree 190/2008 §2 is standing law without an expiry date (re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "hu-holiday-2026-10-23",
@@ -8783,7 +10117,7 @@
    "profile": "si-standing",
    "title": "Sunday driving ban",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "08:00",
@@ -8792,7 +10126,14 @@
     "weekdays": [
      0
     ]
-   }
+   },
+   "validity_basis": "Odredba UL RS 75/2011 as amended is standing law without an expiry date (re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "si-holidays-2026-10-31",
@@ -9010,7 +10351,7 @@
    "profile": "hr-d2",
    "title": "D2 Varazdin-Dubrava Krizovljanska Sunday restriction",
    "valid_from": "2026-01-01",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "06:00",
@@ -9019,7 +10360,14 @@
     "weekdays": [
      0
     ]
-   }
+   },
+   "validity_basis": "Naredba NN 64/2009 point III is standing law without an expiry date (re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "es-a2-a-1-118-3-11-8-21002300-entrada-madrid",
@@ -11582,7 +12930,7 @@
    "profile": "pt-vci",
    "title": "Porto VCI heavy goods vehicle ban (working days)",
    "valid_from": "2026-09-15",
-   "valid_to": "2026-12-31",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "start_time": "07:00",
@@ -11599,11 +12947,18 @@
      "2026-10-05",
      "2026-12-01",
      "2026-12-08",
-     "2026-12-25"
+     "2026-12-25",
+     "2027-01-01"
     ]
    },
-   "sequence": 1,
-   "notes": "Correction 2026-11-28.r8-new-year-eves-pt: December 2026 reviewed; working days exclude the national holidays 1, 8 and 25 December (Código do Trabalho art. 234(1) as amended by Lei 8/2016). DL 155-A/2026 is in force from 15 Sep 2026 without an end date (art. 6)."
+   "sequence": 2,
+   "notes": "Working days only: national holidays are excluded (1, 8 and 25 Dec 2026; 1 Jan 2027). Carnival (9 Feb 2027) is not a mandatory holiday. DL 155-A/2026 has no end date (art. 6); reviewed through 28 Feb 2027 on 2026-12-08.",
+   "validity_basis": "Decreto-Lei 155-A/2026 art. 6: in force from 15 Sep 2026 without an end date (re-read 2026-12-08).",
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2027-02-28"
+   },
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "ban_id": "gr-summer-friday-2026-09-04",
@@ -11796,8 +13151,7 @@
    "profile": "es-annex7",
    "title": "Annex VII: N-340 km 957 Nules - km 997 Oropesa (MMA >7.5 t, every day)",
    "valid_from": "2026-01-30",
-   "valid_to": "2026-12-31",
-   "validity_note": "In force since 30 Jan 2026 for 2026 (prorogued until the 2027 resolution); events are published only for the reviewed window.",
+   "valid_to": null,
    "schedule": {
     "kind": "daily",
     "start_time": "00:00",
@@ -11806,7 +13160,14 @@
    },
    "roads": [
     "N-340 km 957 Nules (salida 278 A-7) - km 997 Oropesa (salida 997 AP-7)"
-   ]
+   ],
+   "validity_basis": "BOE-A-2026-1255 Disposición final única: prorogued until the 2027 DGT resolution enters into force; Annex VII is not among the concrete-date exceptions (re-read 2026-12-08). Legal end unknown, so no artificial end date.",
+   "review_window": {
+    "from": "2026-11-01",
+    "to": "2027-01-31"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "supersedes": [],
@@ -11814,8 +13175,7 @@
    "profile": "es-annex7",
    "title": "Annex VII: N-340 km 1012.2 Torreblanca - km 1058.44 Castellón/Tarragona (4+ axles, every day)",
    "valid_from": "2026-01-30",
-   "valid_to": "2026-12-31",
-   "validity_note": "In force since 30 Jan 2026 for 2026 (prorogued until the 2027 resolution); events are published only for the reviewed window.",
+   "valid_to": null,
    "schedule": {
     "kind": "daily",
     "start_time": "00:00",
@@ -11831,7 +13191,14 @@
     "value": 4,
     "unit": "axles",
     "applies_to": "number of axles of the goods vehicle / combination"
-   }
+   },
+   "validity_basis": "BOE-A-2026-1255 Disposición final única: prorogued until the 2027 DGT resolution enters into force; Annex VII is not among the concrete-date exceptions (re-read 2026-12-08). Legal end unknown, so no artificial end date.",
+   "review_window": {
+    "from": "2026-11-01",
+    "to": "2027-01-31"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "supersedes": [],
@@ -11839,8 +13206,7 @@
    "profile": "es-annex7",
    "title": "Annex VII: N-124 km 45.99 Briñas - km 39 Gimileo (4+ axles, every day)",
    "valid_from": "2026-01-30",
-   "valid_to": "2026-12-31",
-   "validity_note": "In force since 30 Jan 2026 for 2026 (prorogued until the 2027 resolution); events are published only for the reviewed window.",
+   "valid_to": null,
    "schedule": {
     "kind": "daily",
     "start_time": "00:00",
@@ -11860,7 +13226,14 @@
    "exceptions": [
     "D.2.2: origin or destination in localities reachable only from the restricted section (minimum justified route); roadside assistance in service; vehicles with a special circulation authorisation whose itinerary includes the section; minimum justified trips within the section to the driver's residence, vehicle base, daily/weekly rest, repair, maintenance or refuelling; officers may allow circulation in exceptional, emergency or public-service situations.",
     "Annex VII (*): vehicles whose origin or destination is the town of Haro are excepted."
-   ]
+   ],
+   "validity_basis": "BOE-A-2026-1255 Disposición final única: prorogued until the 2027 DGT resolution enters into force; Annex VII is not among the concrete-date exceptions (re-read 2026-12-08). Legal end unknown, so no artificial end date.",
+   "review_window": {
+    "from": "2026-11-01",
+    "to": "2027-01-31"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "supersedes": [],
@@ -11868,8 +13241,7 @@
    "profile": "es-annex7",
    "title": "Annex VII: N-232 km 446.71 Gimileo - km 330.875 Alfaro (4+ axles, every day)",
    "valid_from": "2026-01-30",
-   "valid_to": "2026-12-31",
-   "validity_note": "In force since 30 Jan 2026 for 2026 (prorogued until the 2027 resolution); events are published only for the reviewed window.",
+   "valid_to": null,
    "schedule": {
     "kind": "daily",
     "start_time": "00:00",
@@ -11885,7 +13257,14 @@
     "value": 4,
     "unit": "axles",
     "applies_to": "number of axles of the goods vehicle / combination"
-   }
+   },
+   "validity_basis": "BOE-A-2026-1255 Disposición final única: prorogued until the 2027 DGT resolution enters into force; Annex VII is not among the concrete-date exceptions (re-read 2026-12-08). Legal end unknown, so no artificial end date.",
+   "review_window": {
+    "from": "2026-11-01",
+    "to": "2027-01-31"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "supersedes": [],
@@ -11893,8 +13272,7 @@
    "profile": "es-cat-2026",
    "title": "Catalonia: N-II km 630 Montgat - km 682.2 Can Bartolí, every Saturday 10-14",
    "valid_from": "2026-02-19",
-   "valid_to": "2026-12-31",
-   "validity_note": "Annex A row \"Anual\"; effects from 19 Feb 2026 (8 days after DOGC 11 Feb) to 31 Dec 2026, then prorogued; events are published only for the reviewed window.",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "weekdays": [
@@ -11906,7 +13284,14 @@
    },
    "roads": [
     "N-II km 630 Montgat - km 682,2 Rotonda Can Bartolí (red de accesos a Barcelona)"
-   ]
+   ],
+   "validity_basis": "Resolución ISP/300/2026 continues until replaced by the 2027 Catalan resolution (generic weekly row, not a concrete-date restriction; re-read 2026-12-08). Legal end unknown, so no artificial end date.",
+   "review_window": {
+    "from": "2026-11-01",
+    "to": "2027-01-31"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "supersedes": [],
@@ -11914,8 +13299,7 @@
    "profile": "es-cat-2026",
    "title": "Catalonia: N-II km 630 Montgat - km 682.2 Can Bartolí, every Sunday 17-22",
    "valid_from": "2026-02-19",
-   "valid_to": "2026-12-31",
-   "validity_note": "Annex A row \"Anual\"; effects from 19 Feb 2026 (8 days after DOGC 11 Feb) to 31 Dec 2026, then prorogued; events are published only for the reviewed window.",
+   "valid_to": null,
    "schedule": {
     "kind": "weekly",
     "weekdays": [
@@ -11927,7 +13311,14 @@
    },
    "roads": [
     "N-II km 630 Montgat - km 682,2 Rotonda Can Bartolí (red de accesos a Barcelona)"
-   ]
+   ],
+   "validity_basis": "Resolución ISP/300/2026 continues until replaced by the 2027 Catalan resolution (generic weekly row, not a concrete-date restriction; re-read 2026-12-08). Legal end unknown, so no artificial end date.",
+   "review_window": {
+    "from": "2026-11-01",
+    "to": "2027-01-31"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "supersedes": [],
@@ -11958,8 +13349,7 @@
    "profile": "es-cat-permanent-2026",
    "title": "Catalonia: vehicles >26 t banned on N-II, N-240 and N-340 sections (every day)",
    "valid_from": "2026-02-19",
-   "valid_to": "2026-12-31",
-   "validity_note": "Section 8.1 permanent restriction; effects from 19 Feb 2026 to 31 Dec 2026, then prorogued; events are published only for the reviewed window.",
+   "valid_to": null,
    "schedule": {
     "kind": "daily",
     "start_time": "00:00",
@@ -11972,7 +13362,14 @@
     "N-340 km 1058,4 Alcanar - km 1122,0 L'Hospitalet de l'Infant",
     "N-340 km 1176,4 Altafulla - km 1209,5 Vilafranca del Penedès"
    ],
-   "vehicle_scope": "Goods vehicles/combinations of more than 26 tonnes."
+   "vehicle_scope": "Goods vehicles/combinations of more than 26 tonnes.",
+   "validity_basis": "Resolución ISP/300/2026 sections 8-9 permanent restrictions continue until replaced by the 2027 Catalan resolution (re-read 2026-12-08). Legal end unknown, so no artificial end date.",
+   "review_window": {
+    "from": "2026-11-01",
+    "to": "2027-01-31"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "supersedes": [],
@@ -11980,8 +13377,7 @@
    "profile": "es-cat-permanent-2026",
    "title": "Catalonia: C-153 km 60.9-61.9 Olot closed to >7.5 t, special transport and special vehicles (every day)",
    "valid_from": "2026-02-19",
-   "valid_to": "2026-12-31",
-   "validity_note": "Section 9.1 permanent restriction; effects from 19 Feb 2026 to 31 Dec 2026, then prorogued; events are published only for the reviewed window.",
+   "valid_to": null,
    "schedule": {
     "kind": "daily",
     "start_time": "00:00",
@@ -12001,7 +13397,14 @@
    "restriction_types": [
     "general",
     "exceptional"
-   ]
+   ],
+   "validity_basis": "Resolución ISP/300/2026 sections 8-9 permanent restrictions continue until replaced by the 2027 Catalan resolution (re-read 2026-12-08). Legal end unknown, so no artificial end date.",
+   "review_window": {
+    "from": "2026-11-01",
+    "to": "2027-01-31"
+   },
+   "sequence": 1,
+   "verified_at": "2026-12-08T01:00:00.000Z"
   },
   {
    "supersedes": [],
@@ -15335,6 +16738,720 @@
    "source_id": "lu-police-2026-11-28",
    "notes": "Added 2026-11-28.r8-new-year-eves-pt: Grand-Ducal regulation of 19 July 1997 as stated by the Police Grand-Ducale: New Year's Day is a ban day for transit towards Germany, from 23:30 on the eve to 21:45 on the day.",
    "direction": "Transit toward Germany"
+  },
+  {
+   "profile": "cz-standing",
+   "ban_id": "cz-holidays-2027-01",
+   "title": "Public-holiday driving ban (New Year's Day)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-01",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "13:00",
+    "end_time": "22:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. 1 January is a state holiday (Act 245/2000 §1); §43(1) 13:00-22:00. No public holiday in February 2027.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "sk-standing",
+   "ban_id": "sk-holidays-2027-01",
+   "title": "Day-of-rest driving ban (1 and 6 January)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-06",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "06:00",
+    "end_time": "22:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     },
+     {
+      "date": "2027-01-06",
+      "occurrence_id": "2027-01-06"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. Act 241/1993 §1-§2: 1 January (state holiday) and 6 January (Zjavenie Pána) are days of rest; §39(1)(b) 06:00-22:00. No day of rest in February 2027.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "pl-standing",
+   "ban_id": "pl-holidays-2027-01",
+   "title": "Public-holiday driving ban >12t (New Year's Day)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-01",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "08:00",
+    "end_time": "22:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. §2(1)(a) 08:00-22:00. 6 January is not listed in §2(1); §2(2) eve restriction covers only §2(1)(b)-(j), so none on 31 December 2026. Nothing in February 2027.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "si-standing",
+   "ban_id": "si-holidays-2027-01-02",
+   "title": "Work-free-day driving ban (1-2 January, 8 February)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-02-08",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "08:00",
+    "end_time": "22:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     },
+     {
+      "date": "2027-01-02",
+      "occurrence_id": "2027-01-02"
+     },
+     {
+      "date": "2027-02-08",
+      "occurrence_id": "2027-02-08"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. ZPDPD art. 1-2: 1 and 2 January (novo leto) and 8 February (Prešernov dan) are work-free days; Odredba Art. 2 08:00-22:00.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "hr-season",
+   "evidence_ids": [
+    "hr-naredba-2026-12-08",
+    "hr-blagdani-2026-12-08",
+    "hr-naredba",
+    "hr-blagdani"
+   ],
+   "source_id": "hr-naredba-2026-12-08",
+   "ban_id": "hr-holiday-last-day-sunday-2027-01-03",
+   "title": "Holiday restriction moved to Sunday (coastal roads, New Year)",
+   "valid_from": "2027-01-03",
+   "valid_to": "2027-01-03",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "12:00",
+    "end_time": "23:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-03",
+      "occurrence_id": "2027-01-03"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. Naredba NN 64/2009 point II: 1 January 2027 falls on a Friday, so the last-day restriction applies on Sunday 3 January 12:00-23:00.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "hr-season",
+   "evidence_ids": [
+    "hr-naredba-2026-12-08",
+    "hr-blagdani-2026-12-08",
+    "hr-naredba",
+    "hr-blagdani"
+   ],
+   "source_id": "hr-naredba-2026-12-08",
+   "ban_id": "hr-holiday-eve-2027-01-05",
+   "title": "Holiday-eve restriction (coastal roads, Epiphany)",
+   "valid_from": "2027-01-05",
+   "valid_to": "2027-01-05",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "15:00",
+    "end_time": "23:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-05",
+      "occurrence_id": "2027-01-05"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. Naredba NN 64/2009 point II: eve of a holiday 15:00-23:00; 6 January (Bogojavljenje) is a holiday under Zakon o blagdanima NN 110/2019 art. 1.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "hr-season",
+   "evidence_ids": [
+    "hr-naredba-2026-12-08",
+    "hr-blagdani-2026-12-08",
+    "hr-naredba",
+    "hr-blagdani"
+   ],
+   "source_id": "hr-naredba-2026-12-08",
+   "ban_id": "hr-holiday-last-day-2027-01-06",
+   "title": "Holiday last-day restriction (coastal roads, Epiphany)",
+   "valid_from": "2027-01-06",
+   "valid_to": "2027-01-06",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "14:00",
+    "end_time": "23:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-06",
+      "occurrence_id": "2027-01-06"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. Naredba NN 64/2009 point II: last day of a holiday 14:00-23:00 (Wednesday 6 January 2027).",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "de-sunday",
+   "roads": [
+    "German road network"
+   ],
+   "regions": [],
+   "ban_id": "de-holiday-2027-01-01",
+   "title": "Public-holiday driving ban (New Year's Day)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-01",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "00:00",
+    "end_time": "22:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. StVO §30(4): Neujahr is a nationwide holiday. 6 January is NOT a §30(4) day (closed list), even where it is a Land holiday.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "at-weekend",
+   "roads": [
+    "Austrian road network"
+   ],
+   "ban_id": "at-holidays-2027-01",
+   "title": "Public-holiday restriction (1 and 6 January)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-06",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "00:00",
+    "end_time": "22:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     },
+     {
+      "date": "2027-01-06",
+      "occurrence_id": "2027-01-06"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. StVO §42(1)-(2) with Feiertagsruhegesetz §1: Neujahr and Heilige Drei Könige. No statutory holiday in February 2027.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "at-igl",
+   "ban_id": "at-igl-a12-winter-holiday-2027-01",
+   "title": "Tyrol A12 IG-L night ban (winter regime, public holiday nights)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-07",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "23:00",
+    "end_time": "05:00",
+    "end_day_offset": 1,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     },
+     {
+      "date": "2027-01-06",
+      "occurrence_id": "2027-01-06"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. IG-L A12 §3(1)(b): on Sundays and statutory holidays the winter night ban starts at 23:00.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "ch-standing",
+   "ban_id": "ch-holidays-2027-01",
+   "title": "Public-holiday driving ban (New Year's Day)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-01",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "00:00",
+    "end_time": "24:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. VRV Art. 91(1): Neujahr. 2 January (Berchtoldstag) is not a federal ban day. No February holiday.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "li-standing",
+   "ban_id": "li-holidays-2027-01",
+   "title": "Public-holiday driving restriction (1 and 6 January)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-06",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "00:00",
+    "end_time": "24:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     },
+     {
+      "date": "2027-01-06",
+      "occurrence_id": "2027-01-06"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. VRV Art. 89(1): Neujahr and Heilige Drei Könige. Mariä Lichtmess (2 February) is not in the Art. 89 list.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "fr-idf",
+   "direction": "Paris to province",
+   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II a) dimanches ou jours fériés",
+   "ban_id": "fr-idf-out-holiday-2027-01-01",
+   "title": "Ile-de-France Paris-province holiday-evening restriction (New Year's Day)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-01",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "22:00",
+    "end_time": "24:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. 1 January 2027 is a Friday: the Friday 16:00-21:00 restriction applies as well.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "fr-idf",
+   "direction": "Province to Paris",
+   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II b) dimanches ou jours fériés",
+   "ban_id": "fr-idf-in-holiday-2027-01-01",
+   "title": "Ile-de-France province-Paris holiday-evening restriction (New Year's Day)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-01",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "22:00",
+    "end_time": "24:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "fr-idf",
+   "direction": "Province to Paris",
+   "legal_basis": "Arrêté du 16 avril 2021, art. 3 II b) lendemains de jours fériés",
+   "ban_id": "fr-idf-in-after-holiday-2027-01-02",
+   "title": "Ile-de-France province-Paris day-after-holiday restriction (2 January)",
+   "valid_from": "2027-01-02",
+   "valid_to": "2027-01-02",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "06:00",
+    "end_time": "10:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-02",
+      "occurrence_id": "2027-01-02"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "gr-kya",
+   "source_id": "gr-fek-912b-2026-2026-12-08",
+   "evidence_ids": [
+    "gr-fek-912b-2026-2026-12-08",
+    "gr-fek-912b-2026"
+   ],
+   "direction": "Outbound, per Chapter A1 segment",
+   "ban_id": "gr-new-year-day-outbound-2027",
+   "title": "New Year's Day outbound restriction (Chapter A1 roads)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-01",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "16:00",
+    "end_time": "22:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-01-31"
+   },
+   "legal_basis": "ΦΕΚ Β΄ 912/2026 B8(δ)",
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. GR remains incomplete: permanent decision Β΄ 3769/2017 network and the exceptional-transport regime are not encoded; the 2027 KYA (February onwards) is not yet published.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "gr-kya",
+   "source_id": "gr-fek-912b-2026-2026-12-08",
+   "evidence_ids": [
+    "gr-fek-912b-2026-2026-12-08",
+    "gr-fek-912b-2026"
+   ],
+   "direction": "Return, per Chapter A2 segment",
+   "roads": [
+    "A8 Rio toll - Elefsina toll (to Athens)",
+    "A1 Leptokarya - Makrychori and Rachon - Ag. Stefanos (to Athens)",
+    "N. Moudania - Thermi (to Thessaloniki)",
+    "A11 Chalkida - A1 junction (to Athens)",
+    "Kavala - Thessaloniki: Leon Amfipolis - km 11.34 (to Thessaloniki)",
+    "A5 Ionia Odos km 200.99 - Rio-Antirrio bridge (to Rio)",
+    "A7 Sparti - Korinthos (to Athens)",
+    "A71 Sparti - Leuktro (to Leuktro)",
+    "Ioannina - Arta - Antirrio (to Antirrio)",
+    "EO16 Ag. Anastasia - Thermi (to Thessaloniki)",
+    "A3 Kalambaka - A1 (to Lamia/Athens)",
+    "A52 Aktio - Amvrakia (to Ionia Odos)"
+   ],
+   "ban_id": "gr-new-year-return-2027-01-03",
+   "title": "New Year return restriction (Chapter A2 roads)",
+   "valid_from": "2027-01-03",
+   "valid_to": "2027-01-03",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "15:00",
+    "end_time": "21:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-03",
+      "occurrence_id": "2027-01-03"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-01-31"
+   },
+   "legal_basis": "ΦΕΚ Β΄ 912/2026 B8(ε)",
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. GR remains incomplete: permanent decision Β΄ 3769/2017 network and the exceptional-transport regime are not encoded; the 2027 KYA (February onwards) is not yet published.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "gr-kya",
+   "source_id": "gr-fek-912b-2026-2026-12-08",
+   "evidence_ids": [
+    "gr-fek-912b-2026-2026-12-08",
+    "gr-fek-912b-2026"
+   ],
+   "direction": "Return, per Chapter A2 segment",
+   "roads": [
+    "A8 Rio toll - Elefsina toll (to Athens)",
+    "A1 Leptokarya - Makrychori and Rachon - Ag. Stefanos (to Athens)",
+    "N. Moudania - Thermi (to Thessaloniki)",
+    "A11 Chalkida - A1 junction (to Athens)",
+    "Kavala - Thessaloniki: Leon Amfipolis - km 11.34 (to Thessaloniki)",
+    "A5 Ionia Odos km 200.99 - Rio-Antirrio bridge (to Rio)",
+    "A7 Sparti - Korinthos (to Athens)",
+    "A71 Sparti - Leuktro (to Leuktro)",
+    "Ioannina - Arta - Antirrio (to Antirrio)",
+    "EO16 Ag. Anastasia - Thermi (to Thessaloniki)",
+    "A3 Kalambaka - A1 (to Lamia/Athens)",
+    "A52 Aktio - Amvrakia (to Ionia Odos)"
+   ],
+   "ban_id": "gr-epiphany-return-2027-01-06",
+   "title": "Epiphany return restriction (Chapter A2 roads)",
+   "valid_from": "2027-01-06",
+   "valid_to": "2027-01-06",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "15:00",
+    "end_time": "21:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-06",
+      "occurrence_id": "2027-01-06"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-01-31"
+   },
+   "legal_basis": "ΦΕΚ Β΄ 912/2026 B8(στ)",
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. GR remains incomplete: permanent decision Β΄ 3769/2017 network and the exceptional-transport regime are not encoded; the 2027 KYA (February onwards) is not yet published.",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "es-annex2",
+   "roads": [
+    "N-230 km 64,1 Benabarre - km 116,1 Santoréns",
+    "km 119,5 Buira - km 120,9 Bonansa",
+    "km 133,6 Ginaste - km 149,2 Aneto"
+   ],
+   "direction": "Frontera Francia",
+   "exceptions": [
+    "B.1.2: live livestock; qualifying ATP perishable goods or fresh fruit/vegetables occupying at least half payload capacity or cargo volume in compliant vehicles; universal postal service Monday-Friday; winter road-treatment supply; roadside assistance.",
+    "B.3.2: urgent fire/environment/road/life-saving operations require the specified notification; special roadside-assistance vehicles are exempt. Agricultural/work machinery and <=5-axle crane exemptions are limited to the stated Annex V provisions, NOT a blanket Annex II exemption.",
+    "Annex II generic Friday table (N-230): except trips whose destination is the driver's habitual residence, the vehicle's registered base or the company base."
+   ],
+   "source_id": "es-boe-2026-12-08",
+   "evidence_ids": [
+    "es-boe-2026-12-08",
+    "es-dgt-restricciones-2026-12-2027-01",
+    "es-boe-2026-11-20",
+    "es-correction-feb",
+    "es-correction-mar",
+    "es-amendment-jun"
+   ],
+   "ban_id": "es-a2-2027-01-n-230-64-1-116-1-17002400-frontera-francia-fridays",
+   "title": "Annex II: N-230 km 64,1 Benabarre - km 116,1 Santoréns (Fridays, January 2027)",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-29",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "17:00",
+    "end_time": "24:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "occurrence_id": "2027-01-01"
+     },
+     {
+      "date": "2027-01-08",
+      "occurrence_id": "2027-01-08"
+     },
+     {
+      "date": "2027-01-15",
+      "occurrence_id": "2027-01-15"
+     },
+     {
+      "date": "2027-01-22",
+      "occurrence_id": "2027-01-22"
+     },
+     {
+      "date": "2027-01-29",
+      "occurrence_id": "2027-01-29"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-01-31"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. BOE-A-2026-1255 Annex II generic N-230 row continues under the Disposición final única prorogation (it is not a concrete-date restriction); confirmed by the official DGT list \"Restricciones Diciembre 2026 - Enero 2027\" (sheet Enero-2027).",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
+  },
+  {
+   "profile": "es-annex2",
+   "roads": [
+    "N-230 km 149,2 Aneto - km 133,6 Ginaste",
+    "km 120,9 Bonansa - km 119,5 Buira",
+    "km 116,1 Santoréns - km 64,1 Benabarre"
+   ],
+   "direction": "Benabarre",
+   "source_id": "es-boe-2026-12-08",
+   "evidence_ids": [
+    "es-boe-2026-12-08",
+    "es-dgt-restricciones-2026-12-2027-01",
+    "es-boe-2026-11-20",
+    "es-correction-feb",
+    "es-correction-mar",
+    "es-amendment-jun"
+   ],
+   "ban_id": "es-a2-2027-01-n-230-149-2-133-6-13002000-benabarre",
+   "title": "Annex II: N-230 km 149,2 Aneto - km 133,6 Ginaste (Sundays, January 2027)",
+   "valid_from": "2027-01-03",
+   "valid_to": "2027-01-31",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "13:00",
+    "end_time": "20:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-03",
+      "occurrence_id": "2027-01-03"
+     },
+     {
+      "date": "2027-01-10",
+      "occurrence_id": "2027-01-10"
+     },
+     {
+      "date": "2027-01-17",
+      "occurrence_id": "2027-01-17"
+     },
+     {
+      "date": "2027-01-24",
+      "occurrence_id": "2027-01-24"
+     },
+     {
+      "date": "2027-01-31",
+      "occurrence_id": "2027-01-31"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-01-31"
+   },
+   "notes": "Added 2026-12-08.r10-jan-feb-2027 from the primary text re-read on 2026-12-08. BOE-A-2026-1255 Annex II generic N-230 row continues under the Disposición final única prorogation (it is not a concrete-date restriction); confirmed by the official DGT list \"Restricciones Diciembre 2026 - Enero 2027\" (sheet Enero-2027).",
+   "sequence": 0,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "supersedes": []
   }
  ],
  "coverage_version": "2026-10-22.50",
@@ -15435,6 +17552,185 @@
    ],
    "evidence_log": "data/driving-bans/source-reviews/2026-11-28-new-year-eves-pt.json",
    "notes": "Audit 28 Nov 2026: New Year eve bans starting 31 Dec were missing in jurisdictions marked complete for December; Porto VCI December reviewed. window.to and jurisdiction last_checked/last_verified unchanged."
+  },
+  {
+   "review_id": "2026-11-29.r9-daily-bg-ro",
+   "reviewed_at": "2026-11-29T06:35:00.000Z",
+   "kind": "TARGETED_PRIMARY_REVIEW",
+   "full_registry_sweep": false,
+   "period": {
+    "from": "2026-11-29",
+    "to": "2026-12-01"
+   },
+   "full_scope_jurisdictions": [],
+   "individual_rule_jurisdictions": [
+    "BG",
+    "RO"
+   ],
+   "evidence_log": "data/driving-bans/source-reviews/2026-11-29-daily-bg-ro.json",
+   "notes": "Daily targeted review (not the Thursday sweep). BG weather-triggered >12t restrictions recorded as primary condition evidence; RO DN7 29 Nov-1 Dec recorded as secondary cross-check evidence only (primary unreachable; RO SOURCE_UNAVAILABLE). window.to and jurisdiction last_checked/last_verified unchanged."
+  },
+  {
+   "review_id": "2026-12-03.thursday-sweep",
+   "reviewed_at": "2026-12-03T06:05:00.000Z",
+   "kind": "THURSDAY_FULL_SWEEP",
+   "full_registry_sweep": true,
+   "sweep_result": "PARTIAL",
+   "period": {
+    "from": "2026-12-03",
+    "to": "2027-12-03"
+   },
+   "full_scope_jurisdictions": [],
+   "individual_rule_jurisdictions": [],
+   "checked_jurisdictions": [
+    "AT",
+    "LI",
+    "LU",
+    "ME",
+    "BG",
+    "ES",
+    "DE",
+    "FR",
+    "IT",
+    "CH",
+    "CZ",
+    "SK",
+    "PL",
+    "HU",
+    "SI",
+    "HR",
+    "PT",
+    "GR",
+    "AL",
+    "AD",
+    "AM",
+    "AZ",
+    "BY",
+    "BE",
+    "BA",
+    "CY",
+    "DK",
+    "EE",
+    "FI",
+    "GE",
+    "IS",
+    "IE",
+    "KZ",
+    "XK",
+    "LV",
+    "LT",
+    "MT",
+    "MD",
+    "MC",
+    "NL",
+    "MK",
+    "NO",
+    "RO",
+    "RU",
+    "SM",
+    "RS",
+    "SE",
+    "TR",
+    "UA",
+    "UK"
+   ],
+   "deep_review_jurisdictions": [
+    "AT",
+    "DE",
+    "CH",
+    "LI",
+    "ES",
+    "PT",
+    "FR",
+    "IT",
+    "BE",
+    "UK",
+    "LU",
+    "NL",
+    "CZ",
+    "SK",
+    "PL",
+    "HU",
+    "SI",
+    "HR",
+    "GR",
+    "BG",
+    "RO",
+    "ME",
+    "TR"
+   ],
+   "quick_pass_jurisdictions": [
+    "AL",
+    "AD",
+    "AM",
+    "AZ",
+    "BY",
+    "BA",
+    "CY",
+    "DK",
+    "EE",
+    "FI",
+    "GE",
+    "IS",
+    "IE",
+    "KZ",
+    "XK",
+    "LV",
+    "LT",
+    "MT",
+    "MD",
+    "MC",
+    "MK",
+    "NO",
+    "RU",
+    "SM",
+    "RS",
+    "SE",
+    "UA"
+   ],
+   "evidence_log": "data/driving-bans/source-reviews/2026-12-03-thursday/",
+   "applied_at": "2026-12-08T01:00:00.000Z",
+   "notes": "All 50 registry identities were checked on Thursday 3 Dec 2026 (199 retrievals, 195 primary with SHA-256, 60 source failures; deep review for 23, quick pass for 27). Registry writes were blocked by the open PR #156 single-writer lock, so the findings are applied in 2026-12-08.r10. A full sweep means every identity was checked, not that every source answered: unreachable sources stay SOURCE_UNAVAILABLE/UNKNOWN, never NO_BAN."
+  },
+  {
+   "review_id": "2026-12-08.r10-jan-feb-2027",
+   "reviewed_at": "2026-12-08T01:00:00.000Z",
+   "kind": "PRIORITY_PRIMARY_REVIEW",
+   "full_registry_sweep": false,
+   "period": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "full_scope_jurisdictions": [
+    "CZ",
+    "SK",
+    "PL",
+    "SI",
+    "HR",
+    "HU",
+    "CH",
+    "LI",
+    "LU"
+   ],
+   "individual_rule_jurisdictions": [
+    "AT",
+    "DE",
+    "FR",
+    "ES",
+    "PT",
+    "GR"
+   ],
+   "last_checked_policy": "last_checked/last_verified refreshed only for the full-scope jurisdictions (as in the 2026-10-27 priority review); individual-rule jurisdictions keep the 3 Dec full-sweep time.",
+   "awaiting_publication_jurisdictions": [
+    "AT",
+    "FR",
+    "IT",
+    "GR",
+    "ES",
+    "BG"
+   ],
+   "evidence_log": "data/driving-bans/source-reviews/2026-12-08-jan-feb-2027.json",
+   "notes": "January then February 2027. Every primary text re-read on 2026-12-08 (33 retrievals, all HTTP 200, SHA-256 compared with 3 Dec). Standing rules no longer end on 31 Dec 2026 (valid_to null + validity_basis); publication stays bounded by each rule's review_window. window.to moved to 2027-02-28; each jurisdiction carries its own reviewed_through so that extending the window never verifies a jurisdiction that was not reviewed."
   }
  ]
 }
