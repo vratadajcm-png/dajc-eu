@@ -12,6 +12,8 @@ import {existsSync} from 'node:fs';
 import {buildDrivingBanSourceCatalog} from '../config/driving-ban-sources/index.mjs';
 import {catalogToCsv} from '../src/lib/driving-bans/source-registry.mjs';
 import {checkRules} from '../src/lib/driving-bans/rule-checks.mjs';
+import {evaluateThursdayGate,lastScheduledSlot,renderGateMarkdown} from '../src/lib/driving-bans/thursday-gate.mjs';
+import {appendFileSync} from 'node:fs';
 import {detectChanges,assessEvidence} from '../src/lib/driving-bans/legal-changes.mjs';
 import {listProposals,verifyAuditLog} from '../src/lib/driving-bans/evidence-store.mjs';
 import {TECHNICAL_CHECK_COMPLETE,legalReviewStatus,buildJurisdictionReport,jurisdictionReportCsv,renderAuditHtml} from '../src/lib/driving-bans/audit-report.mjs';
@@ -19,10 +21,14 @@ const args=process.argv.slice(2);
 const option=(name,fallback)=>{const i=args.indexOf(name);if(i<0)return fallback;assert(args[i+1]&&!args[i+1].startsWith('--'),`Missing value: ${name}`);return args[i+1];};
 const clock=new Date(option('--clock',new Date().toISOString()));
 assert(Number.isFinite(clock.getTime()),'Invalid audit clock');
-const view=getDrivingBansSnapshot(clock);
+// A scheduled run is evaluated for its scheduled slot (periods, Thursday rule), never for the wall clock at which a
+// delayed run happens to start; freshness is still measured at the run clock.
+const schedule=option('--schedule','');
+const slot=schedule?lastScheduledSlot(schedule,clock):clock;
+const view=getDrivingBansSnapshot(slot);
 const mode=option('--mode','validate');
 // quick (new evidence) and daily (change comparison) are offline, read-only and run on any day like validate.
-const selected=['validate','quick','daily'].includes(mode)?view.jurisdictions.map(j=>j.jurisdiction):assertSweepRequest({mode,jurisdiction:option('--jurisdiction',undefined),urgentSource:option('--urgent-source',undefined),publishedBanId:option('--published-ban-id',undefined)},canonicalDrivingBans,clock);
+const selected=['validate','quick','daily'].includes(mode)?view.jurisdictions.map(j=>j.jurisdiction):assertSweepRequest({mode,jurisdiction:option('--jurisdiction',undefined),urgentSource:option('--urgent-source',undefined),publishedBanId:option('--published-ban-id',undefined)},canonicalDrivingBans,slot);
 const out=resolve(option('--output','artifacts/driving-bans'));mkdirSync(out,{recursive:true});
 const count=key=>Object.fromEntries((key==='ban_state'?BAN_STATES:VERIFICATION_STATES).map(v=>[v,view.jurisdictions.filter(j=>j[key]===v).length]));
 const raw=readFileSync(new URL('../data/driving-bans/canonical.json',import.meta.url));
@@ -55,8 +61,15 @@ const headers=['jurisdiction','name','from','to','verification_state','ban_state
 const rows=view.jurisdictions.map(j=>[j.jurisdiction,j.name,j.period.from,j.period.to,j.verification_state,j.ban_state,j.last_checked,j.last_verified,j.coverage_complete,j.event_count,j.source_ids.map(id=>view.sources.find(s=>s.source_id===id)?.url).filter(Boolean).join(' | '),j.coverage_failures.join(' | ')]);
 save('coverage.csv','\uFEFF'+[headers,...rows].map(row=>row.map(cell).join(',')).join('\r\n')+'\r\n');
 save('audit-report.html',renderAuditHtml(summary,report));
+// Thursday gate: current and next month separately; the 12-month outlook is a metric only.
+const maxAge=option('--max-sweep-age-days',null);
+const gate=evaluateThursdayGate(view,canonicalDrivingBans,{runAt:clock,slot,maxSweepAgeDays:maxAge===null?8:Number(maxAge),nextMonthDueDays:Number(option('--next-month-due-days','7'))});
+summary.gate={result:gate.result,reasons:gate.reasons,warnings:gate.warnings,evaluated_slot:gate.evaluated_slot,current_month:{month:gate.current_month.month,state:gate.current_month.state,counts:gate.current_month.counts},next_month:{month:gate.next_month.month,state:gate.next_month.state,counts:gate.next_month.counts,review_due:gate.next_month.review_due},oldest_check_age_days:gate.sweep.oldest_check_age_days};
+save('gate.json',gate);save('gate.md',renderGateMarkdown(gate));save('summary.json',summary);
 console.log(JSON.stringify(summary,null,2));
 if(args.includes('--require-complete')&&!view.complete)process.exitCode=2;
-// Thursday gate: the reviewed span must contain the active window and the last sweep must be recent.
-const maxAge=option('--max-sweep-age-days',null);
-if(maxAge!==null&&(!summary.active_window_reviewed||!(sweepAgeDays<=Number(maxAge)))){console.error(`Driving Bans sweep is stale: active_window_reviewed=${summary.active_window_reviewed}, sweep_age_days=${summary.sweep_age_days}, limit=${maxAge}`);process.exitCode=3;}
+if(maxAge!==null){
+  if(process.env.GITHUB_STEP_SUMMARY)appendFileSync(process.env.GITHUB_STEP_SUMMARY,renderGateMarkdown(gate)+'\n');
+  for(const w of gate.warnings)console.log(`::warning title=Driving Bans next month review due::${w}`);
+  if(gate.result==='FAIL'){console.error(`Driving Bans Thursday gate FAIL: ${gate.reasons.join('; ')}`);process.exitCode=3;}
+}
