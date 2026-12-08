@@ -1,37 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T10:02:34.416Z",
-  "dataset_version": "2026-11-28.r8-new-year-eves-pt.geo50",
+  "generated_at": "2026-12-08T08:31:08.367Z",
+  "dataset_version": "2026-12-08.r10-jan-feb-2027.geo50",
   "note": "Automated retrieval and comparison only. Not a legal verification; never refreshes last_verified, reviewed spans or NO_BAN.",
   "summary": {
-    "sources": 72,
-    "attempted": 68,
-    "retrieved": 49,
-    "success_rate": 0.721,
+    "sources": 106,
+    "attempted": 99,
+    "retrieved": 80,
+    "success_rate": 0.808,
     "by_state": {
-      "UNCHANGED": 18,
+      "UNCHANGED": 42,
       "UNCHANGED_TEXT": 0,
-      "CHANGED": 19,
+      "CHANGED": 26,
       "NO_BASELINE": 12,
       "SOURCE_UNAVAILABLE": 11,
       "ACCESS_BLOCKED": 7,
-      "DEFERRED_PROVIDER_TERMS": 4,
+      "DEFERRED_PROVIDER_TERMS": 7,
       "REJECTED": 1
     },
-    "changed_since_last_run": 3
+    "changed_since_last_run": 4
   },
   "jurisdictions": {
     "AT": {
-      "sources": 11,
-      "retrieved": 1,
-      "evidence_unchanged": 0,
-      "changed": 0,
-      "unavailable": 10
-    },
-    "LU": {
-      "sources": 2,
+      "sources": 15,
       "retrieved": 2,
       "evidence_unchanged": 1,
+      "changed": 0,
+      "unavailable": 13
+    },
+    "LU": {
+      "sources": 3,
+      "retrieved": 3,
+      "evidence_unchanged": 2,
       "changed": 1,
       "unavailable": 0
     },
@@ -43,109 +43,109 @@
       "unavailable": 1
     },
     "BG": {
-      "sources": 2,
-      "retrieved": 2,
-      "evidence_unchanged": 0,
-      "changed": 0,
-      "unavailable": 0
-    },
-    "ES": {
-      "sources": 13,
-      "retrieved": 13,
-      "evidence_unchanged": 5,
-      "changed": 4,
-      "unavailable": 0
-    },
-    "LI": {
-      "sources": 1,
-      "retrieved": 1,
-      "evidence_unchanged": 1,
-      "changed": 0,
-      "unavailable": 0
-    },
-    "DE": {
-      "sources": 9,
-      "retrieved": 4,
-      "evidence_unchanged": 0,
-      "changed": 1,
-      "unavailable": 5
-    },
-    "FR": {
       "sources": 4,
-      "retrieved": 3,
-      "evidence_unchanged": 2,
-      "changed": 1,
-      "unavailable": 1
-    },
-    "IT": {
-      "sources": 2,
-      "retrieved": 2,
-      "evidence_unchanged": 1,
-      "changed": 0,
-      "unavailable": 0
-    },
-    "CH": {
-      "sources": 1,
-      "retrieved": 1,
-      "evidence_unchanged": 1,
-      "changed": 0,
-      "unavailable": 0
-    },
-    "CZ": {
-      "sources": 2,
-      "retrieved": 2,
+      "retrieved": 4,
       "evidence_unchanged": 0,
       "changed": 2,
       "unavailable": 0
     },
-    "SK": {
+    "ES": {
+      "sources": 18,
+      "retrieved": 17,
+      "evidence_unchanged": 8,
+      "changed": 5,
+      "unavailable": 1
+    },
+    "LI": {
       "sources": 2,
       "retrieved": 2,
-      "evidence_unchanged": 1,
-      "changed": 1,
-      "unavailable": 0
-    },
-    "PL": {
-      "sources": 3,
-      "retrieved": 3,
-      "evidence_unchanged": 3,
+      "evidence_unchanged": 2,
       "changed": 0,
       "unavailable": 0
     },
-    "HU": {
-      "sources": 5,
-      "retrieved": 5,
+    "DE": {
+      "sources": 11,
+      "retrieved": 6,
       "evidence_unchanged": 0,
-      "changed": 5,
-      "unavailable": 0
-    },
-    "SI": {
-      "sources": 6,
-      "retrieved": 1,
-      "evidence_unchanged": 1,
-      "changed": 0,
+      "changed": 3,
       "unavailable": 5
     },
-    "HR": {
-      "sources": 4,
-      "retrieved": 4,
-      "evidence_unchanged": 0,
-      "changed": 4,
-      "unavailable": 0
+    "FR": {
+      "sources": 6,
+      "retrieved": 5,
+      "evidence_unchanged": 4,
+      "changed": 1,
+      "unavailable": 1
     },
-    "PT": {
+    "IT": {
       "sources": 3,
       "retrieved": 3,
       "evidence_unchanged": 2,
       "changed": 0,
       "unavailable": 0
     },
-    "GR": {
-      "sources": 1,
-      "retrieved": 0,
-      "evidence_unchanged": 0,
+    "CH": {
+      "sources": 2,
+      "retrieved": 2,
+      "evidence_unchanged": 2,
       "changed": 0,
-      "unavailable": 1
+      "unavailable": 0
+    },
+    "CZ": {
+      "sources": 4,
+      "retrieved": 4,
+      "evidence_unchanged": 2,
+      "changed": 2,
+      "unavailable": 0
+    },
+    "SK": {
+      "sources": 4,
+      "retrieved": 4,
+      "evidence_unchanged": 3,
+      "changed": 1,
+      "unavailable": 0
+    },
+    "PL": {
+      "sources": 4,
+      "retrieved": 4,
+      "evidence_unchanged": 4,
+      "changed": 0,
+      "unavailable": 0
+    },
+    "HU": {
+      "sources": 6,
+      "retrieved": 6,
+      "evidence_unchanged": 1,
+      "changed": 5,
+      "unavailable": 0
+    },
+    "SI": {
+      "sources": 11,
+      "retrieved": 6,
+      "evidence_unchanged": 6,
+      "changed": 0,
+      "unavailable": 5
+    },
+    "HR": {
+      "sources": 6,
+      "retrieved": 6,
+      "evidence_unchanged": 0,
+      "changed": 6,
+      "unavailable": 0
+    },
+    "PT": {
+      "sources": 4,
+      "retrieved": 4,
+      "evidence_unchanged": 3,
+      "changed": 0,
+      "unavailable": 0
+    },
+    "GR": {
+      "sources": 2,
+      "retrieved": 2,
+      "evidence_unchanged": 2,
+      "changed": 0,
+      "unavailable": 0
     }
   },
   "results": [
@@ -164,7 +164,7 @@
       "last_retrieved": null,
       "state": "ACCESS_BLOCKED",
       "reason": "RIS web interface serves a bot \"Security Check\" (HTTP 503) to automated clients; use the RIS OGD document recorded in retrieval_method.",
-      "checked_at": "2026-12-04T09:59:16.038Z"
+      "checked_at": "2026-12-08T08:27:27.346Z"
     },
     {
       "source_id": "at-lueg",
@@ -181,7 +181,7 @@
       "last_retrieved": null,
       "state": "ACCESS_BLOCKED",
       "reason": "RIS web interface serves a bot \"Security Check\" (HTTP 503) to automated clients; use the RIS OGD document recorded in retrieval_method.",
-      "checked_at": "2026-12-04T09:59:16.038Z"
+      "checked_at": "2026-12-08T08:27:27.346Z"
     },
     {
       "source_id": "at-lueg-exceptions",
@@ -198,7 +198,7 @@
       "last_retrieved": null,
       "state": "ACCESS_BLOCKED",
       "reason": "RIS web interface serves a bot \"Security Check\" (HTTP 503) to automated clients; use the RIS OGD document recorded in retrieval_method.",
-      "checked_at": "2026-12-04T09:59:16.038Z"
+      "checked_at": "2026-12-08T08:27:27.346Z"
     },
     {
       "source_id": "at-a10",
@@ -215,7 +215,7 @@
       "last_retrieved": null,
       "state": "ACCESS_BLOCKED",
       "reason": "RIS web interface serves a bot \"Security Check\" (HTTP 503) to automated clients; use the RIS OGD document recorded in retrieval_method.",
-      "checked_at": "2026-12-04T09:59:16.038Z"
+      "checked_at": "2026-12-08T08:27:27.346Z"
     },
     {
       "source_id": "at-general",
@@ -231,7 +231,7 @@
       "licence": null,
       "state": "NO_BASELINE",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:27:18.775Z",
+      "previous_checked_at": "2026-12-04T09:59:16.038Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.usp.gv.at/themen/betrieb-und-umwelt/transport-und-verkehr/lkw-fahrverbote.html",
@@ -239,7 +239,7 @@
       "text_sha256": "6fd3ab099c9052ac8f85a7de6cc61d5b05facfc01944b3312be577189a3f6e27",
       "normalizer_version": 2,
       "byte_length": 34574,
-      "checked_at": "2026-12-04T09:59:16.038Z"
+      "checked_at": "2026-12-08T08:27:27.346Z"
     },
     {
       "source_id": "lu-police",
@@ -255,7 +255,7 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:27:19.950Z",
+      "previous_checked_at": "2026-12-04T09:59:17.092Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://police.public.lu/en/legislation/code-de-la-route/routiers-poids-lourds1.html",
@@ -263,7 +263,7 @@
       "text_sha256": "de7aba9d348ddf83525282b3a4238fd0390c4653e3af77ad04be88a08925a1cd",
       "normalizer_version": 2,
       "byte_length": 64161,
-      "checked_at": "2026-12-04T09:59:17.092Z"
+      "checked_at": "2026-12-08T08:27:28.139Z"
     },
     {
       "source_id": "me-police",
@@ -280,8 +280,8 @@
       "last_retrieved": null,
       "state": "SOURCE_UNAVAILABLE",
       "http_status": null,
-      "reason": "TIMEOUT",
-      "checked_at": "2026-12-04T09:59:21.976Z"
+      "reason": "NETWORK_ERROR",
+      "checked_at": "2026-12-08T08:27:29.166Z"
     },
     {
       "source_id": "bg-api",
@@ -297,15 +297,15 @@
       "licence": null,
       "state": "NO_BASELINE",
       "since_last_run": "CHANGED_SINCE_LAST_RUN",
-      "previous_checked_at": "2026-12-04T01:27:45.864Z",
+      "previous_checked_at": "2026-12-04T09:59:47.030Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1198500-api-informatsiya-za-sastoyanieto-na-republikanskite-patishta-kam-17-30-chasa-na",
-      "raw_sha256": "249fa45c721e4f0b74205bde9032f0ea7c1a2a9ca09770a449149ddac8217298",
-      "text_sha256": "4fbee6ee09586488df98d8cabbb436f339975cbdfd51c7e1a0e71b20bee523ff",
+      "raw_sha256": "22c38f9567f2d30111d2189f3bccd89fb6047c39f690588ed1e83c0447d16318",
+      "text_sha256": "fba9b9f1b805e696d7903895f09fcb661c48841f504cd380f43765ece5e5c4ee",
       "normalizer_version": 2,
-      "byte_length": 492681,
-      "checked_at": "2026-12-04T09:59:47.030Z"
+      "byte_length": 491540,
+      "checked_at": "2026-12-08T08:27:44.775Z"
     },
     {
       "source_id": "es-boe",
@@ -321,7 +321,7 @@
       "licence": null,
       "state": "NO_BASELINE",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:27:48.134Z",
+      "previous_checked_at": "2026-12-04T09:59:49.651Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1255",
@@ -329,7 +329,7 @@
       "text_sha256": "5dd84395bbb0545a7f16f74d4ec952df5e1bc674777d08d1fd5843a9a6736f29",
       "normalizer_version": 2,
       "byte_length": 515172,
-      "checked_at": "2026-12-04T09:59:49.651Z"
+      "checked_at": "2026-12-08T08:27:47.079Z"
     },
     {
       "source_id": "es-correction-feb",
@@ -345,7 +345,7 @@
       "licence": null,
       "state": "NO_BASELINE",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:27:49.418Z",
+      "previous_checked_at": "2026-12-04T09:59:50.948Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-4377",
@@ -353,7 +353,7 @@
       "text_sha256": "1157db7a052bc402c486680d068609c548751aca63c4b2398625b6279764e726",
       "normalizer_version": 2,
       "byte_length": 27855,
-      "checked_at": "2026-12-04T09:59:50.948Z"
+      "checked_at": "2026-12-08T08:27:47.917Z"
     },
     {
       "source_id": "es-correction-mar",
@@ -369,7 +369,7 @@
       "licence": null,
       "state": "NO_BASELINE",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:27:50.118Z",
+      "previous_checked_at": "2026-12-04T09:59:51.625Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.boe.es/eli/es/res/2026/03/23/(1)",
@@ -377,7 +377,7 @@
       "text_sha256": "6a17562bbf4880ddca6c185221ce24567a6a75dd1dc1f9e8ca406d5ac927cbbf",
       "normalizer_version": 2,
       "byte_length": 27467,
-      "checked_at": "2026-12-04T09:59:51.625Z"
+      "checked_at": "2026-12-08T08:27:48.792Z"
     },
     {
       "source_id": "es-amendment-jun",
@@ -393,7 +393,7 @@
       "licence": null,
       "state": "NO_BASELINE",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:27:51.531Z",
+      "previous_checked_at": "2026-12-04T09:59:53.044Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-13892",
@@ -401,7 +401,7 @@
       "text_sha256": "9368f240fec3e0f41835b73c5f5975bfcec1bb95585b41c6711824c1e8a062c2",
       "normalizer_version": 2,
       "byte_length": 36322,
-      "checked_at": "2026-12-04T09:59:53.044Z"
+      "checked_at": "2026-12-08T08:27:50.512Z"
     },
     {
       "source_id": "at-a10-exceptions",
@@ -418,7 +418,7 @@
       "last_retrieved": null,
       "state": "ACCESS_BLOCKED",
       "reason": "RIS web interface serves a bot \"Security Check\" (HTTP 503) to automated clients; use the RIS OGD document recorded in retrieval_method.",
-      "checked_at": "2026-12-04T09:59:54.762Z"
+      "checked_at": "2026-12-08T08:27:51.861Z"
     },
     {
       "source_id": "at-calendar-exceptions",
@@ -435,7 +435,7 @@
       "last_retrieved": null,
       "state": "ACCESS_BLOCKED",
       "reason": "RIS web interface serves a bot \"Security Check\" (HTTP 503) to automated clients; use the RIS OGD document recorded in retrieval_method.",
-      "checked_at": "2026-12-04T09:59:54.762Z"
+      "checked_at": "2026-12-08T08:27:51.861Z"
     },
     {
       "source_id": "at-stvo42",
@@ -458,7 +458,7 @@
       },
       "state": "DEFERRED_PROVIDER_TERMS",
       "reason": "Provider terms allow automated access only 20:00-05:00 Europe/Vienna on weekdays or at weekends.",
-      "checked_at": "2026-12-04T09:59:54.762Z"
+      "checked_at": "2026-12-08T08:27:51.861Z"
     },
     {
       "source_id": "at-ftrg",
@@ -481,7 +481,7 @@
       },
       "state": "DEFERRED_PROVIDER_TERMS",
       "reason": "Provider terms allow automated access only 20:00-05:00 Europe/Vienna on weekdays or at weekends.",
-      "checked_at": "2026-12-04T09:59:54.764Z"
+      "checked_at": "2026-12-08T08:27:51.863Z"
     },
     {
       "source_id": "at-igl-a12",
@@ -504,7 +504,7 @@
       },
       "state": "DEFERRED_PROVIDER_TERMS",
       "reason": "Provider terms allow automated access only 20:00-05:00 Europe/Vienna on weekdays or at weekends.",
-      "checked_at": "2026-12-04T09:59:54.764Z"
+      "checked_at": "2026-12-08T08:27:51.863Z"
     },
     {
       "source_id": "at-cal",
@@ -527,7 +527,7 @@
       },
       "state": "DEFERRED_PROVIDER_TERMS",
       "reason": "Provider terms allow automated access only 20:00-05:00 Europe/Vienna on weekdays or at weekends.",
-      "checked_at": "2026-12-04T09:59:54.764Z"
+      "checked_at": "2026-12-08T08:27:51.863Z"
     },
     {
       "source_id": "li-vrv",
@@ -543,7 +543,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:27:59.322Z",
+      "previous_checked_at": "2026-12-04T09:59:54.764Z",
       "http_status": 200,
       "content_type": "application/pdf",
       "final_url": "https://www.gesetze.li/konso/pdf/1978019000?version=58",
@@ -551,7 +551,7 @@
       "text_sha256": null,
       "normalizer_version": 2,
       "byte_length": 679727,
-      "checked_at": "2026-12-04T09:59:54.764Z"
+      "checked_at": "2026-12-08T08:27:51.863Z"
     },
     {
       "source_id": "bg-api-2026-09-16",
@@ -567,15 +567,15 @@
       "licence": null,
       "state": "NO_BASELINE",
       "since_last_run": "CHANGED_SINCE_LAST_RUN",
-      "previous_checked_at": "2026-12-04T01:28:01.382Z",
+      "previous_checked_at": "2026-12-04T09:59:56.586Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1205508-api-za-denya-na-nezavisimostta-shte-se-ogranichi-dvizhenieto-na-tezhkotovarnite",
-      "raw_sha256": "faf6d5e60247fefc83bda03201a2373aeaf04d1455b2d095f6ce00d4370fce27",
-      "text_sha256": "d85050ffd3f37a93b9682458d0a87290a5e92ebd3f5a771dbb6b6c4c8aed833c",
+      "raw_sha256": "bc62b91e6235d2da12988ca094ac676cb90b9bd4781e2cd9317e4ddcba285c39",
+      "text_sha256": "90bf521cfbd76774f86bdaa3408d1e9c6f30ad0ddf95d6b038e3edb3d39051aa",
       "normalizer_version": 2,
-      "byte_length": 365662,
-      "checked_at": "2026-12-04T09:59:56.586Z"
+      "byte_length": 364211,
+      "checked_at": "2026-12-08T08:27:53.260Z"
     },
     {
       "source_id": "de-stvo30",
@@ -593,7 +593,7 @@
       "state": "SOURCE_UNAVAILABLE",
       "http_status": null,
       "reason": "TIMEOUT",
-      "checked_at": "2026-12-04T09:59:58.216Z"
+      "checked_at": "2026-12-08T08:27:54.694Z"
     },
     {
       "source_id": "de-ferienreisev",
@@ -611,7 +611,7 @@
       "state": "SOURCE_UNAVAILABLE",
       "http_status": null,
       "reason": "TIMEOUT",
-      "checked_at": "2026-12-04T10:00:24.466Z"
+      "checked_at": "2026-12-08T08:28:20.345Z"
     },
     {
       "source_id": "fr-arrete-2021",
@@ -627,7 +627,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:28:54.105Z",
+      "previous_checked_at": "2026-12-04T10:00:49.992Z",
       "http_status": 200,
       "content_type": "application/pdf",
       "final_url": "https://www.bison-fute.gouv.fr/IMG/pdf/Arrete_joe_20210424_0097_0037.pdf",
@@ -635,7 +635,7 @@
       "text_sha256": null,
       "normalizer_version": 2,
       "byte_length": 182436,
-      "checked_at": "2026-12-04T10:00:49.992Z"
+      "checked_at": "2026-12-08T08:28:45.968Z"
     },
     {
       "source_id": "fr-arrete-2026",
@@ -651,7 +651,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:28:55.234Z",
+      "previous_checked_at": "2026-12-04T10:00:51.419Z",
       "http_status": 200,
       "content_type": "application/pdf",
       "final_url": "https://www.bison-fute.gouv.fr/IMG/pdf/joe_arrete_interdictions_complementaires_TRM_2026.pdf",
@@ -659,7 +659,7 @@
       "text_sha256": null,
       "normalizer_version": 2,
       "byte_length": 145747,
-      "checked_at": "2026-12-04T10:00:51.419Z"
+      "checked_at": "2026-12-08T08:28:46.786Z"
     },
     {
       "source_id": "fr-bison-fute",
@@ -675,7 +675,7 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:28:55.983Z",
+      "previous_checked_at": "2026-12-04T10:00:51.718Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.bison-fute.gouv.fr/regime-general,10852.html",
@@ -683,7 +683,7 @@
       "text_sha256": "366040c04d8fc1ddaf9b325c77006369dcd8772f8ee812cfa62d67917de95d72",
       "normalizer_version": 2,
       "byte_length": 60309,
-      "checked_at": "2026-12-04T10:00:51.718Z"
+      "checked_at": "2026-12-08T08:28:47.795Z"
     },
     {
       "source_id": "it-dm-2026",
@@ -699,7 +699,7 @@
       "licence": null,
       "state": "NO_BASELINE",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:28:57.413Z",
+      "previous_checked_at": "2026-12-04T10:00:53.483Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.gazzettaufficiale.it/eli/id/2025/12/31/25A07055/sg",
@@ -707,7 +707,7 @@
       "text_sha256": "4587c1a319bd9466fdfba214452fc694ccb5f92234bdb27865dc3977829261c6",
       "normalizer_version": 2,
       "byte_length": 17372,
-      "checked_at": "2026-12-04T10:00:53.483Z"
+      "checked_at": "2026-12-08T08:28:49.333Z"
     },
     {
       "source_id": "it-calendar-asti",
@@ -723,7 +723,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:01.128Z",
+      "previous_checked_at": "2026-12-04T10:00:57.869Z",
       "http_status": 200,
       "content_type": "application/pdf",
       "final_url": "https://prefettura.interno.gov.it/sites/default/files/26/2025-12/calendario-circolazione-anno-2026_firmato.pdf",
@@ -731,7 +731,7 @@
       "text_sha256": null,
       "normalizer_version": 2,
       "byte_length": 599655,
-      "checked_at": "2026-12-04T10:00:57.869Z"
+      "checked_at": "2026-12-08T08:28:51.478Z"
     },
     {
       "source_id": "ch-vrv",
@@ -747,7 +747,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:02.513Z",
+      "previous_checked_at": "2026-12-04T10:00:59.538Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de/html/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20261001-de-html.html",
@@ -755,7 +755,7 @@
       "text_sha256": "beb32fec75b2ce3f7f45553a2c65b9abcf05c9759acdaef7293d38deb6429ade",
       "normalizer_version": 2,
       "byte_length": 368964,
-      "checked_at": "2026-12-04T10:00:59.538Z"
+      "checked_at": "2026-12-08T08:28:52.401Z"
     },
     {
       "source_id": "cz-361",
@@ -771,15 +771,15 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:03.791Z",
+      "previous_checked_at": "2026-12-04T10:01:00.880Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.zakonyprolidi.cz/cs/2000-361",
-      "raw_sha256": "bb6c4e10a6781bcd61ffd763e7a2bfcf08ca8187ac40082d17449e13436f7e3a",
+      "raw_sha256": "f320a9b20f16c5bc33f579f6cb177529bdb045959102c5367813c973a0ec6979",
       "text_sha256": "5cb1b5108c95582b9dae8ac9d5a99cc77dede935ed34daab121f58be48ee19c5",
       "normalizer_version": 2,
       "byte_length": 650967,
-      "checked_at": "2026-12-04T10:01:00.880Z"
+      "checked_at": "2026-12-08T08:28:53.433Z"
     },
     {
       "source_id": "cz-245",
@@ -795,15 +795,15 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:04.390Z",
+      "previous_checked_at": "2026-12-04T10:01:02.241Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.zakonyprolidi.cz/cs/2000-245",
-      "raw_sha256": "32e623f9e5d5af13b3a15d48708b2dbb3fb8641d7640217c848762fdb5c53859",
+      "raw_sha256": "eecbbb34e52ecbeec4d43f771ea4e0e7fb64de8bdad4385675f738494e7c3c91",
       "text_sha256": "52cf45c66d49cf408f483738d2b3bb5949a3d91ed1433674eee6f602ee66dec0",
       "normalizer_version": 2,
       "byte_length": 49497,
-      "checked_at": "2026-12-04T10:01:02.241Z"
+      "checked_at": "2026-12-08T08:28:54.690Z"
     },
     {
       "source_id": "sk-8",
@@ -819,7 +819,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:05.528Z",
+      "previous_checked_at": "2026-12-04T10:01:02.593Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.html",
@@ -827,7 +827,7 @@
       "text_sha256": "76b3780147125896cbc97a495ac5294c80d5afcedec1e30d9ebb1ec013502579",
       "normalizer_version": 2,
       "byte_length": 2093451,
-      "checked_at": "2026-12-04T10:01:02.593Z"
+      "checked_at": "2026-12-08T08:28:55.101Z"
     },
     {
       "source_id": "sk-241",
@@ -843,7 +843,7 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:07.792Z",
+      "previous_checked_at": "2026-12-04T10:01:04.267Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20251101.html",
@@ -851,7 +851,7 @@
       "text_sha256": "61728ab02c580f7f80d76d49ebe26c3c97c24ce3731a17db7d4d9ca70768f368",
       "normalizer_version": 2,
       "byte_length": 46468,
-      "checked_at": "2026-12-04T10:01:04.267Z"
+      "checked_at": "2026-12-08T08:28:56.643Z"
     },
     {
       "source_id": "pl-2423",
@@ -867,7 +867,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:08.294Z",
+      "previous_checked_at": "2026-12-04T10:01:04.516Z",
       "http_status": 200,
       "content_type": "application/pdf",
       "final_url": "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20230002423/O/D20232423.pdf",
@@ -875,7 +875,7 @@
       "text_sha256": null,
       "normalizer_version": 2,
       "byte_length": 209905,
-      "checked_at": "2026-12-04T10:01:04.516Z"
+      "checked_at": "2026-12-08T08:28:56.822Z"
     },
     {
       "source_id": "pl-1110",
@@ -891,7 +891,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:09.783Z",
+      "previous_checked_at": "2026-12-04T10:01:06.220Z",
       "http_status": 200,
       "content_type": "application/pdf",
       "final_url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1110/text.pdf",
@@ -899,7 +899,7 @@
       "text_sha256": null,
       "normalizer_version": 2,
       "byte_length": 159231,
-      "checked_at": "2026-12-04T10:01:06.220Z"
+      "checked_at": "2026-12-08T08:28:57.782Z"
     },
     {
       "source_id": "hu-190",
@@ -915,7 +915,7 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:12.189Z",
+      "previous_checked_at": "2026-12-04T10:01:08.434Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://njt.jog.gov.hu/jogszabaly/2008-190-20-22",
@@ -923,7 +923,7 @@
       "text_sha256": "d8aaee5a0493b585e7711607b53436b0e03b02066ea35381c367c003bc47d87b",
       "normalizer_version": 2,
       "byte_length": 85075,
-      "checked_at": "2026-12-04T10:01:08.434Z"
+      "checked_at": "2026-12-08T08:28:59.450Z"
     },
     {
       "source_id": "hu-mt",
@@ -939,7 +939,7 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:15.541Z",
+      "previous_checked_at": "2026-12-04T10:01:11.639Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://njt.jog.gov.hu/jogszabaly/2012-1-00-00",
@@ -947,7 +947,7 @@
       "text_sha256": "dc05a1a9dd89c021a1ebe07f7fd60c09e3b33f53fcea10e163a1cd36a58aad2b",
       "normalizer_version": 2,
       "byte_length": 766413,
-      "checked_at": "2026-12-04T10:01:11.639Z"
+      "checked_at": "2026-12-08T08:29:01.870Z"
     },
     {
       "source_id": "si-odredba-2011",
@@ -965,7 +965,7 @@
       "state": "SOURCE_UNAVAILABLE",
       "http_status": null,
       "reason": "NETWORK_ERROR",
-      "checked_at": "2026-12-04T10:01:14.708Z"
+      "checked_at": "2026-12-08T08:29:04.958Z"
     },
     {
       "source_id": "si-odredba-2021",
@@ -983,7 +983,7 @@
       "state": "SOURCE_UNAVAILABLE",
       "http_status": null,
       "reason": "NETWORK_ERROR",
-      "checked_at": "2026-12-04T10:01:15.673Z"
+      "checked_at": "2026-12-08T08:29:05.660Z"
     },
     {
       "source_id": "si-promet",
@@ -1001,7 +1001,7 @@
       "state": "SOURCE_UNAVAILABLE",
       "http_status": null,
       "reason": "TIMEOUT",
-      "checked_at": "2026-12-04T10:01:16.874Z"
+      "checked_at": "2026-12-08T08:29:06.928Z"
     },
     {
       "source_id": "hr-naredba",
@@ -1017,15 +1017,15 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:46.951Z",
+      "previous_checked_at": "2026-12-04T10:01:42.060Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2009_06_64_1440.html",
-      "raw_sha256": "54742263712b89077ac0aa33f8eb8436277f2e4101d20c5f92c5f7986ecc2603",
+      "raw_sha256": "f5bb0c883374e96a449f35c4f1877822f84f7451818e2665d501b27af5b334f4",
       "text_sha256": "b3baee568e1c22f4e63ee509b429fc253e36834b0e48c3308b76916253b1a0be",
       "normalizer_version": 2,
-      "byte_length": 30378,
-      "checked_at": "2026-12-04T10:01:42.060Z"
+      "byte_length": 30376,
+      "checked_at": "2026-12-08T08:29:31.951Z"
     },
     {
       "source_id": "pt-dl-155a-2026",
@@ -1041,7 +1041,7 @@
       "licence": null,
       "state": "NO_BASELINE",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:48.204Z",
+      "previous_checked_at": "2026-12-04T10:01:45.045Z",
       "http_status": 200,
       "content_type": "application/pdf",
       "final_url": "https://files.diariodarepublica.pt/1s/2026/07/14703/0000200005.pdf",
@@ -1049,7 +1049,7 @@
       "text_sha256": null,
       "normalizer_version": 2,
       "byte_length": 118245,
-      "checked_at": "2026-12-04T10:01:45.045Z"
+      "checked_at": "2026-12-08T08:29:33.222Z"
     },
     {
       "source_id": "gr-fek-912b-2026",
@@ -1063,11 +1063,17 @@
       "reviewed_sha256": "31404788b69181136c1e4715dfb53aec864bc2e3d36fd502ddc6e3301ee150b3",
       "reviewed_at": "2026-11-19T11:21:15.000Z",
       "licence": null,
-      "last_retrieved": null,
-      "state": "REJECTED",
-      "http_status": null,
-      "reason": "CONTENT_TYPE_NOT_ALLOWED",
-      "checked_at": "2026-12-04T10:01:45.557Z"
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "final_url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260200912.pdf",
+      "raw_sha256": "31404788b69181136c1e4715dfb53aec864bc2e3d36fd502ddc6e3301ee150b3",
+      "text_sha256": "c6f4f5f54e8e35f363d91b75938d6f6f9c1aee451e9475e82125caff970c9db7",
+      "normalizer_version": 2,
+      "byte_length": 739347,
+      "checked_at": "2026-12-08T08:29:33.774Z"
     },
     {
       "source_id": "de-bw-lowwater-oct2026",
@@ -1082,16 +1088,16 @@
       "reviewed_at": "2026-09-30T06:57:39.000Z",
       "licence": null,
       "state": "NO_BASELINE",
-      "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:50.297Z",
+      "since_last_run": "CHANGED_SINCE_LAST_RUN",
+      "previous_checked_at": "2026-12-04T10:01:46.848Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://vm.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/baden-wuerttemberg-verlaengert-erleichterungen-fuer-lkw-transporte",
-      "raw_sha256": "df2cb2ee9437aa7b68abf60e9dec9338c546c2e2ad4ef66edc204bad7649ad6d",
-      "text_sha256": "85df98a3ef6ccc8cfb30f449e2c624b728af497ba774c841d5f270819e13de1b",
+      "raw_sha256": "cb174eb51a1f2aa3b7806454328f740f20cdaa18c8fd01912517c42d4436b7e7",
+      "text_sha256": "a5754d8b0462b9e1502e8e95c79b717f33be297091e4a4f16889ed699153ef7d",
       "normalizer_version": 2,
-      "byte_length": 652234,
-      "checked_at": "2026-12-04T10:01:46.848Z"
+      "byte_length": 652273,
+      "checked_at": "2026-12-08T08:29:34.710Z"
     },
     {
       "source_id": "de-rp-lowwater-oct2026",
@@ -1107,7 +1113,7 @@
       "licence": null,
       "state": "NO_BASELINE",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:29:54.299Z",
+      "previous_checked_at": "2026-12-04T10:01:52.232Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://mdi.rlp.de/service/pressemitteilungen/detail/rheinland-pfalz-verlaengert-aussetzung-des-sonn-und-feiertagsverbots-fuer-lkw-transporte",
@@ -1115,7 +1121,7 @@
       "text_sha256": "3c93e8958f183cd064e30bf56088c2d5e0427922064bfded636ddd30343ac63c",
       "normalizer_version": 2,
       "byte_length": 102798,
-      "checked_at": "2026-12-04T10:01:52.232Z"
+      "checked_at": "2026-12-08T08:29:38.107Z"
     },
     {
       "source_id": "de-rp-lowwater-aug2026",
@@ -1133,7 +1139,7 @@
       "state": "SOURCE_UNAVAILABLE",
       "http_status": 404,
       "reason": "HTTP_STATUS",
-      "checked_at": "2026-12-04T10:01:53.937Z"
+      "checked_at": "2026-12-08T08:29:38.766Z"
     },
     {
       "source_id": "de-berlin-brandenburg-lowwater-sep2026",
@@ -1151,7 +1157,7 @@
       "state": "SOURCE_UNAVAILABLE",
       "http_status": 307,
       "reason": "REDIRECT_LIMIT",
-      "checked_at": "2026-12-04T10:01:55.223Z"
+      "checked_at": "2026-12-08T08:29:39.437Z"
     },
     {
       "source_id": "de-rp-gst-aug2026",
@@ -1169,7 +1175,7 @@
       "state": "SOURCE_UNAVAILABLE",
       "http_status": 404,
       "reason": "HTTP_STATUS",
-      "checked_at": "2026-12-04T10:01:55.382Z"
+      "checked_at": "2026-12-08T08:29:39.532Z"
     },
     {
       "source_id": "de-nrw-lowwater-oct2026",
@@ -1185,15 +1191,15 @@
       "licence": null,
       "state": "NO_BASELINE",
       "since_last_run": "CHANGED_SINCE_LAST_RUN",
-      "previous_checked_at": "2026-12-04T01:29:58.850Z",
+      "previous_checked_at": "2026-12-04T10:01:56.326Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.umwelt.nrw.de/themen/verkehr/strasse/strassenverkehr/gueterverkehr",
-      "raw_sha256": "5eacc191e03a199d675d8406dd8ee164db0ab532f73a6e35dc36f8e7d96aef9b",
-      "text_sha256": "855529058ae4c25eb626031e11bb06a43a7db6124b9e457b60b05c563f256223",
+      "raw_sha256": "b09a2a1e13293ce64c049eb047e6491121ee584f8cbbba380cb1732fa51e5a82",
+      "text_sha256": "251f8fa3dc9d14daccd4fdac4ac2daad03111ce12ccb563b7967bdcb77e3e424",
       "normalizer_version": 2,
       "byte_length": 232298,
-      "checked_at": "2026-12-04T10:01:56.326Z"
+      "checked_at": "2026-12-08T08:29:40.745Z"
     },
     {
       "source_id": "fr-arrete-hydrocarbures-20260924",
@@ -1211,7 +1217,7 @@
       "state": "ACCESS_BLOCKED",
       "http_status": 403,
       "reason": "HTTP_STATUS",
-      "checked_at": "2026-12-04T10:01:58.575Z"
+      "checked_at": "2026-12-08T08:29:42.544Z"
     },
     {
       "source_id": "hr-blagdani",
@@ -1227,15 +1233,15 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:30:01.462Z",
+      "previous_checked_at": "2026-12-04T10:01:59.076Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html",
-      "raw_sha256": "f7d501f14cb6e60dd8b51425f873c6410d21d4d0170f9d04a1fae373edff3706",
+      "raw_sha256": "23cc070e7c55e1f57a10b0abbd188c678ce11a4c09517096dee43e70ca88fa44",
       "text_sha256": "2cdf84684eb681fcd9372b4e60ab861250c4dd7e2a1af2772c00c5cdd77ad9bc",
       "normalizer_version": 2,
-      "byte_length": 65621,
-      "checked_at": "2026-12-04T10:01:59.076Z"
+      "byte_length": 65619,
+      "checked_at": "2026-12-08T08:29:42.984Z"
     },
     {
       "source_id": "pl-holidays-2025",
@@ -1251,7 +1257,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:30:02.745Z",
+      "previous_checked_at": "2026-12-04T10:02:00.485Z",
       "http_status": 200,
       "content_type": "application/pdf",
       "final_url": "https://api.sejm.gov.pl/eli/acts/DU/2025/296/text.pdf",
@@ -1259,7 +1265,7 @@
       "text_sha256": null,
       "normalizer_version": 2,
       "byte_length": 205582,
-      "checked_at": "2026-12-04T10:02:00.485Z"
+      "checked_at": "2026-12-08T08:29:45.036Z"
     },
     {
       "source_id": "si-odredba-2025",
@@ -1277,7 +1283,7 @@
       "state": "SOURCE_UNAVAILABLE",
       "http_status": null,
       "reason": "NETWORK_ERROR",
-      "checked_at": "2026-12-04T10:02:02.234Z"
+      "checked_at": "2026-12-08T08:29:46.364Z"
     },
     {
       "source_id": "si-zpdpd",
@@ -1295,7 +1301,7 @@
       "state": "SOURCE_UNAVAILABLE",
       "http_status": null,
       "reason": "NETWORK_ERROR",
-      "checked_at": "2026-12-04T10:02:02.872Z"
+      "checked_at": "2026-12-08T08:29:46.844Z"
     },
     {
       "source_id": "si-zpdpd-i",
@@ -1311,7 +1317,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:30:06.891Z",
+      "previous_checked_at": "2026-12-04T10:02:04.569Z",
       "http_status": 200,
       "content_type": "application/pdf",
       "final_url": "https://pisrs.si/api/uradni-list/objava/u20261567.pdf",
@@ -1319,7 +1325,7 @@
       "text_sha256": null,
       "normalizer_version": 2,
       "byte_length": 154413,
-      "checked_at": "2026-12-04T10:02:04.569Z"
+      "checked_at": "2026-12-08T08:29:48.325Z"
     },
     {
       "source_id": "es-boe-2026-11-02",
@@ -1335,7 +1341,7 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:30:08.344Z",
+      "previous_checked_at": "2026-12-04T10:02:06.050Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1255",
@@ -1343,7 +1349,7 @@
       "text_sha256": "5dd84395bbb0545a7f16f74d4ec952df5e1bc674777d08d1fd5843a9a6736f29",
       "normalizer_version": 2,
       "byte_length": 515172,
-      "checked_at": "2026-12-04T10:02:06.050Z"
+      "checked_at": "2026-12-08T08:29:49.245Z"
     },
     {
       "source_id": "es-cat-isp-300-2026",
@@ -1359,7 +1365,7 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:30:09.477Z",
+      "previous_checked_at": "2026-12-04T10:02:07.401Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6095",
@@ -1367,7 +1373,7 @@
       "text_sha256": "0bcdbba4357106761473f07d8a37b2645ddc1e5ffbf5944ae93e9d01a3b69871",
       "normalizer_version": 2,
       "byte_length": 151103,
-      "checked_at": "2026-12-04T10:02:07.401Z"
+      "checked_at": "2026-12-08T08:29:49.867Z"
     },
     {
       "source_id": "es-cat-isp-1933-2026",
@@ -1383,7 +1389,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:30:10.009Z",
+      "previous_checked_at": "2026-12-04T10:02:07.748Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16758",
@@ -1391,7 +1397,7 @@
       "text_sha256": "1a88490d8b855bc184915130664e4613ea061325aabf568bfd42eca4f6d60d2f",
       "normalizer_version": 2,
       "byte_length": 31422,
-      "checked_at": "2026-12-04T10:02:07.748Z"
+      "checked_at": "2026-12-08T08:29:50.955Z"
     },
     {
       "source_id": "es-cat-sct-2026",
@@ -1407,15 +1413,15 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:30:11.735Z",
+      "previous_checked_at": "2026-12-04T10:02:09.647Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://transit.gencat.cat/ca/informacio-viaria/professionals-transport/mesures-especials/",
-      "raw_sha256": "88517fb58a958008330e666aac2e2a1aa29b27f0f7ba0033c1e3168d038fb691",
+      "raw_sha256": "3176ab92d5e090c8733c0ca2e0583f926ec3d29b84d8a9b0159cc9a8756529c2",
       "text_sha256": "ddfdbf1c49e05c5a69eccf40983f43e5ac5d952b229fe04a02777825f94a7bc8",
       "normalizer_version": 2,
-      "byte_length": 264606,
-      "checked_at": "2026-12-04T10:02:09.647Z"
+      "byte_length": 264602,
+      "checked_at": "2026-12-08T08:29:52.521Z"
     },
     {
       "source_id": "es-bas-2026",
@@ -1431,7 +1437,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:30:12.957Z",
+      "previous_checked_at": "2026-12-04T10:02:10.149Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2625",
@@ -1439,7 +1445,7 @@
       "text_sha256": "27885ff1cc2f9d5f67d84485c5e1533e2017b0a98a4578a83607aaed5ad771f8",
       "normalizer_version": 2,
       "byte_length": 94924,
-      "checked_at": "2026-12-04T10:02:10.149Z"
+      "checked_at": "2026-12-08T08:29:53.050Z"
     },
     {
       "source_id": "de-vmk-2026-10-beschluss-8-6",
@@ -1454,16 +1460,16 @@
       "reviewed_at": "2026-11-02T15:12:00.000Z",
       "licence": null,
       "state": "CHANGED",
-      "since_last_run": "FIRST_RUN",
-      "previous_checked_at": null,
+      "since_last_run": "STABLE",
+      "previous_checked_at": "2026-12-04T10:02:11.375Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.verkehrsministerkonferenz.de/VMK/DE/termine/sitzungen/26-10-21-22-vmk/Beschl%C3%BCsse/Beschluss_8.6.pdf",
-      "raw_sha256": "0a73c36e3467d6e563be1d9eaa916f33476fa76ad3c0dcbdf5c32a3342e045f7",
+      "raw_sha256": "5a4cab93755cb2c216df51cf716f4923177c43b49db739b8d0180efe3415a611",
       "text_sha256": "83c1bea789605ebbbe07c855181745d40d0df458ee8e2f8ee4eebdf459336b68",
       "normalizer_version": 2,
-      "byte_length": 18353,
-      "checked_at": "2026-12-04T10:02:11.375Z"
+      "byte_length": 18399,
+      "checked_at": "2026-12-08T08:29:54.025Z"
     },
     {
       "source_id": "hu-act-2026-72",
@@ -1479,7 +1485,7 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:31:05.394Z",
+      "previous_checked_at": "2026-12-04T10:02:18.883Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://njt.jog.gov.hu/jogszabaly/2026-72-00-00",
@@ -1487,7 +1493,7 @@
       "text_sha256": "bd282fd02f9cb2945733109a4c0df7a85a20ead83b23723617b587b8c9de7a6f",
       "normalizer_version": 2,
       "byte_length": 53827,
-      "checked_at": "2026-12-04T10:02:18.883Z"
+      "checked_at": "2026-12-08T08:29:59.121Z"
     },
     {
       "source_id": "es-boe-2026-11-20",
@@ -1503,7 +1509,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:31:06.605Z",
+      "previous_checked_at": "2026-12-04T10:02:19.802Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1255",
@@ -1511,7 +1517,7 @@
       "text_sha256": "5dd84395bbb0545a7f16f74d4ec952df5e1bc674777d08d1fd5843a9a6736f29",
       "normalizer_version": 2,
       "byte_length": 515172,
-      "checked_at": "2026-12-04T10:02:19.802Z"
+      "checked_at": "2026-12-08T08:30:00.028Z"
     },
     {
       "source_id": "es-cat-isp-300-2026-11-20",
@@ -1527,7 +1533,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:31:07.569Z",
+      "previous_checked_at": "2026-12-04T10:02:20.789Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6095",
@@ -1535,7 +1541,7 @@
       "text_sha256": "0bcdbba4357106761473f07d8a37b2645ddc1e5ffbf5944ae93e9d01a3b69871",
       "normalizer_version": 2,
       "byte_length": 151103,
-      "checked_at": "2026-12-04T10:02:20.789Z"
+      "checked_at": "2026-12-08T08:30:00.872Z"
     },
     {
       "source_id": "cat-labour-holidays-2026",
@@ -1551,15 +1557,15 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:31:08.696Z",
+      "previous_checked_at": "2026-12-04T10:02:21.557Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://treball.gencat.cat/ca/ambits/relacions_laborals/ci/calendari_laboral/calendari-festes-2026/",
-      "raw_sha256": "1dbcde690ae55f40fce073c130cf9e7f36860381c95df495493f31ef51139722",
+      "raw_sha256": "0bec28a8171b209a541b1cec633577280a2115300d8b5ce4e7eb7b3212deac85",
       "text_sha256": "f3b65b1e05feecb38ae5dffbbe803f2ac1fbcaadb1b699f54aca3141912695e2",
       "normalizer_version": 2,
-      "byte_length": 322190,
-      "checked_at": "2026-12-04T10:02:21.557Z"
+      "byte_length": 322186,
+      "checked_at": "2026-12-08T08:30:01.794Z"
     },
     {
       "source_id": "es-bas-2026-11-20",
@@ -1575,7 +1581,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:31:09.172Z",
+      "previous_checked_at": "2026-12-04T10:02:21.885Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2625",
@@ -1583,7 +1589,7 @@
       "text_sha256": "27885ff1cc2f9d5f67d84485c5e1533e2017b0a98a4578a83607aaed5ad771f8",
       "normalizer_version": 2,
       "byte_length": 94924,
-      "checked_at": "2026-12-04T10:02:21.885Z"
+      "checked_at": "2026-12-08T08:30:02.044Z"
     },
     {
       "source_id": "hu-mt-2026-11-28",
@@ -1599,7 +1605,7 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:31:10.095Z",
+      "previous_checked_at": "2026-12-04T10:02:23.173Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://njt.jog.gov.hu/jogszabaly/2012-1-00-00",
@@ -1607,7 +1613,7 @@
       "text_sha256": "dc05a1a9dd89c021a1ebe07f7fd60c09e3b33f53fcea10e163a1cd36a58aad2b",
       "normalizer_version": 2,
       "byte_length": 766413,
-      "checked_at": "2026-12-04T10:02:23.173Z"
+      "checked_at": "2026-12-08T08:30:03.374Z"
     },
     {
       "source_id": "hu-190-2026-11-28",
@@ -1623,7 +1629,7 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:31:14.282Z",
+      "previous_checked_at": "2026-12-04T10:02:24.856Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://njt.jog.gov.hu/jogszabaly/2008-190-20-22",
@@ -1631,7 +1637,7 @@
       "text_sha256": "d8aaee5a0493b585e7711607b53436b0e03b02066ea35381c367c003bc47d87b",
       "normalizer_version": 2,
       "byte_length": 85075,
-      "checked_at": "2026-12-04T10:02:24.856Z"
+      "checked_at": "2026-12-08T08:30:06.366Z"
     },
     {
       "source_id": "hr-naredba-2026-11-28",
@@ -1647,15 +1653,15 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:31:15.003Z",
+      "previous_checked_at": "2026-12-04T10:02:25.450Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2009_06_64_1440.html",
-      "raw_sha256": "441eaba14f107ddaf89a33d5256aba229d980e71c8dee5785728c0780a63b49d",
+      "raw_sha256": "acf655c1c776a28e4b4bb58c815c6f9d422193cccdd82ff8c25d5b94fc7530c5",
       "text_sha256": "b3baee568e1c22f4e63ee509b429fc253e36834b0e48c3308b76916253b1a0be",
       "normalizer_version": 2,
-      "byte_length": 30378,
-      "checked_at": "2026-12-04T10:02:25.450Z"
+      "byte_length": 30376,
+      "checked_at": "2026-12-08T08:30:06.934Z"
     },
     {
       "source_id": "hr-blagdani-2026-11-28",
@@ -1671,15 +1677,15 @@
       "licence": null,
       "state": "CHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:31:16.178Z",
+      "previous_checked_at": "2026-12-04T10:02:26.752Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html",
-      "raw_sha256": "f5a0ab69a9bb37062957f0d648aca02d246a371635a60df91d651de161f11fab",
+      "raw_sha256": "94b2a7dab37fae6b47736306ec9d11f4f60dd8616801ce742f10bfa39d0ef944",
       "text_sha256": "2cdf84684eb681fcd9372b4e60ab861250c4dd7e2a1af2772c00c5cdd77ad9bc",
       "normalizer_version": 2,
-      "byte_length": 65621,
-      "checked_at": "2026-12-04T10:02:26.752Z"
+      "byte_length": 65619,
+      "checked_at": "2026-12-08T08:30:09.136Z"
     },
     {
       "source_id": "lu-police-2026-11-28",
@@ -1695,7 +1701,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:31:17.479Z",
+      "previous_checked_at": "2026-12-04T10:02:27.911Z",
       "http_status": 200,
       "content_type": "text/html",
       "final_url": "https://police.public.lu/en/legislation/code-de-la-route/routiers-poids-lourds1.html",
@@ -1703,7 +1709,7 @@
       "text_sha256": "de7aba9d348ddf83525282b3a4238fd0390c4653e3af77ad04be88a08925a1cd",
       "normalizer_version": 2,
       "byte_length": 64161,
-      "checked_at": "2026-12-04T10:02:27.911Z"
+      "checked_at": "2026-12-08T08:30:10.775Z"
     },
     {
       "source_id": "pt-dl-155a-2026-11-28",
@@ -1719,7 +1725,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:31:18.387Z",
+      "previous_checked_at": "2026-12-04T10:02:32.281Z",
       "http_status": 200,
       "content_type": "application/pdf",
       "final_url": "https://files.diariodarepublica.pt/1s/2026/07/14703/0000200005.pdf",
@@ -1727,7 +1733,7 @@
       "text_sha256": null,
       "normalizer_version": 2,
       "byte_length": 118245,
-      "checked_at": "2026-12-04T10:02:32.281Z"
+      "checked_at": "2026-12-08T08:30:14.837Z"
     },
     {
       "source_id": "pt-lei-8-2016",
@@ -1743,7 +1749,7 @@
       "licence": null,
       "state": "UNCHANGED",
       "since_last_run": "STABLE",
-      "previous_checked_at": "2026-12-04T01:31:18.556Z",
+      "previous_checked_at": "2026-12-04T10:02:32.424Z",
       "http_status": 200,
       "content_type": "application/pdf",
       "final_url": "https://files.diariodarepublica.pt/1s/2016/04/06400/0111201116.pdf",
@@ -1751,7 +1757,796 @@
       "text_sha256": null,
       "normalizer_version": 2,
       "byte_length": 191105,
-      "checked_at": "2026-12-04T10:02:32.424Z"
+      "checked_at": "2026-12-08T08:30:14.891Z"
+    },
+    {
+      "source_id": "bg-api-2026-11-28-weather",
+      "jurisdictions": [
+        "BG"
+      ],
+      "role": "PRIMARY",
+      "authority": "Bulgarian Road Infrastructure Agency (API), official message via BTA (Art. 5(1)(3) and (3) BTA Act)",
+      "connector": "official-http",
+      "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256721-api-poetapno-shte-se-ogranichava-dvizhenieto-na-kamioni-nad-12-t-po-patni-uchas",
+      "reviewed_sha256": "d580da1368203dd7fbf1aa7f0cd71937fd1dd638aef3155ba259656314d1721c",
+      "reviewed_at": "2026-11-29T06:29:37.000Z",
+      "licence": null,
+      "state": "CHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256721-api-poetapno-shte-se-ogranichava-dvizhenieto-na-kamioni-nad-12-t-po-patni-uchas",
+      "raw_sha256": "7c5f25699ec6cb30640051a31f8f6a2800e1d0211a1900fb65b745f8c6351e0a",
+      "text_sha256": "1994793241e6bb56c4bd5dc056df7d4132def9323aa3fcf11d79318c235205df",
+      "normalizer_version": 2,
+      "byte_length": 359759,
+      "checked_at": "2026-12-08T08:30:16.372Z"
+    },
+    {
+      "source_id": "bg-api-2026-11-29-weather",
+      "jurisdictions": [
+        "BG"
+      ],
+      "role": "PRIMARY",
+      "authority": "Bulgarian Road Infrastructure Agency (API), official message via BTA (Art. 5(1)(3) and (3) BTA Act)",
+      "connector": "official-http",
+      "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256788-api-snegovalezhi-i-silen-vyatar-uslozhnyavat-patnata-obstanovka-v-stranata-1062",
+      "reviewed_sha256": "ec74729c26dbc1280d087ce2a81800cc2ec455e20cb2a7bad4631fcdc83a421d",
+      "reviewed_at": "2026-11-29T06:29:39.000Z",
+      "licence": null,
+      "state": "CHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256788-api-snegovalezhi-i-silen-vyatar-uslozhnyavat-patnata-obstanovka-v-stranata-1062",
+      "raw_sha256": "f638cd02e2ef2a70f6c9c82868af8cbc3d58c9502d1eedfba36f70174787d084",
+      "text_sha256": "70c1a8de10a83996cd8eab4a42bf2cb6722d80de7ce57793cfa8e857540efe42",
+      "normalizer_version": 2,
+      "byte_length": 361233,
+      "checked_at": "2026-12-08T08:30:17.534Z"
+    },
+    {
+      "source_id": "at-stvo42-2026-12-08",
+      "jurisdictions": [
+        "AT"
+      ],
+      "role": "PRIMARY",
+      "authority": "Rechtsinformationssystem des Bundes (RIS OGD)",
+      "connector": "official-http",
+      "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276972/NOR40276972.html",
+      "reviewed_sha256": "4c503a577d1d4d8abba8ca4d6c1579c35e68aa89dc875ab0f4c82375438dbd80",
+      "reviewed_at": "2026-12-08T00:34:36.000Z",
+      "licence": "CC BY 4.0 - Rechtsinformationssystem des Bundes (RIS), data.bka.gv.at",
+      "last_retrieved": null,
+      "state": "DEFERRED_PROVIDER_TERMS",
+      "reason": "Provider terms allow automated access only 20:00-05:00 Europe/Vienna on weekdays or at weekends.",
+      "checked_at": "2026-12-08T08:30:18.618Z"
+    },
+    {
+      "source_id": "at-stvo42-ris-api-2027-01-31",
+      "jurisdictions": [
+        "AT"
+      ],
+      "role": "PRIMARY",
+      "authority": "Rechtsinformationssystem des Bundes (RIS API v2.6)",
+      "connector": "official-http",
+      "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2027-01-31",
+      "reviewed_sha256": "c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286",
+      "reviewed_at": "2026-12-08T00:34:35.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "final_url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2027-01-31",
+      "raw_sha256": "c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286",
+      "text_sha256": "c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286",
+      "normalizer_version": 2,
+      "byte_length": 1848,
+      "checked_at": "2026-12-08T08:30:18.618Z"
+    },
+    {
+      "source_id": "at-ftrg-2026-12-08",
+      "jurisdictions": [
+        "AT"
+      ],
+      "role": "PRIMARY",
+      "authority": "Rechtsinformationssystem des Bundes (RIS OGD)",
+      "connector": "official-http",
+      "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40213432/NOR40213432.html",
+      "reviewed_sha256": "cedeb99c1758c8eaa336055fa78b45405a314784f2610dbf9ef4eb0307069b1e",
+      "reviewed_at": "2026-12-08T00:34:37.000Z",
+      "licence": "CC BY 4.0 - Rechtsinformationssystem des Bundes (RIS), data.bka.gv.at",
+      "last_retrieved": null,
+      "state": "DEFERRED_PROVIDER_TERMS",
+      "reason": "Provider terms allow automated access only 20:00-05:00 Europe/Vienna on weekdays or at weekends.",
+      "checked_at": "2026-12-08T08:30:19.224Z"
+    },
+    {
+      "source_id": "at-igl-a12-2026-12-08",
+      "jurisdictions": [
+        "AT"
+      ],
+      "role": "PRIMARY",
+      "authority": "Rechtsinformationssystem des Bundes (RIS OGD, Landesrecht Tirol)",
+      "connector": "official-http",
+      "url": "https://ogd.ris.bka.gv.at/Dokumente/Landesnormen/LTI40045051/LTI40045051.html",
+      "reviewed_sha256": "33df425d965d38a28d1775d6567dff943a39bb132bc7c12cd1c1ea605f159ccc",
+      "reviewed_at": "2026-12-08T00:34:37.000Z",
+      "licence": "CC BY 4.0 - Rechtsinformationssystem des Bundes (RIS), data.bka.gv.at",
+      "last_retrieved": null,
+      "state": "DEFERRED_PROVIDER_TERMS",
+      "reason": "Provider terms allow automated access only 20:00-05:00 Europe/Vienna on weekdays or at weekends.",
+      "checked_at": "2026-12-08T08:30:19.224Z"
+    },
+    {
+      "source_id": "de-stvo-2026-12-08",
+      "jurisdictions": [
+        "DE"
+      ],
+      "role": "PRIMARY",
+      "authority": "Bundesministerium der Justiz (NeuRIS test phase, official consolidated federal law)",
+      "connector": "official-http",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s367/2024-12-11/1/deu/2026-04-01/regelungstext-1.html",
+      "reviewed_sha256": "f959c4c5b08c15dea62f014530abdb7568ab5f085f464ebfe237cb35cacb184c",
+      "reviewed_at": "2026-12-08T00:34:39.000Z",
+      "licence": null,
+      "state": "CHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s367/2024-12-11/1/deu/2026-04-01/regelungstext-1.html",
+      "raw_sha256": "2535e8ef35feca7d73c55838e42e890fc3fd9e96a622a834f9b00cc85ea3ce9b",
+      "text_sha256": "5055350f5e0230b3e6d6d1710ccdb67207439570795c1508323097a1a534c116",
+      "normalizer_version": 2,
+      "byte_length": 788875,
+      "checked_at": "2026-12-08T08:30:19.224Z"
+    },
+    {
+      "source_id": "de-ferienreisev-2026-12-08",
+      "jurisdictions": [
+        "DE"
+      ],
+      "role": "PRIMARY",
+      "authority": "Bundesministerium der Justiz (NeuRIS test phase)",
+      "connector": "official-http",
+      "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1985/s774/2026-06-17/1/deu/2026-06-23/regelungstext-1.html",
+      "reviewed_sha256": "401b952d70d223c70e303141f8bab79256e70caf41da21fe2c80460789d3f5a6",
+      "reviewed_at": "2026-12-08T00:34:40.000Z",
+      "licence": null,
+      "state": "CHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1985/s774/2026-06-17/1/deu/2026-06-23/regelungstext-1.html",
+      "raw_sha256": "d25d6ff6d89626e68c6bdd0a4ed6dc80ac31e716da6c4154720db62a7e03a6dc",
+      "text_sha256": "eafd14f8ae71cab11280317cb8f8c40ffbdc04cda5eb4265bcc6bbcadd300ef3",
+      "normalizer_version": 2,
+      "byte_length": 40528,
+      "checked_at": "2026-12-08T08:30:21.023Z"
+    },
+    {
+      "source_id": "ch-vrv-2026-12-08",
+      "jurisdictions": [
+        "CH"
+      ],
+      "role": "PRIMARY",
+      "authority": "Fedlex (Swiss federal law)",
+      "connector": "official-http",
+      "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de/html/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20261001-de-html.html",
+      "reviewed_sha256": "d8772688f6736f3fd393c14e5cc4bafe0609f081717369345db25cd290544139",
+      "reviewed_at": "2026-12-08T00:34:41.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de/html/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20261001-de-html.html",
+      "raw_sha256": "d8772688f6736f3fd393c14e5cc4bafe0609f081717369345db25cd290544139",
+      "text_sha256": "beb32fec75b2ce3f7f45553a2c65b9abcf05c9759acdaef7293d38deb6429ade",
+      "normalizer_version": 2,
+      "byte_length": 368964,
+      "checked_at": "2026-12-08T08:30:21.690Z"
+    },
+    {
+      "source_id": "li-vrv-v59-2026-12-08",
+      "jurisdictions": [
+        "LI"
+      ],
+      "role": "PRIMARY",
+      "authority": "Gesetzesdatenbank des Fürstentums Liechtenstein (gesetze.li)",
+      "connector": "official-http",
+      "url": "https://www.gesetze.li/konso/pdf/1978019000?version=59",
+      "reviewed_sha256": "36e39da89f51f671d8fda03f98e7529b392e1be356b31c5ec0defac9b1432338",
+      "reviewed_at": "2026-12-08T00:34:42.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://www.gesetze.li/konso/pdf/1978019000?version=59",
+      "raw_sha256": "36e39da89f51f671d8fda03f98e7529b392e1be356b31c5ec0defac9b1432338",
+      "text_sha256": null,
+      "normalizer_version": 2,
+      "byte_length": 681221,
+      "checked_at": "2026-12-08T08:30:22.504Z"
+    },
+    {
+      "source_id": "es-boe-2026-12-08",
+      "jurisdictions": [
+        "ES"
+      ],
+      "role": "PRIMARY",
+      "authority": "Agencia Estatal Boletín Oficial del Estado",
+      "connector": "official-http",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1255",
+      "reviewed_sha256": "15c4c06f5694b30de8b13ceaf5d8ea6a5efe65bbf01e14d05d56199a0804553a",
+      "reviewed_at": "2026-12-08T00:34:45.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1255",
+      "raw_sha256": "15c4c06f5694b30de8b13ceaf5d8ea6a5efe65bbf01e14d05d56199a0804553a",
+      "text_sha256": "5dd84395bbb0545a7f16f74d4ec952df5e1bc674777d08d1fd5843a9a6736f29",
+      "normalizer_version": 2,
+      "byte_length": 515172,
+      "checked_at": "2026-12-08T08:30:23.691Z"
+    },
+    {
+      "source_id": "es-dgt-restricciones-2026-12-2027-01",
+      "jurisdictions": [
+        "ES"
+      ],
+      "role": "PRIMARY",
+      "authority": "Dirección General de Tráfico (official restrictions list)",
+      "connector": "official-http",
+      "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/estado-del-trafico/restricciones/2026/Restricciones_Diciembre-2026_Enero-2027.xlsx",
+      "reviewed_sha256": "bab910b75e6b302edf4990f8329c909df328388987a928a3fc43279401a8a5c4",
+      "reviewed_at": "2026-12-08T00:49:01.000Z",
+      "licence": null,
+      "last_retrieved": null,
+      "state": "REJECTED",
+      "http_status": null,
+      "reason": "CONTENT_TYPE_NOT_ALLOWED",
+      "checked_at": "2026-12-08T08:30:24.413Z"
+    },
+    {
+      "source_id": "es-cat-isp-300-2026-2026-12-08",
+      "jurisdictions": [
+        "ES"
+      ],
+      "role": "PRIMARY",
+      "authority": "Agencia Estatal Boletín Oficial del Estado (DOGC text)",
+      "connector": "official-http",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6095",
+      "reviewed_sha256": "a78de69c053889b3ac3731b822a0ea39f2f7770bb3a1b04696f8c68dbd43e08a",
+      "reviewed_at": "2026-12-08T00:34:45.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6095",
+      "raw_sha256": "a78de69c053889b3ac3731b822a0ea39f2f7770bb3a1b04696f8c68dbd43e08a",
+      "text_sha256": "0bcdbba4357106761473f07d8a37b2645ddc1e5ffbf5944ae93e9d01a3b69871",
+      "normalizer_version": 2,
+      "byte_length": 151103,
+      "checked_at": "2026-12-08T08:30:24.525Z"
+    },
+    {
+      "source_id": "es-cat-sct-2026-12-08",
+      "jurisdictions": [
+        "ES"
+      ],
+      "role": "PRIMARY",
+      "authority": "Servei Català de Trànsit",
+      "connector": "official-http",
+      "url": "https://transit.gencat.cat/ca/informacio-viaria/professionals-transport/mesures-especials/consulta-restriccions/",
+      "reviewed_sha256": "c21d2907d359347b76f337ab0fbd49b1a0824490692ff429126bc2e6a20ac512",
+      "reviewed_at": "2026-12-08T00:49:02.000Z",
+      "licence": null,
+      "state": "CHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://transit.gencat.cat/ca/informacio-viaria/professionals-transport/mesures-especials/consulta-restriccions/",
+      "raw_sha256": "7d37fca47a49702ba625b4cd146ced08c1babb6d10dd6f004a8e4782264c79b5",
+      "text_sha256": "573f407315ef0164229bb8f15bcdbcf72d22c288c4439cc2c3a5ad80bf487e75",
+      "normalizer_version": 2,
+      "byte_length": 250166,
+      "checked_at": "2026-12-08T08:30:25.435Z"
+    },
+    {
+      "source_id": "es-bas-2026-2026-12-08",
+      "jurisdictions": [
+        "ES"
+      ],
+      "role": "PRIMARY",
+      "authority": "Agencia Estatal Boletín Oficial del Estado (BOPV text)",
+      "connector": "official-http",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2625",
+      "reviewed_sha256": "0d5117bf4b26b550d3c28b4f149a0a942e7e22e02d426948a2791ab2bb5aa098",
+      "reviewed_at": "2026-12-08T00:34:46.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2625",
+      "raw_sha256": "0d5117bf4b26b550d3c28b4f149a0a942e7e22e02d426948a2791ab2bb5aa098",
+      "text_sha256": "27885ff1cc2f9d5f67d84485c5e1533e2017b0a98a4578a83607aaed5ad771f8",
+      "normalizer_version": 2,
+      "byte_length": 94924,
+      "checked_at": "2026-12-08T08:30:26.563Z"
+    },
+    {
+      "source_id": "pt-dl-155a-2026-2026-12-08",
+      "jurisdictions": [
+        "PT"
+      ],
+      "role": "PRIMARY",
+      "authority": "Diário da República",
+      "connector": "official-http",
+      "url": "https://files.diariodarepublica.pt/1s/2026/07/14703/0000200005.pdf",
+      "reviewed_sha256": "466c269ef65fcc7a32fec367922cb0d334503b267e43f8868f0c774742698f84",
+      "reviewed_at": "2026-12-08T00:34:46.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://files.diariodarepublica.pt/1s/2026/07/14703/0000200005.pdf",
+      "raw_sha256": "466c269ef65fcc7a32fec367922cb0d334503b267e43f8868f0c774742698f84",
+      "text_sha256": null,
+      "normalizer_version": 2,
+      "byte_length": 118245,
+      "checked_at": "2026-12-08T08:30:27.139Z"
+    },
+    {
+      "source_id": "fr-arrete-2021-2026-12-08",
+      "jurisdictions": [
+        "FR"
+      ],
+      "role": "PRIMARY",
+      "authority": "Bison Futé (official JORF PDF)",
+      "connector": "official-http",
+      "url": "https://www.bison-fute.gouv.fr/IMG/pdf/Arrete_joe_20210424_0097_0037.pdf",
+      "reviewed_sha256": "7e9a0a0c19f06e8721367681c9289c03eac6be1181d023237a9a22acf954d26c",
+      "reviewed_at": "2026-12-08T00:34:48.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://www.bison-fute.gouv.fr/IMG/pdf/Arrete_joe_20210424_0097_0037.pdf",
+      "raw_sha256": "7e9a0a0c19f06e8721367681c9289c03eac6be1181d023237a9a22acf954d26c",
+      "text_sha256": null,
+      "normalizer_version": 2,
+      "byte_length": 182436,
+      "checked_at": "2026-12-08T08:30:27.322Z"
+    },
+    {
+      "source_id": "fr-arrete-2026-2026-12-08",
+      "jurisdictions": [
+        "FR"
+      ],
+      "role": "PRIMARY",
+      "authority": "Bison Futé (official JORF PDF)",
+      "connector": "official-http",
+      "url": "https://www.bison-fute.gouv.fr/IMG/pdf/joe_arrete_interdictions_complementaires_TRM_2026.pdf",
+      "reviewed_sha256": "ba7ed529d2dafb414bfbc12c8aa2238730ed6f7be883ee68894fa7b40525db54",
+      "reviewed_at": "2026-12-08T00:34:49.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://www.bison-fute.gouv.fr/IMG/pdf/joe_arrete_interdictions_complementaires_TRM_2026.pdf",
+      "raw_sha256": "ba7ed529d2dafb414bfbc12c8aa2238730ed6f7be883ee68894fa7b40525db54",
+      "text_sha256": null,
+      "normalizer_version": 2,
+      "byte_length": 145747,
+      "checked_at": "2026-12-08T08:30:27.986Z"
+    },
+    {
+      "source_id": "it-calendar-2026-2026-12-08",
+      "jurisdictions": [
+        "IT"
+      ],
+      "role": "PRIMARY",
+      "authority": "Prefettura / Ministero dell'Interno (signed DM calendar)",
+      "connector": "official-http",
+      "url": "https://prefettura.interno.gov.it/sites/default/files/26/2025-12/calendario-circolazione-anno-2026_firmato.pdf",
+      "reviewed_sha256": "c9b15eed82e1adc047af7e70d26976064aba48bfce88aa8c032f4cfa618118fd",
+      "reviewed_at": "2026-12-08T00:34:50.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://prefettura.interno.gov.it/sites/default/files/26/2025-12/calendario-circolazione-anno-2026_firmato.pdf",
+      "raw_sha256": "c9b15eed82e1adc047af7e70d26976064aba48bfce88aa8c032f4cfa618118fd",
+      "text_sha256": null,
+      "normalizer_version": 2,
+      "byte_length": 599655,
+      "checked_at": "2026-12-08T08:30:29.159Z"
+    },
+    {
+      "source_id": "cz-361-esb-2027-01-01",
+      "jurisdictions": [
+        "CZ"
+      ],
+      "role": "PRIMARY",
+      "authority": "e-Sbírka (Ministerstvo vnitra ČR)",
+      "connector": "official-http",
+      "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F361%2F2027-01-01",
+      "reviewed_sha256": "c86c8d2b55d6059491f7cac2ca99f53ec396375143e633332eaa6b2d542be276",
+      "reviewed_at": "2026-12-08T00:34:51.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "final_url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F361%2F2027-01-01",
+      "raw_sha256": "c86c8d2b55d6059491f7cac2ca99f53ec396375143e633332eaa6b2d542be276",
+      "text_sha256": "c86c8d2b55d6059491f7cac2ca99f53ec396375143e633332eaa6b2d542be276",
+      "normalizer_version": 2,
+      "byte_length": 3226,
+      "checked_at": "2026-12-08T08:30:29.790Z"
+    },
+    {
+      "source_id": "cz-245-esb-2027-01-01",
+      "jurisdictions": [
+        "CZ"
+      ],
+      "role": "PRIMARY",
+      "authority": "e-Sbírka (Ministerstvo vnitra ČR)",
+      "connector": "official-http",
+      "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F245%2F2027-01-01",
+      "reviewed_sha256": "d3e6dddb53c077cb432c53d0001312ec99263dfb290837503e85bf00e9e5e184",
+      "reviewed_at": "2026-12-08T00:34:53.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "final_url": "https://e-sbirka.gov.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F245%2F2027-01-01",
+      "raw_sha256": "d3e6dddb53c077cb432c53d0001312ec99263dfb290837503e85bf00e9e5e184",
+      "text_sha256": "d3e6dddb53c077cb432c53d0001312ec99263dfb290837503e85bf00e9e5e184",
+      "normalizer_version": 2,
+      "byte_length": 1861,
+      "checked_at": "2026-12-08T08:30:30.851Z"
+    },
+    {
+      "source_id": "sk-8-2027-01-01",
+      "jurisdictions": [
+        "SK"
+      ],
+      "role": "PRIMARY",
+      "authority": "Slov-Lex (Ministerstvo spravodlivosti SR)",
+      "connector": "official-http",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/20270101.html",
+      "reviewed_sha256": "a7f23168dca8e11126d2fe71ff238569ce0ae2111cf3521a1af9dc165197cd56",
+      "reviewed_at": "2026-12-08T00:34:54.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/20270101.html",
+      "raw_sha256": "a7f23168dca8e11126d2fe71ff238569ce0ae2111cf3521a1af9dc165197cd56",
+      "text_sha256": "d37b6f33098cba27dfd731a24fec7684ceb0fa1d28caf25818dadd9e85d685d3",
+      "normalizer_version": 2,
+      "byte_length": 2095828,
+      "checked_at": "2026-12-08T08:30:31.799Z"
+    },
+    {
+      "source_id": "sk-241-2026-12-08",
+      "jurisdictions": [
+        "SK"
+      ],
+      "role": "PRIMARY",
+      "authority": "Slov-Lex (Ministerstvo spravodlivosti SR)",
+      "connector": "official-http",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20261029.html",
+      "reviewed_sha256": "fcbc7050cd2121800e71ec6813c9a42860e71703b89d42854a457f287506bbc5",
+      "reviewed_at": "2026-12-08T00:34:55.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20261029.html",
+      "raw_sha256": "fcbc7050cd2121800e71ec6813c9a42860e71703b89d42854a457f287506bbc5",
+      "text_sha256": "844abdc87690726ced1c205efb78574bdaa5f080540a06eb49e021faaf21d45a",
+      "normalizer_version": 2,
+      "byte_length": 46274,
+      "checked_at": "2026-12-08T08:30:34.689Z"
+    },
+    {
+      "source_id": "pl-2423-2026-12-08",
+      "jurisdictions": [
+        "PL"
+      ],
+      "role": "PRIMARY",
+      "authority": "Sejm RP (ELI API, Dziennik Ustaw)",
+      "connector": "official-http",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/2423/text.pdf",
+      "reviewed_sha256": "9721dda73d1b45b6300f3e636b9db37504908cd8d4c54c2f5092b6bdb3f5457a",
+      "reviewed_at": "2026-12-08T00:34:56.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://api.sejm.gov.pl/eli/acts/DU/2023/2423/text.pdf",
+      "raw_sha256": "9721dda73d1b45b6300f3e636b9db37504908cd8d4c54c2f5092b6bdb3f5457a",
+      "text_sha256": null,
+      "normalizer_version": 2,
+      "byte_length": 209905,
+      "checked_at": "2026-12-08T08:30:34.828Z"
+    },
+    {
+      "source_id": "hu-190-2026-12-08",
+      "jurisdictions": [
+        "HU"
+      ],
+      "role": "PRIMARY",
+      "authority": "Nemzeti Jogszabálytár",
+      "connector": "official-http",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2008-190-20-22",
+      "reviewed_sha256": "7545a8f13fe033b96cb554b24abbed0a545e92828c618f852e7378d955054182",
+      "reviewed_at": "2026-12-08T00:34:58.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://njt.jog.gov.hu/jogszabaly/2008-190-20-22",
+      "raw_sha256": "7545a8f13fe033b96cb554b24abbed0a545e92828c618f852e7378d955054182",
+      "text_sha256": "d8aaee5a0493b585e7711607b53436b0e03b02066ea35381c367c003bc47d87b",
+      "normalizer_version": 2,
+      "byte_length": 85075,
+      "checked_at": "2026-12-08T08:30:36.454Z"
+    },
+    {
+      "source_id": "si-odredba-2011-2026-12-08",
+      "jurisdictions": [
+        "SI"
+      ],
+      "role": "PRIMARY",
+      "authority": "PISRS (Uradni list RS)",
+      "connector": "official-http",
+      "url": "https://pisrs.si/api/uradni-list/objava/u2011075.pdf",
+      "reviewed_sha256": "6e5ba06ca07d57c8f5e2c3bb1bec3ca44846e1c6aa740246e06ac7554c036a35",
+      "reviewed_at": "2026-12-08T00:35:02.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://pisrs.si/api/uradni-list/objava/u2011075.pdf",
+      "raw_sha256": "6e5ba06ca07d57c8f5e2c3bb1bec3ca44846e1c6aa740246e06ac7554c036a35",
+      "text_sha256": null,
+      "normalizer_version": 2,
+      "byte_length": 1541684,
+      "checked_at": "2026-12-08T08:30:37.251Z"
+    },
+    {
+      "source_id": "si-odredba-2021-2026-12-08",
+      "jurisdictions": [
+        "SI"
+      ],
+      "role": "PRIMARY",
+      "authority": "PISRS (Uradni list RS)",
+      "connector": "official-http",
+      "url": "https://pisrs.si/api/uradni-list/objava/u2021195.pdf",
+      "reviewed_sha256": "82610c38e1bfb7c8014eaf9c066e97d3d6ec806c6955c1dadb9a3fbe496bfb4d",
+      "reviewed_at": "2026-12-08T00:35:11.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://pisrs.si/api/uradni-list/objava/u2021195.pdf",
+      "raw_sha256": "82610c38e1bfb7c8014eaf9c066e97d3d6ec806c6955c1dadb9a3fbe496bfb4d",
+      "text_sha256": null,
+      "normalizer_version": 2,
+      "byte_length": 4052375,
+      "checked_at": "2026-12-08T08:30:40.331Z"
+    },
+    {
+      "source_id": "si-odredba-2025-2026-12-08",
+      "jurisdictions": [
+        "SI"
+      ],
+      "role": "PRIMARY",
+      "authority": "PISRS (Uradni list RS)",
+      "connector": "official-http",
+      "url": "https://pisrs.si/api/uradni-list/objava/u2025067.pdf",
+      "reviewed_sha256": "d2ab806be48b83e04a284967cb376328f863a53582531c3f11dc456d0271b05a",
+      "reviewed_at": "2026-12-08T00:35:13.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://pisrs.si/api/uradni-list/objava/u2025067.pdf",
+      "raw_sha256": "d2ab806be48b83e04a284967cb376328f863a53582531c3f11dc456d0271b05a",
+      "text_sha256": null,
+      "normalizer_version": 2,
+      "byte_length": 256029,
+      "checked_at": "2026-12-08T08:30:47.019Z"
+    },
+    {
+      "source_id": "si-zpdpd-i-2026-12-08",
+      "jurisdictions": [
+        "SI"
+      ],
+      "role": "PRIMARY",
+      "authority": "PISRS (Uradni list RS)",
+      "connector": "official-http",
+      "url": "https://pisrs.si/api/uradni-list/objava/u20261567.pdf",
+      "reviewed_sha256": "e9b77caa3961e54775dd00485f6a71ede2e7661c275be7b81ee9927a58775a76",
+      "reviewed_at": "2026-12-08T00:35:14.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://pisrs.si/api/uradni-list/objava/u20261567.pdf",
+      "raw_sha256": "e9b77caa3961e54775dd00485f6a71ede2e7661c275be7b81ee9927a58775a76",
+      "text_sha256": null,
+      "normalizer_version": 2,
+      "byte_length": 154413,
+      "checked_at": "2026-12-08T08:30:47.465Z"
+    },
+    {
+      "source_id": "si-zpdpd-g-2026-12-08",
+      "jurisdictions": [
+        "SI"
+      ],
+      "role": "PRIMARY",
+      "authority": "PISRS (Uradni list RS)",
+      "connector": "official-http",
+      "url": "https://pisrs.si/api/uradni-list/objava/u2016083.pdf",
+      "reviewed_sha256": "2a1451a41bae938b5018aea12b6b3b07d5caa040fe024d67de39283b5e8e0277",
+      "reviewed_at": "2026-12-08T00:35:32.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "final_url": "https://pisrs.si/api/uradni-list/objava/u2016083.pdf",
+      "raw_sha256": "2a1451a41bae938b5018aea12b6b3b07d5caa040fe024d67de39283b5e8e0277",
+      "text_sha256": null,
+      "normalizer_version": 2,
+      "byte_length": 8634496,
+      "checked_at": "2026-12-08T08:30:48.962Z"
+    },
+    {
+      "source_id": "hr-naredba-2026-12-08",
+      "jurisdictions": [
+        "HR"
+      ],
+      "role": "PRIMARY",
+      "authority": "Narodne novine",
+      "connector": "official-http",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2009_06_64_1440.html",
+      "reviewed_sha256": "f75154ae352c28ea66da76712b81d1aefe99d2228aa702595226418b193e6ff5",
+      "reviewed_at": "2026-12-08T00:35:33.000Z",
+      "licence": null,
+      "state": "CHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2009_06_64_1440.html",
+      "raw_sha256": "7464ce6705b3d345389e992712177db3de39a40642ab2f921b423fc12510c0fa",
+      "text_sha256": "b3baee568e1c22f4e63ee509b429fc253e36834b0e48c3308b76916253b1a0be",
+      "normalizer_version": 2,
+      "byte_length": 30376,
+      "checked_at": "2026-12-08T08:31:04.414Z"
+    },
+    {
+      "source_id": "hr-blagdani-2026-12-08",
+      "jurisdictions": [
+        "HR"
+      ],
+      "role": "PRIMARY",
+      "authority": "Narodne novine",
+      "connector": "official-http",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html",
+      "reviewed_sha256": "543574a11b6e7e4c9a968ddc26e5ddb802e765f5e0d890186b9a7ca837a3b4bc",
+      "reviewed_at": "2026-12-08T00:35:34.000Z",
+      "licence": null,
+      "state": "CHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html",
+      "raw_sha256": "d840e50dfab3317968545063759cd56e40851af29f1bb4e2a9ab286106582d8d",
+      "text_sha256": "2cdf84684eb681fcd9372b4e60ab861250c4dd7e2a1af2772c00c5cdd77ad9bc",
+      "normalizer_version": 2,
+      "byte_length": 65619,
+      "checked_at": "2026-12-08T08:31:05.536Z"
+    },
+    {
+      "source_id": "lu-police-2026-12-08",
+      "jurisdictions": [
+        "LU"
+      ],
+      "role": "PRIMARY",
+      "authority": "Police Grand-Ducale",
+      "connector": "official-http",
+      "url": "https://police.public.lu/en/legislation/code-de-la-route/routiers-poids-lourds1.html",
+      "reviewed_sha256": "8f3700b16add41fe3b2ebb247fcf551e900ba6b1de4d331c14b07453c462bc0c",
+      "reviewed_at": "2026-12-08T00:35:35.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "text/html",
+      "final_url": "https://police.public.lu/en/legislation/code-de-la-route/routiers-poids-lourds1.html",
+      "raw_sha256": "8f3700b16add41fe3b2ebb247fcf551e900ba6b1de4d331c14b07453c462bc0c",
+      "text_sha256": "de7aba9d348ddf83525282b3a4238fd0390c4653e3af77ad04be88a08925a1cd",
+      "normalizer_version": 2,
+      "byte_length": 64161,
+      "checked_at": "2026-12-08T08:31:06.897Z"
+    },
+    {
+      "source_id": "gr-fek-912b-2026-2026-12-08",
+      "jurisdictions": [
+        "GR"
+      ],
+      "role": "PRIMARY",
+      "authority": "Εθνικό Τυπογραφείο (ΦΕΚ)",
+      "connector": "official-http",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260200912.pdf",
+      "reviewed_sha256": "31404788b69181136c1e4715dfb53aec864bc2e3d36fd502ddc6e3301ee150b3",
+      "reviewed_at": "2026-12-08T00:35:37.000Z",
+      "licence": null,
+      "state": "UNCHANGED",
+      "since_last_run": "FIRST_RUN",
+      "previous_checked_at": null,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "final_url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260200912.pdf",
+      "raw_sha256": "31404788b69181136c1e4715dfb53aec864bc2e3d36fd502ddc6e3301ee150b3",
+      "text_sha256": "c6f4f5f54e8e35f363d91b75938d6f6f9c1aee451e9475e82125caff970c9db7",
+      "normalizer_version": 2,
+      "byte_length": 739347,
+      "checked_at": "2026-12-08T08:31:07.429Z"
     }
   ]
 }
