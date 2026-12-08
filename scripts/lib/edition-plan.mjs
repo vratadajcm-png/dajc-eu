@@ -21,8 +21,9 @@ export function editionPlan({ now = new Date(), targetWeek = '' } = {}) {
   const late = now > publicationSlot;
   return {
     targetWeek: isoWeekLabel(targetDate), targetDate, publicationSlot, late,
-    // Never backdate a delayed edition to its missed release slot.
-    publishedAt: (late ? now : publicationSlot).toISOString(), preparedAt: now.toISOString(),
+    // Never backdate a delayed edition to its missed release slot. Whole seconds: RSS (RFC 822) cannot carry
+    // milliseconds, and the public verification compares the feed with this value.
+    publishedAt: (late ? new Date(Math.floor(now.getTime() / 1000) * 1000) : publicationSlot).toISOString(), preparedAt: now.toISOString(),
     findingsWeeks: [...new Set([isoWeekLabel(publicationSlot), isoWeekLabel(now)])],
   };
 }
