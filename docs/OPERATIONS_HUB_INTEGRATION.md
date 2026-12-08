@@ -35,6 +35,8 @@ Kód:
     "current_month": { "month": "2026-12", "state": "…", "counts": {…}, "verified": [], "partial": [],
                        "awaiting_official_publication": [], "stale": [], "review_due": [] },
     "next_month":    { …stejně…, "days_until_start": 24 },
+    "following_month": { …stejně…, "days_until_boundary": 24, "review_required_now": false },
+                                                                // od 1. dne příštího měsíce už v horizontu
     "verified_jurisdictions": ["CH", "CZ", …],                  // coverage_complete na operačním horizontu
     "verified_through": { "CZ": "2027-02-28", … },              // ověřené období každé ověřené jurisdikce
     "verified_rules": 0,                                        // ACTIVE + PRIMARY_VERIFIED pravidla
@@ -67,7 +69,7 @@ Kód:
 | stav blokace a důvod | `weekly.block` → Hub čte otevřenou issue „[Weekly BLOCKED] <edition>“ a její běh (už to umí). Web blokaci vidět nemůže. |
 | ověřené jurisdikce | `driving_bans.verified_jurisdictions`, `current_month.verified`, `next_month.verified` |
 | ověřené zákazy | `verified_rules`, `upcoming_verified_events` |
-| ověřené období | `verified_through` (pro každou jurisdikci), `current_month`, `next_month`; výhled jen `outlook_metric` |
+| ověřené období | `verified_through` (pro každou jurisdikci), `current_month`, `next_month`, `following_month` (musí být zkontrolovaný před začátkem příštího měsíce); výhled jen `outlook_metric` |
 | stáří dat | `data_age.oldest_check_age_days`, `data_age.last_full_registry_sweep` |
 | poslední úspěšná kontrola | `last_recorded_review` (nejnovější záznam `review_log`, nikdy z budoucnosti) |
 | čekající rozhodnutí vlastníka | `pending_owner_decisions` (s `as_of`) |
@@ -93,7 +95,7 @@ jako přesná specifikace pro PR v tom repozitáři:
    Stav nálezu:
    - `blocked = gate.result === 'FAIL'`,
    - `outcome = driving_bans.state`,
-   - detail z `current_month` a `next_month`.
+   - detail z `current_month`, `next_month` a `following_month`.
 
    Počty `checked` a `complete` z `jurisdiction_reviews` nahradit
    `verified_jurisdictions.length` a `current_month.counts`.
