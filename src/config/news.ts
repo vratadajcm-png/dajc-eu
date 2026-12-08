@@ -56,9 +56,10 @@ export function formatEuOversizeLaunchDate(): string {
 
 /**
  * Whether a news entry is public at `now`. EU Oversize Weekly articles are
- * committed ahead of their Friday 12:00 Europe/Prague slot with that instant
- * as `publishedAt`, and must stay hidden until then - see
- * docs/NEWS_AUTOMATION.md "Thursday preparation, Friday 12:00 release".
+ * committed ahead of their Friday Europe/Prague release slot (12:00 until
+ * 4 December 2026, 13:00 from 11 December 2026) with that instant as
+ * `publishedAt`, and must stay hidden until then - see
+ * docs/NEWS_AUTOMATION.md "Thursday preparation, Friday release".
  */
 export function isNewsEntryPublic(
   data: { status: 'draft' | 'published'; publishedAt: Date },
@@ -151,18 +152,23 @@ const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 
 
 /**
  * The release instant an EU Oversize Weekly announces in its "Next EU
- * Oversize Weekly" section: 12:00 Europe/Prague on that date (10:00 or
- * 11:00 UTC depending on CEST/CET), or null when there is no such section.
+ * Oversize Weekly" section: the stated "at HH:MM" Europe/Prague time on that
+ * date (13:00 from 11 December 2026; editions before that announced 12:00,
+ * which stays the default when no time is written), or null when there is no
+ * such section.
  */
 export function parseNextEditionDate(markdown: string | undefined): Date | null {
   const section = String(markdown || '').match(/^##\s*Next EU Oversize Weekly\s*\n+([^\n]+)/im)?.[1] || '';
   const m = section.match(/(\d{1,2})\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{4})/i);
   if (!m) return null;
   const [day, month, year] = [Number(m[1]), MONTHS.indexOf(m[2].toLowerCase()), Number(m[3])];
-  const pragueHour = (date: Date) => Number(new Intl.DateTimeFormat('en-GB', { timeZone: NEWS_TIME_ZONE, hour: '2-digit', hourCycle: 'h23' }).format(date));
-  for (const utcHour of [10, 11]) {
-    const candidate = new Date(Date.UTC(year, month, day, utcHour, 0, 0));
-    if (pragueHour(candidate) === 12) return candidate;
+  const time = section.match(/\bat\s+([01]?\d|2[0-3]):([0-5]\d)\b/i);
+  const [hour, minute] = time ? [Number(time[1]), Number(time[2])] : [12, 0];
+  const pragueTime = (date: Date) => new Intl.DateTimeFormat('en-GB', { timeZone: NEWS_TIME_ZONE, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(date);
+  const wanted = `${String(hour).padStart(2, '0')}:${String(minute).padStart(2, '0')}`;
+  for (const offset of [1, 2]) {
+    const candidate = new Date(Date.UTC(year, month, day, hour - offset, minute, 0));
+    if (pragueTime(candidate) === wanted) return candidate;
   }
   return null;
 }

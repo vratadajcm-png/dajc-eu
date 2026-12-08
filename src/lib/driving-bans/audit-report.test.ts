@@ -12,7 +12,8 @@ const CANONICAL = 'data/driving-bans/canonical.json';
 const sha = (file: string) => createHash('sha256').update(readFileSync(file)).digest('hex');
 
 describe('extended Driving Bans audit', () => {
-  it('reports the technical check separately from legal review and never touches canonical data', () => {
+  // Runs the full audit CLI in a separate Node process over the whole registry.
+  it('reports the technical check separately from legal review and never touches canonical data', { timeout: 30_000 }, () => {
     const before = sha(CANONICAL);
     const root = mkdtempSync(join(tmpdir(), 'dajc-audit-'));
     try {

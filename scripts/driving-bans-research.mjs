@@ -9,8 +9,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { dajcCoverageCodes, isTrackedJurisdiction } from '../config/europe-coverage.mjs';
-import { officialAuthorityDomains } from '../config/official-authority-domains.mjs';
-import { drivingBanSourceCatalog } from '../config/driving-ban-sources/index.mjs';
+import { drivingBanSourceCatalog, drivingBanResearchDomains } from '../config/driving-ban-sources/index.mjs';
 import { getDrivingBansSnapshot, canonicalDrivingBans } from '../config/driving-ban-calendars/runtime.mjs';
 import { assertSweepRequest, publicationWindow } from '../src/lib/driving-bans/core.mjs';
 import { verifyAuditLog } from '../src/lib/driving-bans/evidence-store.mjs';
@@ -47,7 +46,7 @@ async function run() {
   const orchestrator = createResearchOrchestrator({ env: process.env, ledgerFile: join(research.root, 'ledger.json'), clock: () => new Date() });
   const report = await runResearch({
     jurisdictions: codes, mode: values.mode, window: { from: window.from, to: window.to }, now, rawCanonical: rawCanonical(), snapshot: getDrivingBansSnapshot(now),
-    catalogEntries: drivingBanSourceCatalog.entries, authorityDomains: officialAuthorityDomains, orchestrator, store: research,
+    catalogEntries: drivingBanSourceCatalog.entries, authorityDomains: drivingBanResearchDomains, orchestrator, store: research,
     fetchDocument: (url, allowedHosts) => safeFetch(url, { allowedHosts }), leadUrls: values.url, maxDocuments: Number(values['max-documents']), useSearch: !values['no-search'],
   });
   print({ run_id: report.run_id, statement: report.statement, technical: report.technical.status, ai: report.ai_analysis.status, cost_usd: report.cost_usd, drafts: report.drafts, report: join(research.root, 'runs', `${report.run_id}.json`) });
@@ -64,7 +63,7 @@ async function demo() {
   const ai = createMockAiFetch({ brain: { extract: ({ key }) => key === 'cz-new-rule' ? extraction([extractedRule()]) : extraction([], { document_relevance: 'NOT_RELEVANT' }) } });
   const web = fixtureWeb({ [URLS.measure]: { body: DOCUMENTS.measure } }, { clock: () => clock });
   const orchestrator = createOrchestrator({ providers: createProviders({ env, fetchFn: ai.fetchFn }), routes: routesFromEnv(env), limits: limitsFromEnv(env), ledger: createLedger({ clock: () => clock }), clock: () => clock, sleep: async () => {} });
-  const report = await runResearch({ jurisdictions: ['CZ'], mode: 'urgent', window: { from: '2026-11-01', to: '2026-12-31' }, now: clock, rawCanonical: rawCanonical(), snapshot: getDrivingBansSnapshot(clock), catalogEntries: [], authorityDomains: officialAuthorityDomains, orchestrator, fetchDocument: web.fetchDocument, store: research, leadUrls: [URLS.measure], maxDocuments: 1, useSearch: false, synthetic: true });
+  const report = await runResearch({ jurisdictions: ['CZ'], mode: 'urgent', window: { from: '2026-11-01', to: '2026-12-31' }, now: clock, rawCanonical: rawCanonical(), snapshot: getDrivingBansSnapshot(clock), catalogEntries: [], authorityDomains: drivingBanResearchDomains, orchestrator, fetchDocument: web.fetchDocument, store: research, leadUrls: [URLS.measure], maxDocuments: 1, useSearch: false, synthetic: true });
   const evidenceStore = join(research.root, 'evidence-demo');
   const draft = report.drafts[0];
   const promoted = draft?.state === 'REVIEW_REQUIRED' ? promoteDraft({ researchStore: research, draftId: draft.draft_id, evidenceStore, reviewer: 'DAJC demo reviewer', reason: 'Synthetic walkthrough', legalVerifiedAt: '2026-11-02T07:30:00Z', reviewWindow: { from: '2026-11-01', to: '2026-12-31' }, confirmations: { legalEffective: { from: '2026-11-14', to: '2026-11-14' }, exceptionsComplete: true }, rawCanonical: rawCanonical(), now: clock }) : null;

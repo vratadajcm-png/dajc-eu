@@ -16,8 +16,9 @@ if (summary.mode !== 'validate' || summary.tracked !== dajcCoverageCount ||
 }
 const age = summary.sweep_age_days;
 const reviewedSpanOk = summary.active_window_reviewed === true;
-const recentEnough = typeof age === 'number' && Number.isFinite(age) && age >= 0 && age <= 8;
-const stale = !reviewedSpanOk || !recentEnough;
+// The month-based gate (current and next month separately) decides; a missing gate is treated as stale.
+const gate = summary.gate;
+const stale = !gate || !['PASS', 'WARN'].includes(gate.result);
 const result = {
   mode: 'technical_only',
   technical_check: 'TECHNICAL_CHECK_COMPLETE',
@@ -33,6 +34,11 @@ const result = {
   current_window: summary.window,
   reviewed_span: summary.reviewed_span,
   active_window_reviewed: reviewedSpanOk,
+  gate_result: gate?.result ?? 'MISSING',
+  current_month: gate?.current_month ?? null,
+  next_month: gate?.next_month ?? null,
+  following_month: gate?.following_month ?? null,
+  gate_reasons: gate?.reasons ?? ['GATE_MISSING'],
   last_sweep: summary.last_sweep,
   sweep_age_days: age,
   fully_verified_in_snapshot: summary.fully_verified,
@@ -51,7 +57,9 @@ const md = [
   '- Legal/source review performed: **NO**',
   '- Dataset: ' + result.dataset_version,
   '- Current public window: ' + (summary.window?.from || '?') + ' — ' + (summary.window?.to || '?'),
-  '- Reviewed span contains active window: **' + (reviewedSpanOk ? 'YES' : 'NO') + '**',
+  '- Thursday gate: **' + result.gate_result + '**' + ([...result.gate_reasons, ...(gate?.warnings ?? [])].length ? ' (' + [...result.gate_reasons, ...(gate?.warnings ?? [])].join('; ') + ')' : ''),
+  '- Current month ' + (gate?.current_month?.month || '?') + ': **' + (gate?.current_month?.state || 'UNKNOWN') + '**; next month ' + (gate?.next_month?.month || '?') + ': **' + (gate?.next_month?.state || 'UNKNOWN') + '**; following month ' + (gate?.following_month?.month || '?') + ' (public horizon reaches it in ' + (gate?.following_month?.days_until_boundary ?? '?') + ' days): **' + (gate?.following_month?.state || 'UNKNOWN') + '**',
+  '- Reviewed span contains the whole operational horizon for all 50: **' + (reviewedSpanOk ? 'YES' : 'NO') + '** (informational)',
   '- Last recorded sweep age: **' + (age === null ? 'unknown' : age + ' days') + '**',
   '- Operational trust: **' + result.operational_state + '**',
   '',

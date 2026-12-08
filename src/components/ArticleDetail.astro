@@ -4,6 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { formatNewsDate, isAnnouncedEditionMissing, isExpiredReference, isNewsEntryPublic, parseNextEditionDate } from '../config/news';
 import { socialImageForNews } from '../config/social-image';
 import { canonicalSiteUrl } from '../lib/site/canonical';
+import { pragueReleaseInstant } from '../../scripts/lib/next-publication.mjs';
 
 interface Props {
   entry: CollectionEntry<'eu-oversize'> | CollectionEntry<'platform'>;
@@ -24,6 +25,13 @@ const weeklyEditions = nextEdition
       .map((e) => e.data.publishedAt)
   : [];
 const nextEditionMissing = isAnnouncedEditionMissing(nextEdition, data.publishedAt, weeklyEditions, now);
+// The release time changed from 12:00 to 13:00 Europe/Prague on 11 December 2026: an earlier announcement of a
+// later edition is corrected here instead of rewriting the published article text.
+const scheduledRelease = nextEdition
+  ? (() => { const [y, m, d] = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Prague', year: 'numeric', month: '2-digit', day: '2-digit' }).format(nextEdition).split('-').map(Number); return pragueReleaseInstant(y, m, d); })()
+  : null;
+const releaseTimeChanged = Boolean(nextEdition && scheduledRelease && !nextEditionMissing && scheduledRelease.getTime() !== nextEdition.getTime());
+const releaseTimeLabel = scheduledRelease ? new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Prague', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZoneName: 'short' }).format(scheduledRelease) : '';
 // Only the on-demand eu-oversize pages can evaluate a date at request time.
 const archivedReference = entry.collection === 'eu-oversize' && isExpiredReference(data.validThrough, now);
 const updatedLabel = data.updatedAt ? formatNewsDate(data.updatedAt) : undefined;
@@ -75,6 +83,12 @@ const articleStructuredData = {
     <div class:list={['article__content', { 'article__content--next-missing': nextEditionMissing }]}>
       <Content />
     </div>
+
+    {releaseTimeChanged && nextEdition && (
+      <p class="article__notice" role="note" data-release-time-changed>
+        Schedule update: the edition announced for {formatNewsDate(nextEdition)} is released at {releaseTimeLabel}, Europe/Prague time.
+      </p>
+    )}
 
     {nextEditionMissing && nextEdition && (
       <p class="article__notice" role="note">

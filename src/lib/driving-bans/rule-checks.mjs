@@ -1,4 +1,4 @@
-import { expandRules, RESTRICTION_CLASSES, restrictionClassOf } from './core.mjs';
+import { expandRules, RESTRICTION_CLASSES, restrictionClassOf, ruleEnd } from './core.mjs';
 /**
  * Semantic checks over a hydrated canonical dataset, beyond the hard schema of
  * validateCanonical. Each finding names the workflow state it forces on a proposal
@@ -64,7 +64,7 @@ export function checkRules(data, { window = data.window } = {}) {
     if (rule.status === 'ACTIVE' && supersededBy.has(rule.ban_id)) findings.push(finding('SUPERSEDED_STILL_ACTIVE', 'REVIEW', null, rule, `Superseded by ${supersededBy.get(rule.ban_id)} but still marked ACTIVE`));
     const separate = SEPARATE_REGIMES[rule.jurisdiction];
     if (separate && rule.status === 'ACTIVE' && !(rule.regions || []).length && !rule.excluded_regions && (rule.roads || []).some(road => GENERIC_NETWORK.test(road))) findings.push(finding('NATIONAL_RULE_SEPARATE_REGIME', 'REVIEW', 'INSUFFICIENT_EVIDENCE', rule, `Country-wide rule must state whether it applies in ${separate.join(', ')} (regions or excluded_regions)`));
-    if (rule.verification_state === 'PRIMARY_VERIFIED' && rule.status === 'ACTIVE' && rule.valid_to >= window.from && rule.valid_from <= window.to && rule.review_window.to < window.to && rule.valid_to > rule.review_window.to) findings.push(finding('REVIEW_WINDOW_SHORTER_THAN_SPAN', 'INFO', null, rule, `Reviewed only to ${rule.review_window.to}; no events are published after that date`));
+    if (rule.verification_state === 'PRIMARY_VERIFIED' && rule.status === 'ACTIVE' && ruleEnd(rule) >= window.from && rule.valid_from <= window.to && rule.review_window.to < window.to && ruleEnd(rule) > rule.review_window.to) findings.push(finding('REVIEW_WINDOW_SHORTER_THAN_SPAN', 'INFO', null, rule, `Reviewed only to ${rule.review_window.to}; no events are published after that date`));
   }
 
   // Conflicting sources: the same road/region/direction/vehicle scope on the same day with different hours from different sources.

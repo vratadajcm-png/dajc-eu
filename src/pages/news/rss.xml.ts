@@ -2,7 +2,7 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { buildNewsRss, isNewsEntryPublic, NEWS_PAGE_CACHE_CONTROL } from '../../config/news';
 
-// On demand like /news, so a Weekly appears in the feed at its Friday 12:00
+// On demand like /news, so a Weekly appears in the feed at its Friday 13:00
 // Europe/Prague slot without a rebuild. Same visibility rules as /news:
 // drafts and hidden Platform/Ecosystem material never enter the feed.
 export const prerender = false;

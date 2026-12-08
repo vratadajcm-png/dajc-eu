@@ -12,6 +12,7 @@
     "test": "vitest run",
     "lint:driving-bans": "node scripts/lint-driving-bans.mjs",
     "driving-bans:audit": "node scripts/audit-driving-bans.mjs",
+    "driving-bans:writer-lock": "node scripts/driving-bans-writer-lock.mjs",
     "driving-bans:research": "node scripts/driving-bans-research.mjs",
     "driving-bans:research:demo": "node scripts/driving-bans-research.mjs demo",
     "driving-bans:sources": "node scripts/export-driving-ban-sources.mjs",

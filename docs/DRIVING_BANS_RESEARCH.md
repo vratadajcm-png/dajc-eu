@@ -16,7 +16,7 @@ nikdy nezapisuje.
 ## Tok
 
 ```
-Source Registry (PR 81), canonical.json, oficiální domény
+Source Registry (PR 81), canonical.json, oficiální domény, úřední sbírky zákonů
         │
  DISCOVERED ──► DOCUMENT_RETRIEVED ──► AI_EXTRACTED ──► AI_CROSS_CHECKED ──► DETERMINISTICALLY_VALIDATED ──► REVIEW_REQUIRED
    hledání       bezpečné stažení       extrakce s         jiný dodavatel       existující validace PR 82/83     návrh čeká
@@ -132,8 +132,18 @@ resp. za požadavek; čísla jsou jen příklad, platí ceník dodavatele).
 
 - Jen `https`, port 443, bez přihlašovacích údajů v URL, bez IP literálů.
 - Host musí patřit k jurisdikci: domény z `config/official-authority-domains.mjs`,
-  hosty PRIMARY zdrojů v `canonical.json` a PRIMARY záznamy Source Registry.
-  Výsledky hledání mimo tyto hosty se zahodí a spočítají v reportu.
+  úřední sbírky zákonů z `config/driving-ban-sources/official-legal-sources.mjs`
+  (sloučené v `drivingBanResearchDomains`), hosty PRIMARY zdrojů v `canonical.json`
+  a PRIMARY záznamy Source Registry včetně úředních výchozích míst (`OFFICIAL_SEED`).
+  Výsledky hledání mimo tyto hosty se zahodí a spočítají v reportu. Seznam pro
+  Oversize Weekly (`official-authority-domains.mjs`) se kvůli tomu nemění.
+- Úřední výchozí místa jdou ve výzkumu jako první, aby je limit dokumentů neodřízl.
+  Výchozí místo, které je jen JavaScriptová aplikace (e-Sbírka), přidá pouze svého
+  hosta; text čte člověk. Výchozí místo není právní důkaz: pravidlo z něj vznikne jen
+  jako návrh pro lidskou kontrolu (nebo pro PDF bránu tam, kde platí).
+- N-Lex, e-Justice, ITF/OECD, UNECE, soukromé sbírky, autokluby a přehledy od AI
+  jsou jen vodítka (`discovery_signposts`). Nikdy nejsou povoleným hostem ani zdrojem
+  a seznam „bez zákazu“ z nich nikdy nevytvoří stav NO_BAN.
 - Všechny DNS odpovědi musí být veřejné adresy; spojení se připne na ověřenou
   adresu (žádný DNS rebinding). Každé přesměrování se kontroluje znovu.
 - Povolené typy: HTML, PDF (kontrola `%PDF-`), JSON, XML, RSS/Atom, text.

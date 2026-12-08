@@ -21,6 +21,9 @@ export const ALLOWED_CONTENT_TYPES = Object.freeze({
   'application/atom+xml': 'XML_DATA', 'application/rss+xml': 'XML_DATA', 'text/plain': 'TEXT_EXCERPT',
 });
 
+/** Generic binary types accepted only when the body carries the PDF signature (see safeFetch). */
+export const GENERIC_BINARY_TYPES = Object.freeze(new Set(['application/octet-stream', 'binary/octet-stream']));
+
 export class FetchRejected extends Error {
   constructor(code, message) { super(message); this.name = 'FetchRejected'; this.code = code; }
 }
@@ -150,13 +153,17 @@ export async function safeFetch(rawUrl, { allowedHosts, resolve = systemResolve,
     if (response.status !== 200) return { ok: false, url: rawUrl, final_url: current.href, availability: 'SOURCE_UNAVAILABLE', code: 'HTTP_STATUS', http_status: response.status, redirects,
       snippet: Buffer.isBuffer(response.body) ? response.body.subarray(0, 4096).toString('utf8') : '' };
     const contentType = String(header(response.headers, 'content-type') || '').split(';')[0].trim().toLowerCase();
-    const kind = ALLOWED_CONTENT_TYPES[contentType];
-    if (!kind) return { ok: false, url: rawUrl, final_url: current.href, availability: 'REJECTED', code: 'CONTENT_TYPE_NOT_ALLOWED', message: `Content type ${contentType || 'missing'} is not processed`, redirects };
     const body = response.body;
+    // Some official publishers serve PDFs with a generic binary type (the Greek National Printing Office's ΦΕΚ
+    // storage sends application/octet-stream). Such a body is accepted only as a PDF and only with the PDF
+    // signature; any other generic binary stays rejected.
+    const sniffedPdf = GENERIC_BINARY_TYPES.has(contentType) && Buffer.isBuffer(body) && body.subarray(0, 5).toString('latin1') === '%PDF-';
+    const kind = ALLOWED_CONTENT_TYPES[contentType] ?? (sniffedPdf ? 'PDF' : undefined);
+    if (!kind) return { ok: false, url: rawUrl, final_url: current.href, availability: 'REJECTED', code: 'CONTENT_TYPE_NOT_ALLOWED', message: `Content type ${contentType || 'missing'} is not processed`, redirects };
     if (kind === 'PDF' && body.subarray(0, 5).toString('latin1') !== '%PDF-') return { ok: false, url: rawUrl, final_url: current.href, availability: 'REJECTED', code: 'NOT_A_PDF', message: 'Declared PDF without PDF signature', redirects };
     if (kind !== 'PDF' && body.includes(0)) return { ok: false, url: rawUrl, final_url: current.href, availability: 'REJECTED', code: 'BINARY_TEXT', message: 'Text document contains NUL bytes', redirects };
     return {
-      ok: true, url: rawUrl, final_url: current.href, http_status: 200, availability: 'REACHABLE', content_type: contentType, kind, bytes: body,
+      ok: true, url: rawUrl, final_url: current.href, http_status: 200, availability: 'REACHABLE', content_type: contentType, ...(sniffedPdf ? { content_type_sniffed: 'application/pdf' } : {}), kind, bytes: body,
       byte_length: body.length, sha256: createHash('sha256').update(body).digest('hex'), retrieved_at: clock().toISOString(),
       last_modified: header(response.headers, 'last-modified'), etag: header(response.headers, 'etag'), content_language: header(response.headers, 'content-language'),
       charset: /charset=([^;]+)/i.exec(String(header(response.headers, 'content-type') || ''))?.[1]?.trim().toLowerCase() ?? null, redirects,
