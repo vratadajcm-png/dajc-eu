@@ -295,15 +295,26 @@ async function fetchWithTimeout(url, timeoutMs, accept) {
 }
 
 // Reads at most `limit` bytes of a response body; a larger body is rejected without buffering the rest.
-async function readBounded(res, limit) {
+export async function readBounded(res, limit, timeoutMs = FETCH_TIMEOUT_MS) {
   const declared = Number(res.headers.get('content-length') || 0);
   if (declared > limit) throw new Error('PDF source rejected: exceeds safe size');
-  if (!res.body?.getReader) return Buffer.from(await res.arrayBuffer());
+  if (!res.body?.getReader) {
+    const whole = Buffer.from(await res.arrayBuffer());
+    if (whole.byteLength > limit) throw new Error('PDF source rejected: exceeds safe size');
+    return whole;
+  }
   const reader = res.body.getReader();
   const chunks = [];
   let total = 0;
+  const deadline = Date.now() + timeoutMs;
   for (;;) {
-    const { done, value } = await reader.read();
+    let timer;
+    const stalled = new Promise((_, reject) => { timer = setTimeout(() => reject(Object.assign(new Error('timeout'), { name: 'AbortError' })), Math.max(0, deadline - Date.now())); });
+    let chunk;
+    try { chunk = await Promise.race([reader.read(), stalled]); }
+    catch (err) { await reader.cancel().catch(() => {}); throw err; }
+    finally { clearTimeout(timer); }
+    const { done, value } = chunk;
     if (done) break;
     total += value.byteLength;
     if (total > limit) { await reader.cancel().catch(() => {}); throw new Error('PDF source rejected: exceeds safe size'); }

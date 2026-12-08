@@ -4,7 +4,7 @@
  * never refreshes timestamps and never produces NO_BAN.
  */
 import assert from 'node:assert/strict';
-import { includesWindow, isDate, shiftDate } from './core.mjs';
+import { includesWindow, isDate, ruleEnd, shiftDate } from './core.mjs';
 
 export const MONTH_GATE_STATES = Object.freeze(['COMPLETE', 'PARTIAL', 'UNVERIFIED', 'STALE']);
 export const GATE_RESULTS = Object.freeze(['PASS', 'WARN', 'FAIL']);
@@ -30,12 +30,20 @@ export function lastScheduledSlot(cron, now) {
 
 const monthEnd = date => { const [y, m] = date.split('-').map(Number); return new Date(Date.UTC(y, m, 0)).toISOString().slice(0, 10); };
 
-/** Jurisdictions whose verified bans are published: a gap in their review is an outage, not a known blind spot. */
-export function maintainedJurisdictions(data) {
-  return new Set(data.rules.filter(r => r.status === 'ACTIVE' && r.verification_state === 'PRIMARY_VERIFIED' && (r.restriction_class ?? 'LEGAL_DRIVING_BAN') === 'LEGAL_DRIVING_BAN').map(r => r.jurisdiction));
+/**
+ * Jurisdictions for which DAJC publishes a verified claim in a period: a verified legal-ban rule still legally valid
+ * in it, a PRIMARY_VERIFIED jurisdiction, or a verified NO_BAN. A gap in their review is an outage, not a known blind
+ * spot. A jurisdiction whose only verified rules have legally ended (e.g. a past season) is not maintained.
+ */
+export function maintainedJurisdictions(data, period = null) {
+  const from = period?.from ?? '0000-01-01';
+  const codes = data.rules.filter(r => r.status === 'ACTIVE' && r.verification_state === 'PRIMARY_VERIFIED' && (r.restriction_class ?? 'LEGAL_DRIVING_BAN') === 'LEGAL_DRIVING_BAN' && ruleEnd(r) >= from).map(r => r.jurisdiction);
+  for (const row of data.jurisdictions) if (row.verification_state === 'PRIMARY_VERIFIED') codes.push(row.jurisdiction);
+  return new Set(codes);
 }
 
-function classifyMonth(view, maintained, period, { canBeStale }) {
+function classifyMonth(view, data, period, { canBeStale }) {
+  const maintained = maintainedJurisdictions(data, period);
   const rows = view.jurisdictions.map(row => {
     const entry = row.monthly_coverage.find(m => m.from === period.from);
     assert(entry, `Missing monthly coverage ${row.jurisdiction} ${period.from}`);
@@ -59,6 +67,7 @@ function classifyMonth(view, maintained, period, { canBeStale }) {
     review_due: canBeStale ? [] : unreviewed,
     source_unavailable: pick(r => r.source_unavailable),
     events: rows.reduce((sum, r) => sum + r.event_count, 0),
+    maintained: [...maintained].sort(),
     known_gaps: Object.fromEntries(rows.filter(r => maintained.has(r.jurisdiction) && r.status !== 'VERIFIED' && r.failures.length).map(r => [r.jurisdiction, r.failures])),
   };
 }
@@ -75,15 +84,14 @@ export function evaluateThursdayGate(view, data, { runAt, slot = runAt, maxSweep
   assert(Number.isFinite(maxSweepAgeDays) && maxSweepAgeDays > 0 && Number.isInteger(nextMonthDueDays) && nextMonthDueDays >= 0, 'Invalid gate limits');
   const horizon = view.operational_horizon;
   assert(isDate(horizon?.from) && isDate(horizon?.to), 'Snapshot without operational horizon');
-  const maintained = maintainedJurisdictions(data);
   const currentPeriod = { from: horizon.from, to: monthEnd(horizon.from) };
   const nextPeriod = { from: shiftDate(currentPeriod.to, 1), to: monthEnd(shiftDate(currentPeriod.to, 1)) };
   // Only the slot's own Prague-local date decides whether the next month is due: a run delayed past midnight or
   // past a month boundary must not move the evaluated period.
   const daysToNextMonth = Math.round((Date.parse(`${nextPeriod.from}T00:00:00Z`) - Date.parse(`${horizon.from}T00:00:00Z`)) / DAY);
   const nextDue = daysToNextMonth <= nextMonthDueDays;
-  const current = classifyMonth(view, maintained, currentPeriod, { canBeStale: true });
-  const next = { ...classifyMonth(view, maintained, nextPeriod, { canBeStale: nextDue }), days_until_start: daysToNextMonth, due: nextDue };
+  const current = classifyMonth(view, data, currentPeriod, { canBeStale: true });
+  const next = { ...classifyMonth(view, data, nextPeriod, { canBeStale: nextDue }), days_until_start: daysToNextMonth, due: nextDue };
   // Sweep freshness: the least recently checked jurisdiction decides, and a check recorded after the run is unknown.
   const checks = view.jurisdictions.map(j => (j.last_checked && Date.parse(j.last_checked) <= runAt.getTime()) ? j.last_checked : null);
   const unknownChecks = view.jurisdictions.filter((_, i) => checks[i] === null).map(j => j.jurisdiction);
@@ -104,7 +112,7 @@ export function evaluateThursdayGate(view, data, { runAt, slot = runAt, maxSweep
     result: reasons.length ? 'FAIL' : warnings.length ? 'WARN' : 'PASS',
     reasons, warnings,
     evaluated_slot: slot.toISOString(), run_at: runAt.toISOString(), delay_minutes: Math.round((runAt.getTime() - slot.getTime()) / 60000),
-    dataset_version: view.dataset_version, maintained_jurisdictions: [...maintained].sort(),
+    dataset_version: view.dataset_version,
     current_month: current, next_month: next, sweep,
     outlook_metric: { note: 'Metric only: later months often await annual instruments; never a gate condition and never NO_BAN.', months: outlook },
     legal_review_performed: false,

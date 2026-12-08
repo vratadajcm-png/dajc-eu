@@ -80,10 +80,14 @@ function pragueParts(date) {
 
 /** The UTC instant of `hour`:00 Europe/Prague on the given calendar date (CET or CEST). */
 export function pragueLocalHour(year, month, day, hour) {
-  // Start from the CEST guess and shift by the observed difference (CET is one hour later in UTC).
-  const guess = new Date(Date.UTC(year, month - 1, day, hour - 2, 0, 0));
-  const local = pragueParts(guess);
-  return new Date(guess.getTime() - ((local.hour - hour) * 60 + local.minute) * 60_000);
+  // Correct a CET guess by the full observed local date-time difference (works across midnight and DST).
+  const target = Date.UTC(year, month - 1, day, hour, 0, 0);
+  let t = target - 3_600_000;
+  for (let i = 0; i < 2; i += 1) {
+    const local = pragueParts(new Date(t));
+    t += target - Date.UTC(local.year, local.month - 1, local.day, local.hour, local.minute);
+  }
+  return new Date(t);
 }
 
 /** The UTC instant of 12:00 Europe/Prague on the given calendar date (CET or CEST). */

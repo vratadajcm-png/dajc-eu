@@ -27,7 +27,10 @@ try {
     const cmp = api(`repos/${repo}/compare/${encodeURIComponent(base)}...${pr.head.sha}`);
     const files = cmp.files || [];
     if (files.length >= 300) throw new Error(`PR #${pr.number}: compare lists 300+ files; cannot prove it leaves the registry untouched`);
-    return { number: pr.number, draft: pr.draft, title: pr.title, url: pr.html_url, changes_registry: files.some(f => f.filename === REGISTRY_PATH || f.previous_filename === REGISTRY_PATH), last_commit_at: cmp.commits?.at(-1)?.commit?.committer?.date ?? pr.updated_at };
+    const changes = files.some(f => f.filename === REGISTRY_PATH || f.previous_filename === REGISTRY_PATH);
+    // The compare list stops at 250 commits: read the head commit itself for the lock age.
+    const head = changes ? api(`repos/${repo}/commits/${pr.head.sha}`) : null;
+    return { number: pr.number, draft: pr.draft, title: pr.title, url: pr.html_url, changes_registry: changes, last_commit_at: head?.commit?.committer?.date ?? null };
   });
   const lock = evaluateWriterLock(rows, { now: new Date(), ttlHours, self });
   console.log(JSON.stringify({ repo, base, open_prs: rows.length, ...lock }, null, 2));

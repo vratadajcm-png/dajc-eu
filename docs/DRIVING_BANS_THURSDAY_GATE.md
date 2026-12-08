@@ -20,7 +20,7 @@ Měsíc dostane jeden stav pro celý registr (50 jurisdikcí):
 | `COMPLETE` | všech 50 jurisdikcí je pro měsíc VERIFIED |
 | `PARTIAL` | aspoň jedna je VERIFIED, PARTIAL nebo AWAITING_OFFICIAL_PUBLICATION |
 | `UNVERIFIED` | žádná ověřená data |
-| `STALE` | jurisdikce se zveřejněnými ověřenými zákazy nemá měsíc zkontrolovaný (`reviewed_through`) a měsíc nečeká na úřední předpis |
+| `STALE` | jurisdikce, za kterou DAJC pro měsíc něco tvrdí (ověřené pravidlo s právní platností v měsíci, jurisdikce PRIMARY_VERIFIED nebo ověřený NO_BAN), nemá měsíc zkontrolovaný (`reviewed_through`) a měsíc nečeká na úřední předpis |
 
 Pro každý měsíc jsou v gate.json i seznamy jurisdikcí podle stavu, počet událostí
 a známé mezery (`coverage_failures`).
@@ -40,6 +40,14 @@ Výsledek:
 12měsíční výhled je v `outlook_metric` jen jako metrika. Pozdější měsíce často
 čekají na roční předpisy (FR, IT, ES, BG, GR), takže z výhledu nikdy neplyne
 podmínka brány ani NO_BAN.
+
+Jurisdikce, jejíž jediná ověřená pravidla právně skončila, se do brány nepočítá, protože za ni nic nezveřejňujeme. Například ME: sezónní pravidla skončila na podzim 2026.
+
+Na současných datech (r10) to vychází takto:
+
+- 10., 17. a 24. 12. a 31. 12. 2026: PASS, pokud proběhne čtvrteční kontrola.
+- 18. 2. 2027: WARN, protože březen ještě není zkontrolovaný.
+- 25. 2. 2027: FAIL, pokud březen do té doby nebude zkontrolovaný.
 
 ## 2. Zpožděný běh
 

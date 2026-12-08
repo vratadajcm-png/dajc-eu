@@ -41,19 +41,27 @@ export function drivingBansStatus(data, coverage, now) {
 
 /** @param editions [{ targetWeek, slug, status, publishedAt: Date }] of the eu-oversize collection */
 export function weeklyStatus(editions, now, { siteUrl = 'https://www.dajc.eu' } = {}) {
-  const slot = publicationSlotFor(now);
-  const edition = isoWeekLabel(targetWeekDateFor(slot));
   const isPublic = e => e.status === 'published' && e.publishedAt.getTime() <= now.getTime();
   const weekly = editions.filter(e => /^\d{4}-W\d{2}$/.test(e.targetWeek || ''));
   const url = e => `${siteUrl}/news/eu-oversize/${e.slug}`;
+  // The latest slot already due (a missed edition stays OVERDUE until it is published) and the next slot ahead.
+  const slot = publicationSlotFor(now);
+  const dueSlot = slot.getTime() <= now.getTime() ? slot : publicationSlotFor(new Date(slot.getTime() - 7 * DAY));
+  const nextSlot = slot.getTime() > now.getTime() ? slot : publicationSlotFor(new Date(slot.getTime() + 7 * DAY));
+  const describe = at => {
+    const edition = isoWeekLabel(targetWeekDateFor(at));
+    const entry = weekly.find(e => e.targetWeek === edition) || null;
+    const due = at.getTime() <= now.getTime();
+    const state = entry && isPublic(entry) ? 'PUBLISHED' : entry?.status === 'published' ? 'PREPARED_NOT_YET_PUBLIC' : due ? 'OVERDUE' : 'SCHEDULED';
+    return { edition, publish_at: at.toISOString(), state, url: entry ? url(entry) : null, published_at: entry && isPublic(entry) ? entry.publishedAt.toISOString() : null, late_minutes: entry && isPublic(entry) ? Math.max(0, Math.round((entry.publishedAt.getTime() - at.getTime()) / 60000)) : null };
+  };
   const last = weekly.filter(isPublic).sort((a, b) => a.targetWeek.localeCompare(b.targetWeek) || a.publishedAt - b.publishedAt).at(-1) || null;
-  const current = weekly.find(e => e.targetWeek === edition) || null;
-  const due = slot.getTime() <= now.getTime();
-  const state = current && isPublic(current) ? 'PUBLISHED' : current?.status === 'published' ? 'PREPARED_NOT_YET_PUBLIC' : due ? 'OVERDUE' : 'SCHEDULED';
+  const latestDue = describe(dueSlot);
   return {
-    current_edition: { edition, publish_at: slot.toISOString(), state, url: current ? url(current) : null, published_at: current && isPublic(current) ? current.publishedAt.toISOString() : null, late_minutes: current && isPublic(current) ? Math.max(0, Math.round((current.publishedAt.getTime() - slot.getTime()) / 60000)) : null },
+    latest_due_edition: latestDue,
+    next_edition: describe(nextSlot),
     last_published: last ? { edition: last.targetWeek, url: url(last), published_at: last.publishedAt.toISOString(), age_days: Math.round((now.getTime() - last.publishedAt.getTime()) / DAY * 10) / 10 } : null,
-    block: { state: 'NOT_OBSERVABLE_FROM_SITE', source: 'GitHub issue titled "[Weekly BLOCKED] ' + edition + '" in vratadajcm-png/dajc-eu', note: 'Editorial block state and reason live in GitHub Issues/Actions; a missing article after publish_at is OVERDUE here.' },
+    block: { state: 'NOT_OBSERVABLE_FROM_SITE', source: 'GitHub issue titled "[Weekly BLOCKED] ' + latestDue.edition + '" in vratadajcm-png/dajc-eu', note: 'Editorial block state and reason live in GitHub Issues/Actions; a missing article after publish_at is OVERDUE here.' },
     schedule: 'Fridays 13:00 Europe/Prague from 11 December 2026 (12:00 before); the article page is cached up to 120 s, this endpoint is not cached.',
   };
 }

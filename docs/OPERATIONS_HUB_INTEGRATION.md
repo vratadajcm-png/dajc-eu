@@ -46,9 +46,12 @@ Kód:
     "outlook_metric": [{ "month": "2027-03", "verified": 0, "partial": 2, "awaiting_official_publication": 6, "unverified": 42 }]
   },
   "weekly": {
-    "current_edition": { "edition": "2026-W51", "publish_at": "2026-12-11T12:00:00.000Z",
-                         "state": "SCHEDULED | PREPARED_NOT_YET_PUBLIC | PUBLISHED | OVERDUE",
-                         "url": null, "published_at": null, "late_minutes": null },
+    // poslední slot, který už nastal; chybějící vydání zůstává OVERDUE, dokud nevyjde
+    "latest_due_edition": { "edition": "2026-W50", "publish_at": "ISO", "state": "PUBLISHED | OVERDUE | PREPARED_NOT_YET_PUBLIC",
+                            "url": "…", "published_at": "ISO", "late_minutes": 1726 },
+    // nejbližší budoucí slot (pátek 13:00 Europe/Prague)
+    "next_edition":       { "edition": "2026-W51", "publish_at": "2026-12-11T12:00:00.000Z",
+                            "state": "SCHEDULED | PREPARED_NOT_YET_PUBLIC", "url": null, "published_at": null, "late_minutes": null },
     "last_published": { "edition": "2026-W50", "url": "…", "published_at": "ISO", "age_days": 2.7 },
     "block": { "state": "NOT_OBSERVABLE_FROM_SITE", "source": "GitHub issue \"[Weekly BLOCKED] 2026-W51\"" }
   },
@@ -60,7 +63,7 @@ Kód:
 
 | Požadavek | Pole |
 |---|---|
-| vydané vydání Weekly | `weekly.last_published`, `weekly.current_edition.state/published_at/late_minutes` |
+| vydané vydání Weekly | `weekly.last_published`, `weekly.latest_due_edition.state/published_at/late_minutes`, `weekly.next_edition` |
 | stav blokace a důvod | `weekly.block` → Hub čte otevřenou issue „[Weekly BLOCKED] <edition>“ a její běh (už to umí). Web blokaci vidět nemůže. |
 | ověřené jurisdikce | `driving_bans.verified_jurisdictions`, `current_month.verified`, `next_month.verified` |
 | ověřené zákazy | `verified_rules`, `upcoming_verified_events` |
@@ -103,9 +106,9 @@ jako přesná specifikace pro PR v tom repozitáři:
    `stale-while-revalidate=60`, takže až 120 s po vydání může CDN vracet starou
    verzi.
    - Kontrolu dostupnosti plánovat nejdříve ve 13:05.
-   - Pro stav použít `weekly.current_edition.state` z tohoto endpointu, který se
+   - Pro stav použít `weekly.latest_due_edition.state` z tohoto endpointu, který se
      nekešuje.
-   - `due` v Hubu počítat ze `weekly.current_edition.publish_at`, ne z vlastního
+   - `due` v Hubu počítat ze `weekly.latest_due_edition.publish_at` a `weekly.next_edition.publish_at`, ne z vlastního
      odhadu.
 4. **`ops/run-public-check.mjs`:** `endpoint = 'https://hub.example.invalid/api/sync'` je
    zástupná adresa. Synchronizace tak nemůže nic doručit. Skutečnou URL nasazeného

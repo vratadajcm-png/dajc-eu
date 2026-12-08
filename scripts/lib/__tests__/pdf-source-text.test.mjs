@@ -1,6 +1,6 @@
 import { describe, expect, it, vi, afterEach } from 'vitest';
 import { extractPdfSourceText, MAX_PDF_SOURCE_BYTES } from '../pdf-source-text.mjs';
-import { extractDetailText, fetchTextWithRetry } from '../fetch-source.mjs';
+import { extractDetailText, fetchTextWithRetry, readBounded } from '../fetch-source.mjs';
 
 const validPdfStub = Buffer.concat([Buffer.from('%PDF-1.4\n', 'ascii'), Buffer.alloc(256, 32)]);
 const enough = 'Polish Ministry of Infrastructure official notice. Drivers with ADR tank certificates transporting LPG domestically in tank vehicles may drive up to 11 hours daily and 60 hours weekly. The 6 November to 6 December 2026 interval is explicit.';
@@ -58,5 +58,11 @@ describe('bounded original PDF evidence (not model prose)', () => {
     expect(result).toMatchObject({ ok: false });
     expect(result.error).toMatch(/exceeds safe size/);
     expect(calls).toBe(1);
+  });
+
+  it('a PDF body that stalls after the headers times out instead of hanging the run', async () => {
+    const body = new ReadableStream({ start(c) { c.enqueue(Buffer.from('%PDF-1.4 partial')); } });
+    const res = new Response(body, { status: 200, headers: { 'content-type': 'application/pdf' } });
+    await expect(readBounded(res, 1024 * 1024, 50)).rejects.toThrow(/timeout/);
   });
 });

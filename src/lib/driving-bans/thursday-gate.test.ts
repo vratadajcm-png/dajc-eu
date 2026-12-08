@@ -27,28 +27,41 @@ describe('scheduled slot', () => {
 });
 
 describe('Thursday gate: current and next month separately', () => {
-  it('maintained jurisdictions are those with published verified bans', () => {
-    const m = maintainedJurisdictions(canonicalDrivingBans);
+  const dec = { from: '2026-12-01', to: '2026-12-31' };
+  it('maintained = verified rules still legally valid in the month, PRIMARY_VERIFIED jurisdictions or verified NO_BAN', () => {
+    const m = maintainedJurisdictions(canonicalDrivingBans, dec);
     for (const code of ['AT', 'CH', 'CZ', 'DE', 'ES', 'FR', 'IT', 'PL']) expect(m.has(code)).toBe(true);
     expect(m.has('NL')).toBe(false);
+    // Montenegro's verified rules are seasonal and ended in autumn 2026: nothing is published, nothing is maintained.
+    expect(m.has('ME')).toBe(false);
+    const d = structuredClone(canonicalDrivingBans);
+    d.jurisdictions.find((j: any) => j.jurisdiction === 'NL').verification_state = 'PRIMARY_VERIFIED';
+    expect(maintainedJurisdictions(d, dec).has('NL')).toBe(true);
   });
 
-  it('10 Dec 2026 after a fresh sweep: December and January PARTIAL, January review due for ME only (WARN)', () => {
+  it('10 Dec 2026 after a fresh sweep: December and January PARTIAL, January awaits FR IT ES BG and AT Lueg (PASS)', () => {
     const g = gateAt('2026-12-10T09:40:00Z', {}, withChecks('2026-12-10T06:00:00.000Z'));
     expect(g.current_month).toMatchObject({ month: '2026-12', state: 'PARTIAL' });
     expect(g.current_month.verified).toEqual(expect.arrayContaining(['CH', 'CZ', 'FR', 'HR', 'HU', 'IT', 'LI', 'LU', 'PL', 'SI', 'SK']));
-    expect(g.next_month).toMatchObject({ month: '2027-01', state: 'PARTIAL', due: false, days_until_start: 22 });
+    expect(g.next_month).toMatchObject({ month: '2027-01', state: 'PARTIAL', due: false, days_until_start: 22, review_due: [] });
     expect(g.next_month.awaiting_official_publication).toEqual(['AT', 'BG', 'ES', 'FR', 'IT']);
-    expect(g.next_month.review_due).toEqual(['ME']);
-    expect(g.result).toBe('WARN');
+    expect(g.result).toBe('PASS');
     expect(g.sweep.stale).toBe(false);
   });
 
-  it('31 Dec 2026, last Thursday before January: an unreviewed January for a maintained jurisdiction fails', () => {
-    const g = gateAt('2026-12-31T09:30:00Z', {}, withChecks('2026-12-31T06:00:00.000Z'));
-    expect(g.next_month).toMatchObject({ month: '2027-01', state: 'STALE', due: true, stale: ['ME'] });
+  it('18 Feb 2027: March is not reviewed yet for the verified nine, DE and PT: WARN (review due)', () => {
+    const g = gateAt('2027-02-18T09:40:00Z', {}, withChecks('2027-02-18T06:00:00.000Z'));
+    expect(g.next_month).toMatchObject({ month: '2027-03', due: false, days_until_start: 11 });
+    expect(g.next_month.review_due).toEqual(expect.arrayContaining(['CH', 'CZ', 'DE', 'PL', 'PT', 'SK']));
+    expect(g.result).toBe('WARN');
+  });
+
+  it('25 Feb 2027, last Thursday before March: an unreviewed March fails', () => {
+    const g = gateAt('2027-02-25T09:30:00Z', {}, withChecks('2027-02-25T06:00:00.000Z'));
+    expect(g.next_month).toMatchObject({ month: '2027-03', state: 'STALE', due: true });
+    expect(g.next_month.stale).toEqual(expect.arrayContaining(['CH', 'CZ', 'HR', 'HU', 'LI', 'LU', 'PL', 'SI', 'SK']));
     expect(g.result).toBe('FAIL');
-    expect(g.reasons.join()).toMatch(/NEXT_MONTH_NOT_REVIEWED_BEFORE_START 2027-01/);
+    expect(g.reasons.join()).toMatch(/NEXT_MONTH_NOT_REVIEWED_BEFORE_START 2027-03/);
   });
 
   it('a run delayed into 1 Jan 2027 still evaluates December/January of its 31 Dec slot', () => {
@@ -57,20 +70,20 @@ describe('Thursday gate: current and next month separately', () => {
     expect(g.current_month.month).toBe('2026-12');
     expect(g.next_month.month).toBe('2027-01');
     expect(g.delay_minutes).toBe(973);
-  });
-
-  it('7 Jan 2027: January is the current month; ME unreviewed makes it STALE, the verified nine stay VERIFIED', () => {
-    const g = gateAt('2027-01-07T09:20:00Z', {}, withChecks('2027-01-07T06:00:00.000Z'));
-    expect(g.current_month).toMatchObject({ month: '2027-01', state: 'STALE', stale: ['ME'] });
-    expect(g.current_month.verified).toEqual(['CH', 'CZ', 'HR', 'HU', 'LI', 'LU', 'PL', 'SI', 'SK']);
-    expect(g.next_month.month).toBe('2027-02');
-  });
-
-  it('a reviewed and complete registry passes; the outlook is a metric, not a condition', () => {
-    const d = withChecks('2026-12-10T06:00:00.000Z');
-    for (const j of d.jurisdictions) if (j.jurisdiction === 'ME') j.reviewed_through = '2027-02-28';
-    const g = gateAt('2026-12-10T09:40:00Z', {}, d);
     expect(g.result).toBe('PASS');
+  });
+
+  it('7 Jan 2027: an unreviewed current month of a jurisdiction with published bans is STALE; the others stay VERIFIED', () => {
+    const d = withChecks('2027-01-07T06:00:00.000Z');
+    d.jurisdictions.find((j: any) => j.jurisdiction === 'CZ').reviewed_through = '2026-12-31';
+    const g = gateAt('2027-01-07T09:20:00Z', {}, d);
+    expect(g.current_month).toMatchObject({ month: '2027-01', state: 'STALE', stale: ['CZ'] });
+    expect(g.current_month.verified).toEqual(['CH', 'HR', 'HU', 'LI', 'LU', 'PL', 'SI', 'SK']);
+    expect(g.result).toBe('FAIL');
+  });
+
+  it('the outlook is a metric, not a condition', () => {
+    const g = gateAt('2026-12-10T09:40:00Z', {}, withChecks('2026-12-10T06:00:00.000Z'));
     expect(g.outlook_metric.months.length).toBeGreaterThanOrEqual(12);
     expect(g.outlook_metric.months.slice(4).every((m: any) => m.verified === 0)).toBe(true);
   });
