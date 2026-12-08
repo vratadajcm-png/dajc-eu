@@ -11,8 +11,10 @@
 // - a URL is recorded only when it answered on the date checked; a host that did
 //   not answer from the DAJC build environment keeps reachability null
 //   (UNVERIFIED), it is not dropped;
-// - this list is for Driving Bans research only. The Oversize Weekly search list
-//   (config/official-authority-domains.mjs) is deliberately left unchanged.
+// - the Oversize Weekly search list (config/official-authority-domains.mjs) stays
+//   unchanged; Weekly only recognises these hosts as official publishers and uses
+//   them for the official-first pass of a jurisdiction without any other
+//   official domain (scripts/lib/source-policy.mjs).
 //
 // Field vocabulary lives in src/lib/driving-bans/source-registry.mjs.
 

@@ -294,6 +294,24 @@ async function fetchWithTimeout(url, timeoutMs, accept) {
   }
 }
 
+// Reads at most `limit` bytes of a response body; a larger body is rejected without buffering the rest.
+async function readBounded(res, limit) {
+  const declared = Number(res.headers.get('content-length') || 0);
+  if (declared > limit) throw new Error('PDF source rejected: exceeds safe size');
+  if (!res.body?.getReader) return Buffer.from(await res.arrayBuffer());
+  const reader = res.body.getReader();
+  const chunks = [];
+  let total = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    total += value.byteLength;
+    if (total > limit) { await reader.cancel().catch(() => {}); throw new Error('PDF source rejected: exceeds safe size'); }
+    chunks.push(Buffer.from(value));
+  }
+  return Buffer.concat(chunks);
+}
+
 export async function fetchTextWithRetry(url, accept) {
   let lastError;
   for (let attempt = 1; attempt <= FETCH_RETRIES; attempt += 1) {
@@ -303,10 +321,10 @@ export async function fetchTextWithRetry(url, accept) {
         const finalUrl = res.url || url;
         const mime = res.headers.get('content-type') || '';
         if (/application\/pdf/i.test(mime) || /\.pdf(?:$|[?#])/i.test(finalUrl)) {
-          const length = Number(res.headers.get('content-length') || 0);
-          if (length > MAX_PDF_SOURCE_BYTES) throw new Error('PDF source exceeds safe size');
-          const bytes = Buffer.from(await res.arrayBuffer());
-          const pdfText = extractPdfSourceText(bytes);
+          // A rejected PDF (signature, size, unreadable text) is deterministic: fail closed without retrying.
+          let pdfText;
+          try { pdfText = extractPdfSourceText(await readBounded(res, MAX_PDF_SOURCE_BYTES)); }
+          catch (err) { if (/^PDF source (?:rejected|unreadable)/.test(err?.message || '')) return { ok: false, error: err.message }; throw err; }
           return { ok: true, text: pdfText, finalUrl, contentType: 'text/plain; extracted-from=application/pdf' };
         }
         return { ok: true, text: await res.text(), finalUrl };
