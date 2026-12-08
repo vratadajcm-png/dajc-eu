@@ -148,11 +148,21 @@ const CATEGORY_LABELS = {
   other: 'Operational development',
 };
 
+/** Reader-facing form of an ISO instant, e.g. "Friday, 4 December 2026 at 12:00 CET". */
+export function readablePragueInstant(value) {
+  const date = new Date(value);
+  if (!Number.isFinite(date.getTime())) return String(value ?? '');
+  const day = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Prague', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(date);
+  const time = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Prague', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(date);
+  const zone = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Prague', timeZoneName: 'short' }).formatToParts(date).find(p => p.type === 'timeZoneName')?.value;
+  return `${day} at ${time}${zone ? ` ${zone}` : ''}`;
+}
+
 export function renderArticleMarkdown(article, { slug, publishedAt, updatedAt = null, nextPublicationLabel, weekEnd = null, targetWeek = null, preparedAt = null, scheduledPublicationAt = null, late = false }) {
   const sections = [];
 
   sections.push(`## Intro\n\n${mdEscape(article.intro)}`);
-  if (late) sections.push(`This edition was prepared after its scheduled release on ${mdEscape(scheduledPublicationAt)}. It covers ${mdEscape(targetWeek)}; the publication date above records the delayed release.`);
+  if (late) sections.push(`This edition was prepared after its scheduled release on ${mdEscape(readablePragueInstant(scheduledPublicationAt))}. It covers ${mdEscape(targetWeek)}; the publication date above records the delayed release.`);
 
   if (article.developments.length > 0) {
     const parts = ['## Lead reports', ''];

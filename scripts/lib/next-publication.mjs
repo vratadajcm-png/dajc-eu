@@ -33,7 +33,25 @@ export function formatNextPublicationLabel(from = new Date()) {
       .formatToParts(next)
       .find((part) => part.type === 'timeZoneName')?.value ?? '';
 
-  return `${datePart} at 12:00${timeZoneName ? ` ${timeZoneName}` : ''}`;
+  const local = pragueParts(next);
+  const hour = publicationHourFor(local.year, local.month, local.day);
+  return `${datePart} at ${String(hour).padStart(2, '0')}:00${timeZoneName ? ` ${timeZoneName}` : ''}`;
+}
+
+/**
+ * Release time of the Friday edition in Europe/Prague. Owner decision of
+ * 8 December 2026: publication and its checks move to Friday 13:00 from the
+ * 11 December 2026 slot (edition 2026-W51). Earlier slots keep their actual
+ * historical 12:00 instant, so archived editions are never re-dated.
+ */
+export const PUBLICATION_SCHEDULE = Object.freeze([
+  Object.freeze({ from: '0000-01-01', hour: 12 }),
+  Object.freeze({ from: '2026-12-11', hour: 13 }),
+]);
+
+export function publicationHourFor(year, month, day) {
+  const date = `${String(year).padStart(4, '0')}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+  return PUBLICATION_SCHEDULE.filter(entry => entry.from <= date).at(-1).hour;
 }
 
 const PRAGUE_WEEKDAY_INDEX = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 };
@@ -60,16 +78,26 @@ function pragueParts(date) {
   };
 }
 
+/** The UTC instant of `hour`:00 Europe/Prague on the given calendar date (CET or CEST). */
+export function pragueLocalHour(year, month, day, hour) {
+  // Start from the CEST guess and shift by the observed difference (CET is one hour later in UTC).
+  const guess = new Date(Date.UTC(year, month - 1, day, hour - 2, 0, 0));
+  const local = pragueParts(guess);
+  return new Date(guess.getTime() - ((local.hour - hour) * 60 + local.minute) * 60_000);
+}
+
 /** The UTC instant of 12:00 Europe/Prague on the given calendar date (CET or CEST). */
 export function pragueNoon(year, month, day) {
-  // 10:00 UTC is 12:00 CEST; if Prague is on CET that day, shift by the difference.
-  const guess = new Date(Date.UTC(year, month - 1, day, 10, 0, 0));
-  const { hour, minute } = pragueParts(guess);
-  return new Date(guess.getTime() - ((hour - 12) * 60 + minute) * 60_000);
+  return pragueLocalHour(year, month, day, 12);
+}
+
+/** The Friday release instant for that calendar date (12:00 before, 13:00 from 11 December 2026). */
+export function pragueReleaseInstant(year, month, day) {
+  return pragueLocalHour(year, month, day, publicationHourFor(year, month, day));
 }
 
 /**
- * The Friday 12:00 Europe/Prague slot a publication run at `now` belongs to.
+ * The Friday release slot (Europe/Prague, see PUBLICATION_SCHEDULE) a publication run at `now` belongs to.
  *
  * The weekly article is prepared ahead of time (Thursday) and becomes public
  * at this instant, so a run on Monday-Friday targets that week's Friday and a
@@ -80,7 +108,7 @@ export function publicationSlotFor(now = new Date()) {
   const { weekday, year, month, day } = pragueParts(now);
   const offsetDays = 5 - weekday; // Mon +4 ... Thu +1, Fri 0, Sat -1, Sun -2
   const friday = new Date(Date.UTC(year, month - 1, day + offsetDays));
-  return pragueNoon(friday.getUTCFullYear(), friday.getUTCMonth() + 1, friday.getUTCDate());
+  return pragueReleaseInstant(friday.getUTCFullYear(), friday.getUTCMonth() + 1, friday.getUTCDate());
 }
 
 /**

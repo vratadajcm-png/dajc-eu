@@ -10,6 +10,7 @@ import { assertTrustedApproval } from './lib/trusted-weekly-approval.mjs';
 import { publicationSlotFor, targetWeekDateFor } from './lib/next-publication.mjs';
 import { isoWeekLabel } from './lib/week.mjs';
 import { articleMetadata, approvedPublicationReceipt, approvedMergedPr, validatePublicationChecks, checkPublicDelivery, verifyWithRetry } from './lib/publication-verification.mjs';
+import { unresolvedEditionPulls } from './lib/publish-gate.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const gh = args => JSON.parse(execFileSync('gh', args, { encoding: 'utf8', timeout: 30000 }));
@@ -32,7 +33,7 @@ async function main() {
   try { raw = await readFile(path.join(ROOT, articlePath), 'utf8'); }
   catch { throw new Error(`ARTICLE_MISSING: ${plan.targetWeek} has no merged article at ${articlePath}`); }
   const metadata = articleMetadata(raw, plan.targetWeek);
-  if (metadata.publishedAt < plan.publicationSlot) throw new Error('ARTICLE_TIME: approved date is before its Friday 12:00 Europe/Prague slot');
+  if (metadata.publishedAt < plan.publicationSlot) throw new Error('ARTICLE_TIME: approved date is before its Friday Europe/Prague release slot');
   const folder = path.join(ROOT, 'data', 'oversize', plan.targetWeek, 'publication');
   const receipts = [];
   try {
@@ -47,12 +48,11 @@ async function main() {
   const pulls = gh(['pr', 'list', '--repo', repo, '--base', 'main', '--state', 'merged', '--limit', '100', '--json', 'url,body,state,mergedAt,mergeCommit,statusCheckRollup']);
   const merged = approvedMergedPr(pulls, receipt);
   validatePublicationChecks(merged);
-  const open = gh(['pr', 'list', '--repo', repo, '--base', 'main', '--state', 'open', '--limit', '100', '--json', 'url,headRefName']);
-  const unresolved = open.filter(pr => {
-    const match = pr.headRefName.match(/^automation\/weekly-(\d{4})-w(\d{2})(?:-|$)/);
-    return match && `${match[1]}-W${match[2]}` <= plan.targetWeek;
-  });
-  if (unresolved.length) throw new Error('STALE_PRS: unresolved edition PRs: ' + unresolved.map(x => x.url).join(', '));
+  // Retained draft archives of rejected attempts are evidence, never an
+  // unresolved edition (they blocked the verified W50 release for days).
+  const open = gh(['pr', 'list', '--repo', repo, '--base', 'main', '--state', 'open', '--limit', '100', '--json', 'url,headRefName,isDraft,body']);
+  const { unresolved, archived } = unresolvedEditionPulls(open, plan.targetWeek);
+  if (archived.length) console.log(`Retained rejection archives (not blocking): ${archived.map(x => x.url).join(', ')}`);
 
   const result = await verifyWithRetry(async attempt => {
     const deployments = gh(['api', `repos/${repo}/deployments?per_page=100`]);
@@ -87,6 +87,9 @@ async function main() {
     delayMs: Number(process.env.WEEKLY_VERIFY_DELAY_MS || 20000),
     onRetry: ({ attempt, error }) => console.log(`Verification ${attempt}: ${error.message}; bounded retry follows.`),
   });
+  // Public delivery is verified first; a still-open non-archive edition PR is
+  // a separate, real decision and keeps the watchdog red with its own reason.
+  if (unresolved.length) throw new Error(`UNRESOLVED_EDITION_PRS: ${result.targetWeek} is ${result.state}, but open edition PRs still need a merge or close decision: ${unresolved.map(x => x.url).join(', ')}`);
   console.log(JSON.stringify(result, null, 2));
   if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY,
     `\n### Weekly ${result.targetWeek}: ${result.state}\n\nPR: ${result.mergedPr}\n\nVercel Production: ${result.deploymentUrl} (${result.deployedCommit})\n\nPublic article: ${result.publicUrl}\n\nIndex, direct URL, RSS and release time checked at ${result.verifiedAt}; ${result.attempts} attempt(s).\n`);

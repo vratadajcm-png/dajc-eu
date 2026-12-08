@@ -163,7 +163,7 @@ describe('reviewed weekly publication', () => {
     expect(outputs).toContain('needed=false');
     expect(outputs).toContain('overdue=true');
     expect(outputs).toContain('stale_prs=https://github.com/example/dajc/pull/39');
-    expect(output).toContain('::error::EU Oversize Weekly 2026-W43 is past its Friday 12:00');
+    expect(output).toContain('::error::EU Oversize Weekly 2026-W43 is past its Friday Europe/Prague release slot');
   });
 
   it('is not overdue while the PR still has time before the slot', () => {

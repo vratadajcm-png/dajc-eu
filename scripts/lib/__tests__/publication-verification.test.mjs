@@ -37,7 +37,13 @@ describe('independent weekly public watchdog', () => {
     expect(latestDueWeek(new Date('2026-04-03T10:00:00Z'))).toBe('2026-W15');
     expect(latestDueWeek(new Date('2026-10-30T10:59:59Z'))).toBe('2026-W44');
     expect(latestDueWeek(new Date('2026-10-30T11:00:00Z'))).toBe('2026-W45');
-    expect(latestDueWeek(new Date('2027-01-01T11:00:00Z'))).toBe('2027-W01');
+    // From 11 December 2026 the slot is 13:00 Europe/Prague (12:00Z in CET).
+    expect(latestDueWeek(new Date('2026-12-11T11:59:59Z'))).toBe('2026-W50');
+    expect(latestDueWeek(new Date('2026-12-11T12:00:00Z'))).toBe('2026-W51');
+    expect(latestDueWeek(new Date('2027-01-01T11:59:59Z'))).toBe('2026-W53');
+    expect(latestDueWeek(new Date('2027-01-01T12:00:00Z'))).toBe('2027-W01');
+    expect(latestDueWeek(new Date('2027-03-26T11:59:59Z'))).toBe('2027-W12');
+    expect(latestDueWeek(new Date('2027-04-02T11:00:00Z'))).toBe('2027-W14'); // 13:00 CEST
   });
   it('requires exact-byte independent durable editorial approval', () => {
     expect(approvedPublicationReceipt([receipt], metadata, '2026-W47')).toBe(receipt);

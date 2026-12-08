@@ -1,6 +1,6 @@
 // One ISO-week/publication plan shared by generation, review and watchdog.
 import { isoWeekLabel, isoWeekStart } from './week.mjs';
-import { publicationSlotFor, pragueNoon, targetWeekDateFor } from './next-publication.mjs';
+import { publicationSlotFor, pragueReleaseInstant, targetWeekDateFor } from './next-publication.mjs';
 
 export function isoWeekDate(label) {
   if (!/^\d{4}-W\d{2}$/.test(String(label))) throw new Error('Invalid target ISO week; expected YYYY-Www');
@@ -17,7 +17,7 @@ export function editionPlan({ now = new Date(), targetWeek = '' } = {}) {
   if (!(now instanceof Date) || !Number.isFinite(now.getTime())) throw new Error('Invalid preparation time');
   const targetDate = targetWeek ? isoWeekDate(targetWeek) : isoWeekStart(targetWeekDateFor(publicationSlotFor(now)));
   const friday = new Date(targetDate.getTime() - 3 * 86400000);
-  const publicationSlot = pragueNoon(friday.getUTCFullYear(), friday.getUTCMonth() + 1, friday.getUTCDate());
+  const publicationSlot = pragueReleaseInstant(friday.getUTCFullYear(), friday.getUTCMonth() + 1, friday.getUTCDate());
   const late = now > publicationSlot;
   return {
     targetWeek: isoWeekLabel(targetDate), targetDate, publicationSlot, late,
