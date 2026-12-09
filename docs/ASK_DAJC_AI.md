@@ -83,8 +83,8 @@ For every asked country and day the registry answers:
 The published snapshot spans a rolling year from today (Prague time) and is
 verified month by month (`monthly_coverage`). Whether a country is verified
 in full is therefore taken from the contract for the asked days (its answer
-status), never from the whole-window row, which stays incomplete until the
-whole year is reviewed. Each driving-ban answer lists per country the outcome,
+status), never from the country row, whose state covers only the operational
+horizon (current and next month). Each driving-ban answer lists per country the outcome,
 the period assessed (the asked days), whether the country is verified in full
 for it and the date of last verification.
 Exceptions are listed as published and never assessed for a specific

@@ -105,7 +105,7 @@ describe('3. a date outside the verified period: INSUFFICIENT_VERIFIED_DATA, nev
     const { deps: d } = deps({ classification: { dates: ['2026-12-08'] } });
     const { answer } = await runPipeline('Is there a truck driving ban in Czechia on 8 December 2026?', 'en', d);
     expect(answer.level).toBe('INSUFFICIENT_VERIFIED_DATA');
-    expect(answer.verification[0]).toMatchObject({ jurisdiction: 'CZ', outcome: 'INSUFFICIENT_VERIFIED_DATA', coverageComplete: false, period: { from: '2026-12-08', to: '2026-12-08' } });
+    expect(answer.verification[0]).toMatchObject({ jurisdiction: 'CZ', outcome: 'INSUFFICIENT_VERIFIED_DATA', coverageComplete: false, verificationState: 'UNVERIFIED', period: { from: '2026-12-08', to: '2026-12-08' } });
     expect(answer.ui.outcomeLabels[answer.verification[0].outcome]).toBe('insufficient verified data');
     expect(answer.notices).toContain('Insufficient verified data for: CZ. This does not mean that there is no ban.');
     expect(JSON.stringify(answer)).not.toContain(NO_CONFIRMED_BAN_FINDING);

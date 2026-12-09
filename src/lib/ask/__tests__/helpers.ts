@@ -5,7 +5,7 @@
 
 import type { AskConfig } from '../config';
 import type { DrivingBansView } from '../own-data';
-import { expandRules, includesWindow, publicationWindow, shiftDate } from '../../driving-bans/core.mjs';
+import { expandRules, includesWindow, operationalHorizon, publicationWindow, shiftDate } from '../../driving-bans/core.mjs';
 import type { FetchPage } from '../official-sources';
 import type { JsonCallParams, ModelResult, Providers } from '../providers';
 import type { Classification, DraftOutput, VerifyOutput } from '../prompts';
@@ -137,12 +137,13 @@ function monthlyCoverage(row: FixtureCanonical['jurisdictions'][number], window:
 /**
  * The fixture published the way getDrivingBansSnapshot publishes the real
  * registry: events of the published rolling year (from today in Prague),
- * verification month by month, and whole-window coverage only while the
- * reviewed span contains the whole year.
+ * verification month by month, and the country-level state only while the
+ * reviewed span contains the operational horizon (current and next month).
  */
 export function fixtureView(now: Date = NOW, data: FixtureCanonical = FIXTURE_CANONICAL): DrivingBansView {
   const window = publicationWindow(now);
-  const stale = !includesWindow(data.window, window);
+  // As snapshot() in core.mjs: the country-level state is judged on the operational horizon (current and next month).
+  const stale = !includesWindow(data.window, operationalHorizon(window));
   return {
     dataset_version: 'fixture',
     window: { from: window.from, to: window.to },

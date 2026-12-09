@@ -12,7 +12,7 @@
 // or INSUFFICIENT_VERIFIED_DATA. The published snapshot spans a rolling year
 // and is verified month by month (monthly_coverage), so whether a country is
 // verified in full is always taken from the contract for the asked days, never
-// from the whole-window row. Missing data are never presented
+// from the country row (which covers only the current and next month). Missing data are never presented
 // as "no ban"; official websites may then be searched, but their content stays
 // an unverified lead for the Driving Bans review layer.
 //
@@ -86,7 +86,7 @@ export interface JurisdictionVerification {
   /** INSUFFICIENT_VERIFIED_DATA when any asked day is not decided by the registry. */
   outcome: JurisdictionOutcome;
   days: Array<{ date: string; outcome: JurisdictionOutcome }>;
-  /** Verified in full for every asked day (the contract's monthly coverage), not for the whole published year. */
+  /** Verified in full for every asked day (the contract's monthly coverage), not for the country row's horizon. */
   coverageComplete: boolean;
   verificationState: string;
   lastVerified: string | null;
@@ -245,7 +245,8 @@ export function lookupDrivingBans(
       outcome,
       days: perDay.map(({ date, outcome: o }) => ({ date, outcome: o })),
       coverageComplete: covered,
-      verificationState: covered ? 'PRIMARY_VERIFIED' : row?.verification_state ?? 'UNVERIFIED',
+      // For the asked days, not the country's near-term horizon: an unverified month never reads as verified.
+      verificationState: covered ? 'PRIMARY_VERIFIED' : row?.verification_state === 'SOURCE_UNAVAILABLE' ? 'SOURCE_UNAVAILABLE' : 'UNVERIFIED',
       lastVerified: row?.last_verified ?? null,
       period: { from: days[0], to: days[days.length - 1] },
       authorityCheckRequired: perDay.some((d) => d.authority),
