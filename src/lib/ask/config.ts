@@ -52,6 +52,8 @@ export interface AskConfig {
 }
 
 export const DEFAULT_DAILY_QUERY_LIMIT = 3;
+/** Approved free-user model: never more than three questions per registered person per day (donations never raise it). */
+export const MAX_DAILY_QUERY_LIMIT = 3;
 export const SESSION_TTL_DAYS = 7;
 const DEFAULT_EMAIL_FROM = 'DAJC <team@dajc.eu>';
 const DEFAULT_PUBLIC_ORIGIN = 'https://www.dajc.eu';
@@ -144,8 +146,10 @@ export function readAskConfig(env: AskEnv = process.env): AskConfigResult {
   for (const name of REQUIRED) {
     if (!env[name]?.trim()) problems.push(`${name} is missing`);
   }
+  // Compared as used: the config trims every key, so a copy with stray whitespace is the same key.
   for (const [ask, other] of SEPARATE_KEYS) {
-    if (env[ask] && env[ask] === env[other]) problems.push(`${ask} must be a separate key from ${other}`);
+    const key = env[ask]?.trim();
+    if (key && key === env[other]?.trim()) problems.push(`${ask} must be a separate key from ${other}`);
   }
 
   const pricing = parsePricing(env.DAJC_ASK_PRICING_USD);
@@ -164,8 +168,9 @@ export function readAskConfig(env: AskEnv = process.env): AskConfigResult {
   let dailyQueryLimit = DEFAULT_DAILY_QUERY_LIMIT;
   if (env.DAJC_ASK_DAILY_QUERY_LIMIT?.trim()) {
     const limit = Number(env.DAJC_ASK_DAILY_QUERY_LIMIT);
-    if (Number.isInteger(limit) && limit >= 1 && limit <= 50) dailyQueryLimit = limit;
-    else problems.push('DAJC_ASK_DAILY_QUERY_LIMIT must be an integer from 1 to 50');
+    // The approved free model allows at most three questions per person and day.
+    if (Number.isInteger(limit) && limit >= 1 && limit <= MAX_DAILY_QUERY_LIMIT) dailyQueryLimit = limit;
+    else problems.push(`DAJC_ASK_DAILY_QUERY_LIMIT must be an integer from 1 to ${MAX_DAILY_QUERY_LIMIT}`);
   }
 
   if (env.DAJC_ASK_EMAIL_PEPPER && env.DAJC_ASK_EMAIL_PEPPER.length < 32) problems.push('DAJC_ASK_EMAIL_PEPPER must be at least 32 characters');

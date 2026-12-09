@@ -110,13 +110,17 @@ export class MemoryAskStore implements AskStore {
   }
 
   async enqueueReviewUrls(entries: ReviewQueueEntry[]) {
+    // One row per (url, topic), as in postgres.ts: a page found for two topics stays queued for both.
     for (const entry of entries) {
-      const existing = this.reviewQueue.get(entry.url);
+      const url = entry.url.slice(0, 2000);
+      const key = JSON.stringify([url, entry.topic]);
+      const existing = this.reviewQueue.get(key);
       if (existing) {
         existing.seenCount += 1;
         existing.lastSeen = entry.day;
+        existing.jurisdiction ??= entry.jurisdiction;
       } else {
-        this.reviewQueue.set(entry.url, { ...entry, seenCount: 1, lastSeen: entry.day });
+        this.reviewQueue.set(key, { ...entry, url, seenCount: 1, lastSeen: entry.day });
       }
     }
   }

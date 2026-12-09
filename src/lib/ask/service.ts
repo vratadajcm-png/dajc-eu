@@ -83,13 +83,24 @@ export async function askQuestion(userId: string, rawQuestion: unknown, uiLang: 
 
   const caps = budgetCaps(config, now);
   const reserved = worstCaseQuestionMicro(config);
-  if (!(await store.reserveBudget(caps, reserved))) {
+  let reservedOk: boolean;
+  try {
+    reservedOk = await store.reserveBudget(caps, reserved);
+  } catch (error) {
+    // No provider was called: the question is given back.
+    console.error(`[ask] system error: ${(error as Error)?.name || 'Error'}: ${(error as Error)?.message || ''}`.slice(0, 300));
+    await store.refundDailyQuestion(userId, day).catch(() => undefined);
+    return { status: 'error' };
+  }
+  if (!reservedOk) {
     await store.refundDailyQuestion(userId, day);
     return { status: 'budget' };
   }
 
   const meter = new CostMeter(config);
   const started = Date.now();
+  // Settled exactly once: settling twice would charge the cost twice and release another question's reservation.
+  let settled = false;
   try {
     const result = await runPipeline(question, uiLang, {
       config,
@@ -99,6 +110,7 @@ export async function askQuestion(userId: string, rawQuestion: unknown, uiLang: 
       ...deps.pipeline,
     });
     await store.settleBudget(caps, reserved, meter.total);
+    settled = true;
     await store.recordMetric({ day, level: result.answer.level, language: result.answer.language, path: result.path, costMicro: meter.total, latencyMs: Date.now() - started });
     if (result.reviewUrls.length > 0) {
       await store.enqueueReviewUrls(result.reviewUrls.map((entry) => ({ ...entry, day })));
@@ -108,7 +120,7 @@ export async function askQuestion(userId: string, rawQuestion: unknown, uiLang: 
   } catch (error) {
     console.error(`[ask] system error: ${(error as Error)?.name || 'Error'}: ${(error as Error)?.message || ''}`.slice(0, 300));
     // A failed provider call is charged at its worst case (cost.ts).
-    await store.settleBudget(caps, reserved, meter.total).catch(() => undefined);
+    if (!settled) await store.settleBudget(caps, reserved, meter.total).catch(() => undefined);
     await store.refundDailyQuestion(userId, day).catch(() => undefined);
     await store.recordMetric({ day, level: 'SYSTEM_ERROR', language: 'und', path: 'none', costMicro: meter.total, latencyMs: Date.now() - started }).catch(() => undefined);
     return { status: 'error' };

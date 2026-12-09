@@ -11,15 +11,15 @@ interface Props {
   title: string;
   description: string;
   socialImage?: SocialImageKey;
-  /** Optional robots directive, e.g. "noindex, nofollow" for private or pre-release pages. */
-  robots?: string;
-  lang?: string;
   ogType?: 'website' | 'article';
   publishedTime?: string;
   modifiedTime?: string;
+  /** Optional robots directive, e.g. "noindex, nofollow" for private or pre-release pages. */
+  robots?: string;
+  lang?: string;
 }
 
-const { title, description, socialImage = 'default', robots, lang = 'en', ogType = 'website', publishedTime, modifiedTime } = Astro.props;
+const { title, description, socialImage = 'default', ogType = 'website', publishedTime, modifiedTime, robots, lang = 'en' } = Astro.props;
 const canonicalURL = canonicalSiteUrl(Astro.url.pathname);
 
 const siteName = 'DAJC';

@@ -70,6 +70,29 @@ function contract(name: string, makeStore: () => AskStore | Promise<AskStore>) {
       expect(await store.hitRateLimit(key, 3600, 3, new Date(NOW.getTime() + 2 * 3600_000))).toBe(true);
     });
 
+    it('rate limits hold under concurrent requests', async () => {
+      const store = await makeStore();
+      const key = `test:${unique()}`;
+      const results = await Promise.all(Array.from({ length: 10 }, () => store.hitRateLimit(key, 3600, 3, NOW)));
+      expect(results.filter(Boolean)).toHaveLength(3);
+    });
+
+    it('queues one row per URL and topic, also when a batch repeats a URL', async () => {
+      const store = await makeStore();
+      const url = `https://www.gov.pl/test/${unique()}`;
+      // Two requested URLs can redirect to the same page: one batch may repeat it.
+      await store.enqueueReviewUrls([
+        { url, jurisdiction: null, topic: 'toll', day: '2026-10-25' },
+        { url, jurisdiction: 'PL', topic: 'toll', day: '2026-10-25' },
+        { url, jurisdiction: 'PL', topic: 'driving_ban', day: '2026-10-25' },
+      ]);
+      await store.enqueueReviewUrls([{ url, jurisdiction: 'PL', topic: 'driving_ban', day: '2026-10-26' }]);
+      if (store instanceof MemoryAskStore) {
+        const rows = [...store.reviewQueue.values()].filter((row) => row.url === url).map((row) => [row.topic, row.jurisdiction, row.seenCount]);
+        expect(rows).toEqual([['toll', 'PL', 2], ['driving_ban', 'PL', 2]]);
+      }
+    });
+
     it('records metrics and queues review URLs without user data', async () => {
       const store = await makeStore();
       await store.recordMetric({ day: '2026-10-25', level: 'UNKNOWN', language: 'cs', path: 'web', costMicro: 1234, latencyMs: 4567 });

@@ -17,7 +17,7 @@ launch checklist below is complete.
 | 1. Classification: country, topic, dimensions, date | `pipeline.ts`, OpenAI | Output re-validated in code (tracked jurisdictions, ISO dates). E-mail addresses and phone numbers are removed before any provider sees the question. |
 | 2. DAJC's own verified data | `own-data.ts` | Driving bans only from the published Driving Bans registry, read through `readPublishedDrivingBans()` (`src/lib/intelligence/driving-bans-adapter.ts`) and evaluated by the shared contract `answerFreeAskQuery` (`src/lib/intelligence/driving-bans-ai-contract.ts`). No second registry, no own rule expansion, no cache. EU Oversize Weekly findings are all `unverified`, so only their official-tier URLs serve as leads, and never for driving bans. |
 | 3. Official domains where DAJC data cannot answer | `pipeline.ts`, Perplexity | `search_domain_filter = officialDomainsFor()` from `scripts/lib/source-policy.mjs`. The search engine receives classifier keywords, never the question. For driving bans only countries with `INSUFFICIENT_VERIFIED_DATA` are searched, and what is found stays an unverified lead (below). |
-| 4. Fetch and read the sources | `official-sources.ts`, `text.ts` | `fetchTextWithRetry()` from `scripts/lib/fetch-source.mjs`; a URL is used only if `isOfficialPublisher()` holds before and after redirects. PDFs are skipped in Phase 1. |
+| 4. Fetch and read the sources | `official-sources.ts`, `text.ts` | `safeFetch()` from `src/lib/driving-bans/research/safe-fetch.mjs` (network helper only, no models): https only, every resolved address public and pinned, every redirect re-checked, at most 2 MB and 3 redirects. A URL is used only if its host is a registered authority domain (`officialDomainsFor()` of all tracked countries) before and after redirects; a name that merely looks governmental is not enough. PDFs are skipped in Phase 1. |
 | 5. Draft only from the sources | `prompts.ts`, OpenAI | Each statement cites one source and quotes it verbatim. Sources and the question travel in randomly delimited blocks declared as untrusted data. |
 | 6a. Deterministic check | `guard.ts` | Source from the allowed set; quote found verbatim; every number in the statement also in the quote; no digits at all for DAJC data (facts come from the template); no "you can / vám hrozí / your transport / tuto přepravu" wording (no decision on an exception, an authorisation or a permit for a specific transport); answer language = question language. A failing statement is not shown. |
 | 6b. Independent check | `prompts.ts`, Anthropic | Checks that each source contains its statement and that it is not personal advice. **Any disagreement → the whole answer is NEVÍM** (owner decision). |
@@ -147,7 +147,7 @@ write measurements but cannot read them.
 | `daily_usage` | user, Prague day, count | 35 days |
 | `budget` | spent/reserved micro-EUR per month and day | indefinitely (no personal data) |
 | `metrics` | day, level, language, path, cost, latency — **no user, question or answer** | indefinitely (no personal data) |
-| `review_queue` | official URL, jurisdiction, topic, first/last day seen | until reviewed |
+| `review_queue` | official URL, jurisdiction, topic, first/last day seen; one row per URL and topic | until reviewed |
 | `rate_events` | HMAC of IP / e-mail per bucket | 1 day |
 
 Question and answer texts are never stored by DAJC. OpenAI is called with
@@ -155,7 +155,7 @@ Question and answer texts are never stored by DAJC. OpenAI is called with
 
 ## Limits and costs
 
-- 3 questions per verified e-mail per Prague day (`DAJC_ASK_DAILY_QUERY_LIMIT`).
+- 3 questions per verified e-mail per Prague day (`DAJC_ASK_DAILY_QUERY_LIMIT`, at most 3: the approved free model; donations never raise it).
   NEVÍM counts; a question is given back only after a system error.
 - Before any provider call, the worst-case cost of the whole question
   (prompt size caps × prices, 1 search) — about €0.24 with the §47.5 prices —
@@ -183,7 +183,7 @@ Question and answer texts are never stored by DAJC. OpenAI is called with
 | `DAJC_ASK_USD_EUR_RATE` | yes | EUR per 1 USD, e.g. `0.92` |
 | `DAJC_ASK_MONTHLY_BUDGET_EUR` | yes | `20` |
 | `DAJC_ASK_DAILY_BUDGET_EUR` | no | `2` |
-| `DAJC_ASK_DAILY_QUERY_LIMIT` | no | `3` (default) |
+| `DAJC_ASK_DAILY_QUERY_LIMIT` | no | `3` (default and maximum) |
 | `DAJC_ASK_EMAIL_PEPPER` | yes | ≥ 32 random characters |
 | `DAJC_ASK_EMAIL_FROM` | no | default `DAJC <team@dajc.eu>` |
 | `DAJC_ASK_EMAIL_MODE` | no | `live` to send real e-mails (uses existing `RESEND_API_KEY`) |
@@ -203,7 +203,10 @@ question of a user ever reaches the research models.
    Then, outside the repository: `ALTER ROLE dajc_ask_app WITH LOGIN PASSWORD '<generated>';`
    and set `DAJC_ASK_DB_URL` to that role (Supabase pooler user
    `dajc_ask_app.<project-ref>`). Confirm `dajc_ask` is **not** in
-   Settings → API → Exposed schemas.
+   Settings → API → Exposed schemas. Then run the store contract against the
+   migrated database as `dajc_ask_app` (atomic limits, one row per URL and
+   topic, measurements not readable):
+   `DAJC_ASK_TEST_DB_URL=postgres://dajc_ask_app:…@… npx vitest run src/lib/ask/__tests__/store.test.ts`.
 2. **Keys with provider limits** — new OpenAI project, Anthropic workspace
    and Perplexity key used only by this feature, each with its own monthly
    spend limit at the provider (≤ the €20 cap). Verify the §47.5 prices and

@@ -127,6 +127,29 @@ describe('monthly cost cap: the feature switches itself off', () => {
     expect(outcomes.filter((o) => o.status === 'answered').length).toBeLessThanOrEqual(Math.floor(MICRO / worst));
   });
 
+  it('settles a question once even when a later step fails, leaving other reservations intact', async () => {
+    const { deps, store } = service();
+    const caps = budgetCaps(deps.config, NOW);
+    // Another question is in flight with its own reservation.
+    const other = worstCaseQuestionMicro(deps.config);
+    expect(await store.reserveBudget(caps, other)).toBe(true);
+    store.recordMetric = async () => { throw new Error('metrics table unavailable'); };
+    expect(await askQuestion('user-1', QUESTION, 'en', deps)).toEqual({ status: 'error' });
+    const budget = await store.getBudget(caps);
+    expect(budget.monthReservedMicro).toBe(other);
+    expect(budget.dayReservedMicro).toBe(other);
+    expect(budget.monthSpentMicro).toBeGreaterThan(0);
+    expect(budget.monthSpentMicro).toBeLessThan(worstCaseQuestionMicro(deps.config));
+  });
+
+  it('gives the question back when the reservation itself fails, before any provider call', async () => {
+    const { deps, store, providers } = service();
+    store.reserveBudget = async () => { throw new Error('database unavailable'); };
+    expect(await askQuestion('user-1', QUESTION, 'en', deps)).toEqual({ status: 'error' });
+    expect(await store.getDailyUsage('user-1', '2026-10-25')).toBe(0);
+    expect(providers.calls.openai).toHaveLength(0);
+  });
+
   it('charges a failed provider call at its worst case', async () => {
     const { deps, store } = service({ draft: goodDraft, failOn: 'answer' });
     await askQuestion('user-1', QUESTION, 'en', deps);
