@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "checkedAt": "2026-12-07T17:42:20.818Z",
+  "checkedAt": "2026-12-09T19:31:52.493Z",
   "coverageVersion": "2026-10-22.50",
   "jurisdictions": [
     {
@@ -97,11 +97,11 @@
       "code": "CH",
       "name": "Switzerland",
       "sourceScope": "CH",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "ch-li",
-      "candidateFindings": 1
+      "candidateFindings": 2
     },
     {
       "code": "CY",
@@ -141,7 +141,7 @@
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "nordics",
-      "candidateFindings": 1
+      "candidateFindings": 3
     },
     {
       "code": "EE",
@@ -151,7 +151,7 @@
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "baltics",
-      "candidateFindings": 4
+      "candidateFindings": 5
     },
     {
       "code": "ES",
@@ -167,8 +167,8 @@
       "code": "FI",
       "name": "Finland",
       "sourceScope": "FI",
-      "status": "checked-major-or-short-update-candidates-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "nordics",
       "candidateFindings": 1
@@ -207,8 +207,8 @@
       "code": "HR",
       "name": "Croatia",
       "sourceScope": "HR",
-      "status": "checked-major-or-short-update-candidates-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "si-hr",
       "candidateFindings": 5
@@ -217,8 +217,8 @@
       "code": "HU",
       "name": "Hungary",
       "sourceScope": "HU",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-no-material-development-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "hu",
       "candidateFindings": 0
@@ -231,7 +231,7 @@
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "uk-ie",
-      "candidateFindings": 2
+      "candidateFindings": 3
     },
     {
       "code": "IS",
@@ -257,8 +257,8 @@
       "code": "KZ",
       "name": "Kazakhstan (European transport scope)",
       "sourceScope": "KZ",
-      "status": "checked-no-material-development-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "east",
       "candidateFindings": 0
@@ -287,11 +287,11 @@
       "code": "LU",
       "name": "Luxembourg",
       "sourceScope": "LU",
-      "status": "checked-no-material-development-found",
+      "status": "checked-major-or-short-update-candidates-found",
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "benelux",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "LV",
@@ -377,11 +377,11 @@
       "code": "PL",
       "name": "Poland",
       "sourceScope": "PL",
-      "status": "checked-no-material-development-found",
+      "status": "checked-major-or-short-update-candidates-found",
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "pl",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "PT",
@@ -411,7 +411,7 @@
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "balkans",
-      "candidateFindings": 1
+      "candidateFindings": 2
     },
     {
       "code": "RU",
@@ -467,8 +467,8 @@
       "code": "TR",
       "name": "Türkiye (European transport scope)",
       "sourceScope": "TR",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-no-material-development-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "east",
       "candidateFindings": 0
