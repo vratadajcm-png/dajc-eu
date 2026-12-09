@@ -18,6 +18,9 @@ describe('explicit ISO edition and transparent release times', () => {
     expect(plan.publishedAt).toBe(now.toISOString());
     expect(plan.findingsWeeks).toEqual(['2026-W46', '2026-W47']);
     expect(editionPlan({ now }).targetWeek).toBe('2026-W48');
+    // A late release time is whole seconds (RSS cannot carry milliseconds), never before the second of the run.
+    const withMs = editionPlan({ now: new Date('2026-12-05T15:46:11.020Z'), targetWeek: '2026-W50' });
+    expect(withMs).toMatchObject({ late: true, publishedAt: '2026-12-05T15:46:11.000Z', preparedAt: '2026-12-05T15:46:11.020Z' });
   });
   it.each([
     ['2026-W13', '2026-03-20T11:00:00.000Z'],

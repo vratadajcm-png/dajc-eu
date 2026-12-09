@@ -24,16 +24,20 @@ describe('monthly coverage inside the rolling year', () => {
   });
 
   it('never verifies a month outside the jurisdiction own reviewed span when the dataset window grows', () => {
-    // Simulate a January 2027 review for CZ only: the dataset window grows, the others keep their own end.
+    // Simulate a one-month extension reviewed for CZ only: the dataset window grows, the others keep their own end.
+    let nextMonth = '';
     const view = at(data => {
       const previousEnd = data.window.to;
-      data.window.to = '2027-01-31';
-      for (const j of data.jurisdictions) { j.period = { ...data.window }; if (j.jurisdiction !== 'CZ') j.reviewed_through = previousEnd; }
+      const [y, m] = previousEnd.split('-').map(Number);
+      const nextEnd = new Date(Date.UTC(y, m + 1, 0)).toISOString().slice(0, 10);
+      nextMonth = nextEnd.slice(0, 7);
+      data.window.to = nextEnd;
+      for (const j of data.jurisdictions) { j.period = { ...data.window }; j.reviewed_through = j.jurisdiction === 'CZ' ? nextEnd : (j.reviewed_through ?? previousEnd); }
     });
-    expect(month(view, 'CZ', '2027-01').status).toBe('VERIFIED');
+    expect(month(view, 'CZ', nextMonth).status).toBe('VERIFIED');
     for (const code of ['IT', 'FR', 'CH', 'PL']) {
       expect(month(view, code, '2026-12').status).toBe('VERIFIED');
-      expect(month(view, code, '2027-01').coverage_complete).toBe(false);
+      expect(month(view, code, nextMonth).coverage_complete).toBe(false);
     }
   });
 

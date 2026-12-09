@@ -5,7 +5,7 @@ import NewsNotFound from '../../../components/NewsNotFound.astro';
 import { isNewsEntryPublic, NEWS_PAGE_CACHE_CONTROL, newsCategoryLabel } from '../../../config/news';
 
 // Rendered on demand (CDN-cached) instead of prerendered: the weekly article
-// is committed ahead of its Friday 12:00 Europe/Prague slot and must appear
+// is committed ahead of its Friday 13:00 Europe/Prague slot and must appear
 // exactly then, without depending on a rebuild at that moment.
 export const prerender = false;
 

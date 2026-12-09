@@ -46,7 +46,7 @@ export function freshnessWindowStart(now, days = FRESHNESS_WINDOW_DAYS) {
 
 /**
  * Start of an edition's freshness window. The window is anchored to the
- * edition's preparation day - the Thursday before its Friday 12:00 slot - so
+ * edition's preparation day - the Thursday before its Friday release slot - so
  * a Friday recovery or Saturday catch-up run judges freshness exactly like
  * the Thursday run would have; an earlier run (e.g. a preview) uses its own
  * day.

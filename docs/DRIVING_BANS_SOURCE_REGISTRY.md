@@ -17,6 +17,7 @@ mohl získávat konektor. Obsahuje pouze metadata.
 | `src/lib/driving-bans/source-registry.mjs` | Čisté funkce bez sítě: sestavení, schéma (zod), odvození stavu, validace, CSV. |
 | `config/driving-ban-sources/index.mjs` | Živý katalog sestavený ze stávajících registrů. |
 | `config/driving-ban-sources/provider-candidates.mjs` | Kandidátní poskytovatelé dat, úřední strojová rozhraní, reference pro interoperabilitu. |
+| `config/driving-ban-sources/official-legal-sources.mjs` | Úřední sbírky zákonů podle jurisdikce, úřední výchozí místa pro rok 2027 a vodítka (signposts). |
 | `scripts/export-driving-ban-sources.mjs` | Export `source-catalog.json` a `source-catalog.csv`. |
 
 Export spustíte příkazem `npm run driving-bans:sources`. Výstup se uloží do
@@ -32,9 +33,47 @@ přepínačem `--output`.
 | `OVERSIZE_MONITORING` | `config/oversize-sources/index.mjs` | `DISCOVERY_LEAD` – zprávy úřadů, nikdy samostatný právní důkaz |
 | `PROVIDER_CANDIDATE` | `provider-candidates.mjs` | `FUTURE_CONNECTOR` |
 | `MACHINE_INTERFACE` | `provider-candidates.mjs` | `MACHINE_INTERFACE` – úřední API k právním textům |
+| `OFFICIAL_SEED` | `official-legal-sources.mjs` | `OFFICIAL_SEED` – úřední místo, kde kontrola začíná; nikdy `LEGAL_EVIDENCE` |
 
 Úřední domény z `config/official-authority-domains.mjs` se zobrazují u jurisdikce
 jako `official_domains`. Z domény se nikdy nesestavuje URL.
+
+## Úřední sbírky zákonů a výchozí místa pro rok 2027
+
+Stav ke dni ověření 6. 12. 2026. Nic z toho nevytváří pravidlo, stav NO_BAN ani ověření.
+Každé pravidlo pro rok 2027 projde lidskou kontrolou (nebo PDF bránou tam, kde platí).
+
+- **Sbírky zákonů** (`official_legal_publishers` u jurisdikce): jen úřední vydavatelé
+  (úřední věstník nebo úřední databáze předpisů), 57 hostů pro 49 jurisdikcí. Kypr zatím
+  nemá ověřený host sbírky (cylaw.org není úřední vydavatel). Nově mají úřední host
+  i AM, AZ, BA, BY, GE, KZ, MK, RU a XK, které dříve neměly žádný.
+- Host, který z prostředí DAJC neodpověděl, má `reachability: null` (UNVERIFIED) a není
+  vyřazen: BG `dv.parliament.bg`, DE `gesetze-im-internet.de`, MK `slvesnik.com.mk`,
+  RO `legislatie.just.ro`, RU `pravo.gov.ru`, SI `uradni-list.si`. Stav 403 (ochrana proti
+  robotům) se zapisuje tak, jak přišel.
+- Výzkum Driving Bans používá `drivingBanResearchDomains`: úřední domény a k nim
+  sbírky zákonů, které tyto domény ještě nepokrývají. Seznam pro Oversize Weekly
+  zůstává beze změny.
+- **Výchozí místa** (`OFFICIAL_SEED`, předpona `seed:`) musí být PRIMARY, `https`
+  a při ověření odpovědět 200. Nesmí uvádět kategorie ani druh omezení, protože
+  nebyla přečtena kvůli pravidlům. Do `legal_evidence_source_ids` se nepočítají,
+  takže `without_legal_evidence` zůstává pravdivé.
+  - DE: stránka BALM „Sonn- und Feiertagsfahrverbot in Deutschland“ (odkazuje na
+    seznam svátků 2026; seznam pro rok 2027 zatím nebyl odkázán).
+  - CZ: e-Sbírka, zákon 361/2000 Sb. ve znění účinném od 1. 1. 2027 (budoucí znění,
+    novela 130/2025 Sb.; zda se mění § 43, je UNVERIFIED) a zákon 245/2000 Sb.
+    ve znění od 13. 5. 2026. e-Sbírka je JavaScriptová aplikace, která odpoví 200
+    na jakoukoli cestu, proto byl zákon i jeho znění ověřen přes veřejná metadata
+    e-Sbírky. Kanonické `cz-361` a `cz-245` stále odkazují na soukromý
+    zakonyprolidi.cz; nahrazení patří do příští lidské kontroly.
+- **Vodítka** (`discovery_signposts`): N-Lex, e-Justice, ITF/OECD, UNECE, soukromé
+  sbírky a kluby a přehledy od AI. Jsou jen `DISCOVERY_LEAD`, nikdy záznamem
+  katalogu, PRIMARY zdrojem ani povoleným hostem. Tvrzení „bez plošného zákazu“
+  z nich zůstává UNKNOWN až do úřední kontroly celého období.
+
+Validace odmítne host sbírky, který je soukromou sbírkou, hostem SECONDARY zdroje,
+obecnou příponou (`gov.cz`, `com.mk`), obsahuje schéma, cestu nebo port, nebo patří
+dvěma jurisdikcím. Odmítne také výchozí místo, které by se tvářilo jako důkaz.
 
 Záznam z cílené kontroly, který ukazuje na dokument už obsažený v katalogu, se
 připojí jako alias. Kanonické identity se nikdy neslučují, protože na ně odkazují
@@ -121,6 +160,16 @@ poskytovatelů. URL je uvedena jen tehdy, když 27. 10. 2026 odpověděla. Jinak
 3. Konektor nezapisuje do `canonical.json`. Vytváří návrhy pro kontrolní vrstvu (PR 2).
 4. Geodata a syrové výstupy poskytovatelů se ukládají mimo `canonical.json`.
 5. Licence se mění na ověřenou jen s odkazem na zveřejněné podmínky.
+
+## Stav k 6. 12. 2026
+
+- 166 záznamů: 82 kanonických, 13 z cílené kontroly, 56 zpravodajských zdrojů Oversize,
+  12 kandidátů, 2 strojová rozhraní a 3 úřední výchozí místa.
+- Stavy: 146 `SOURCE_IDENTIFIED`, 2 `TECHNICALLY_DOCUMENTED`, 2 `ACCESS_PENDING`,
+  16 `LICENCE_PENDING`, 0 `INTEGRATION_READY`, 0 `ACTIVE`.
+- 30 jurisdikcí stále nemá primární právní podklad (výchozí místa ani sbírky zákonů to
+  nemění): AD, AL, AM, AZ, BA, BY, CY, DK, EE, FI, GE, IE, IS, KZ, LT, LV, MC, MD, MK,
+  MT, NL, NO, RO, RS, RU, SE, SM, TR, UA, XK.
 
 ## Stav k 27. 10. 2026 (bez zdrojů přidaných v PR #80)
 

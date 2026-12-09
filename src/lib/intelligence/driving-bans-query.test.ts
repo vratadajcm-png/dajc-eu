@@ -77,9 +77,14 @@ describe('verification states (scenarios 10-15)', () => {
   });
 
   it('11: a date outside the published period is INSUFFICIENT_VERIFIED_DATA, even in a fully verified jurisdiction', () => {
-    const january = query('search_bans', { jurisdictions: ['CZ'], from: '2027-01-12T08:00:00.000Z', to: '2027-01-12T12:00:00.000Z' });
-    expect([outcome(january, 'CZ'), january.status]).toEqual(['INSUFFICIENT_VERIFIED_DATA', 'INSUFFICIENT_VERIFIED_DATA']);
-    const vehicle = query('evaluate_vehicle', { jurisdiction: 'CZ', at: '2027-01-12T10:00:00.000Z', vehicle: solo18t });
+    // A weekday ten days after the end of the CZ reviewed span (data-independent: follows reviewed_through).
+    const end = canonicalDrivingBans.jurisdictions.find((j: any) => j.jurisdiction === 'CZ').reviewed_through ?? canonicalDrivingBans.window.to;
+    const day = new Date(Date.parse(`${end}T00:00:00Z`) + 10 * 86_400_000);
+    while ([0, 6].includes(day.getUTCDay())) day.setUTCDate(day.getUTCDate() + 1);
+    const beyond = day.toISOString().slice(0, 10);
+    const later = query('search_bans', { jurisdictions: ['CZ'], from: `${beyond}T08:00:00.000Z`, to: `${beyond}T12:00:00.000Z` });
+    expect([outcome(later, 'CZ'), later.status]).toEqual(['INSUFFICIENT_VERIFIED_DATA', 'INSUFFICIENT_VERIFIED_DATA']);
+    const vehicle = query('evaluate_vehicle', { jurisdiction: 'CZ', at: `${beyond}T10:00:00.000Z`, vehicle: solo18t });
     expect([outcome(vehicle, 'CZ'), vehicle.status]).toEqual(['INSUFFICIENT_VERIFIED_DATA', 'INSUFFICIENT_VERIFIED_DATA']);
   });
 
@@ -90,10 +95,19 @@ describe('verification states (scenarios 10-15)', () => {
     expect(october.window).toMatchObject({ from: '2026-10-29', to: '2027-10-29' });
     expect(november.window).toMatchObject({ from: '2026-11-01', to: '2027-11-01' });
     expect(decemberView.window).toMatchObject({ from: '2026-12-02', to: '2027-12-02' });
-    expect(complete(october)).toEqual([]);
-    expect(complete(november)).toEqual([]);
-    // The reviewed span ends on 31 December: from 1 December nothing may stay "verified in full".
-    expect(complete(decemberView)).toEqual([]);
+    // Verification is judged on the operational horizon (current + next month), never on the unpublished outlook.
+    const fullScope = ['CH', 'CZ', 'HR', 'HU', 'LI', 'LU', 'PL', 'SI', 'SK'];
+    expect(complete(october)).toEqual([...fullScope, 'FR', 'IT'].sort());
+    expect(complete(november)).toEqual([...fullScope, 'FR', 'IT'].sort());
+    // From 1 December the horizon reaches January 2027: FR and IT (2027 instruments not yet published) drop out.
+    expect(complete(decemberView)).toEqual(fullScope);
+    for (const code of ['FR', 'IT']) {
+      const row = decemberView.jurisdictions.find(j => j.jurisdiction === code) as any;
+      expect(row.coverage_failures).toContain('ACTIVE_WINDOW_NOT_REVERIFIED');
+      expect(row.monthly_coverage.find((m: any) => m.from === '2027-01-01').status).toBe('AWAITING_OFFICIAL_PUBLICATION');
+    }
+    // Nothing is ever verified beyond a jurisdiction's own reviewed span.
+    for (const row of decemberView.jurisdictions as any[]) for (const m of row.monthly_coverage) if (m.from > row.reviewed_span.to) expect(m.status).not.toBe('VERIFIED');
     const tuesday = { jurisdictions: ['CZ'], from: '2026-12-08T08:00:00.000Z', to: '2026-12-08T12:00:00.000Z' };
     expect(outcome(query('search_bans', tuesday, november), 'CZ')).toBe('NO_CONFIRMED_BAN');
     expect(outcome(query('search_bans', tuesday, decemberView), 'CZ')).toBe('NO_CONFIRMED_BAN');

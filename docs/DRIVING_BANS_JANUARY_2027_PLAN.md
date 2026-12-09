@@ -139,6 +139,12 @@ navrhujeme pořadí:
 
 Země, které nestihneme, zůstanou fail-closed: „ověření probíhá“.
 
+Kde začít (doplněno 6. 12. 2026): úřední sbírky zákonů každé jurisdikce kromě CY
+jsou v `config/driving-ban-sources/official-legal-sources.mjs` a čtvrteční výzkum
+v nich smí hledat a stahovat. Seznamy „země bez plošného zákazu“ z přehledů (včetně
+přehledů od AI) jsou jen vodítka. Bez úřední kontroly celého období zůstává stav
+UNKNOWN, nikdy NO_BAN. Podrobnosti: `docs/DRIVING_BANS_SOURCE_REGISTRY.md`.
+
 ## Harmonogram
 
 | Kdy | Krok |
