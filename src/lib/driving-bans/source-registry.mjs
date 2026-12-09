@@ -16,8 +16,10 @@ export const SOURCE_CATEGORIES = Object.freeze([
 export const RESTRICTION_CLASSES = Object.freeze(['LEGAL_DRIVING_BAN', 'TEMPORARY_TRAFFIC_RESTRICTION', 'INFRASTRUCTURE_CONSTRAINT', 'PERMIT_CONDITION']);
 export const INTEGRATION_STATUSES = Object.freeze(['SOURCE_IDENTIFIED', 'TECHNICALLY_DOCUMENTED', 'ACCESS_PENDING', 'LICENCE_PENDING', 'INTEGRATION_READY', 'ACTIVE']);
 export const ACQUISITION_METHODS = Object.freeze(['MANUAL_EVIDENCE', 'DATEX_II', 'TN_ITS', 'OGC_API', 'WFS', 'WMS', 'RSS_ATOM', 'JSON_API', 'XML_API', 'HTML_PDF', 'UNKNOWN']);
-export const ORIGINS = Object.freeze(['CANONICAL', 'TARGETED_REVIEW', 'OVERSIZE_MONITORING', 'PROVIDER_CANDIDATE', 'MACHINE_INTERFACE']);
-export const EVIDENCE_USES = Object.freeze(['LEGAL_EVIDENCE', 'CROSS_CHECK_ONLY', 'DISCOVERY_LEAD', 'FUTURE_CONNECTOR', 'MACHINE_INTERFACE']);
+export const ORIGINS = Object.freeze(['CANONICAL', 'TARGETED_REVIEW', 'OVERSIZE_MONITORING', 'PROVIDER_CANDIDATE', 'MACHINE_INTERFACE', 'OFFICIAL_SEED']);
+// OFFICIAL_SEED: an official place to start reading (for example the 2027 version of an act). It is never
+// LEGAL_EVIDENCE: a seed says where to read, not what the law says, so it cannot fill a missing primary source.
+export const EVIDENCE_USES = Object.freeze(['LEGAL_EVIDENCE', 'CROSS_CHECK_ONLY', 'DISCOVERY_LEAD', 'FUTURE_CONNECTOR', 'MACHINE_INTERFACE', 'OFFICIAL_SEED']);
 /** Connectors that actually fetch data in production. None exist in this phase. */
 export const IMPLEMENTED_CONNECTORS = Object.freeze([]);
 
@@ -67,6 +69,24 @@ export const sourceEntrySchema = z.object({
   connector_id: z.string().nullable(),
   integration_status: z.enum(INTEGRATION_STATUSES),
 }).strict();
+
+// A law-gazette host: a lowercase DNS name of at least two labels whose first label is not generic, so a bare
+// public suffix (gov.cz, com.mk, co.uk) is refused, as are a scheme, path, port or IP address.
+const GENERIC_LABELS = new Set(['ac', 'co', 'com', 'edu', 'gov', 'gob', 'gouv', 'govt', 'net', 'org']);
+export function isPublisherHost(host) {
+  if (typeof host !== 'string' || !/^(?=.{4,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$/.test(host)) return false;
+  return !GENERIC_LABELS.has(host.split('.')[0]);
+}
+/** Private compilations and clubs that a user list may name next to the official gazette. Never official publishers. */
+export const NON_OFFICIAL_LEGAL_HOSTS = Object.freeze(['zakonyprolidi.cz', 'cylaw.org', 'bihamk.ba', 'amsm.mk', 'amscg.org']);
+const sameOrSub = (host, domain) => host === domain || host.endsWith(`.${domain}`);
+const hostOfUrl = url => { try { return new URL(url).hostname.toLowerCase().replace(/^www\./, ''); } catch { return null; } };
+
+const signpostSchema = z.object({
+  id: z.string().regex(/^[a-z0-9][a-z0-9-]{1,63}$/), name: z.string().min(1), url: z.string().url().startsWith('https://').nullable(),
+  url_reachability: reachability, scope: z.string().min(1), use: z.literal('DISCOVERY_LEAD'), note: z.string().min(1),
+}).strict();
+const publisherSchema = z.object({ host: z.string().refine(isPublisherHost, 'Not a law-gazette host'), publisher: z.string().min(1), kind: z.enum(['OFFICIAL_GAZETTE', 'LEGAL_DATABASE']), reachability }).strict();
 
 const unknownRights = () => ({ storage: 'unknown', history: 'unknown', derived_intelligence: 'unknown', redistribution: 'unknown', commercial_use: 'unknown', attribution_required: null });
 const formatOf = url => /\.pdf(?:$|[?#])/i.test(url) || /\/pdf\//i.test(url) ? 'PDF' : 'HTML';
@@ -198,6 +218,16 @@ function fromCurated(records, origin, evidenceUse) {
   });
 }
 
+function fromOfficialSeeds(records, interfaces) {
+  return records.map(record => ({
+    ...record, origin: ['OFFICIAL_SEED'], evidence_use: 'OFFICIAL_SEED',
+    commercial_use_note: 'Official publication; reuse conditions not reviewed.',
+    last_verified_at: null, availability: record.url_reachability?.http_status === 200 ? 'REACHABLE_AT_LAST_CHECK' : 'UNKNOWN',
+    content_sha256: null, machine_interface_id: interfaceFor(record.url, interfaces), other_dajc_uses: [],
+    provenance_refs: [`config/driving-ban-sources/official-legal-sources.mjs#${record.source_id}`], connector_id: null,
+  }));
+}
+
 /**
  * A targeted-review record that points at a document already in the catalog becomes an alias of it.
  * Canonical identities are never merged (rules cite them), and a provider or news record at the same
@@ -221,24 +251,28 @@ function mergeByUrl(entries) {
   return out;
 }
 
-export function buildSourceCatalog({ canonical, identities, authorityDomains = {}, oversizeSources = [], targetedReview = null, providerCandidates = [], machineInterfaces = [], interoperabilityReferences = [], implementedConnectors = IMPLEMENTED_CONNECTORS, generatedAt = null }) {
+export function buildSourceCatalog({ canonical, identities, authorityDomains = {}, legalPublishers = {}, officialSeeds = [], discoverySignposts = [], oversizeSources = [], targetedReview = null, providerCandidates = [], machineInterfaces = [], interoperabilityReferences = [], implementedConnectors = IMPLEMENTED_CONNECTORS, generatedAt = null }) {
   const merged = mergeByUrl([
     ...fromCanonical(canonical, machineInterfaces),
     ...(targetedReview ? fromTargetedReview(targetedReview, machineInterfaces) : []),
     ...fromOversize(oversizeSources, machineInterfaces),
     ...fromCurated(machineInterfaces, 'MACHINE_INTERFACE', 'MACHINE_INTERFACE'),
     ...fromCurated(providerCandidates, 'PROVIDER_CANDIDATE', 'FUTURE_CONNECTOR'),
+    ...fromOfficialSeeds(officialSeeds, machineInterfaces),
   ]);
   const entries = merged.map(({ aliases, ...entry }) => ({ ...entry, provenance_refs: aliases ? unique([...entry.provenance_refs, ...aliases.map(id => `alias:${id}`)]) : entry.provenance_refs, integration_status: deriveIntegrationStatus(entry, implementedConnectors) }));
   const jurisdictions = identities.map(([code, name]) => {
     const own = entries.filter(entry => entry.jurisdiction === code);
     const covered = new Set(own.flatMap(entry => entry.categories));
     const domains = authorityDomains[code] || [];
+    const publishers = legalPublishers[code] || [];
     return {
       jurisdiction: code, name, official_domains: domains,
-      mapping_status: own.some(entry => entry.url) ? 'MAPPED' : domains.length ? 'DOMAINS_ONLY' : 'UNMAPPED',
+      official_legal_publishers: publishers.map(item => ({ ...item })),
+      mapping_status: own.some(entry => entry.url) ? 'MAPPED' : domains.length || publishers.length ? 'DOMAINS_ONLY' : 'UNMAPPED',
       source_ids: own.map(entry => entry.source_id),
       legal_evidence_source_ids: own.filter(entry => entry.evidence_use === 'LEGAL_EVIDENCE').map(entry => entry.source_id),
+      official_seed_source_ids: own.filter(entry => entry.evidence_use === 'OFFICIAL_SEED').map(entry => entry.source_id),
       categories_covered: SOURCE_CATEGORIES.filter(category => covered.has(category)),
       categories_missing: SOURCE_CATEGORIES.filter(category => !covered.has(category)),
       integration_statuses: Object.fromEntries(INTEGRATION_STATUSES.map(status => [status, own.filter(entry => entry.integration_status === status).length])),
@@ -250,13 +284,14 @@ export function buildSourceCatalog({ canonical, identities, authorityDomains = {
     rule_registry: 'data/driving-bans/canonical.json', coverage_authority: 'config/europe-coverage.mjs',
     note: 'Metadata only. This catalog never contains or creates driving-ban rules; legal verification lives in canonical.json.',
     implemented_connectors: [...implementedConnectors],
-    entries, jurisdictions, interoperability_references: interoperabilityReferences,
+    entries, jurisdictions, interoperability_references: interoperabilityReferences, discovery_signposts: discoverySignposts.map(item => ({ ...item })),
     summary: {
       entries: entries.length, integration_status: count('integration_status'), evidence_use: count('evidence_use'),
       mapped: jurisdictions.filter(row => row.mapping_status === 'MAPPED').length,
       domains_only: jurisdictions.filter(row => row.mapping_status === 'DOMAINS_ONLY').map(row => row.jurisdiction),
       unmapped: jurisdictions.filter(row => row.mapping_status === 'UNMAPPED').map(row => row.jurisdiction),
       without_legal_evidence: jurisdictions.filter(row => !row.legal_evidence_source_ids.length).map(row => row.jurisdiction),
+      without_legal_publisher: jurisdictions.filter(row => !row.official_legal_publishers.length).map(row => row.jurisdiction),
     },
   };
 }
@@ -286,8 +321,40 @@ export function validateSourceCatalog(catalog, identities, implementedConnectors
     }
   }
   for (const entry of catalog.entries) if (entry.machine_interface_id && !ids.has(entry.machine_interface_id)) throw new Error(`Unknown machine interface for ${entry.source_id}`);
+  validateOfficialStartingPoints(catalog);
   if (catalog.jurisdictions.length !== codes.size || !catalog.jurisdictions.every((row, index) => row.jurisdiction === identities[index][0])) throw new Error('Catalog jurisdictions must match the central registry');
   return true;
+}
+
+/**
+ * Seeds are official PRIMARY pages that answered when checked and never claim a ban; law-gazette hosts are
+ * official publishers only; signposts never become a source or an allowed host.
+ */
+function validateOfficialStartingPoints(catalog) {
+  const thirdPartyHosts = new Set([...NON_OFFICIAL_LEGAL_HOSTS, ...catalog.entries.filter(entry => entry.role === 'SECONDARY').map(entry => hostOfUrl(entry.url)).filter(Boolean)]);
+  const legalHosts = [];
+  for (const row of catalog.jurisdictions) {
+    for (const item of row.official_legal_publishers || []) {
+      publisherSchema.parse(item);
+      if ([...thirdPartyHosts].some(host => sameOrSub(host, item.host) || sameOrSub(item.host, host))) throw new Error(`${item.host} is not an official legal publisher of ${row.jurisdiction}`);
+      legalHosts.push(item.host);
+    }
+  }
+  if (new Set(legalHosts).size !== legalHosts.length) throw new Error('A law-gazette host belongs to exactly one jurisdiction');
+  for (const entry of catalog.entries) {
+    const seed = entry.origin.includes('OFFICIAL_SEED') || entry.evidence_use === 'OFFICIAL_SEED';
+    if (!seed) continue;
+    if (entry.origin.join() !== 'OFFICIAL_SEED' || entry.evidence_use !== 'OFFICIAL_SEED') throw new Error(`Seed ${entry.source_id} must stay an OFFICIAL_SEED`);
+    if (!entry.source_id.startsWith('seed:')) throw new Error(`Seed ${entry.source_id} needs the seed: prefix`);
+    if (entry.role !== 'PRIMARY' || !entry.url || entry.url_reachability?.http_status !== 200) throw new Error(`Seed ${entry.source_id} must be an official page that answered when checked`);
+    if (entry.restriction_classes.length || entry.categories.length) throw new Error(`Seed ${entry.source_id} must not claim a restriction it was not read for`);
+    if ([...thirdPartyHosts].some(host => sameOrSub(hostOfUrl(entry.url), host))) throw new Error(`Seed ${entry.source_id} points at a third-party host`);
+  }
+  for (const signpost of catalog.discovery_signposts || []) {
+    signpostSchema.parse(signpost);
+    const host = hostOfUrl(signpost.url);
+    if (host && (legalHosts.some(legal => sameOrSub(host, legal)) || catalog.entries.some(entry => entry.role === 'PRIMARY' && hostOfUrl(entry.url) === host))) throw new Error(`Signpost ${signpost.id} must not be a source or an allowed host`);
+  }
 }
 
 const csvCell = value => `"${String(value ?? '').replaceAll('"', '""')}"`;

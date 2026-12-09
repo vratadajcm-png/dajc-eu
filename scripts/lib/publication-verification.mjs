@@ -72,7 +72,10 @@ export function checkPublicDelivery({ article, news, rss }, metadata, { now, pub
     throw new Error('DIRECT_CONTENT: structured headline, canonical URL or publication date differs from approved article');
   }
   if (metadata.sources.some(url => !decode(article.text).includes(url))) throw new Error('DIRECT_CONTENT: approved source citation missing from public article');
-  if (new Date(rssItems[0][1].match(/<pubDate>(.*?)<\/pubDate>/)?.[1]).getTime() !== metadata.publishedAt.getTime()) {
+  // RSS dates (RFC 822) carry whole seconds only, so a release time with milliseconds (the W50 recovery release,
+  // 2026-12-05T15:46:11.020Z) is compared to the second; any other difference still fails.
+  const rssPublished = new Date(rssItems[0][1].match(/<pubDate>(.*?)<\/pubDate>/)?.[1]).getTime();
+  if (!Number.isFinite(rssPublished) || Math.floor(rssPublished / 1000) !== Math.floor(metadata.publishedAt.getTime() / 1000)) {
     throw new Error('RSS: publication date differs from approved article');
   }
   return { state: 'PUBLISHED_VERIFIED', articleUrl: wantedPath, articleCards: cards.length, rssItems: rssItems.length };

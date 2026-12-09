@@ -1,0 +1,2197 @@
+{
+ "review_id": "2026-12-08.r10-jan-feb-2027",
+ "kind": "PRIORITY_PRIMARY_REVIEW",
+ "full_registry_sweep": false,
+ "reviewed_at": "2026-12-08T01:00:00.000Z",
+ "base_dataset_version": "2026-11-29.r9-daily-bg-ro.geo50",
+ "pre_change_canonical_sha256": "2af4e3f1c9c64abb28a477e2c85d164b38877fd0c1a6a79ee215be041e64f19c",
+ "post_change_canonical_sha256": "edc2c086a2ee12965b8f555271f6069f568625e011a4ab1cb0152ebfd397f913",
+ "single_writer_check": "Writer lock resolved: PR #156 (r9 daily BG/RO) and the 3 Dec sweep evidence (#157) are merged into this branch; this branch is the single registry writer. See docs/DRIVING_BANS_2027_STABILIZATION.md.",
+ "method": "Direct retrieval of each primary instrument on 2026-12-08 (no bot-protection bypass); SHA-256 compared with the 3 Dec 2026 Thursday sweep; byte-different dynamic pages were re-read as text. Tests and reachability are not legal verification.",
+ "retrievals": [
+  {
+   "evidence_id": "A-AT-01b",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2027-01-31",
+   "retrieved_utc": "2026-12-08T00:34:35Z",
+   "http_status": 200,
+   "sha256": "c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286",
+   "previous_sha256": "c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "A-AT-02",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276972/NOR40276972.html",
+   "retrieved_utc": "2026-12-08T00:34:36Z",
+   "http_status": 200,
+   "sha256": "4c503a577d1d4d8abba8ca4d6c1579c35e68aa89dc875ab0f4c82375438dbd80",
+   "previous_sha256": "5cad29b8320aa9f6d0c72828832a604c1ce4c6151d5d37fd16ece5444de260cd",
+   "unchanged_since_2026_12_03": false
+  },
+  {
+   "evidence_id": "A-AT-03",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40213432/NOR40213432.html",
+   "retrieved_utc": "2026-12-08T00:34:37Z",
+   "http_status": 200,
+   "sha256": "cedeb99c1758c8eaa336055fa78b45405a314784f2610dbf9ef4eb0307069b1e",
+   "previous_sha256": "e551cca9b81143b058eb0b1fc469dd144e37c565eb1bef5553087e434493e35e",
+   "unchanged_since_2026_12_03": false
+  },
+  {
+   "evidence_id": "A-AT-04",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Landesnormen/LTI40045051/LTI40045051.html",
+   "retrieved_utc": "2026-12-08T00:34:37Z",
+   "http_status": 200,
+   "sha256": "33df425d965d38a28d1775d6567dff943a39bb132bc7c12cd1c1ea605f159ccc",
+   "previous_sha256": "c4e7344565c5e97a48a57a731872ec5f5f2bdff602e25edfccee2be555c8267e",
+   "unchanged_since_2026_12_03": false
+  },
+  {
+   "evidence_id": "A-DE-01",
+   "jurisdiction": "DE",
+   "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s367/2024-12-11/1/deu/2026-04-01/regelungstext-1.html",
+   "retrieved_utc": "2026-12-08T00:34:39Z",
+   "http_status": 200,
+   "sha256": "f959c4c5b08c15dea62f014530abdb7568ab5f085f464ebfe237cb35cacb184c",
+   "previous_sha256": "7fe3b740ad8ea23ee605690725bb263e246b559047ed0453e6101d3038a47aee",
+   "unchanged_since_2026_12_03": false
+  },
+  {
+   "evidence_id": "A-DE-02",
+   "jurisdiction": "DE",
+   "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1985/s774/2026-06-17/1/deu/2026-06-23/regelungstext-1.html",
+   "retrieved_utc": "2026-12-08T00:34:40Z",
+   "http_status": 200,
+   "sha256": "401b952d70d223c70e303141f8bab79256e70caf41da21fe2c80460789d3f5a6",
+   "previous_sha256": "b5b1d97227b98177c7d5f4d21b9f12ae3cf3d6bbbfd5c5121e7c52a7d95fcd0c",
+   "unchanged_since_2026_12_03": false
+  },
+  {
+   "evidence_id": "A-CH-01",
+   "jurisdiction": "CH",
+   "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de/html/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20261001-de-html.html",
+   "retrieved_utc": "2026-12-08T00:34:41Z",
+   "http_status": 200,
+   "sha256": "d8772688f6736f3fd393c14e5cc4bafe0609f081717369345db25cd290544139",
+   "previous_sha256": "d8772688f6736f3fd393c14e5cc4bafe0609f081717369345db25cd290544139",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "A-LI-01",
+   "jurisdiction": "LI",
+   "url": "https://www.gesetze.li/konso/pdf/1978019000?version=59",
+   "retrieved_utc": "2026-12-08T00:34:42Z",
+   "http_status": 200,
+   "sha256": "36e39da89f51f671d8fda03f98e7529b392e1be356b31c5ec0defac9b1432338",
+   "previous_sha256": "36e39da89f51f671d8fda03f98e7529b392e1be356b31c5ec0defac9b1432338",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "A-LI-02",
+   "jurisdiction": "LI",
+   "url": "https://www.gesetze.li/konso/1978019000",
+   "retrieved_utc": "2026-12-08T00:34:44Z",
+   "http_status": 200,
+   "sha256": "a9d0c0772d4dd8ddf96a525c08b4ce325dcfbaa93ee03d8578fcf62a0d6a5669",
+   "previous_sha256": "d2ee49a545692c096b19a68b02ed6cebbb06f40bedfb939d0661276a3a276528",
+   "unchanged_since_2026_12_03": false
+  },
+  {
+   "evidence_id": "B-ES-01",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1255",
+   "retrieved_utc": "2026-12-08T00:34:45Z",
+   "http_status": 200,
+   "sha256": "15c4c06f5694b30de8b13ceaf5d8ea6a5efe65bbf01e14d05d56199a0804553a",
+   "previous_sha256": "15c4c06f5694b30de8b13ceaf5d8ea6a5efe65bbf01e14d05d56199a0804553a",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "B-ES-CAT-01",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6095",
+   "retrieved_utc": "2026-12-08T00:34:45Z",
+   "http_status": 200,
+   "sha256": "a78de69c053889b3ac3731b822a0ea39f2f7770bb3a1b04696f8c68dbd43e08a",
+   "previous_sha256": "a78de69c053889b3ac3731b822a0ea39f2f7770bb3a1b04696f8c68dbd43e08a",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "B-ES-PV-01",
+   "jurisdiction": "ES",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2625",
+   "retrieved_utc": "2026-12-08T00:34:46Z",
+   "http_status": 200,
+   "sha256": "0d5117bf4b26b550d3c28b4f149a0a942e7e22e02d426948a2791ab2bb5aa098",
+   "previous_sha256": "0d5117bf4b26b550d3c28b4f149a0a942e7e22e02d426948a2791ab2bb5aa098",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "B-PT-01",
+   "jurisdiction": "PT",
+   "url": "https://files.diariodarepublica.pt/1s/2026/07/14703/0000200005.pdf",
+   "retrieved_utc": "2026-12-08T00:34:46Z",
+   "http_status": 200,
+   "sha256": "466c269ef65fcc7a32fec367922cb0d334503b267e43f8868f0c774742698f84",
+   "previous_sha256": "466c269ef65fcc7a32fec367922cb0d334503b267e43f8868f0c774742698f84",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "B-FR-01",
+   "jurisdiction": "FR",
+   "url": "https://www.bison-fute.gouv.fr/IMG/pdf/Arrete_joe_20210424_0097_0037.pdf",
+   "retrieved_utc": "2026-12-08T00:34:48Z",
+   "http_status": 200,
+   "sha256": "7e9a0a0c19f06e8721367681c9289c03eac6be1181d023237a9a22acf954d26c",
+   "previous_sha256": "7e9a0a0c19f06e8721367681c9289c03eac6be1181d023237a9a22acf954d26c",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "B-FR-02",
+   "jurisdiction": "FR",
+   "url": "https://www.bison-fute.gouv.fr/IMG/pdf/joe_arrete_interdictions_complementaires_TRM_2026.pdf",
+   "retrieved_utc": "2026-12-08T00:34:49Z",
+   "http_status": 200,
+   "sha256": "ba7ed529d2dafb414bfbc12c8aa2238730ed6f7be883ee68894fa7b40525db54",
+   "previous_sha256": "ba7ed529d2dafb414bfbc12c8aa2238730ed6f7be883ee68894fa7b40525db54",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "B-IT-01",
+   "jurisdiction": "IT",
+   "url": "https://prefettura.interno.gov.it/sites/default/files/26/2025-12/calendario-circolazione-anno-2026_firmato.pdf",
+   "retrieved_utc": "2026-12-08T00:34:50Z",
+   "http_status": 200,
+   "sha256": "c9b15eed82e1adc047af7e70d26976064aba48bfce88aa8c032f4cfa618118fd",
+   "previous_sha256": "c9b15eed82e1adc047af7e70d26976064aba48bfce88aa8c032f4cfa618118fd",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "cz-361-esb-2027-2026-12-03",
+   "jurisdiction": "CZ",
+   "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F361%2F2027-01-01",
+   "retrieved_utc": "2026-12-08T00:34:51Z",
+   "http_status": 200,
+   "sha256": "c86c8d2b55d6059491f7cac2ca99f53ec396375143e633332eaa6b2d542be276",
+   "previous_sha256": "c86c8d2b55d6059491f7cac2ca99f53ec396375143e633332eaa6b2d542be276",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "cz-245-esb-2026-12-03",
+   "jurisdiction": "CZ",
+   "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F245%2F2027-01-01",
+   "retrieved_utc": "2026-12-08T00:34:53Z",
+   "http_status": 200,
+   "sha256": "d3e6dddb53c077cb432c53d0001312ec99263dfb290837503e85bf00e9e5e184",
+   "previous_sha256": "d3e6dddb53c077cb432c53d0001312ec99263dfb290837503e85bf00e9e5e184",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "sk-8-2027-2026-12-03",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/20270101.html",
+   "retrieved_utc": "2026-12-08T00:34:54Z",
+   "http_status": 200,
+   "sha256": "a7f23168dca8e11126d2fe71ff238569ce0ae2111cf3521a1af9dc165197cd56",
+   "previous_sha256": "a7f23168dca8e11126d2fe71ff238569ce0ae2111cf3521a1af9dc165197cd56",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "sk-241-2026-12-03",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20261029.html",
+   "retrieved_utc": "2026-12-08T00:34:55Z",
+   "http_status": 200,
+   "sha256": "fcbc7050cd2121800e71ec6813c9a42860e71703b89d42854a457f287506bbc5",
+   "previous_sha256": "fcbc7050cd2121800e71ec6813c9a42860e71703b89d42854a457f287506bbc5",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "pl-2423-2026-12-03",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/2423/text.pdf",
+   "retrieved_utc": "2026-12-08T00:34:56Z",
+   "http_status": 200,
+   "sha256": "9721dda73d1b45b6300f3e636b9db37504908cd8d4c54c2f5092b6bdb3f5457a",
+   "previous_sha256": "9721dda73d1b45b6300f3e636b9db37504908cd8d4c54c2f5092b6bdb3f5457a",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "hu-190-2026-12-03",
+   "jurisdiction": "HU",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2008-190-20-22",
+   "retrieved_utc": "2026-12-08T00:34:58Z",
+   "http_status": 200,
+   "sha256": "7545a8f13fe033b96cb554b24abbed0a545e92828c618f852e7378d955054182",
+   "previous_sha256": "7545a8f13fe033b96cb554b24abbed0a545e92828c618f852e7378d955054182",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "si-odredba-2011-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2011075.pdf",
+   "retrieved_utc": "2026-12-08T00:35:02Z",
+   "http_status": 200,
+   "sha256": "6e5ba06ca07d57c8f5e2c3bb1bec3ca44846e1c6aa740246e06ac7554c036a35",
+   "previous_sha256": "6e5ba06ca07d57c8f5e2c3bb1bec3ca44846e1c6aa740246e06ac7554c036a35",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "si-odredba-2021-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2021195.pdf",
+   "retrieved_utc": "2026-12-08T00:35:11Z",
+   "http_status": 200,
+   "sha256": "82610c38e1bfb7c8014eaf9c066e97d3d6ec806c6955c1dadb9a3fbe496bfb4d",
+   "previous_sha256": "82610c38e1bfb7c8014eaf9c066e97d3d6ec806c6955c1dadb9a3fbe496bfb4d",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "si-odredba-2025-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2025067.pdf",
+   "retrieved_utc": "2026-12-08T00:35:13Z",
+   "http_status": 200,
+   "sha256": "d2ab806be48b83e04a284967cb376328f863a53582531c3f11dc456d0271b05a",
+   "previous_sha256": "d2ab806be48b83e04a284967cb376328f863a53582531c3f11dc456d0271b05a",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "si-zpdpd-i-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u20261567.pdf",
+   "retrieved_utc": "2026-12-08T00:35:14Z",
+   "http_status": 200,
+   "sha256": "e9b77caa3961e54775dd00485f6a71ede2e7661c275be7b81ee9927a58775a76",
+   "previous_sha256": "e9b77caa3961e54775dd00485f6a71ede2e7661c275be7b81ee9927a58775a76",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "si-zpdpd-g-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2016083.pdf",
+   "retrieved_utc": "2026-12-08T00:35:32Z",
+   "http_status": 200,
+   "sha256": "2a1451a41bae938b5018aea12b6b3b07d5caa040fe024d67de39283b5e8e0277",
+   "previous_sha256": "2a1451a41bae938b5018aea12b6b3b07d5caa040fe024d67de39283b5e8e0277",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "hr-naredba-2026-12-03",
+   "jurisdiction": "HR",
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2009_06_64_1440.html",
+   "retrieved_utc": "2026-12-08T00:35:33Z",
+   "http_status": 200,
+   "sha256": "f75154ae352c28ea66da76712b81d1aefe99d2228aa702595226418b193e6ff5",
+   "previous_sha256": "8e610d21ba24b89a4a59eea5102a9413d8054a057b71c0c1702227e60d640dc3",
+   "unchanged_since_2026_12_03": false
+  },
+  {
+   "evidence_id": "hr-blagdani-2026-12-03",
+   "jurisdiction": "HR",
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html",
+   "retrieved_utc": "2026-12-08T00:35:34Z",
+   "http_status": 200,
+   "sha256": "543574a11b6e7e4c9a968ddc26e5ddb802e765f5e0d890186b9a7ca837a3b4bc",
+   "previous_sha256": "d74e1234fe597e5529e5c56894297a9ebcccd17735b4925f306d9066e5fb49bb",
+   "unchanged_since_2026_12_03": false
+  },
+  {
+   "evidence_id": "lu-police-2026-12-03",
+   "jurisdiction": "LU",
+   "url": "https://police.public.lu/en/legislation/code-de-la-route/routiers-poids-lourds1.html",
+   "retrieved_utc": "2026-12-08T00:35:35Z",
+   "http_status": 200,
+   "sha256": "8f3700b16add41fe3b2ebb247fcf551e900ba6b1de4d331c14b07453c462bc0c",
+   "previous_sha256": "8f3700b16add41fe3b2ebb247fcf551e900ba6b1de4d331c14b07453c462bc0c",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "gr-fek-912b-2026-r20261203",
+   "jurisdiction": "GR",
+   "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260200912.pdf",
+   "retrieved_utc": "2026-12-08T00:35:37Z",
+   "http_status": 200,
+   "sha256": "31404788b69181136c1e4715dfb53aec864bc2e3d36fd502ddc6e3301ee150b3",
+   "previous_sha256": "31404788b69181136c1e4715dfb53aec864bc2e3d36fd502ddc6e3301ee150b3",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "B-ES-05",
+   "jurisdiction": "ES",
+   "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/estado-del-trafico/restricciones/2026/Restricciones_Diciembre-2026_Enero-2027.xlsx",
+   "retrieved_utc": "2026-12-08T00:49:01Z",
+   "http_status": 200,
+   "sha256": "bab910b75e6b302edf4990f8329c909df328388987a928a3fc43279401a8a5c4",
+   "previous_sha256": "bab910b75e6b302edf4990f8329c909df328388987a928a3fc43279401a8a5c4",
+   "unchanged_since_2026_12_03": true
+  },
+  {
+   "evidence_id": "B-ES-CAT-05",
+   "jurisdiction": "ES",
+   "url": "https://transit.gencat.cat/ca/informacio-viaria/professionals-transport/mesures-especials/consulta-restriccions/",
+   "retrieved_utc": "2026-12-08T00:49:02Z",
+   "http_status": 200,
+   "sha256": "c21d2907d359347b76f337ab0fbd49b1a0824490692ff429126bc2e6a20ac512",
+   "previous_sha256": "55322529401f3829d97fab8b613fcc353f23db85d28b24cf03e4a38a063c2fdc",
+   "unchanged_since_2026_12_03": false
+  }
+ ],
+ "new_sources": [
+  "at-stvo42-2026-12-08",
+  "at-stvo42-ris-api-2027-01-31",
+  "at-ftrg-2026-12-08",
+  "at-igl-a12-2026-12-08",
+  "de-stvo-2026-12-08",
+  "de-ferienreisev-2026-12-08",
+  "ch-vrv-2026-12-08",
+  "li-vrv-v59-2026-12-08",
+  "es-boe-2026-12-08",
+  "es-dgt-restricciones-2026-12-2027-01",
+  "es-cat-isp-300-2026-2026-12-08",
+  "es-cat-sct-2026-12-08",
+  "es-bas-2026-2026-12-08",
+  "pt-dl-155a-2026-2026-12-08",
+  "fr-arrete-2021-2026-12-08",
+  "fr-arrete-2026-2026-12-08",
+  "it-calendar-2026-2026-12-08",
+  "cz-361-esb-2027-01-01",
+  "cz-245-esb-2027-01-01",
+  "sk-8-2027-01-01",
+  "sk-241-2026-12-08",
+  "pl-2423-2026-12-08",
+  "hu-190-2026-12-08",
+  "si-odredba-2011-2026-12-08",
+  "si-odredba-2021-2026-12-08",
+  "si-odredba-2025-2026-12-08",
+  "si-zpdpd-i-2026-12-08",
+  "si-zpdpd-g-2026-12-08",
+  "hr-naredba-2026-12-08",
+  "hr-blagdani-2026-12-08",
+  "lu-police-2026-12-08",
+  "gr-fek-912b-2026-2026-12-08"
+ ],
+ "rule_changes": [
+  {
+   "ban_id": "at-night",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-08-31",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-08-31",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "at-saturday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 2
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 3
+   }
+  },
+  {
+   "ban_id": "at-sunday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 2
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 3
+   }
+  },
+  {
+   "ban_id": "li-night",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-08-31",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-08-31",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "li-sunday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "lu-france-weekend",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "lu-germany-weekend",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "de-sunday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "fr-weekend",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "fr-idf-out-friday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "fr-idf-out-saturday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "fr-idf-out-sunday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "fr-idf-in-sunday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "fr-idf-in-monday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "ch-night",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "ch-sunday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "cz-sunday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "sk-sunday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "hu-weekend",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2027-06-30",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "si-sunday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "hr-d2-sunday",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "pt-vci-porto",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 1
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 2
+   }
+  },
+  {
+   "ban_id": "es-a7-n-340-957-997-mma-7500",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2027-01-31"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "es-a7-n-340-1012-1058-axles-4",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2027-01-31"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "es-a7-n-124-45-39-axles-4",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2027-01-31"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "es-a7-n-232-446-330-axles-4",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2027-01-31"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "es-cat-n-ii-630-682-saturdays",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2027-01-31"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "es-cat-n-ii-630-682-sundays",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2027-01-31"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "es-cat-gt26t-n-ii-n-240-n-340-permanent",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2027-01-31"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "es-cat-c-153-olot-permanent",
+   "change": "OPEN_ENDED_STANDING_RULE",
+   "before": {
+    "valid_to": "2026-12-31",
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2026-12-31"
+    },
+    "sequence": 0
+   },
+   "after": {
+    "valid_to": null,
+    "review_window": {
+     "from": "2026-11-01",
+     "to": "2027-01-31"
+    },
+    "sequence": 1
+   }
+  },
+  {
+   "ban_id": "pt-vci-porto",
+   "change": "EXCLUDED_DATE_ADDED",
+   "after": {
+    "excluded": "2027-01-01"
+   }
+  },
+  {
+   "ban_id": "at-igl-a12-winter-weekday-2026",
+   "change": "HOLIDAY_EXCLUSIONS_FIXED",
+   "before": {
+    "excluded_dates": [
+     "2026-12-08",
+     "2026-12-25",
+     "2026-12-26"
+    ],
+    "sequence": 1
+   },
+   "after": {
+    "excluded_dates": [
+     "2026-12-08",
+     "2026-12-25",
+     "2026-12-26",
+     "2027-01-01",
+     "2027-01-06",
+     "2027-03-29"
+    ],
+    "sequence": 2,
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    }
+   }
+  },
+  {
+   "ban_id": "at-igl-a12-winter-sunday-2026",
+   "change": "REVIEW_WINDOW_EXTENDED",
+   "after": {
+    "review_window": {
+     "from": "2026-09-01",
+     "to": "2027-02-28"
+    },
+    "sequence": 1
+   }
+  }
+ ],
+ "new_rules": [
+  {
+   "ban_id": "cz-holidays-2027-01",
+   "profile": "cz-standing",
+   "dates": [
+    "2027-01-01"
+   ],
+   "time": "13:00-22:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "sk-holidays-2027-01",
+   "profile": "sk-standing",
+   "dates": [
+    "2027-01-01",
+    "2027-01-06"
+   ],
+   "time": "06:00-22:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "pl-holidays-2027-01",
+   "profile": "pl-standing",
+   "dates": [
+    "2027-01-01"
+   ],
+   "time": "08:00-22:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "si-holidays-2027-01-02",
+   "profile": "si-standing",
+   "dates": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-02-08"
+   ],
+   "time": "08:00-22:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "hr-holiday-last-day-sunday-2027-01-03",
+   "profile": "hr-season",
+   "dates": [
+    "2027-01-03"
+   ],
+   "time": "12:00-23:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "hr-holiday-eve-2027-01-05",
+   "profile": "hr-season",
+   "dates": [
+    "2027-01-05"
+   ],
+   "time": "15:00-23:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "hr-holiday-last-day-2027-01-06",
+   "profile": "hr-season",
+   "dates": [
+    "2027-01-06"
+   ],
+   "time": "14:00-23:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "de-holiday-2027-01-01",
+   "profile": "de-sunday",
+   "dates": [
+    "2027-01-01"
+   ],
+   "time": "00:00-22:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "at-holidays-2027-01",
+   "profile": "at-weekend",
+   "dates": [
+    "2027-01-01",
+    "2027-01-06"
+   ],
+   "time": "00:00-22:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "at-igl-a12-winter-holiday-2027-01",
+   "profile": "at-igl",
+   "dates": [
+    "2027-01-01",
+    "2027-01-06"
+   ],
+   "time": "23:00-05:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "ch-holidays-2027-01",
+   "profile": "ch-standing",
+   "dates": [
+    "2027-01-01"
+   ],
+   "time": "00:00-24:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "li-holidays-2027-01",
+   "profile": "li-standing",
+   "dates": [
+    "2027-01-01",
+    "2027-01-06"
+   ],
+   "time": "00:00-24:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "fr-idf-out-holiday-2027-01-01",
+   "profile": "fr-idf",
+   "dates": [
+    "2027-01-01"
+   ],
+   "time": "22:00-24:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "fr-idf-in-holiday-2027-01-01",
+   "profile": "fr-idf",
+   "dates": [
+    "2027-01-01"
+   ],
+   "time": "22:00-24:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "fr-idf-in-after-holiday-2027-01-02",
+   "profile": "fr-idf",
+   "dates": [
+    "2027-01-02"
+   ],
+   "time": "06:00-10:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   }
+  },
+  {
+   "ban_id": "gr-new-year-day-outbound-2027",
+   "profile": "gr-kya",
+   "dates": [
+    "2027-01-01"
+   ],
+   "time": "16:00-22:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-01-31"
+   }
+  },
+  {
+   "ban_id": "gr-new-year-return-2027-01-03",
+   "profile": "gr-kya",
+   "dates": [
+    "2027-01-03"
+   ],
+   "time": "15:00-21:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-01-31"
+   }
+  },
+  {
+   "ban_id": "gr-epiphany-return-2027-01-06",
+   "profile": "gr-kya",
+   "dates": [
+    "2027-01-06"
+   ],
+   "time": "15:00-21:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-01-31"
+   }
+  },
+  {
+   "ban_id": "es-a2-2027-01-n-230-64-1-116-1-17002400-frontera-francia-fridays",
+   "profile": "es-annex2",
+   "dates": [
+    "2027-01-01",
+    "2027-01-08",
+    "2027-01-15",
+    "2027-01-22",
+    "2027-01-29"
+   ],
+   "time": "17:00-24:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-01-31"
+   }
+  },
+  {
+   "ban_id": "es-a2-2027-01-n-230-149-2-133-6-13002000-benabarre",
+   "profile": "es-annex2",
+   "dates": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31"
+   ],
+   "time": "13:00-20:00",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-01-31"
+   }
+  }
+ ],
+ "jurisdictions": [
+  {
+   "jurisdiction": "AT",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-10-27T11:20:00.000Z",
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [
+     {
+      "from": "2027-01-01",
+      "to": "2027-03-31",
+      "instrument": "A10 Lueg-Brücke winter Saturday ordinance 2027 (2026: BGBl. II 338/2025 as amended, Saturdays 10 Jan - 14 Mar)"
+     }
+    ],
+    "last_checked": "2026-12-03T05:51:30.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "LI",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-10-27T11:20:00.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z",
+    "verification_state": "PRIMARY_VERIFIED",
+    "coverage_complete": true
+   },
+   "after": {
+    "reviewed_through": "2027-02-28",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-08T01:00:00.000Z",
+    "last_verified": "2026-12-08T01:00:00.000Z"
+   }
+  },
+  {
+   "jurisdiction": "LU",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-10-27T11:20:00.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z",
+    "verification_state": "PRIMARY_VERIFIED",
+    "coverage_complete": true
+   },
+   "after": {
+    "reviewed_through": "2027-02-28",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-08T01:00:00.000Z",
+    "last_verified": "2026-12-08T01:00:00.000Z"
+   }
+  },
+  {
+   "jurisdiction": "ME",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-09-26T15:25:00.000Z",
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:58:57.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "BG",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-09-26T15:25:00.000Z",
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [
+     {
+      "from": "2027-01-01",
+      "to": "2027-12-31",
+      "instrument": "API order on 2027 holiday restrictions for vehicles >12 t"
+     }
+    ],
+    "last_checked": "2026-12-03T06:01:28.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "ES",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-11-02T15:20:00.000Z",
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [
+     {
+      "from": "2027-01-01",
+      "to": "2027-12-31",
+      "instrument": "DGT resolution on special traffic-regulation measures for 2027 (BOE); Catalan and Basque 2027 resolutions"
+     }
+    ],
+    "last_checked": "2026-12-03T05:56:33.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "DE",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-11-02T15:13:00.000Z",
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2027-02-28",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:54:29.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "FR",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-10-27T11:20:00.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z",
+    "verification_state": "PRIMARY_VERIFIED",
+    "coverage_complete": true
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [
+     {
+      "from": "2027-01-01",
+      "to": "2027-12-31",
+      "instrument": "Arrêté fixant le calendrier des interdictions complémentaires de circulation des véhicules de transport de marchandises pour 2027"
+     }
+    ],
+    "last_checked": "2026-12-03T05:54:34.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z"
+   }
+  },
+  {
+   "jurisdiction": "IT",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-10-27T11:20:00.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z",
+    "verification_state": "PRIMARY_VERIFIED",
+    "coverage_complete": true
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [
+     {
+      "from": "2027-01-01",
+      "to": "2027-12-31",
+      "instrument": "Decreto MIT sul calendario 2027 delle limitazioni alla circolazione fuori dai centri abitati dei veicoli >7,5 t"
+     }
+    ],
+    "last_checked": "2026-12-03T05:56:00.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z"
+   }
+  },
+  {
+   "jurisdiction": "CH",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-10-27T11:20:00.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z",
+    "verification_state": "PRIMARY_VERIFIED",
+    "coverage_complete": true
+   },
+   "after": {
+    "reviewed_through": "2027-02-28",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-08T01:00:00.000Z",
+    "last_verified": "2026-12-08T01:00:00.000Z"
+   }
+  },
+  {
+   "jurisdiction": "CZ",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-10-27T11:20:00.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z",
+    "verification_state": "PRIMARY_VERIFIED",
+    "coverage_complete": true
+   },
+   "after": {
+    "reviewed_through": "2027-02-28",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-08T01:00:00.000Z",
+    "last_verified": "2026-12-08T01:00:00.000Z"
+   }
+  },
+  {
+   "jurisdiction": "SK",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-10-27T11:20:00.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z",
+    "verification_state": "PRIMARY_VERIFIED",
+    "coverage_complete": true
+   },
+   "after": {
+    "reviewed_through": "2027-02-28",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-08T01:00:00.000Z",
+    "last_verified": "2026-12-08T01:00:00.000Z"
+   }
+  },
+  {
+   "jurisdiction": "PL",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-10-27T11:20:00.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z",
+    "verification_state": "PRIMARY_VERIFIED",
+    "coverage_complete": true
+   },
+   "after": {
+    "reviewed_through": "2027-02-28",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-08T01:00:00.000Z",
+    "last_verified": "2026-12-08T01:00:00.000Z"
+   }
+  },
+  {
+   "jurisdiction": "HU",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-10-27T11:20:00.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z",
+    "verification_state": "PRIMARY_VERIFIED",
+    "coverage_complete": true
+   },
+   "after": {
+    "reviewed_through": "2027-02-28",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-08T01:00:00.000Z",
+    "last_verified": "2026-12-08T01:00:00.000Z"
+   }
+  },
+  {
+   "jurisdiction": "SI",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-10-27T11:20:00.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z",
+    "verification_state": "PRIMARY_VERIFIED",
+    "coverage_complete": true
+   },
+   "after": {
+    "reviewed_through": "2027-02-28",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-08T01:00:00.000Z",
+    "last_verified": "2026-12-08T01:00:00.000Z"
+   }
+  },
+  {
+   "jurisdiction": "HR",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-10-27T11:20:00.000Z",
+    "last_verified": "2026-10-27T11:20:00.000Z",
+    "verification_state": "PRIMARY_VERIFIED",
+    "coverage_complete": true
+   },
+   "after": {
+    "reviewed_through": "2027-02-28",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-08T01:00:00.000Z",
+    "last_verified": "2026-12-08T01:00:00.000Z"
+   }
+  },
+  {
+   "jurisdiction": "PT",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-09-26T15:25:00.000Z",
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2027-02-28",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:54:07.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "GR",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-09-26T15:25:00.000Z",
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2027-01-31",
+    "awaiting_publication": [
+     {
+      "from": "2027-02-01",
+      "to": "2027-12-31",
+      "instrument": "ΚΥΑ 2027 on holiday-period restrictions for goods vehicles >3.5 t"
+     }
+    ],
+    "last_checked": "2026-12-03T05:53:11.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "AL",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T06:01:00.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "AD",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:21.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "AM",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:21.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "AZ",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T06:01:00.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "BY",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:22.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "BE",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:56:07.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "BA",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T06:01:00.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "CY",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T06:00:59.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "DK",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:23.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "EE",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:23.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "FI",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:24.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "GE",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T06:00:59.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "IS",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:24.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "IE",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:25.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "KZ",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:25.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "XK",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:56.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "LV",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:57.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "LT",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:57.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "MT",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:57.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "MD",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:58.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "MC",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:58.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "NL",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:57:57.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "MK",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:59.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "NO",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:59.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "RO",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": "2026-09-26T15:25:00.000Z",
+    "last_verified": null,
+    "verification_state": "SOURCE_UNAVAILABLE",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:56:39.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "RU",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T05:59:59.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "SM",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T06:00:00.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "RS",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T06:00:00.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "SE",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T06:00:01.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "TR",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T06:00:38.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "UA",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T06:01:00.000Z",
+    "last_verified": null
+   }
+  },
+  {
+   "jurisdiction": "UK",
+   "before": {
+    "reviewed_through": null,
+    "last_checked": null,
+    "last_verified": null,
+    "verification_state": "UNVERIFIED",
+    "coverage_complete": false
+   },
+   "after": {
+    "reviewed_through": "2026-12-31",
+    "awaiting_publication": [],
+    "last_checked": "2026-12-03T06:05:00.000Z",
+    "last_verified": null
+   }
+  }
+ ],
+ "unknown_not_encoded": [
+  {
+   "jurisdiction": "ES",
+   "region": "País Vasco",
+   "item": "Dated Annex II rows 2 Jan 2027 11:00-14:00 (towards Cantabria) and 6 Jan 2027 16:00-21:00 (towards Bilbao) printed in the 2026 Basque resolution",
+   "reason": "The prorogation excludes concrete-date restrictions; no 2027 Basque resolution published. Not verifiable unambiguously: UNKNOWN (not encoded, not NO_BAN).",
+   "source": "BOE-A-2026-2625"
+  },
+  {
+   "jurisdiction": "ES",
+   "region": "Catalunya",
+   "item": "Pyrenees winter weekends and Val d'Aran Friday/Sunday/6 Jan rows for January 2027 (\"aplicación análoga\")",
+   "reason": "Start date and holiday handling of the analogous application are not stated; no 2027 calendar published. UNKNOWN (not encoded, not NO_BAN).",
+   "source": "BOE-A-2026-6095; transit.gencat.cat"
+  },
+  {
+   "jurisdiction": "ES",
+   "region": "Navarra",
+   "item": "Resolución 24E/2025 (BOE-A-2026-2147): N-121-C >=4 axles transit, NA-8607/NA-8608 Tafalla >7.5 t, ADR Sundays/holidays",
+   "reason": "Not yet encoded; recorded as a coverage failure.",
+   "source": "BOE-A-2026-2147"
+  }
+ ],
+ "month_status_jan_feb_2027": {
+  "COMPLETE": {
+   "2027-01": [
+    "CZ",
+    "SK",
+    "PL",
+    "SI",
+    "HR",
+    "HU",
+    "CH",
+    "LI",
+    "LU"
+   ],
+   "2027-02": [
+    "CZ",
+    "SK",
+    "PL",
+    "SI",
+    "HR",
+    "HU",
+    "CH",
+    "LI",
+    "LU"
+   ]
+  },
+  "PARTIAL": {
+   "2027-01": [
+    "AT",
+    "DE",
+    "PT",
+    "GR",
+    "ES (published rows only)"
+   ],
+   "2027-02": [
+    "DE",
+    "PT"
+   ]
+  },
+  "AWAITING_OFFICIAL_PUBLICATION": {
+   "2027-01": [
+    "AT (Lueg)",
+    "FR",
+    "IT",
+    "ES",
+    "BG"
+   ],
+   "2027-02": [
+    "AT (Lueg)",
+    "FR",
+    "IT",
+    "GR",
+    "ES",
+    "BG"
+   ]
+  }
+ }
+}

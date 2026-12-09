@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   formatNextPublicationLabel,
   pragueNoon,
+  pragueLocalHour,
   publicationSlotFor,
   targetWeekDateFor,
 } from '../next-publication.mjs';
@@ -58,5 +59,15 @@ describe('publicationSlotFor', () => {
 describe('targetWeekDateFor', () => {
   it('targets the ISO week after the publication Friday', () => {
     expect(isoWeekLabel(targetWeekDateFor(new Date('2026-09-18T10:00:00Z')))).toBe('2026-W39');
+  });
+});
+
+describe('pragueLocalHour across midnight and DST', () => {
+  it('returns the exact UTC instant for every hour, including 00:00 and 01:00 in winter', () => {
+    expect(pragueLocalHour(2027, 1, 15, 0).toISOString()).toBe('2027-01-14T23:00:00.000Z');
+    expect(pragueLocalHour(2027, 1, 15, 1).toISOString()).toBe('2027-01-15T00:00:00.000Z');
+    expect(pragueLocalHour(2026, 7, 1, 0).toISOString()).toBe('2026-06-30T22:00:00.000Z');
+    expect(pragueLocalHour(2026, 12, 11, 13).toISOString()).toBe('2026-12-11T12:00:00.000Z');
+    expect(pragueLocalHour(2026, 7, 3, 12).toISOString()).toBe('2026-07-03T10:00:00.000Z');
   });
 });

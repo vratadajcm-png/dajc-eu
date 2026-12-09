@@ -13,7 +13,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
-import { officialAuthorityDomains } from '../config/official-authority-domains.mjs';
+import { drivingBanResearchDomains } from '../config/driving-ban-sources/index.mjs';
 import { getDrivingBansSnapshot, canonicalDrivingBans } from '../config/driving-ban-calendars/runtime.mjs';
 import { publicationWindow } from '../src/lib/driving-bans/core.mjs';
 import { createProviders, PROVIDER_CATALOG } from '../src/lib/ai/providers.mjs';
@@ -138,7 +138,7 @@ async function smoke(env, context) {
 
 async function scenario(env, context) {
   const target = LIVE_TARGETS.scenario;
-  const hosts = researchTarget(target.jurisdiction, { rawCanonical: context.rawCanonical, authorityDomains: officialAuthorityDomains }).allowedHosts;
+  const hosts = researchTarget(target.jurisdiction, { rawCanonical: context.rawCanonical, authorityDomains: drivingBanResearchDomains }).allowedHosts;
   const fetched = await safeFetch(target.url, { allowedHosts: hosts });
   if (!fetched.ok) return { check: 'scenario', case_id: target.case_id, retrieval: { live: true, ok: false, code: fetched.code, http_status: fetched.http_status ?? null }, results: [], blocked: 'Primary source unavailable; no substitute text is used.' };
   const section = sectionOf(documentText(fetched).text, target.section);
@@ -186,7 +186,7 @@ async function fallback(env, context) {
 
 async function e2e(env, context) {
   const target = LIVE_TARGETS.e2e;
-  const hosts = researchTarget(target.jurisdiction, { rawCanonical: context.rawCanonical, authorityDomains: officialAuthorityDomains }).allowedHosts;
+  const hosts = researchTarget(target.jurisdiction, { rawCanonical: context.rawCanonical, authorityDomains: drivingBanResearchDomains }).allowedHosts;
   // Step 1: discovery through the official RIS OGD search (live, free) and Perplexity Search (live, paid) if configured.
   const official = await safeFetch(target.official_search, { allowedHosts: hosts });
   let officialHits = [];
@@ -205,7 +205,7 @@ async function e2e(env, context) {
   for (const hit of officialHits) acts.set(hit.act ?? hit.id, [...(acts.get(hit.act ?? hit.id) ?? []), hit.html]);
   const leads = [...target.leads, ...[...acts.values()].map(parts => ({ url: parts[0], parts, title: target.title }))];
   const store = openResearchStore(join(context.out, 'research-store'));
-  const report = await runResearch({ jurisdictions: [target.jurisdiction], mode: 'urgent', window: { from: context.window.from, to: context.window.to }, now: new Date(), rawCanonical: context.rawCanonical, snapshot: getDrivingBansSnapshot(new Date()), catalogEntries: [], authorityDomains: officialAuthorityDomains, orchestrator, store, fetchDocument: (url, allowed) => safeFetch(url, { allowedHosts: allowed }), leadUrls: leads, maxDocuments: leads.length, useSearch: false });
+  const report = await runResearch({ jurisdictions: [target.jurisdiction], mode: 'urgent', window: { from: context.window.from, to: context.window.to }, now: new Date(), rawCanonical: context.rawCanonical, snapshot: getDrivingBansSnapshot(new Date()), catalogEntries: [], authorityDomains: drivingBanResearchDomains, orchestrator, store, fetchDocument: (url, allowed) => safeFetch(url, { allowedHosts: allowed }), leadUrls: leads, maxDocuments: leads.length, useSearch: false });
   context.spend(orchestrator.spentThisRun());
   carryBlocks(context, orchestrator);
   return {

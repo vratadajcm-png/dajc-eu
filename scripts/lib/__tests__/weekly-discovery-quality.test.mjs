@@ -78,6 +78,10 @@ describe('Perplexity Search requests', () => {
 
   it('every group has official domains for its first pass', () => {
     for (const g of SEARCH_GROUPS) expect(officialDomainsFor(g.codes).length, g.id).toBeGreaterThan(0);
+    // Official-first for every one of the 50 jurisdictions, not only for each group.
+    for (const g of SEARCH_GROUPS) for (const code of g.codes) expect(officialDomainsFor([code]).length, code).toBeGreaterThan(0);
+    expect(officialDomainsFor(['XK'])).toEqual(['gzk.rks-gov.net']);
+    expect(sourceTier('https://gzk.rks-gov.net/ActDetail.aspx?ActID=1')).toBe('official');
   });
 });
 

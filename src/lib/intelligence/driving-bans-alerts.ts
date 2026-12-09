@@ -45,12 +45,13 @@ export function buildDrivingBansAlerts(args: { changes: LegalChange[]; recipient
 }
 
 /** Rules whose validity ends within the given number of days: "relevant rule expires" notices. */
-export function expiringRuleNotices(view: { events: Array<{ ban_id: string; jurisdiction: string; valid_to: string; title: string; source_url: string; source_authority: string }> }, now: Date, days: number, observedAt = now.toISOString()): IntelligenceChange[] {
+export function expiringRuleNotices(view: { events: Array<{ ban_id: string; jurisdiction: string; valid_to: string | null; title: string; source_url: string; source_authority: string }> }, now: Date, days: number, observedAt = now.toISOString()): IntelligenceChange[] {
   const today = now.toISOString().slice(0, 10);
   const limit = new Date(now.getTime() + days * 86_400_000).toISOString().slice(0, 10);
   const seen = new Map<string, IntelligenceChange>();
   for (const event of view.events) {
-    if (event.valid_to < today || event.valid_to > limit || seen.has(event.ban_id)) continue;
+    // Open-ended standing law (valid_to null) never expires on its own.
+    if (event.valid_to === null || event.valid_to < today || event.valid_to > limit || seen.has(event.ban_id)) continue;
     seen.set(event.ban_id, intelligenceChangeSchema.parse({
       id: `expiry:${event.ban_id}:${event.valid_to}`, jurisdiction: event.jurisdiction, topic: 'driving-ban', changeType: 'changed', materiality: 'medium',
       effectiveTo: `${event.valid_to}T23:59:59.999Z`, sourceUrl: event.source_url, sourceLabel: event.source_authority, observedAt,

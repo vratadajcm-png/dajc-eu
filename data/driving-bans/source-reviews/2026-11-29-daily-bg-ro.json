@@ -1,0 +1,102 @@
+{
+ "review_id": "2026-11-29.r9-daily-bg-ro",
+ "kind": "TARGETED_PRIMARY_REVIEW",
+ "full_registry_sweep": false,
+ "main_sha": "adea509f979a2deb9cfdf6f88bb703f7178a3c45",
+ "pre_change_canonical_sha256": "f39d57c5d58e4f3d38b4c84e23663285b092906b6c3377c949fb1c91d78a2086",
+ "single_writer_check": "32 open pull requests listed 2026-11-29; none changes data/driving-bans/canonical.json relative to origin/main (git diff --quiet origin/main...<head>, full history).",
+ "method": "Daily targeted check of official news of the previous 24 h. Not a full sweep; window.to (2026-12-31) and jurisdiction last_checked/last_verified unchanged. Tests and reachability are not legal verification.",
+ "retrievals": [
+  {
+   "source_id": "bg-api-2026-11-28-weather",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256721-api-poetapno-shte-se-ogranichava-dvizhenieto-na-kamioni-nad-12-t-po-patni-uchas",
+   "authority": "API via BTA (Art. 5 BTA Act)",
+   "retrieved_utc": "2026-11-29T06:29:37Z",
+   "http_status": 200,
+   "sha256": "d580da1368203dd7fbf1aa7f0cd71937fd1dd638aef3155ba259656314d1721c",
+   "finding": "Phased weather restriction of trucks >12t in Northern Bulgaria; I-1 Botevgrad-Mezdra and AM Hemus km 71-102 restricted at issue (28 Nov 19:25). No end time."
+  },
+  {
+   "source_id": "bg-api-2026-11-29-weather",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256788-api-snegovalezhi-i-silen-vyatar-uslozhnyavat-patnata-obstanovka-v-stranata-1062",
+   "authority": "API via BTA (Art. 5 BTA Act)",
+   "retrieved_utc": "2026-11-29T06:29:39Z",
+   "http_status": 200,
+   "sha256": "ec74729c26dbc1280d087ce2a81800cc2ec455e20cb2a7bad4631fcdc83a421d",
+   "finding": "Trucks >12t banned on all sections of AM Trakia, Hemus and Struma in Sofia district and AM Struma in Pernik district; further >12t restrictions on Stara Planina/Rhodope passes; trailers restricted on Rozhen, Prevala, Pechinsko, Dospat-Batak. No end time. Recorded as condition-triggered, not as events."
+  },
+  {
+   "source_id": "ro-cnair-dn7-2026-11-29-newsromania",
+   "url": "https://newsromania.net/stiri/restrictii-circulatie-camioane-dn7-29-noiembrie-1-decembrie-2026/",
+   "role": "SECONDARY",
+   "retrieved_utc": "2026-11-29T06:29:04Z",
+   "http_status": 200,
+   "sha256": "ea10a75092dacbb887b922131038c8ddd48c9f812e0ab962daba47358bb989d5",
+   "finding": "DN7 Pitesti-Vestem both directions, MTMA >7.5t except passenger-only vehicles: 29 Nov 18:00-22:00, 30 Nov and 1 Dec 06:00-22:00 (Order MT-MAI 1249-132/2018)."
+  },
+  {
+   "source_id": "ro-cnair-dn7-2026-11-26-ziuacargo",
+   "url": "https://www.ziuacargo.ro/cargo/actualitate/restrictii-pe-dn7-in-minivacanta-de-ziua-nationala-261538.html/",
+   "role": "SECONDARY",
+   "retrieved_utc": "2026-11-29T06:29:07Z",
+   "http_status": 200,
+   "sha256": "1c0fa309d06de26aabf3954c21e9aa0db9f117fe5e5e805ea0e3f7a35004636c",
+   "finding": "Same sector and hours."
+  },
+  {
+   "source_id": "ro-cnair-dn7-2026-11-26-oradesibiu",
+   "url": "https://www.oradesibiu.ro/2026/11/26/restrictii-pentru-camioane-si-tir-uri-pe-valea-oltului-de-sfantul-andrei-si-ziua-nationala/",
+   "role": "SECONDARY",
+   "retrieved_utc": "2026-11-29T06:29:06Z",
+   "http_status": 200,
+   "sha256": "8035b403af889dc12119deb326dca38ed2fd75759617663f3c96717beeaad2c8",
+   "finding": "Same sector, dates and threshold."
+  },
+  {
+   "url": "https://www.dgt.es/comunicacion/notas-de-prensa/",
+   "retrieved_utc": "2026-11-29T06:20:00Z",
+   "http_status": 200,
+   "finding": "Only 26 Nov 2026 note (GP Valencia Cheste special measures) in the 24-29 Nov range; GP Valencia already encoded per BOE-A-2026-13892. No new HGV restriction. Page 1 only."
+  },
+  {
+   "url": "https://www.yme.gr/",
+   "retrieved_utc": "2026-11-29T06:20:00Z",
+   "http_status": 200,
+   "finding": "No November 2026 truck-restriction announcement on the home page; truck-measures subpage not reviewed."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://www.api.bg/",
+   "result": "TLS connection reset; http 503",
+   "state": "SOURCE_UNAVAILABLE"
+  },
+  {
+   "url": "https://www.cnadnr.ro/ro/",
+   "result": "connection reset / HTTP 503",
+   "state": "SOURCE_UNAVAILABLE"
+  },
+  {
+   "url": "https://legislatie.just.ro/",
+   "result": "connection reset",
+   "state": "SOURCE_UNAVAILABLE"
+  },
+  {
+   "url": "https://www.mt.ro/",
+   "result": "connection reset",
+   "state": "SOURCE_UNAVAILABLE"
+  },
+  {
+   "url": "https://www.mit.gov.it/",
+   "result": "connection reset",
+   "state": "SOURCE_UNAVAILABLE"
+  },
+  {
+   "url": "https://bmv.de/",
+   "result": "connection reset",
+   "state": "SOURCE_UNAVAILABLE"
+  }
+ ],
+ "not_changed": "DE Laender low-water exemptions after 31 Oct 2026: no official extension found (search only); DE coverage_failures unchanged. No NO_BAN set anywhere.",
+ "ro_handling": "RO jurisdiction set to SOURCE_UNAVAILABLE; DN7 finding kept as secondary cross-check evidence on the jurisdiction review only (secondary sources may not back rules). Not published."
+}

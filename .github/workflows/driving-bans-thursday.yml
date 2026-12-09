@@ -4,9 +4,13 @@ name: Driving Bans Thursday gate
 # The semantic legal re-verification is performed by the scheduled DAJC HGV
 # sweep (see docs/DRIVING_BANS_CANONICAL.md), which updates
 # data/driving-bans/canonical.json. This workflow never fetches or interprets
-# law; it fails when the reviewed span no longer contains the active
-# rolling 12-month planning horizon, or when the last sweep is older than 8 days, so
-# a missed Thursday sweep is visible instead of silently decaying to UNKNOWN.
+# law. It evaluates the current and the next month separately (COMPLETE /
+# PARTIAL / UNVERIFIED / STALE; src/lib/driving-bans/thursday-gate.mjs) for the
+# scheduled slot, so a delayed run never shifts the evaluated period. It fails
+# when a jurisdiction with published verified bans has an unreviewed current
+# month, an unreviewed next month on the last Thursday before it starts, or when
+# any jurisdiction was last checked more than 8 days ago. The rolling 12-month
+# outlook is reported as a metric only.
 # The exported verification-plan.json supplies official web source seeds and
 # the central KZ/RU/TR motorway/main-road scope to the semantic reviewer.
 # The annual view can include unpublished future legal periods; incomplete legal
@@ -60,7 +64,9 @@ jobs:
         run: npx vitest run src/lib/driving-bans
 
       - name: Export full-registry evidence and enforce sweep freshness
-        run: npm run driving-bans:audit -- --mode full --max-sweep-age-days 8
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        run: npm run driving-bans:audit -- --mode full --max-sweep-age-days 8 ${SCHEDULE:+--schedule "$SCHEDULE"}
 
       # AI research of official sources: drafts and a run report in the artifact only.
       # Off unless the repository variable DAJC_DRIVING_BANS_RESEARCH_ENABLED is "true";
@@ -106,7 +112,7 @@ jobs:
         if: failure() && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/report-driving-bans-alert.mjs gate
+        run: node scripts/report-driving-bans-alert.mjs gate artifacts/driving-bans/gate.md
 
   # Automated official-source monitor (read-only for the registry): retrieves
   # every PRIMARY source over the safe, allowlisted fetcher (or the official

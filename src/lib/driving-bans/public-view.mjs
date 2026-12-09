@@ -52,7 +52,8 @@ export function officialDrivingBansView(view) {
  * window. A targeted review or a failed source attempt is never a full review.
  */
 export function reviewFreshness(reviewLog = [], jurisdictions = [], now = new Date(), maxAgeDays = 8) {
-  const at = (rows) => rows.map(row => row.reviewed_at).filter(Boolean).sort().at(-1) || null;
+  // A review recorded after `now` is not yet known at `now` (delayed run, replay or simulation).
+  const at = (rows) => rows.map(row => row.reviewed_at).filter(t => t && Date.parse(t) <= now.getTime()).sort().at(-1) || null;
   const lastFullReview = at(reviewLog.filter(row => row.full_registry_sweep === true));
   const lastRecordedReview = at(reviewLog);
   const activeWindowUnreviewed = jurisdictions.some(row => (row.coverage_failures || []).includes('ACTIVE_WINDOW_NOT_REVERIFIED'));
