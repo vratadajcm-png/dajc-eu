@@ -181,7 +181,10 @@ export class DrivingBansRegistryAdapter implements IntelligenceSourceAdapter {
       observedAt: this.observedAt,
     });
     const coverage = getDrivingBansSnapshot(new Date(`${this.from}T12:00:00Z`));
-    if (!coverage.complete || coverage.window.from > this.from || coverage.window.to < this.to) {
+    // coverage_complete is judged on the operational horizon; the requested period must lie inside every
+    // jurisdiction's own reviewed span as well.
+    const reviewed = coverage.jurisdictions.every((j: { coverage_complete: boolean; reviewed_span?: { to: string } }) => j.coverage_complete && (j.reviewed_span?.to ?? '') >= this.to);
+    if (!coverage.complete || !reviewed || coverage.window.from > this.from || coverage.window.to < this.to) {
       result.complete = false;
       result.warnings = [...(result.warnings ?? []), `${dajcCoverageCount}-jurisdiction primary coverage is incomplete for the requested period; missing records are not NO_BAN.`];
     }

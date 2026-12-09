@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { diffCanonical, includesWindow, publicationWindow } from './core.mjs';
+import { diffCanonical, includesWindow, publicationWindow, ruleEnd } from './core.mjs';
 import { checkRules, newFindings } from './rule-checks.mjs';
 /**
  * Classifies the field-level audit of diffCanonical into the changes a reviewer and
@@ -116,8 +116,8 @@ export function assessEvidence(data, { now = new Date() } = {}) {
   const out = [];
   if (!includesWindow(data.window, window)) out.push(change('EXPIRED_EVIDENCE', { field: 'window', before: data.window, after: { from: window.from, to: window.to }, reason: 'The reviewed span does not contain the active publication window.' }, { detectedAt }));
   for (const rule of data.rules) {
-    if (rule.status !== 'ACTIVE' || rule.verification_state !== 'PRIMARY_VERIFIED' || rule.valid_to < window.from || rule.valid_from > window.to) continue;
-    if (rule.review_window.to < window.to && rule.valid_to > rule.review_window.to) out.push(change('EXPIRED_EVIDENCE', { jurisdiction: rule.jurisdiction, ban_id: rule.ban_id, field: 'review_window', before: rule.review_window, after: { from: window.from, to: window.to }, sources: sourcesOf(rule), reason: `Reviewed only to ${rule.review_window.to}.` }, { detectedAt }));
+    if (rule.status !== 'ACTIVE' || rule.verification_state !== 'PRIMARY_VERIFIED' || ruleEnd(rule) < window.from || rule.valid_from > window.to) continue;
+    if (rule.review_window.to < window.to && ruleEnd(rule) > rule.review_window.to) out.push(change('EXPIRED_EVIDENCE', { jurisdiction: rule.jurisdiction, ban_id: rule.ban_id, field: 'review_window', before: rule.review_window, after: { from: window.from, to: window.to }, sources: sourcesOf(rule), reason: `Reviewed only to ${rule.review_window.to}.` }, { detectedAt }));
   }
   return out;
 }

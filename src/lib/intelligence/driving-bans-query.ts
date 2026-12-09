@@ -146,7 +146,7 @@ export function evaluateDrivingBansQuery<Tool extends string>(args: { tool: Tool
     const undetermined = evaluated.some(item => item.vehicle?.status === 'UNDETERMINED');
     const warnings = [
       ...undecided.map(code => `${code}: insufficient verified data for this period; this is not evidence that there is no ban.`),
-      ...input.jurisdictions.filter(code => outcomes[code] === 'BAN_FOUND' && !row(code)?.coverage_complete).map(partialBanWarning),
+      ...input.jurisdictions.filter(code => outcomes[code] === 'BAN_FOUND' && !covered[code]).map(partialBanWarning),
       ...(Object.values(outcomes).includes('NO_CONFIRMED_BAN') ? [NO_CONFIRMED_BAN_WARNING] : []),
       ...(undetermined ? [UNDETERMINED_WARNING] : []),
     ];
@@ -165,7 +165,7 @@ export function evaluateDrivingBansQuery<Tool extends string>(args: { tool: Tool
     const warnings = [
       ...(outcome === 'INSUFFICIENT_VERIFIED_DATA' ? [`${input.jurisdiction}: no verified ban applies at ${input.at} for this vehicle, but coverage does not prove that none exists.`] : []),
       ...(outcome === 'NO_CONFIRMED_BAN' ? [NO_CONFIRMED_BAN_WARNING] : []),
-      ...(outcome === 'BAN_FOUND' && !row(input.jurisdiction)?.coverage_complete ? [partialBanWarning(input.jurisdiction)] : []),
+      ...(outcome === 'BAN_FOUND' && !covered[input.jurisdiction] ? [partialBanWarning(input.jurisdiction)] : []),
       ...(undetermined ? [UNDETERMINED_WARNING] : []),
     ];
     const outcomes = { [input.jurisdiction]: outcome };

@@ -23,6 +23,11 @@ const WINDOW = { from: '2027-01-01', to: '2027-01-31' };
 const ON = { [AUTO_APPROVAL_FLAG]: 'true' };
 const CANONICAL_PATH = 'data/driving-bans/canonical.json';
 const canonicalBytes = readFileSync(CANONICAL_PATH, 'utf8');
+// The scenarios add a new date (1 January 2027) to the human-verified cz-standing holiday ban. Review r10
+// (2026-12-08) put that date into the registry itself, so the tests start from the registry without it.
+const PDF_DATE = '2027-01-01';
+const registry: any = structuredClone(rawCanonical);
+registry.rules = registry.rules.filter((rule: any) => !(rule.profile === 'cz-standing' && rule.schedule?.kind === 'dates' && rule.schedule.dates.every((item: any) => (item.date ?? item) === PDF_DATE)));
 const temp: string[] = [];
 const tempDir = (prefix: string) => { const dir = mkdtempSync(join(tmpdir(), prefix)); temp.push(dir); return dir; };
 afterAll(() => { for (const dir of temp) rmSync(dir, { recursive: true, force: true }); });
@@ -35,7 +40,7 @@ async function researched(brainMap: Record<string, any>, urls: string[], verify?
   const pages = { [PDF_URLS.holiday]: pdf(PDF_DOCUMENTS.holiday), [PDF_URLS.scanned]: pdf(PDF_DOCUMENTS.scanned), [PDF_URLS.newPattern]: pdf(PDF_DOCUMENTS.newPattern) };
   const web = fixtureWeb(pages, { clock: () => NOW });
   const orchestrator = createOrchestrator({ providers: createProviders({ env, fetchFn: ai.fetchFn }), routes: routesFromEnv(env), limits: limitsFromEnv(env), ledger: createLedger({ clock: () => NOW }), clock: () => NOW, sleep: async () => {} });
-  const report = await runResearch({ jurisdictions: ['CZ'], window: WINDOW, now: NOW, rawCanonical: structuredClone(rawCanonical), snapshot: getDrivingBansSnapshot(NOW), catalogEntries: [], authorityDomains: officialAuthorityDomains, orchestrator, fetchDocument: web.fetchDocument, store, useSearch: false, mode: 'urgent', leadUrls: urls });
+  const report = await runResearch({ jurisdictions: ['CZ'], window: WINDOW, now: NOW, rawCanonical: structuredClone(registry), snapshot: getDrivingBansSnapshot(NOW), catalogEntries: [], authorityDomains: officialAuthorityDomains, orchestrator, fetchDocument: web.fetchDocument, store, useSearch: false, mode: 'urgent', leadUrls: urls });
   const drafts = report.per_jurisdiction.flatMap((row: any) => row.documents).filter((doc: any) => doc.draft_id).map((doc: any) => loadDraft(store, doc.draft_id));
   return { store, ai, report, drafts };
 }
@@ -66,7 +71,7 @@ describe('local text of official PDFs', () => {
 
 describe('automatic approval of official PDF drafts (owner decision 3 Nov 2026)', () => {
   const holiday = () => researched({ 'cz-pdf-holiday': holidayExtraction() }, [PDF_URLS.holiday]);
-  const raw = () => structuredClone(rawCanonical) as any;
+  const raw = () => structuredClone(registry) as any;
 
   it('stays off without the switch: the draft waits for a person and nothing is imported', async () => {
     const { store, drafts } = await holiday();
@@ -95,15 +100,17 @@ describe('automatic approval of official PDF drafts (owner decision 3 Nov 2026)'
     const rule = candidate.rules.find((r: any) => r.ban_id === result.rules[0].ban_id);
     expect(rule).toMatchObject({ verification_state: 'PRIMARY_VERIFIED', verification_method: 'AUTOMATED', review_window: { from: '2027-01-01', to: '2027-01-01' }, auto_approval: { gate_version: 'dba-1', human_reviewed_at: null, document_sha256: drafts[0].document.sha256 } });
     // Coverage, the reviewed span and NO_BAN stay exactly as a person left them.
-    expect(candidate.jurisdictions).toEqual((rawCanonical as any).jurisdictions);
-    expect(candidate.window).toEqual((rawCanonical as any).window);
+    expect(candidate.jurisdictions).toEqual(registry.jurisdictions);
+    expect(candidate.window).toEqual(registry.window);
     expect(readFileSync(CANONICAL_PATH, 'utf8')).toBe(canonicalBytes);
 
-    // Published as a verified rule with its label; January stays unverified for the jurisdiction.
+    // Published as a verified rule with its label; January keeps exactly the coverage a person gave it.
     const view = snapshotOf(hydrateCanonical(candidate, dajcEuropeCoverage), dajcEuropeCoverage, NOW);
+    const before = snapshotOf(hydrateCanonical(raw(), dajcEuropeCoverage), dajcEuropeCoverage, NOW);
+    const january = (snapshot: any) => { const { coverage_complete, verification_state, status } = snapshot.jurisdictions.find((j: any) => j.jurisdiction === 'CZ').monthly_coverage.find((m: any) => m.from.startsWith('2027-01')); return { coverage_complete, verification_state, status }; };
     const event = view.events.find((e: any) => e.ban_id === rule.ban_id);
     expect(event).toMatchObject({ date: '2027-01-01', verification_method: 'AUTOMATED' });
-    expect(view.jurisdictions.find((j: any) => j.jurisdiction === 'CZ').monthly_coverage.find((m: any) => m.from.startsWith('2027-01'))).toMatchObject({ coverage_complete: false, verification_state: 'UNVERIFIED' });
+    expect(january(view)).toEqual(january(before));
     expect(verificationMethodText(event, true, NOW)).toBe('Ověřeno automaticky z úředního PDF dokumentu; kontrola člověkem do 2026-12-17.');
     expect(verificationMethodText({ verification_method: 'HUMAN' }, true, NOW)).toBeNull();
     const ics = toIcs(view, { countries: ['CZ'], upcoming: false });
@@ -183,7 +190,10 @@ describe('automatic approval of official PDF drafts (owner decision 3 Nov 2026)'
     const { store } = await researched({ 'cz-pdf-holiday': holidayExtraction(), 'cz-pdf-new-pattern': holidayExtraction(holidayRule({ title: 'Jiný', schedule: { kind: 'dates', weekdays: [], dates: ['2027-01-01'], start_time: '06:00', end_time: '22:00', end_day_offset: 0 }, evidence: holidayRule().evidence.map((e: any) => ['start_time', 'end_time'].includes(e.field) ? { ...e, quote: 'od 06:00 do 22:00 hodin' } : e) })) }, [PDF_URLS.holiday, PDF_URLS.newPattern]);
     const all = await autoApproveAll({ researchStore: store, evidenceStore: tempDir('dajc-auto-evidence-'), rawCanonical: raw(), now: NOW, env: ON });
     expect(all.approved).toBe(1);
-    expect(all.results.filter((r: any) => !r.approved).map((r: any) => r.decision.checks.filter((c: any) => !c.ok).map((c: any) => c.id))).toEqual([['known_verified_pattern']]);
+    // A new pattern is never approved. Its 06:00 hours also contradict the 1 January rule approved first,
+    // which the validator reports as a conflict.
+    expect(all.results.filter((r: any) => !r.approved).map((r: any) => r.decision.checks.filter((c: any) => !c.ok).map((c: any) => c.id))).toEqual([['known_verified_pattern', 'validator_accepts']]);
+    expect(all.results.find((r: any) => !r.approved).decision.checks.find((c: any) => c.id === 'validator_accepts').detail).toMatch(/CONFLICT/);
     const candidate = JSON.parse(readFileSync(all.candidate_path, 'utf8'));
     expect(candidate.rules.filter((r: any) => r.verification_method === 'AUTOMATED')).toHaveLength(1);
     const broken = structuredClone(candidate);

@@ -1,0 +1,1095 @@
+{
+ "group": "C_BE_UK_LU_NL_CEE",
+ "generated_utc": "2026-12-03",
+ "retrievals": [
+  {
+   "evidence_id": "cz-361-2026-12-03",
+   "jurisdiction": "CZ",
+   "url": "https://www.zakonyprolidi.cz/cs/2000-361",
+   "authority": "Act 361/2000 Sb. consolidated (zakonyprolidi.cz mirror of Sbirka)",
+   "role": "PRIMARY",
+   "document_version": "verze 63, 01.01.2026-30.12.2026",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "ca15240f979be2a0746e21a9050ec06724d3c4542279273a4263262fb8fadaa6",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/cz-361-zpl.html",
+   "finding": "§43(1): motorways + class I roads; lorries/special vehicles >7,500 kg MAM and >3,500 kg towing a trailer; (a) Sundays and other days of rest 13:00-22:00; (b) Sat 07-13 and (c) Fri 17-21 only 1 Jul-31 Aug. §43(3) exemptions unchanged.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "cz-361-hist-2026-12-03",
+   "jurisdiction": "CZ",
+   "url": "https://www.zakonyprolidi.cz/cs/2000-361/historie",
+   "authority": "zakonyprolidi.cz version history of 361/2000",
+   "role": "PRIMARY",
+   "document_version": "versions 63 (to 30.12.2026), 64 (31.12.2026, novela 222/2026 Sb.), 65 (from 01.01.2027, 130/2025 Sb.)",
+   "retrieved_utc": "2026-12-03T05:51:10Z",
+   "http_status": 200,
+   "sha256": "f5bcbee3930042d0374aa16cc3af302a1d587d86fe64a22e3d552f4d70147c1e",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/cz-361-historie.html",
+   "finding": "New amendment 222/2026 Sb. (promulgated 19 Nov 2026) creates version 64 effective 31.12.2026; not seen in the 19 Nov review.",
+   "applicability": "2026-12-31 onward"
+  },
+  {
+   "evidence_id": "cz-361-v64-2026-12-03",
+   "jurisdiction": "CZ",
+   "url": "https://www.zakonyprolidi.cz/cs/2000-361/zneni-20261231",
+   "authority": "361/2000 Sb. version 64 (from 31.12.2026)",
+   "role": "PRIMARY",
+   "document_version": "Budouci zneni 31.12.2026",
+   "retrieved_utc": "2026-12-03T05:51:20Z",
+   "http_status": 200,
+   "sha256": "d33f726a9bd625ddd84f0641c52de790df6f1acb87a63bb95504fd07320bead3",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/cz-361-20261231.html",
+   "finding": "§43 text identical to version 63; 222/2026 only changes §2 definitions, §124(3) (national traffic information system run by RSD) and offences. No effect on driving bans.",
+   "applicability": "2026-12-31"
+  },
+  {
+   "evidence_id": "cz-361-v65-2026-12-03",
+   "jurisdiction": "CZ",
+   "url": "https://www.zakonyprolidi.cz/cs/2000-361/zneni-20270101",
+   "authority": "361/2000 Sb. version from 01.01.2027",
+   "role": "PRIMARY",
+   "document_version": "zneni-20270101",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "bc78413f5eea30ad8e4587d964f5d3752ba1b977d8c1bd466c8bb3e016cff0c4",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/cz-361-2027.html",
+   "finding": "§43 identical to current version.",
+   "applicability": "2027-01.."
+  },
+  {
+   "evidence_id": "cz-222-2026-12-03",
+   "jurisdiction": "CZ",
+   "url": "https://www.zakonyprolidi.cz/cs/2026-222",
+   "authority": "Act 222/2026 Sb. amending 361/2000 (zakonyprolidi.cz)",
+   "role": "PRIMARY",
+   "document_version": "Sbirka 222/2026 Sb., split effect",
+   "retrieved_utc": "2026-12-03T05:51:21Z",
+   "http_status": 200,
+   "sha256": "dffeceebc9a8214702c838052438b56bece38ca656c33e3eb93977f54cb06280",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/cz-2026-222.html",
+   "finding": "Parts 1-6 amend road traffic, road transport, railways, inland navigation, roads and civil aviation acts re national traffic information system; no §43 amendment.",
+   "applicability": "n/a"
+  },
+  {
+   "evidence_id": "cz-222-esb-2026-12-03",
+   "jurisdiction": "CZ",
+   "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2026%2F222",
+   "authority": "e-Sbirka metadata API",
+   "role": "PRIMARY",
+   "document_version": "222/2026 Sb. vyhlaseno 2026-11-19",
+   "retrieved_utc": "2026-12-03T05:51:21Z",
+   "http_status": 200,
+   "sha256": "1dbee51324c32a7bc22161a507724254a1736f2ef43497ea0634e43e308e8d64",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/cz-2026-222-esb.json",
+   "finding": "Official promulgation timestamp 2026-11-19T13:54 confirms the amendment.",
+   "applicability": "n/a"
+  },
+  {
+   "evidence_id": "cz-361-esb-1231-2026-12-03",
+   "jurisdiction": "CZ",
+   "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F361%2F2026-12-31",
+   "authority": "e-Sbirka metadata API",
+   "role": "PRIMARY",
+   "document_version": "version AKTUALNI 2026-01-01..2026-12-31 (novely 130/2025, 236/2025)",
+   "retrieved_utc": "2026-12-03T05:51:10Z",
+   "http_status": 200,
+   "sha256": "d6f5d3b831cd10a211c6da015322083612026b7213cec5aba7aa43ebac43d5f9",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/cz-361-esb-20261231.json",
+   "finding": "Official e-Sbirka still shows the current version; corroborates mirror.",
+   "applicability": "2026-12"
+  },
+  {
+   "evidence_id": "cz-361-esb-2027-2026-12-03",
+   "jurisdiction": "CZ",
+   "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F361%2F2027-01-01",
+   "authority": "e-Sbirka metadata API",
+   "role": "PRIMARY",
+   "document_version": "BUDOUCI from 2027-01-01, novela 130/2025",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "c86c8d2b55d6059491f7cac2ca99f53ec396375143e633332eaa6b2d542be276",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/cz-361-esb-2027.json",
+   "finding": "Future version 2027-01-01.",
+   "applicability": "2027-01"
+  },
+  {
+   "evidence_id": "cz-245-2026-12-03",
+   "jurisdiction": "CZ",
+   "url": "https://www.zakonyprolidi.cz/cs/2000-245",
+   "authority": "Act 245/2000 Sb. on public holidays (consolidated)",
+   "role": "PRIMARY",
+   "document_version": "verze 12 (13.05.2026)",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "00d6b40eae156ae3332085142d6b43117f8cdc532e2d8edaae809ae653cd5670",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/cz-245-zpl.html",
+   "finding": "§1 state holidays incl. 1 Jan; §2 other holidays incl. 1 Jan, Good Friday, Easter Monday, 1 May, 24-26 Dec; all are days of rest.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "cz-245-esb-2026-12-03",
+   "jurisdiction": "CZ",
+   "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F245%2F2027-01-01",
+   "authority": "e-Sbirka metadata API",
+   "role": "PRIMARY",
+   "document_version": "2027-01-01 query",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "d3e6dddb53c077cb432c53d0001312ec99263dfb290837503e85bf00e9e5e184",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/cz-245-esb-2027.json",
+   "finding": "Byte-identical to 19 Nov retrieval (d3e6dd...): no new amendment.",
+   "applicability": "2027"
+  },
+  {
+   "evidence_id": "sk-8-idx-2026-12-03",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/",
+   "authority": "Slov-Lex static index of 8/2009 Z.z.",
+   "role": "PRIMARY",
+   "document_version": "consolidations up to 20290101",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "63a57057cc9428a43ccd5cb6c411a4e5f6b5833e2e2fa6f71f6b3a859afdc909",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/sk-8-index.html",
+   "finding": "Byte-identical to 19 Nov (63a570...): no new consolidation added.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "sk-8-1201-2026-12-03",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261201.html",
+   "authority": "Slov-Lex 8/2009 Z.z. consolidation effective 01.12.2026-31.12.2026",
+   "role": "PRIMARY",
+   "document_version": "20261201 (sha identical to 19 Nov)",
+   "retrieved_utc": "2026-12-03T05:51:33Z",
+   "http_status": 200,
+   "sha256": "6acd9bcd45bda7da68972aac7ce684b9fc9b83ee5d3838c403eaa0315a335892",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/sk-8-20261201.html",
+   "finding": "§39(1): motorways, expressways, class I roads; >7,500 kg and >3,500 kg with trailer; (a) first day of rest and Saturday after a working day 09-19 only 1 Jul-31 Aug; (b) Sunday and last day of rest 06:00-22:00. §39(2): single day of rest after a working day 06:00-22:00. §39(3) exemptions incl. dangerous goods, food/agri products, return to SK destination.",
+   "applicability": "2026-12"
+  },
+  {
+   "evidence_id": "sk-8-2027-2026-12-03",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/20270101.html",
+   "authority": "Slov-Lex 8/2009 consolidation 01.01.2027-31.03.2027",
+   "role": "PRIMARY",
+   "document_version": "20270101",
+   "retrieved_utc": "2026-12-03T05:51:33Z",
+   "http_status": 200,
+   "sha256": "a7f23168dca8e11126d2fe71ff238569ce0ae2111cf3521a1af9dc165197cd56",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/sk-8-20270101.html",
+   "finding": "§39 differs only in §39(7) (adds non-road mobile machinery); §39(1)-(3) unchanged.",
+   "applicability": "2027-01..2027-03"
+  },
+  {
+   "evidence_id": "sk-241-idx-2026-12-03",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/1993/241/",
+   "authority": "Slov-Lex index of 241/1993 Z.z.",
+   "role": "PRIMARY",
+   "document_version": "latest consolidation 20261029",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "e57abba6cd3bc73d6f17d9a816d4f78f076a16fcec1d8d67fc3129e95055063e",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/sk-241-index.html",
+   "finding": "Byte-identical to 19 Nov.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "sk-241-2026-12-03",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20261029.html",
+   "authority": "Slov-Lex 241/1993 Z.z. (holidays and days of rest) from 29.10.2026 (novela 256/2026)",
+   "role": "PRIMARY",
+   "document_version": "20261029",
+   "retrieved_utc": "2026-12-03T05:51:33Z",
+   "http_status": 200,
+   "sha256": "fcbc7050cd2121800e71ec6813c9a42860e71703b89d42854a457f287506bbc5",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/sk-241-20261029.html",
+   "finding": "§2(2) days of rest besides Sundays: 6 Jan, Good Friday, Easter Monday, 1 May, 15 Sep*, 1 Nov, 24-26 Dec, 8 May*; 1 Jan is a state holiday and day of rest; §2(3): 1 Sep, 28 Oct, 17 Nov not days of rest. §4b: in 2026 only, 15 Sep and 8 May are not days of rest (no such limitation for 2027 in current text).",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "pl-2423-2026-12-03",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/2423/text.pdf",
+   "authority": "Sejm ELI / Dz.U. 2023 poz. 2423 consolidated regulation of 31 Jul 2007",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to dataset (9721dd...)",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "9721dda73d1b45b6300f3e636b9db37504908cd8d4c54c2f5092b6bdb3f5457a",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/pl-2423-text.pdf",
+   "finding": "§1 vehicles/combinations >12 t MAM, buses excluded. §2(1) 08:00-22:00 on: 1 Jan, Easter Sunday, Easter Monday, 1 May, 3 May, Pentecost Sunday, Corpus Christi, 15 Aug, 1 Nov, 11 Nov, 25 Dec, 26 Dec. §2(2) 18:00-22:00 on the day before items b-j only (not before 1 Jan, 25/26 Dec). §2(3) summer school holiday Fri 18-22, Sat 08-14, Sun 08-22. 6 January (Trzech Kroli) and 24 December are NOT listed.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "pl-2423-refs-2026-12-03",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/2423/references",
+   "authority": "Sejm ELI API references",
+   "role": "PRIMARY",
+   "document_version": "2026-12-03",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "00d6f2edd68500221392357d68112e90d71fcf513767b2675c6e25e25d9c281b",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/pl-2423-refs.json",
+   "finding": "Only post-consolidation amendment still Dz.U. 2026 poz. 1110 (17 Aug 2026).",
+   "applicability": "2026-12.."
+  },
+  {
+   "evidence_id": "pl-1040-refs-2026-12-03",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2007/1040/references",
+   "authority": "Sejm ELI API references of base act",
+   "role": "PRIMARY",
+   "document_version": "2026-12-03",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "7eed806d681a955b67399e897909c940bd547b6b6843be4cd869f8e808a6e564",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/pl-1040-refs.json",
+   "finding": "Latest amending act dated 2026-08-21 (1110); nothing newer.",
+   "applicability": "2026-12.."
+  },
+  {
+   "evidence_id": "pl-296-refs-2026-12-03",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/296/references",
+   "authority": "Sejm ELI API (Act on days off, Dz.U. 2025 poz. 296)",
+   "role": "PRIMARY",
+   "document_version": "2026-12-03",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "9f0e2c6031aea90265a1e732aa6c666beea026efd7bd06cf04053b945f6be7ec",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/pl-296-refs.json",
+   "finding": "No amendment after the consolidated text.",
+   "applicability": "2026-12.."
+  },
+  {
+   "evidence_id": "hu-190-2026-12-03",
+   "jurisdiction": "HU",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2008-190-20-22",
+   "authority": "Nemzeti Jogszabalytar / Govt. Decree 190/2008 (VII.29.)",
+   "role": "PRIMARY",
+   "document_version": "consolidated state 2025.01.01",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "7545a8f13fe033b96cb554b24abbed0a545e92828c618f852e7378d955054182",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/hu-190.html",
+   "finding": ">7.5 t MAM trucks/tractors/combinations on all public roads. §2(1)(b) 1 Sep-30 Jun: from 22:00 on the preceding day to 22:00 on Sundays and munkaszuneti napok; §2(2) holiday on day before Sunday -> continuous; §2(3) 4 Nov-1 Mar exemption for EURO 3+ trucks in international traffic.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "hu-mt-2026-12-03",
+   "jurisdiction": "HU",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2012-1-00-00",
+   "authority": "Nemzeti Jogszabalytar / Act I of 2012 (Labour Code)",
+   "role": "PRIMARY",
+   "document_version": "consolidated state 2026.11.14",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "6df43a94da7b9fbb4ec1eb7dd3c97c2fdffe928c0f187311b38ed37886354ff4",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/hu-mt.html",
+   "finding": "§102(1): 1 Jan, 15 Mar, Good Friday, Easter Monday, 1 May, Whit Monday, 20 Aug, 23 Oct, 1 Nov, 24-26 Dec.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "si-zpdpd-i-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u20261567.pdf",
+   "authority": "PISRS / Uradni list RS 1567/2026 (ZPDPD-I)",
+   "role": "PRIMARY",
+   "document_version": "2 Oct 2026, byte-identical to dataset",
+   "retrieved_utc": "2026-12-03T05:52:44Z",
+   "http_status": 200,
+   "sha256": "e9b77caa3961e54775dd00485f6a71ede2e7661c275be7b81ee9927a58775a76",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/si-zpdpd-i.pdf",
+   "finding": "Adds 7 Aug (not non-working). No change to 1-2 Jan or 25-26 Dec.",
+   "applicability": "2026-12.."
+  },
+  {
+   "evidence_id": "si-zpdpd-g-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2016083.pdf",
+   "authority": "PISRS / Uradni list RS 83/2016 (ZPDPD amendment)",
+   "role": "PRIMARY",
+   "document_version": "23 Dec 2016",
+   "retrieved_utc": "2026-12-03T05:54:54Z",
+   "http_status": 200,
+   "sha256": "2a1451a41bae938b5018aea12b6b3b07d5caa040fe024d67de39283b5e8e0277",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/si-ul-2016-083.pdf",
+   "finding": "Art.1 first indent: \"1. in 2. januar, novo leto\" - both days are holidays and (Art.1(2)) non-working days.",
+   "applicability": "2027-01"
+  },
+  {
+   "evidence_id": "si-zpdpd-h-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2026012.pdf",
+   "authority": "PISRS / Uradni list RS 12/2026 (ZPDPD-H)",
+   "role": "PRIMARY",
+   "document_version": "17 Feb 2026",
+   "retrieved_utc": "2026-12-03T05:54:10Z",
+   "http_status": 200,
+   "sha256": "48e2360b25c364f2f6d3d9807086a0707fe54789c29ce089310c52f3c0252ec0",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/si-ul-2026-012.pdf",
+   "finding": "Only renames 17 Aug holiday; no effect on Dec/Jan.",
+   "applicability": "n/a"
+  },
+  {
+   "evidence_id": "si-zpdpd-2025-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2025024.pdf",
+   "authority": "PISRS / Uradni list RS 24/2025",
+   "role": "PRIMARY",
+   "document_version": "8 Apr 2025",
+   "retrieved_utc": "2026-12-03T05:54:15Z",
+   "http_status": 200,
+   "sha256": "921d9daf7523b1f15a00c67ed6b0822836df5e0b7ce83545ff1a6df064d77a55",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/si-ul-2025-024.pdf",
+   "finding": "Adds 10 Nov dan znanosti (not a non-working day).",
+   "applicability": "n/a"
+  },
+  {
+   "evidence_id": "si-zpdpd-2024-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2024095.pdf",
+   "authority": "PISRS / Uradni list RS 95/2024",
+   "role": "PRIMARY",
+   "document_version": "2024",
+   "retrieved_utc": "2026-12-03T05:54:18Z",
+   "http_status": 200,
+   "sha256": "8706fe47472e9917501112dd50951935f9df79c61ac9686add1a4245b9b56bdf",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/si-ul-2024-095.pdf",
+   "finding": "Wording change only.",
+   "applicability": "n/a"
+  },
+  {
+   "evidence_id": "si-odredba-2011-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2011075.pdf",
+   "authority": "PISRS / Uradni list RS 75/2011 (Odredba o omejitvi prometa na cestah)",
+   "role": "PRIMARY",
+   "document_version": "original text (PISRS mirror of gazette)",
+   "retrieved_utc": "2026-12-03T05:52:44Z",
+   "http_status": 200,
+   "sha256": "6e5ba06ca07d57c8f5e2c3bb1bec3ca44846e1c6aa740246e06ac7554c036a35",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/si-ul-2011-075.pdf",
+   "finding": "Art.1: goods vehicles/combinations >7,500 kg MAM; Art.2(1) on Art.4(1) listed roads (motorways A1/A2 etc. and listed main roads): Good Friday (Friday before Easter) 14-21h and Sundays and non-working days 08-21h; Art.2(2)-(3) tourist season (last weekend of June to first weekend of September) Saturday 08-13 / 06-16 on points 11-14 and 22.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "si-odredba-2021-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2021195.pdf",
+   "authority": "PISRS / Uradni list RS 195/2021",
+   "role": "PRIMARY",
+   "document_version": "amendment",
+   "retrieved_utc": "2026-12-03T05:55:20Z",
+   "http_status": 200,
+   "sha256": "82610c38e1bfb7c8014eaf9c066e97d3d6ec806c6955c1dadb9a3fbe496bfb4d",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/si-ul-2021-195.pdf",
+   "finding": "Art.2(1) both indents \"do 21. ure\" -> \"do 22. ure\"; exemptions added.",
+   "applicability": "2026-12.."
+  },
+  {
+   "evidence_id": "si-odredba-2025-2026-12-03",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2025067.pdf",
+   "authority": "PISRS / Uradni list RS 67/2025",
+   "role": "PRIMARY",
+   "document_version": "in force 30.08.2025",
+   "retrieved_utc": "2026-12-03T05:55:29Z",
+   "http_status": 200,
+   "sha256": "d2ab806be48b83e04a284967cb376328f863a53582531c3f11dc456d0271b05a",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/si-ul-2025-067.pdf",
+   "finding": "Adds Art.5.a dynamic congestion restrictions on motorways/expressways (not calendar).",
+   "applicability": "2026-12.."
+  },
+  {
+   "evidence_id": "hr-naredba-2026-12-03",
+   "jurisdiction": "HR",
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2009_06_64_1440.html",
+   "authority": "Narodne novine 64/2009 - Naredba o ogranicenju prometa na cestama",
+   "role": "PRIMARY",
+   "document_version": "gazette text retrieved 2026-12-03",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "8e610d21ba24b89a4a59eea5102a9413d8054a057b71c0c1702227e60d640dc3",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/hr-naredba.html",
+   "finding": "Point I: goods vehicles >7.5 t or >14 m, tractors, slow vehicles etc. on D8, D9, D21, D23, D39, D66, D200, D300, Z5002 and Split/Zadar ferry ports. Point II: 15 Jun-15 Sep Sat 04-14 & Sun 12-23; Good Friday and eves of RH holidays 15-23; last holiday day 14-23; holiday/last day on Fri or Sat -> Sunday 12-23; holiday on Sun/Mon -> preceding Friday 15-23. Point III: D2 Varazdin-GP Dubrava Krizovljanska Sundays 06-22, >7.5 t, all year.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "hr-blagdani-2026-12-03",
+   "jurisdiction": "HR",
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html",
+   "authority": "Narodne novine 110/2019 Zakon o blagdanima",
+   "role": "PRIMARY",
+   "document_version": "NN 110/2019 (am. 72/2025)",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "d74e1234fe597e5529e5c56894297a9ebcccd17735b4925f306d9066e5fb49bb",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/hr-blagdani.html",
+   "finding": "Art.1 holidays include 1 Jan (Nova godina), 6 Jan (Bogojavljenje), 25-26 Dec.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "lu-police-2026-12-03",
+   "jurisdiction": "LU",
+   "url": "https://police.public.lu/en/legislation/code-de-la-route/routiers-poids-lourds1.html",
+   "authority": "Police Grand-Ducale (Grand-Ducal regulation of 19 July 1997)",
+   "role": "PRIMARY",
+   "document_version": "page \"Derniere mise a jour 31/07/2025\"",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "8f3700b16add41fe3b2ebb247fcf551e900ba6b1de4d331c14b07453c462bc0c",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/lu-police.html",
+   "finding": ">7,500 kg MAM lorries in transit towards DE/FR only (not BE-bound, not domestic). FR-bound 21:30 Sat/eve -> 21:45 Sun/holiday; DE-bound 23:30 -> 21:45. DE-bound holidays: 1 Jan, Good Friday, Easter Mon, 1 May, Ascension, Whit Mon, Corpus Christi, 3 Oct, 25, 26 Dec. FR-bound: 1 Jan, Easter Mon, 1 May, 8 May, Ascension, Whit Mon, 14 Jul, 15 Aug, 1 Nov, 11 Nov, 25 Dec. Exemptions unchanged. Parking on public highway banned during ban; fine EUR 250.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "lu-police-fr-2026-12-03",
+   "jurisdiction": "LU",
+   "url": "https://police.public.lu/fr/legislation/code-de-la-route/routiers-poids-lourds1.html",
+   "authority": "Police Grand-Ducale (FR page)",
+   "role": "PRIMARY",
+   "document_version": "31/07/2025",
+   "retrieved_utc": "2026-12-03T05:50:51Z",
+   "http_status": 200,
+   "sha256": "019f05feb45261cf80740c9ac1936f56d08cdfc030d2a69c42f6590e229d783e",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/lu-police-fr.html",
+   "finding": "Same last-update date as EN page.",
+   "applicability": "2026-12.."
+  },
+  {
+   "evidence_id": "be-kb2010-2026-12-03",
+   "jurisdiction": "BE",
+   "url": "https://www.ejustice.just.fgov.be/eli/besluit/2010/06/02/2010014111/justel",
+   "authority": "Justel - KB 2 juni 2010 uitzonderlijke voertuigen, art.30 (KB 27 Feb 2013)",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 19 Nov retrieval (651e29...)",
+   "retrieved_utc": "2026-12-03T05:56:07Z",
+   "http_status": 200,
+   "sha256": "651e296292150998622457dfdf6e25c4308c38615e46c8d58e6a1d2e25489a54",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/be-kb-2010-justel.html",
+   "finding": "EXCEPTIONAL VEHICLES ONLY: holidays 1 Jan, Easter Mon, 1 May, Ascension, Whit Mon, 21 Jul, 15 Aug, 1 Nov, 11 Nov, 25 Dec - from 16:00 the day before to 24:00 on the day (26 Dec NOT listed); Saturday 12:00 to Sunday 24:00 (except cranes <=96 t or <=3.00 m wide); width >4.00 m (>3.50 m on motorways <3 lanes) and length >30 m banned 06-21; 07-09 and 16-18 except <=60 t, <=3.50 m, <=27 m; non-motorway bans not for agricultural vehicles; permit may derogate (§2); snow/ice/fog/visibility <200 m.",
+   "applicability": "Flanders (federal text as used by AWV); Brussels applicability UNVERIFIED"
+  },
+  {
+   "evidence_id": "be-awv-feestdagen-2026-12-03",
+   "jurisdiction": "BE",
+   "url": "https://wegenenverkeer.be/sites/default/files/uploads/documenten/uitzonderlijk%20vervoer/20221220_Afwijking%20rijtijden_%20feestdagen.pdf",
+   "authority": "Agentschap Wegen en Verkeer - note 20/12/2022 Afwijking rijtijden feestdagen",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 19 Nov",
+   "retrieved_utc": "2026-12-03T05:55:58Z",
+   "http_status": 200,
+   "sha256": "90992ee1eaf1ee50c7c51f119060adb215c6eb86a3eb7c7a79e4deb79f0ca612",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/be-awv-feestdagen.pdf",
+   "finding": "Flanders: holiday ban lifted when this note is attached to the permit (per previous review; not re-read in detail).",
+   "applicability": "Flanders"
+  },
+  {
+   "evidence_id": "be-awv-uv-2026-12-03",
+   "jurisdiction": "BE",
+   "url": "https://wegenenverkeer.be/zakelijk/uitzonderlijk-vervoer",
+   "authority": "AWV uitzonderlijk vervoer page",
+   "role": "PRIMARY",
+   "document_version": "2026-12-03",
+   "retrieved_utc": "2026-12-03T05:55:58Z",
+   "http_status": 200,
+   "sha256": "a368956f808d49f9b3341e209a727579126c13aab5107d818680d3b9c4613e66",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/be-awv-uv.html",
+   "finding": "Context page; no new holiday notice detected.",
+   "applicability": "Flanders"
+  },
+  {
+   "evidence_id": "be-wal-agw-2026-12-03",
+   "jurisdiction": "BE",
+   "url": "https://wallex.wallonie.be/files/pdfs/22/106334_Arr%C3%AAt%C3%A9_du_Gouvernement_wallon_relatif_%C3%A0_la_circulation_routi%C3%A8re_des_v%C3%A9hicules_exceptionnels_et_fixant_les_modalit%C3%A9s_et_conditions_de_d%C3%A9livrance_d'autorisation_pour_le_transport_exceptionnel_13-02-2026-31-12-2027.pdf",
+   "authority": "Wallex - AGW 21 mars 2024 vehicules exceptionnels (mod. AGW 22 janvier 2026) art.35",
+   "role": "PRIMARY",
+   "document_version": "\"En vigueur du 13/02/26 au 31/12/27\", byte-identical to 19 Nov",
+   "retrieved_utc": "2026-12-03T05:55:58Z",
+   "http_status": 200,
+   "sha256": "97f58e636697d2752ee8e4493d05c1d601f55f107dab722cb17bb817682c485c",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/be-wal-agw-te-2026-2027.pdf",
+   "finding": "Exceptional vehicles: Sat 22:00 - Sun 24:00 (except cranes <=108 t or <=3.00 m + accessory vehicles); width >4.00 m (>3.50 m motorways <3 lanes) and length >30 m 06-21; working days 07-09 and 16-18 except <=60 t, <=3.50 m, <=27 m; IRM orange/red slippery/fog or red wind/rain/storm; no public-holiday ban in art.35; permit (§6) / director (§8) derogations.",
+   "applicability": "Wallonia"
+  },
+  {
+   "evidence_id": "be-bxl-2026-12-03",
+   "jurisdiction": "BE",
+   "url": "https://mobilite-mobiliteit.brussels/fr/transport-exceptionnel",
+   "authority": "Brussels Mobility (mobilite-mobiliteit.brussels)",
+   "role": "PRIMARY",
+   "document_version": "redirected to generic theme page",
+   "retrieved_utc": "2026-12-03T05:55:58Z",
+   "http_status": 200,
+   "sha256": "0f1d3d3935f76760d05d7eba5bcef17f9370bede7e1b11ffd1c2c4d4a22fed80",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/be-bxl-te.html",
+   "finding": "No exceptional-transport rule content retrievable; Brussels-Capital rules UNVERIFIED.",
+   "applicability": "Brussels-Capital"
+  },
+  {
+   "evidence_id": "be-bxl-nl-2026-12-03",
+   "jurisdiction": "BE",
+   "url": "https://mobilite-mobiliteit.brussels/nl/uitzonderlijk-vervoer",
+   "authority": "Brussels Mobility (NL)",
+   "role": "PRIMARY",
+   "document_version": "generic page",
+   "retrieved_utc": "2026-12-03T05:55:58Z",
+   "http_status": 200,
+   "sha256": "f916cbda634310a7847a2aacb341fcfbb25831fc301abbe6efabce2d03037942",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/be-bxl-te-nl.html",
+   "finding": "Same; no content.",
+   "applicability": "Brussels-Capital"
+  },
+  {
+   "evidence_id": "nl-rdw-rijtijden-2026-12-03",
+   "jurisdiction": "NL",
+   "url": "https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/zorgen-voor-een-veilige-rit/aanhouden-rijtijden-en-regelen-begeleiding",
+   "authority": "RDW - Uw rijtijden en begeleiding (exceptioneel transport)",
+   "role": "PRIMARY",
+   "document_version": "retrieved 2026-12-03",
+   "retrieved_utc": "2026-12-03T05:57:56Z",
+   "http_status": 200,
+   "sha256": "4946365b149bf9e49ad3dc5e48e5fa7963e71120f9325af890f92f6d36059b9e",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/nl-rdw-rijtijden.html",
+   "finding": "Exceptional transport time windows by dimension: width <=4.00 m none; 4.01-4.50 m 10-15 and 20-06; 4.51-5.00 m 20-06; >=5.01 m 22-06; length 40.01-50 m 10-15/20-06, >50 m 20-06; mass >100 t 10-15/20-06; days \"Alle (za+zo geen beperking)*\" with *road authority advice decisive for Sat/Sun. No public-holiday rule stated. Actual conditions are in each RDW exemption.",
+   "applicability": "Netherlands, exceptional transport only"
+  },
+  {
+   "evidence_id": "nl-rdw-voordat-2026-12-03",
+   "jurisdiction": "NL",
+   "url": "https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/zorgen-voor-een-veilige-rit/voordat-u-gaat-rijden-met-uw-ontheffing",
+   "authority": "RDW - voordat u gaat rijden met uw ontheffing",
+   "role": "PRIMARY",
+   "document_version": "2026-12-03",
+   "retrieved_utc": "2026-12-03T05:57:38Z",
+   "http_status": 200,
+   "sha256": "fc261556a244544e857d093832918ce8d40abea86365e7f98aba5254ad60c677",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/nl-rdw-voordat-rijden.html",
+   "finding": "Check DWO/route restrictions max 24 h before for >3.50 m wide; no calendar ban stated.",
+   "applicability": "NL"
+  },
+  {
+   "evidence_id": "nl-rdw-check-2026-12-03",
+   "jurisdiction": "NL",
+   "url": "https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/actuele-onderwerpen/voordat-u-de-weg-op-gaat",
+   "authority": "RDW - check op mogelijke beperkingen",
+   "role": "PRIMARY",
+   "document_version": "2026-12-03",
+   "retrieved_utc": "2026-12-03T05:57:38Z",
+   "http_status": 200,
+   "sha256": "b69f28094106456477b82808591e6bb49f39457b2087523e1530665fd229905e",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/nl-rdw-voordat.html",
+   "finding": "Points to DWO and the conditions in the exemption itself.",
+   "applicability": "NL"
+  },
+  {
+   "evidence_id": "nl-rdw-wet-2026-12-03",
+   "jurisdiction": "NL",
+   "url": "https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/voor-wegbeheerders/wet--en-regelgeving",
+   "authority": "RDW - wet- en regelgeving (wegbeheerders)",
+   "role": "PRIMARY",
+   "document_version": "2026-12-03",
+   "retrieved_utc": "2026-12-03T05:57:38Z",
+   "http_status": 200,
+   "sha256": "6dc1090b67a82c7e05d53708a7c7ac911f64b1504e96add59f6efc417b56db32",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/nl-rdw-wetregel.html",
+   "finding": "No calendar ban text.",
+   "applicability": "NL"
+  },
+  {
+   "evidence_id": "nl-rijksoverheid-2026-12-03",
+   "jurisdiction": "NL",
+   "url": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/goederenvervoer/goederenvervoer-over-de-weg",
+   "authority": "Rijksoverheid - goederenvervoer over de weg",
+   "role": "PRIMARY",
+   "document_version": "2026-12-03",
+   "retrieved_utc": "2026-12-03T05:57:38Z",
+   "http_status": 200,
+   "sha256": "2695ad5be6b6a964ac6e88a7383ed47b782d0f35e16da675c28b67e8ddaadfdd",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/nl-rijksoverheid-goederen.html",
+   "finding": "No mention of a general HGV weekend/holiday driving ban (absence on a theme page is not proof of NO_BAN).",
+   "applicability": "NL"
+  },
+  {
+   "evidence_id": "nl-stcrt-2010-2026-12-03",
+   "jurisdiction": "NL",
+   "url": "https://zoek.officielebekendmakingen.nl/stcrt-2010-1020.pdf",
+   "authority": "Staatscourant 2010 nr 1020 (Beleidsregels exceptioneel transport, 2010 text)",
+   "role": "PRIMARY",
+   "document_version": "historic 2010 publication",
+   "retrieved_utc": "2026-12-03T05:57:57Z",
+   "http_status": 200,
+   "sha256": "f178872e5c15ff428053122aa593fcf2f03a8eb9586d7416548f2348ba0c813c",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/nl-stcrt-2010-1020.pdf",
+   "finding": "Text extraction found no feestdag/zondag provisions; current consolidated beleidsregels not retrieved -> exceptional-transport holiday rules UNVERIFIED.",
+   "applicability": "NL"
+  },
+  {
+   "evidence_id": "uk-stgo-2026-12-03",
+   "jurisdiction": "UK",
+   "url": "https://www.legislation.gov.uk/uksi/2003/1998/schedule/5",
+   "authority": "legislation.gov.uk - SI 2003/1998 STGO Schedule 5",
+   "role": "PRIMARY",
+   "document_version": "revised text (extent E+W+S)",
+   "retrieved_utc": "2026-12-03T05:57:38Z",
+   "http_status": 200,
+   "sha256": "596b7d44461a1b2f3731a8f517db927f98a3b7fd708f6dce0f1192d58be939b2",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/uk-stgo-sch5.html",
+   "finding": "Notice to police/road authorities; no statutory weekend/holiday movement ban.",
+   "applicability": "England, Wales, Scotland"
+  },
+  {
+   "evidence_id": "uk-nh-2026-12-03",
+   "jurisdiction": "UK",
+   "url": "https://nationalhighways.co.uk/roads-and-travel/freight-and-professional-drivers/abnormal-loads-and-the-esdal-system/advice-for-hauliers/",
+   "authority": "National Highways - abnormal loads advice for hauliers",
+   "role": "PRIMARY",
+   "document_version": "byte-identical to 19 Nov",
+   "retrieved_utc": "2026-12-03T05:57:38Z",
+   "http_status": 200,
+   "sha256": "268beda19d68fc1fe70d7df76e388580663a5da2fe6f542ed40f42d66f322e78",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/uk-nh-hauliers.html",
+   "finding": "No weekend/holiday or Christmas embargo stated on this page.",
+   "applicability": "England SRN"
+  },
+  {
+   "evidence_id": "uk-polscot-2026-12-03",
+   "jurisdiction": "UK",
+   "url": "https://www.scotland.police.uk/contact-us/moving-an-abnormal-load/",
+   "authority": "Police Scotland - Moving an abnormal load",
+   "role": "PRIMARY",
+   "document_version": "retrieved 2026-12-03",
+   "retrieved_utc": "2026-12-03T05:58:15Z",
+   "http_status": 200,
+   "sha256": "fe1bf091e1a1863ea5dd5e8fe20095549e3d1c049c465a0a3d9b8f62c909d493",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/uk-polscot-al.html",
+   "finding": "Abnormal loads not permitted to travel Monday-Friday 06:30-09:30 and 15:30-18:30 (peak hours); hours of darkness not permitted in some rural areas; 2 clear working days notice (Sundays/public holidays not counted). No festive embargo stated.",
+   "applicability": "Scotland, abnormal loads only"
+  },
+  {
+   "evidence_id": "uk-mygov-2026-12-03",
+   "jurisdiction": "UK",
+   "url": "https://www.mygov.scot/abnormal-loads",
+   "authority": "mygov.scot - Transporting abnormal loads",
+   "role": "PRIMARY",
+   "document_version": "2026-12-03",
+   "retrieved_utc": "2026-12-03T05:58:17Z",
+   "http_status": 200,
+   "sha256": "b96ee2f99e0bfee2a23b32180de3d626f34a71db04b031cffc5f827ae41fd401",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/uk-mygov-al.html",
+   "finding": "No time restrictions stated.",
+   "applicability": "Scotland"
+  },
+  {
+   "evidence_id": "uk-psni-2026-12-03",
+   "jurisdiction": "UK",
+   "url": "https://www.psni.police.uk/request-or-apply/abnormal-loads",
+   "authority": "PSNI abnormal loads",
+   "role": "PRIMARY",
+   "document_version": "HTTP 403",
+   "retrieved_utc": "2026-12-03T05:57:38Z",
+   "http_status": 403,
+   "sha256": "159163900823c5ac49e3a0464f193be071b4f77da5da60a47ad2cb63bdedead2",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/uk-psni-al.html",
+   "finding": "Blocked; not bypassed.",
+   "applicability": "Northern Ireland"
+  },
+  {
+   "evidence_id": "uk-dc-police-2026-12-03",
+   "jurisdiction": "UK",
+   "url": "https://www.devon-cornwall.police.uk/tua/tell-us-about/avl/v2/what-is-abnormal-load/other-information-folder/abnormal-loads-other-information/",
+   "authority": "Devon & Cornwall Police - abnormal loads other information",
+   "role": "PRIMARY",
+   "document_version": "HTTP 403 Cloudflare \"Just a moment\" challenge",
+   "retrieved_utc": "2026-12-03T05:57:38Z",
+   "http_status": 403,
+   "sha256": "e9a18bb982b692413b0ed0b4246a929706d381c815ce12faff4be3b013cd847a",
+   "local_file": "downloads/C_BE_UK_LU_NL_CEE/uk-dc-police-ail.html",
+   "finding": "Blocked; not bypassed. A web-search snippet (SECONDARY lead, not verified) suggested holiday AIL restrictions 24 Dec 15:00-29 Dec 08:00 and 31 Dec 15:00-4 Jan 2027 08:00 for that force area.",
+   "applicability": "Devon & Cornwall force area only"
+  },
+  {
+   "evidence_id": "uk-dc-police-websearch-lead",
+   "jurisdiction": "UK",
+   "url": "https://www.devon-cornwall.police.uk/tua/tell-us-about/avl/v2/what-is-abnormal-load/other-information-folder/abnormal-loads-other-information/",
+   "authority": "WebSearch result summary (search engine), not the page itself",
+   "role": "SECONDARY",
+   "document_version": "search 2026-12-03",
+   "retrieved_utc": "2026-12-03T06:05:00Z",
+   "http_status": null,
+   "sha256": null,
+   "finding": "Lead only: holiday AIL restriction windows Christmas 2026 24 Dec 15:00-29 Dec 08:00; New Year 31 Dec 15:00-4 Jan 2027 08:00. Not verifiable (Cloudflare challenge).",
+   "applicability": "Devon & Cornwall only"
+  }
+ ],
+ "findings": [
+  {
+   "jurisdiction": "CZ",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Sundays 13:00-22:00 plus 24, 25, 26 Dec 13:00-22:00 (motorways + class I roads, >7.5 t / >3.5 t with trailer). New amendment 222/2026 Sb. (promulgated 19 Nov 2026, version effective 31 Dec 2026) does not touch §43.",
+   "evidence_ids": [
+    "cz-361-2026-12-03",
+    "cz-361-hist-2026-12-03",
+    "cz-361-v64-2026-12-03",
+    "cz-222-2026-12-03",
+    "cz-245-2026-12-03"
+   ],
+   "encoded_in_registry": "yes: cz-sunday, cz-holidays-2026-christmas"
+  },
+  {
+   "jurisdiction": "CZ",
+   "month": "2027-01",
+   "type": "NEW_BAN",
+   "summary": "Fri 1 Jan 2027 13:00-22:00 (day of rest) plus Sundays 3,10,17,24,31 Jan 13:00-22:00. §43 identical in the 2027-01-01 version.",
+   "evidence_ids": [
+    "cz-361-v65-2026-12-03",
+    "cz-245-2026-12-03",
+    "cz-245-esb-2026-12-03"
+   ],
+   "encoded_in_registry": "no: cz-sunday valid_to 2026-12-31; no 2027 holiday rule"
+  },
+  {
+   "jurisdiction": "SK",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Sundays 06:00-22:00. Christmas: 24 (Thu)-27 (Sun) Dec continuous days of rest; last day = Sunday 27 Dec 06-22; 24-26 Dec not banned (first-day rule is Jul-Aug only).",
+   "evidence_ids": [
+    "sk-8-1201-2026-12-03",
+    "sk-241-2026-12-03",
+    "sk-8-idx-2026-12-03"
+   ],
+   "encoded_in_registry": "yes: sk-sunday"
+  },
+  {
+   "jurisdiction": "SK",
+   "month": "2027-01",
+   "type": "NEW_BAN",
+   "summary": "§39(2) single day of rest after a working day: Fri 1 Jan 2027 06:00-22:00 and Wed 6 Jan 2027 06:00-22:00; Sundays 06:00-22:00. Sat 2 Jan is not a day of rest. §39 unchanged in 20270101 consolidation.",
+   "evidence_ids": [
+    "sk-8-2027-2026-12-03",
+    "sk-241-2026-12-03"
+   ],
+   "encoded_in_registry": "no: sk-sunday valid_to 2026-12-31; no 1/6 Jan rule"
+  },
+  {
+   "jurisdiction": "SK",
+   "month": "2027-02..2027-12",
+   "type": "RECURRING_LAW_PROMULGATED",
+   "summary": "Recurring; NOTE §4b suspends 8 May and 15 Sep as days of rest only for 2026, so under current text 15 Sep 2027 (Wed) becomes a ban day 06-22 and 8 May 2027 (Sat) a day of rest (no ban outside Jul-Aug since Sun 9 May is last day). Re-check for any 2027 extension of §4b.",
+   "evidence_ids": [
+    "sk-241-2026-12-03",
+    "sk-8-2027-2026-12-03"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "PL",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": ">12 t: 25 and 26 Dec 08:00-22:00 only; no eve ban before 25 Dec; 24 Dec not listed; no Sunday ban outside summer school holidays.",
+   "evidence_ids": [
+    "pl-2423-2026-12-03",
+    "pl-2423-refs-2026-12-03",
+    "pl-1040-refs-2026-12-03"
+   ],
+   "encoded_in_registry": "yes: pl-holidays-2026-12"
+  },
+  {
+   "jurisdiction": "PL",
+   "month": "2027-01",
+   "type": "NEW_BAN",
+   "summary": "Fri 1 Jan 2027 08:00-22:00 (>12 t). NO eve ban on 31 Dec (§2(2) covers only items b-j). 6 Jan (Trzech Kroli) is NOT in the §2(1) list -> no ban on 6 Jan 2027 and none on 5 Jan.",
+   "evidence_ids": [
+    "pl-2423-2026-12-03",
+    "pl-296-refs-2026-12-03"
+   ],
+   "encoded_in_registry": "no 2027 rule"
+  },
+  {
+   "jurisdiction": "PL",
+   "month": "2027-02..2027-12",
+   "type": "MIXED",
+   "summary": "Holiday list is recurring law (Easter-based dates derivable). Summer regime period depends on school-year dates set by the education minister regulation (not retrieved) -> summer start/end UNVERIFIED.",
+   "evidence_ids": [
+    "pl-2423-2026-12-03"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "HU",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": ">7.5 t: Sat 22:00-Sun 22:00 weekly; 23 Dec 22:00 - 27 Dec 22:00 continuous (24-26 Dec holidays, 26 Dec day before Sunday §2(2)); 31 Dec 22:00 - 1 Jan 22:00. §2(3) EURO 3+ international-traffic exemption 4 Nov-1 Mar applies.",
+   "evidence_ids": [
+    "hu-190-2026-12-03",
+    "hu-mt-2026-12-03"
+   ],
+   "encoded_in_registry": "yes: hu-weekend, hu-holiday-2026-12-25-26, hu-holiday-2027-01-01"
+  },
+  {
+   "jurisdiction": "HU",
+   "month": "2027-01",
+   "type": "NO_CHANGE",
+   "summary": "Thu 31 Dec 22:00 - Fri 1 Jan 22:00; then weekly Sat 22:00-Sun 22:00 (2-3 Jan etc.). 6 Jan not a holiday. EURO 3+ international exemption continues to 1 Mar.",
+   "evidence_ids": [
+    "hu-190-2026-12-03",
+    "hu-mt-2026-12-03"
+   ],
+   "encoded_in_registry": "yes: hu-holiday-2027-01-01, hu-weekend (valid_to 2027-06-30)"
+  },
+  {
+   "jurisdiction": "SI",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": ">7.5 t on Odredba Art.4(1) roads: Sundays and 25, 26 Dec 08:00-22:00. Odredba amendments 195/2021 and 67/2025 re-read via PISRS; uradni-list.si search for later amendments failed (TLS), so absence of a 2026 amendment is not confirmed.",
+   "evidence_ids": [
+    "si-odredba-2011-2026-12-03",
+    "si-odredba-2021-2026-12-03",
+    "si-odredba-2025-2026-12-03",
+    "si-zpdpd-i-2026-12-03"
+   ],
+   "encoded_in_registry": "yes: si-sunday, si-holidays-2026-12"
+  },
+  {
+   "jurisdiction": "SI",
+   "month": "2027-01",
+   "type": "NEW_BAN",
+   "summary": "Fri 1 Jan and Sat 2 Jan 2027 08:00-22:00 (novo leto, both non-working days per ZPDPD as amended 83/2016) plus Sunday 3 Jan etc.",
+   "evidence_ids": [
+    "si-zpdpd-g-2026-12-03",
+    "si-zpdpd-h-2026-12-03",
+    "si-zpdpd-i-2026-12-03",
+    "si-odredba-2011-2026-12-03",
+    "si-odredba-2021-2026-12-03"
+   ],
+   "encoded_in_registry": "no: si-sunday valid_to 2026-12-31"
+  },
+  {
+   "jurisdiction": "HR",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Point-I coastal roads: 24 Dec 15-23 (eve), 27 Dec 12-23 (last holiday day 26 Dec is Saturday), 31 Dec 15-23 (eve of 1 Jan). D2 Varazdin-Dubrava Krizovljanska Sundays 06-22.",
+   "evidence_ids": [
+    "hr-naredba-2026-12-03",
+    "hr-blagdani-2026-12-03"
+   ],
+   "encoded_in_registry": "yes: hr-holiday-eve-2026-12-24, hr-holiday-last-day-sunday-2026-12-27, hr-holiday-eve-2026-12-31, hr-d2-sunday"
+  },
+  {
+   "jurisdiction": "HR",
+   "month": "2027-01",
+   "type": "NEW_BAN",
+   "summary": "Point-I roads: Sun 3 Jan 12:00-23:00 (1 Jan holiday on Friday -> Sunday rule); Tue 5 Jan 15:00-23:00 (eve of Epiphany); Wed 6 Jan 14:00-23:00 (last holiday day). D2 Sundays 06-22 all year.",
+   "evidence_ids": [
+    "hr-naredba-2026-12-03",
+    "hr-blagdani-2026-12-03"
+   ],
+   "encoded_in_registry": "no: hr-d2-sunday valid_to 2026-12-31; Jan 2027 coastal dates not encoded"
+  },
+  {
+   "jurisdiction": "LU",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Transit >7.5 t to FR: Sat 21:30-Sun 21:45 and 24 Dec 21:30-25 Dec 21:45; to DE: Sat 23:30-Sun 21:45 and 24 Dec 23:30-25 Dec 21:45, 25 Dec 23:30-26 Dec 21:45; New Year from 31 Dec (FR 21:30, DE 23:30) to 1 Jan 21:45. Police page unchanged (31/07/2025).",
+   "evidence_ids": [
+    "lu-police-2026-12-03",
+    "lu-police-fr-2026-12-03"
+   ],
+   "encoded_in_registry": "yes: lu-*-weekend, lu-*-christmas-2026, lu-*-new-year-2027"
+  },
+  {
+   "jurisdiction": "LU",
+   "month": "2027-01",
+   "type": "NEW_BAN",
+   "summary": "1 Jan (encoded via 31 Dec start) plus weekly Sat/Sun transit bans in January 2027; 6 Jan not listed.",
+   "evidence_ids": [
+    "lu-police-2026-12-03"
+   ],
+   "encoded_in_registry": "partly: New Year encoded; lu-france-weekend/lu-germany-weekend valid_to 2026-12-31"
+  },
+  {
+   "jurisdiction": "BE",
+   "month": "2026-12",
+   "type": "UNKNOWN",
+   "summary": "Exceptional vehicles only (Flanders / federal KB 2010 art.30): Sat 12:00-Sun 24:00 weekly; 24 Dec 16:00-25 Dec 24:00; 31 Dec 16:00-1 Jan 24:00 (26 Dec not a ban day). Wallonia AGW 2024 art.35: Sat 22:00-Sun 24:00, no holiday ban. Brussels: SOURCE_UNAVAILABLE. General (non-exceptional) HGV weekend/holiday ban: no primary text reviewed (Code de la route not retrieved) -> UNVERIFIED, not NO_BAN.",
+   "evidence_ids": [
+    "be-kb2010-2026-12-03",
+    "be-wal-agw-2026-12-03",
+    "be-awv-feestdagen-2026-12-03",
+    "be-bxl-2026-12-03"
+   ],
+   "encoded_in_registry": "no: BE UNVERIFIED, no rules"
+  },
+  {
+   "jurisdiction": "BE",
+   "month": "2027-01",
+   "type": "UNKNOWN",
+   "summary": "Exceptional vehicles: Flanders 31 Dec 16:00-1 Jan 24:00 and weekends from Sat 12:00; Wallonia weekends from Sat 22:00. General HGV UNVERIFIED.",
+   "evidence_ids": [
+    "be-kb2010-2026-12-03",
+    "be-wal-agw-2026-12-03"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "UK",
+   "month": "2026-12",
+   "type": "UNKNOWN",
+   "summary": "No statutory weekend/holiday HGV ban (STGO Sch.5 notice regime). Police Scotland: abnormal loads barred Mon-Fri 06:30-09:30 and 15:30-18:30 (NEW evidence; previously SOURCE_UNAVAILABLE). England festive AIL embargo: Devon & Cornwall Police page blocked by Cloudflare (SOURCE_UNAVAILABLE); only a SECONDARY search snippet. National Highways page states no embargo. PSNI 403.",
+   "evidence_ids": [
+    "uk-stgo-2026-12-03",
+    "uk-nh-2026-12-03",
+    "uk-polscot-2026-12-03",
+    "uk-dc-police-2026-12-03",
+    "uk-psni-2026-12-03",
+    "uk-dc-police-websearch-lead"
+   ],
+   "encoded_in_registry": "no: UK UNVERIFIED"
+  },
+  {
+   "jurisdiction": "UK",
+   "month": "2027-01",
+   "type": "UNKNOWN",
+   "summary": "As December; Police Scotland weekday peak rule recurring; any New Year AIL embargo unverified.",
+   "evidence_ids": [
+    "uk-polscot-2026-12-03",
+    "uk-dc-police-2026-12-03"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "NL",
+   "month": "2026-12",
+   "type": "UNKNOWN",
+   "summary": "RDW exceptional-transport time windows by dimension (e.g. >5.00 m wide only 22-06); weekends governed by road-authority advice; no public-holiday rule on RDW pages; actual limits are in each exemption. No primary source found establishing or excluding a general HGV holiday ban (not NO_BAN).",
+   "evidence_ids": [
+    "nl-rdw-rijtijden-2026-12-03",
+    "nl-rdw-voordat-2026-12-03",
+    "nl-rijksoverheid-2026-12-03",
+    "nl-stcrt-2010-2026-12-03"
+   ],
+   "encoded_in_registry": "no: NL UNVERIFIED"
+  },
+  {
+   "jurisdiction": "NL",
+   "month": "2027-01",
+   "type": "UNKNOWN",
+   "summary": "Same as December.",
+   "evidence_ids": [
+    "nl-rdw-rijtijden-2026-12-03"
+   ],
+   "encoded_in_registry": "no"
+  }
+ ],
+ "month_status": {
+  "CZ": {
+   "2026-12": "NO_CHANGE",
+   "2027-01": "VERIFIED: 1 Jan 13-22 + Sundays (not encoded)",
+   "2027-02..2027-12": "RECURRING_LAW_PROMULGATED"
+  },
+  "SK": {
+   "2026-12": "NO_CHANGE",
+   "2027-01": "VERIFIED: 1 Jan and 6 Jan 06-22 + Sundays (not encoded)",
+   "2027-02..2027-12": "RECURRING_LAW_PROMULGATED (note 8 May/15 Sep revert to days of rest in 2027 under current §4b text)"
+  },
+  "PL": {
+   "2026-12": "NO_CHANGE",
+   "2027-01": "VERIFIED: 1 Jan 08-22 only; no 31 Dec eve, no 6 Jan (not encoded)",
+   "2027-02..2027-12": "MIXED: holiday list recurring; summer school-holiday period depends on unreviewed education regulation"
+  },
+  "HU": {
+   "2026-12": "NO_CHANGE",
+   "2027-01": "NO_CHANGE (1 Jan + weekends encoded)",
+   "2027-02..2027-12": "RECURRING_LAW_PROMULGATED"
+  },
+  "SI": {
+   "2026-12": "NO_CHANGE (amendment search SOURCE_UNAVAILABLE)",
+   "2027-01": "VERIFIED: 1-2 Jan 08-22 + Sundays (not encoded)",
+   "2027-02..2027-12": "RECURRING_LAW_PROMULGATED (season dates derivable from Art.2(2))"
+  },
+  "HR": {
+   "2026-12": "NO_CHANGE",
+   "2027-01": "VERIFIED: 3 Jan 12-23, 5 Jan 15-23, 6 Jan 14-23 coastal; D2 Sundays (not encoded)",
+   "2027-02..2027-12": "RECURRING_LAW_PROMULGATED"
+  },
+  "LU": {
+   "2026-12": "NO_CHANGE",
+   "2027-01": "PARTLY ENCODED: New Year yes; weekly rules expire 2026-12-31",
+   "2027-02..2027-12": "RECURRING_LAW_PROMULGATED (per Police page; legilux text SOURCE_UNAVAILABLE)"
+  },
+  "BE": {
+   "2026-12": "UNKNOWN (exceptional-vehicle rules verified Flanders/Wallonia; Brussels SOURCE_UNAVAILABLE; general HGV UNVERIFIED)",
+   "2027-01": "UNKNOWN (same)",
+   "2027-02..2027-12": "MIXED: exceptional-vehicle rules recurring law (Wallonia version valid to 31/12/27); general HGV UNVERIFIED"
+  },
+  "UK": {
+   "2026-12": "UNKNOWN (no statutory ban; Police Scotland peak rule; England festive embargo SOURCE_UNAVAILABLE)",
+   "2027-01": "UNKNOWN",
+   "2027-02..2027-12": "MIXED: Police Scotland weekday peak rule standing; other forces UNVERIFIED"
+  },
+  "NL": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02..2027-12": "MIXED: RDW exemption time windows standing; holiday rules UNVERIFIED"
+  }
+ },
+ "source_failures": [
+  {
+   "url": "https://www.uradni-list.si/_pdf/2005/Ur/u2005112.pdf",
+   "error": "curl: (60) SSL certificate problem: self-signed certificate in certificate chain More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore"
+  },
+  {
+   "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/105152",
+   "error": "curl: (60) SSL certificate problem: self-signed certificate in certificate chain More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore"
+  },
+  {
+   "url": "https://www.promet.si/sl/splosne-omejitve",
+   "error": "curl: (35) Recv failure: Connection reset by peer "
+  },
+  {
+   "url": "https://wallex.wallonie.be/eli/arrete/2024/03/21/2024203052/2026/02/13",
+   "error": "HTTP 404"
+  },
+  {
+   "url": "https://mobilit.belgium.be/fr/route/transport_exceptionnel",
+   "error": "HTTP 404"
+  },
+  {
+   "url": "https://www.psni.police.uk/request-or-apply/abnormal-loads",
+   "error": "HTTP 403"
+  },
+  {
+   "url": "https://www.devon-cornwall.police.uk/tua/tell-us-about/avl/v2/what-is-abnormal-load/other-information-folder/abnormal-loads-other-information/",
+   "error": "HTTP 403"
+  },
+  {
+   "url": "https://www.uradni-list.si/* (Odredba page, PDFs, search)",
+   "error": "TLS \"self-signed certificate in certificate chain\" even with proxy CA bundle; not disabled. Used PISRS gazette PDFs instead; amendment search impossible (PISRS search needs JS)."
+  },
+  {
+   "url": "https://legilux.public.lu/eli/etat/leg/rgd/1997/07/19/n1..n8/jo/fr/pdf",
+   "error": "JS single-page shell only; RGD 19 Jul 1997 text not read."
+  },
+  {
+   "url": "https://www.ejustice.just.fgov.be/eli/besluit/1975/12/01/1975120103/justel (and neighbours)",
+   "error": "Belgian Code de la route numac not located; server returned empty replies when probed; stopped to avoid rate-limit. General BE HGV ban UNVERIFIED."
+  },
+  {
+   "url": "https://mobilite-mobiliteit.brussels/fr/transport-exceptionnel",
+   "error": "Redirects to generic theme page; no exceptional-transport content."
+  },
+  {
+   "url": "PL education-minister regulation on school-year organisation",
+   "error": "Not retrieved; summer 2027 regime dates UNVERIFIED."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "as_of": "2026-12-08",
+ "note": "Only decisions that cannot be resolved from official sources or by the automation. Updated by the PR that resolves or adds an item.",
+ "items": [
+  {
+   "id": "merge-driving-bans-r10",
+   "title": "Review and merge PR #165 (Driving Bans r10 January-February 2027, month-based Thursday gate, writer-lock expiry, Weekly fixes). Without it the public calendar on main has 0 events from 2 January 2027.",
+   "url": "https://github.com/vratadajcm-png/dajc-eu/pull/165",
+   "deadline": "2026-12-31"
+  },
+  {
+   "id": "daily-driving-bans-routine-credits",
+   "title": "The daily Driving Bans verification routine was switched off by the scheduler on 7 December 2026 because its run needed usage credits on the plan. Decide whether to restore credits and re-enable it, or keep the Thursday sweep only.",
+   "url": null,
+   "deadline": null
+  }
+ ]
+}

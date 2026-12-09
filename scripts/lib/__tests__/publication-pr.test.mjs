@@ -23,7 +23,7 @@ function fixture() {
   execFileSync('git', ['clone', remote, root], { stdio: 'ignore' });
   git(root, ['config', 'user.name', 'Test']);
   git(root, ['config', 'user.email', 'test@example.invalid']);
-  for (const relative of ['scripts/check-weekly-publication.mjs', 'scripts/publish-gate-commit.mjs', 'scripts/lib/publish-gate.mjs', 'scripts/lib/publication-approval.mjs', 'scripts/lib/store.mjs', 'scripts/lib/edition-plan.mjs', 'scripts/lib/weekly-recovery.mjs', 'scripts/lib/automation-data.mjs', 'scripts/lib/geographic-scope.mjs', 'config/europe-coverage.mjs', 'config/oversize-sources/index.mjs', 'scripts/lib/next-publication.mjs', 'scripts/lib/week.mjs', 'scripts/lib/source-policy.mjs', 'config/official-authority-domains.mjs']) {
+  for (const relative of ['scripts/check-weekly-publication.mjs', 'scripts/publish-gate-commit.mjs', 'scripts/lib/publish-gate.mjs', 'scripts/lib/publication-approval.mjs', 'scripts/lib/store.mjs', 'scripts/lib/edition-plan.mjs', 'scripts/lib/weekly-recovery.mjs', 'scripts/lib/automation-data.mjs', 'scripts/lib/geographic-scope.mjs', 'config/europe-coverage.mjs', 'config/oversize-sources/index.mjs', 'scripts/lib/next-publication.mjs', 'scripts/lib/week.mjs', 'scripts/lib/source-policy.mjs', 'config/official-authority-domains.mjs', 'config/driving-ban-sources/official-legal-sources.mjs']) {
     mkdirSync(path.dirname(path.join(root, relative)), { recursive: true });
     copyFileSync(path.join(sourceRoot, relative), path.join(root, relative));
   }
@@ -163,7 +163,7 @@ describe('reviewed weekly publication', () => {
     expect(outputs).toContain('needed=false');
     expect(outputs).toContain('overdue=true');
     expect(outputs).toContain('stale_prs=https://github.com/example/dajc/pull/39');
-    expect(output).toContain('::error::EU Oversize Weekly 2026-W43 is past its Friday 12:00');
+    expect(output).toContain('::error::EU Oversize Weekly 2026-W43 is past its Friday Europe/Prague release slot');
   });
 
   it('is not overdue while the PR still has time before the slot', () => {

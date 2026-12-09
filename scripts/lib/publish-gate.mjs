@@ -102,6 +102,42 @@ export function nonOfficialSources(articleMarkdown, tierOf) {
   return urls.filter((url) => tierOf(url) !== 'official');
 }
 
+const ARCHIVE_STATE = /<!-- DAJC_WEEKLY_STATE:(?:EDITORIAL_REJECTED|BLOCKED) -->|Editorial status: REJECTED_BY_CLAUDE/;
+const EDITION_HEAD = /^automation\/weekly-(\d{4})-w(\d{2})(?:-|$)/;
+
+/** ISO week (`2026-W47`) of an automation edition branch, or null. */
+export function editionWeekOf(headRefName) {
+  const match = String(headRefName || '').match(EDITION_HEAD);
+  return match ? `${match[1]}-W${match[2]}` : null;
+}
+
+/**
+ * A retained audit of a rejected/blocked draft: a GitHub draft PR whose body
+ * carries the rejection state and that is not also marked approved. Such a PR
+ * deliberately stays open as evidence (docs/WEEKLY_W47_EDITORIAL_AUDIT.md) and
+ * is not an unresolved publication. A non-draft or approved PR never counts as
+ * an archive, so a real pending edition can never hide behind this rule.
+ */
+export function isArchivedRejection(pull) {
+  const body = String(pull?.body || '');
+  return pull?.isDraft === true && ARCHIVE_STATE.test(body) && !body.includes('<!-- DAJC_WEEKLY_STATE:EDITORIAL_APPROVED -->');
+}
+
+/**
+ * Open edition PRs that still need a decision for weeks up to `targetWeek`
+ * (inclusive by default). Archived rejections are reported separately.
+ */
+export function unresolvedEditionPulls(pulls, targetWeek, { inclusive = true } = {}) {
+  const editionPulls = (pulls || []).filter(pull => {
+    const week = editionWeekOf(pull.headRefName);
+    return week && (inclusive ? week <= targetWeek : week < targetWeek);
+  });
+  return {
+    unresolved: editionPulls.filter(pull => !isArchivedRejection(pull)),
+    archived: editionPulls.filter(isArchivedRejection),
+  };
+}
+
 /**
  * Open publication PRs relevant to the target edition. `pending` is the
  * target week's PR, including regenerated `-retry-<run>` branches (W44's
@@ -118,9 +154,7 @@ export function classifyEditionPulls(pulls, { branch, targetWeek }) {
   const pending = targetPulls.find(pull => /DAJC_WEEKLY_STATE:EDITORIAL_APPROVED/.test(String(pull.body || ''))) ||
     targetPulls.find(pull => !rejected.includes(pull)) ||
     rejected.sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')))[0] || null;
-  const stale = pulls.filter((pull) => {
-    const match = String(pull.headRefName || '').match(/^automation\/weekly-(\d{4})-w(\d{2})(?:-|$)/);
-    return match && `${match[1]}-W${match[2]}` < targetWeek;
-  });
-  return { pending, stale, rejected };
+  // Retained rejection archives are evidence, not stale publications.
+  const { unresolved: stale, archived } = unresolvedEditionPulls(pulls, targetWeek, { inclusive: false });
+  return { pending, stale, rejected, archived };
 }

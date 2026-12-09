@@ -42,7 +42,7 @@ export function validateArticle(fields, publication, now = new Date()) {
   if (!fields.title || !Number.isFinite(date.getTime()) || date.getTime() > now.getTime()) {
     throw new Error('Article is missing a valid title or is not yet published');
   }
-  // Reject stale, misdated content; legitimate Friday slots are 12:00 Prague.
+  // Reject stale, misdated content; legitimate Friday slots are 12:00 (until W50) or 13:00 Prague.
   if (Math.abs(date.getTime() - publication.slot.getTime()) > 3 * 60 * 60 * 1000) {
     throw new Error('Article publication date does not match the expected Friday release');
   }

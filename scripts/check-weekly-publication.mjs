@@ -21,7 +21,7 @@ const ROOT = path.resolve(__dirname, '..');
 
 function targetFor(now = new Date()) {
   // Same target as generate-weekly-article.mjs: the week after this run's
-  // Friday 12:00 Europe/Prague publication slot.
+  // Friday Europe/Prague publication slot (13:00 from W51).
   const argIndex = process.argv.indexOf('--target-week');
   if (argIndex >= 0 && !process.argv[argIndex + 1]) throw new Error('Missing --target-week YYYY-Www value');
   let explicitWeek = argIndex >= 0 ? process.argv[argIndex + 1] : process.env.OVERSIZE_TARGET_WEEK || '';
@@ -87,7 +87,7 @@ async function main() {
   // File existence still needs the separate independent delivery verification.
   const publicDue = process.env.OVERSIZE_PREVIEW !== '1' && now.getTime() >= target.publicationSlot.getTime();
   const overdue = !exists && publicDue;
-  if (overdue) console.log(`::error::EU Oversize Weekly ${target.nextWeekLabel} is past its Friday 12:00 Europe/Prague slot but its article is not merged: ${pendingPr || replacesPr || 'no publication PR'}`);
+  if (overdue) console.log(`::error::EU Oversize Weekly ${target.nextWeekLabel} is past its Friday Europe/Prague release slot but its article is not merged: ${pendingPr || replacesPr || 'no publication PR'}`);
 
   console.log(`Target weekly article: ${target.relativePath}`);
   if (pendingPr) {

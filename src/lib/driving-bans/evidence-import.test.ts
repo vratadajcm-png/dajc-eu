@@ -27,7 +27,9 @@ const synthetic = (operations: any[], extra: any = {}) => ({
   documents: [{ path: 'documents/order.txt', source_id: 'cz-361', title: 'Order', retrieved_from: null, retrieved_at: null }],
   legal_verified_at: '2026-10-27T10:00:00Z', operations, ...extra,
 });
-const amendSunday = (expected = 0, reason = 'test') => ({ op: 'AMEND_RULE', ban_id: 'cz-sunday', expected_sequence: expected, changes: { notes: `SYNTHETIC ${reason}` }, reason });
+// Data-independent: the expected revision is whatever production currently holds for cz-sunday.
+const sundaySequence = () => { const c = raw(); return c.rules.find((r: any) => r.ban_id === 'cz-sunday').sequence ?? c.rule_profiles['cz-standing'].sequence; };
+const amendSunday = (expected = sundaySequence(), reason = 'test') => ({ op: 'AMEND_RULE', ban_id: 'cz-sunday', expected_sequence: expected, changes: { notes: `SYNTHETIC ${reason}` }, reason });
 function run(submission: any, store = temp('dajc-store-'), files?: Record<string, string | Buffer>) {
   const { root, file } = setup(submission, files);
   const imported = importSubmission({ submissionFile: file, root, store, now: clock(0) });
@@ -115,23 +117,23 @@ describe('manual evidence import', () => {
     expect(() => decideProposal({ store: noDocument.store, proposalId: noDocument.imported.proposal_id, action: 'REJECT', reviewer: 'R', reason: 'again' })).toThrow(/not allowed/);
     const noDate = run(synthetic([amendSunday()], { legal_verified_at: null }));
     expect(noDate.validated.findings.map((f: any) => f.code)).toContain('NO_LEGAL_VERIFICATION_DATE');
-    const cancel = run(synthetic([{ op: 'CANCEL_RULE', ban_id: 'cz-sunday', expected_sequence: 0, legal_basis: 'x', evidence_ids: ['cz-245'], effective_from: '2026-12-01' }]));
+    const cancel = run(synthetic([{ op: 'CANCEL_RULE', ban_id: 'cz-sunday', expected_sequence: sundaySequence(), legal_basis: 'x', evidence_ids: ['cz-245'], effective_from: '2026-12-01' }]));
     expect(cancel.validated.findings.map((f: any) => f.code)).toContain('CANCELLATION_WITHOUT_PRIMARY_DOCUMENT');
   });
 
   it('detects concurrent proposals, stale sequences, duplicates of active rules and drift after approval', () => {
     const first = run(synthetic([amendSunday()]));
-    const second = run(synthetic([amendSunday(0, 'competing')]), first.store);
+    const second = run(synthetic([amendSunday(sundaySequence(), 'competing')]), first.store);
     expect(second.validated.state).toBe('CONFLICT');
     expect(second.validated.findings.map((f: any) => f.code)).toContain('CONCURRENT_PROPOSAL');
-    expect(run(synthetic([amendSunday(5)])).validated.findings.map((f: any) => f.code)).toContain('STALE_SEQUENCE');
+    expect(run(synthetic([amendSunday(sundaySequence() + 5)])).validated.findings.map((f: any) => f.code)).toContain('STALE_SEQUENCE');
     const canonical = raw();
     const sunday = { ...canonical.rule_profiles['cz-standing'], ...canonical.rules.find((r: any) => r.ban_id === 'cz-sunday') };
     delete sunday.profile;
     const twin = run(synthetic([{ op: 'ADD_RULE', rule: { ...sunday, ban_id: 'cz-sunday-copy' } }]));
     expect(twin.validated.findings.map((f: any) => f.code)).toContain('DUPLICATE_OF_ACTIVE_RULE');
     decideProposal({ store: first.store, proposalId: first.imported.proposal_id, action: 'APPROVE', reviewer: 'R', reason: 'ok', now: clock(5) });
-    const drifted = raw(); drifted.rules.find((r: any) => r.ban_id === 'cz-sunday').sequence = 1;
+    const drifted = raw(); drifted.rules.find((r: any) => r.ban_id === 'cz-sunday').sequence = sundaySequence() + 1;
     const result = prepareStoredProposal({ store: first.store, proposalId: first.imported.proposal_id, rawCanonical: drifted, now: clock(6), allowSynthetic: true });
     expect(result.state).toBe('CONFLICT');
     expect(verifyAuditLog(first.store).ok).toBe(true);
@@ -178,7 +180,9 @@ describe('manual evidence import', () => {
     expect(REVIEW_STATES).toEqual(['IMPORTED', 'VALIDATED', 'REVIEW_REQUIRED', 'APPROVED', 'READY_FOR_CANONICAL_UPDATE', 'REJECTED', 'CONFLICT', 'INSUFFICIENT_EVIDENCE']);
   });
 
-  it('CLI works end to end on a separate store and refuses the canonical directory', () => {
+  // Six separate Node processes, each hydrating the full canonical registry: about 5 s on a loaded CI runner,
+  // so the default 5 s limit made this end-to-end test flaky. The assertions are unchanged.
+  it('CLI works end to end on a separate store and refuses the canonical directory', { timeout: 30_000 }, () => {
     const store = temp('dajc-cli-store-');
     const cli = (...args: string[]) => JSON.parse(execFileSync(process.execPath, ['scripts/driving-bans-evidence.mjs', ...args, '--store', store, '--clock', '2026-10-27T12:00:00Z'], { encoding: 'utf8' }));
     const imported = cli('import', 'tests/fixtures/driving-bans-evidence/demo/submission.json');

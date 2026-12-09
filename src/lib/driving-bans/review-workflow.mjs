@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { dajcEuropeCoverage, isTrackedJurisdiction } from '../../../config/europe-coverage.mjs';
-import { hydrateCanonical, validateCanonical, diffCanonical, isDate } from './core.mjs';
+import { hydrateCanonical, validateCanonical, diffCanonical, isDate, ruleEnd } from './core.mjs';
 import { checkRules, newFindings } from './rule-checks.mjs';
 import { detectChanges } from './legal-changes.mjs';
 /**
@@ -183,7 +183,7 @@ export function validateProposal({ submission, documents, rawCanonical, openProp
     }
     if (after) {
       for (const rule of after.rules.filter(item => submission.operations.some(op => op.op === 'ADD_RULE' && op.rule.ban_id === item.ban_id))) {
-        const twin = before.rules.find(existing => existing.status === 'ACTIVE' && existing.jurisdiction === rule.jurisdiction && JSON.stringify(existing.schedule) === JSON.stringify(rule.schedule) && existing.valid_from <= rule.valid_to && rule.valid_from <= existing.valid_to && JSON.stringify(existing.roads) === JSON.stringify(rule.roads) && existing.direction === rule.direction);
+        const twin = before.rules.find(existing => existing.status === 'ACTIVE' && existing.jurisdiction === rule.jurisdiction && JSON.stringify(existing.schedule) === JSON.stringify(rule.schedule) && existing.valid_from <= ruleEnd(rule) && rule.valid_from <= ruleEnd(existing) && JSON.stringify(existing.roads) === JSON.stringify(rule.roads) && existing.direction === rule.direction);
         if (twin) conflicts.push(finding('DUPLICATE_OF_ACTIVE_RULE', `${rule.ban_id} repeats active rule ${twin.ban_id}`, { ban_id: twin.ban_id }));
       }
       try {

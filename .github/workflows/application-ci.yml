@@ -35,6 +35,16 @@ jobs:
       - name: Driving Bans scoped lint
         run: npm run lint:driving-bans
 
+      # Every registry write bumps dataset_version and appends to review_log without rewriting history, so two
+      # concurrent registry PRs always conflict and the later one must be rebased (optimistic concurrency).
+      - name: Driving Bans registry write guard
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git fetch --no-tags --depth=1 origin "+refs/heads/${BASE_REF}:refs/remotes/origin/${BASE_REF}"
+          node scripts/driving-bans-registry-guard.mjs --base-ref "origin/${BASE_REF}"
+
       - name: Export canonical Driving Bans evidence
         run: npm run driving-bans:audit
 

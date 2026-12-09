@@ -37,7 +37,13 @@ describe('independent weekly public watchdog', () => {
     expect(latestDueWeek(new Date('2026-04-03T10:00:00Z'))).toBe('2026-W15');
     expect(latestDueWeek(new Date('2026-10-30T10:59:59Z'))).toBe('2026-W44');
     expect(latestDueWeek(new Date('2026-10-30T11:00:00Z'))).toBe('2026-W45');
-    expect(latestDueWeek(new Date('2027-01-01T11:00:00Z'))).toBe('2027-W01');
+    // From 11 December 2026 the slot is 13:00 Europe/Prague (12:00Z in CET).
+    expect(latestDueWeek(new Date('2026-12-11T11:59:59Z'))).toBe('2026-W50');
+    expect(latestDueWeek(new Date('2026-12-11T12:00:00Z'))).toBe('2026-W51');
+    expect(latestDueWeek(new Date('2027-01-01T11:59:59Z'))).toBe('2026-W53');
+    expect(latestDueWeek(new Date('2027-01-01T12:00:00Z'))).toBe('2027-W01');
+    expect(latestDueWeek(new Date('2027-03-26T11:59:59Z'))).toBe('2027-W12');
+    expect(latestDueWeek(new Date('2027-04-02T11:00:00Z'))).toBe('2027-W14'); // 13:00 CEST
   });
   it('requires exact-byte independent durable editorial approval', () => {
     expect(approvedPublicationReceipt([receipt], metadata, '2026-W47')).toBe(receipt);
@@ -70,6 +76,19 @@ describe('independent weekly public watchdog', () => {
     }
     const pages = live(); pages.rss.text = pages.rss.text.replace(metadata.publishedAt.toUTCString(), new Date('2026-11-12').toUTCString());
     expect(() => verify(pages)).toThrow(/RSS/);
+  });
+  it('compares the RSS date to the second: a release time with milliseconds is not a mismatch (W50 recovery release)', () => {
+    const w50raw = raw.replace('"2026-11-13T11:00:00.000Z"', '"2026-11-13T15:46:11.020Z"');
+    const w50 = articleMetadata(w50raw, '2026-W47');
+    const pages = live();
+    pages.article.text = pages.article.text.replace(metadata.publishedAt.toISOString(), w50.publishedAt.toISOString());
+    pages.rss.text = pages.rss.text.replace(metadata.publishedAt.toUTCString(), 'Fri, 13 Nov 2026 15:46:11 GMT');
+    const late = new Date('2026-11-13T16:00:00Z');
+    expect(checkPublicDelivery(pages, w50, { now: late, publicationSlot: slot })).toMatchObject({ state: 'PUBLISHED_VERIFIED', rssItems: 1 });
+    pages.rss.text = pages.rss.text.replace('15:46:11 GMT', '15:46:12 GMT');
+    expect(() => checkPublicDelivery(pages, w50, { now: late, publicationSlot: slot })).toThrow(/RSS: publication date differs/);
+    pages.rss.text = pages.rss.text.replace('Fri, 13 Nov 2026 15:46:12 GMT', 'not a date');
+    expect(() => checkPublicDelivery(pages, w50, { now: late, publicationSlot: slot })).toThrow(/RSS: publication date differs/);
   });
   it('detects duplicate index cards and duplicate RSS items', () => {
     const pages = live(); pages.news.text += pages.news.text;

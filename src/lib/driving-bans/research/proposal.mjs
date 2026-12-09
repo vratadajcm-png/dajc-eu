@@ -69,7 +69,8 @@ export function decisiveDifferences(draft, existing, window) {
   else if (!sameSet(draft.roads, existing.roads)) notes.push(finding('ROAD_SCOPE_WORDING_DIFFERS', 'NOTE', `Road scope worded differently: ${draft.roads.join('; ')} / ${existing.roads.join('; ')}`, { ban_id: existing.ban_id }));
   if (!sameSet(draft.regions, existing.regions)) notes.push(finding('REGIONS_DIFFER', 'NOTE', `Regions: ${draft.regions.join('; ') || 'none'} / ${existing.regions.join('; ') || 'none'}`, { ban_id: existing.ban_id }));
   if (draft.exceptions.length !== existing.exceptions.length) notes.push(finding('EXCEPTIONS_DIFFER', 'NOTE', `The document lists ${draft.exceptions.length} exceptions, the registry ${existing.exceptions.length}; compare their wording before deciding`, { ban_id: existing.ban_id }));
-  if (draft.valid_to > existing.valid_to) changes.valid_to = draft.valid_to;
+  // An open-ended registry rule (valid_to null) has no legal end that a draft could extend.
+  if (existing.valid_to !== null && draft.valid_to > existing.valid_to) changes.valid_to = draft.valid_to;
   return { changes, notes };
 }
 
