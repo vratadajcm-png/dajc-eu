@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "checkedAt": "2026-12-09T19:31:52.493Z",
+  "checkedAt": "2026-12-10T18:19:47.567Z",
   "coverageVersion": "2026-10-22.50",
   "jurisdictions": [
     {
@@ -47,18 +47,18 @@
       "code": "AZ",
       "name": "Azerbaijan",
       "sourceScope": "AZ",
-      "status": "checked-no-material-development-found",
+      "status": "checked-major-or-short-update-candidates-found",
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "east",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "BA",
       "name": "Bosnia and Herzegovina",
       "sourceScope": "BA",
-      "status": "checked-no-material-development-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "balkans",
       "candidateFindings": 0
@@ -71,14 +71,14 @@
       "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "benelux",
-      "candidateFindings": 3
+      "candidateFindings": 6
     },
     {
       "code": "BG",
       "name": "Bulgaria",
       "sourceScope": "BG",
-      "status": "checked-no-material-development-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "ro-bg-md",
       "candidateFindings": 0
@@ -97,11 +97,11 @@
       "code": "CH",
       "name": "Switzerland",
       "sourceScope": "CH",
-      "status": "checked-major-or-short-update-candidates-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "ch-li",
-      "candidateFindings": 2
+      "candidateFindings": 4
     },
     {
       "code": "CY",
@@ -141,14 +141,14 @@
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "nordics",
-      "candidateFindings": 3
+      "candidateFindings": 4
     },
     {
       "code": "EE",
       "name": "Estonia",
       "sourceScope": "EE",
-      "status": "checked-major-or-short-update-candidates-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "baltics",
       "candidateFindings": 5
@@ -167,8 +167,8 @@
       "code": "FI",
       "name": "Finland",
       "sourceScope": "FI",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "nordics",
       "candidateFindings": 1
@@ -177,8 +177,8 @@
       "code": "FR",
       "name": "France",
       "sourceScope": "FR",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-no-material-development-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "fr",
       "candidateFindings": 0
@@ -187,11 +187,11 @@
       "code": "GE",
       "name": "Georgia",
       "sourceScope": "GE",
-      "status": "checked-no-material-development-found",
+      "status": "checked-major-or-short-update-candidates-found",
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "east",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "GR",
@@ -207,8 +207,8 @@
       "code": "HR",
       "name": "Croatia",
       "sourceScope": "HR",
-      "status": "checked-source-availability-limited",
-      "scopeReviewRequired": true,
+      "status": "checked-major-or-short-update-candidates-found",
+      "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "si-hr",
       "candidateFindings": 5
@@ -247,8 +247,8 @@
       "code": "IT",
       "name": "Italy",
       "sourceScope": "IT",
-      "status": "checked-no-material-development-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "it",
       "candidateFindings": 0
@@ -361,7 +361,7 @@
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "benelux",
-      "candidateFindings": 1
+      "candidateFindings": 2
     },
     {
       "code": "NO",
@@ -381,14 +381,14 @@
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "pl",
-      "candidateFindings": 1
+      "candidateFindings": 3
     },
     {
       "code": "PT",
       "name": "Portugal",
       "sourceScope": "PT",
-      "status": "checked-no-material-development-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "iberia",
       "candidateFindings": 0
@@ -417,8 +417,8 @@
       "code": "RU",
       "name": "Russia (European transport scope)",
       "sourceScope": "RU",
-      "status": "checked-no-material-development-found",
-      "scopeReviewRequired": false,
+      "status": "checked-source-availability-limited",
+      "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "east",
       "candidateFindings": 0
@@ -427,11 +427,11 @@
       "code": "SE",
       "name": "Sweden",
       "sourceScope": "SE",
-      "status": "checked-no-material-development-found",
+      "status": "checked-major-or-short-update-candidates-found",
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "nordics",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "SI",
@@ -441,7 +441,7 @@
       "scopeReviewRequired": false,
       "discovery": "web-search",
       "searchGroup": "si-hr",
-      "candidateFindings": 4
+      "candidateFindings": 5
     },
     {
       "code": "SK",
@@ -491,7 +491,7 @@
       "scopeReviewRequired": true,
       "discovery": "web-search",
       "searchGroup": "uk-ie",
-      "candidateFindings": 0
+      "candidateFindings": 1
     },
     {
       "code": "XK",
