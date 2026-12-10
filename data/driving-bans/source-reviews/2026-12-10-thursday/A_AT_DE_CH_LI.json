@@ -1,0 +1,2161 @@
+{
+ "group": "A_AT_DE_CH_LI",
+ "generated_utc": "2026-12-10T06:05:00Z",
+ "review_date": "2026-12-10 (Thursday)",
+ "method": "curl via agent HTTPS proxy, TLS verified, UA 'Mozilla/5.0 (compatible; DAJC-source-review)'. AT exclusively via RIS OGD API data.bka.gv.at + ogd.ris.bka.gv.at (www.ris.bka.gv.at not contacted). No bot protection bypassed. SHA-256 compared with the 2026-12-03 Thursday fetch log and 2026-12-08 review; where OGD/NeuRIS HTML bytes differ from 3 Dec (page rendering) the legal text was re-read. Weekdays computed with Python datetime (Easter 2027 = 28 Mar). Order: Dec 2026, Jan 2027, Feb 2027, then Mar-Dec 2027 (rolling horizon to 2027-12-10). Downloads: /tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/ (untrusted data, not executed). Evidence only - canonical.json not edited. An HTTP 200 alone proves nothing; absence of a search hit is never NO_BAN.",
+ "registry_compared": {
+  "file": "data/driving-bans/canonical.json",
+  "base_sha": "fe8c5210f100eecb0e74855a1682e0e4eaca54e1",
+  "dataset_version": "2026-12-08.r10-jan-feb-2027.geo50",
+  "window": {
+   "from": "2026-09-01",
+   "to": "2027-02-28"
+  },
+  "reviewed_through": {
+   "AT": "2026-12-31",
+   "DE": "2027-02-28",
+   "CH": "2027-02-28",
+   "LI": "2027-02-28"
+  }
+ },
+ "retrievals": [
+  {
+   "evidence_id": "A10-AT-01",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2026-12-10",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "StVO 1960 §42 BrKons FassungVom=2026-12-10 -> NOR40276972 (idF BGBl. I 17/2026, in force 2026-04-24)",
+   "retrieved_utc": "2026-12-10T05:50:19Z",
+   "http_status": 200,
+   "sha256": "c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286",
+   "previous_sha256": "c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286",
+   "previous_sha256_from": "2026-12-03 (same query with FassungVom=2026-12-03: Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2026-12-03)",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_stvo42_q.json",
+   "finding": "Identical response to 3 Dec and 8 Dec (same sha256): no amendment of §42 in force on 2026-12-10.",
+   "applicability": "AT nationwide"
+  },
+  {
+   "evidence_id": "A10-AT-01b",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2027-01-31",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "StVO §42 FassungVom=2027-01-31",
+   "retrieved_utc": "2026-12-10T05:50:20Z",
+   "http_status": 200,
+   "sha256": "c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286",
+   "previous_sha256": "c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286",
+   "previous_sha256_from": "2026-12-08",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_stvo42_q2027.json",
+   "finding": "Identical sha256 (same NOR40276972): no amendment promulgated with effect by 2027-01-31.",
+   "applicability": "AT nationwide, Jan 2027"
+  },
+  {
+   "evidence_id": "A10-AT-01c",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2027-03-31",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "StVO §42 FassungVom=2027-03-31",
+   "retrieved_utc": "2026-12-10T05:50:20Z",
+   "http_status": 200,
+   "sha256": "c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_stvo42_q2027mar.json",
+   "finding": "Identical sha256: no amendment promulgated with effect by 2027-03-31.",
+   "applicability": "AT nationwide, Feb-Mar 2027"
+  },
+  {
+   "evidence_id": "A10-AT-01d",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2027-12-10",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "StVO §42 FassungVom=2027-12-10",
+   "retrieved_utc": "2026-12-10T05:50:21Z",
+   "http_status": 200,
+   "sha256": "c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_stvo42_q2027dec.json",
+   "finding": "Identical sha256: no already-promulgated amendment with effect by 2027-12-10 (future amendments cannot be excluded).",
+   "applicability": "AT nationwide, rolling horizon to 2027-12-10"
+  },
+  {
+   "evidence_id": "A10-AT-02",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276972/NOR40276972.html",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "NOR40276972 StVO §42 idF BGBl. I 17/2026; Inkrafttreten 24.04.2026; zuletzt aktualisiert 23.04.2026",
+   "retrieved_utc": "2026-12-10T05:51:16Z",
+   "http_status": 200,
+   "sha256": "4c503a577d1d4d8abba8ca4d6c1579c35e68aa89dc875ab0f4c82375438dbd80",
+   "previous_sha256": "4c503a577d1d4d8abba8ca4d6c1579c35e68aa89dc875ab0f4c82375438dbd80",
+   "previous_sha256_from": "2026-12-08",
+   "previous_sha256_2026_12_03": "5cad29b8320aa9f6d0c72828832a604c1ce4c6151d5d37fd16ece5444de260cd",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_NOR40276972.html",
+   "finding": "Text re-read 2026-12-10: §42(1) Sat 15-24 h, Sun + statutory holidays 00-22 h for lorry with trailer where lorry or trailer MAM >3.5 t; §42(2) lorries, articulated vehicles, self-propelled work machines MAM >7.5 t; §42(2a) airport/combined transport (65 km); §42(3) exemptions incl. journeys within built-up areas on the last two Saturdays before 24 Dec (12 and 19 Dec 2026); §42(3a) fresh food; §42(5) ministerial route ordinances; §42(6) night 22-05 lorries MAM >7.5 t (exempt road service, army, low-noise with §8b(4) KDV certificate). sha256 equals 8 Dec retrieval (byte difference vs 3 Dec is rendering; legal text unchanged).",
+   "applicability": "AT nationwide; standing law"
+  },
+  {
+   "evidence_id": "A10-AT-03",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40213432/NOR40213432.html",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "Feiertagsruhegesetz 1957 §1 idF BGBl. I 22/2019",
+   "retrieved_utc": "2026-12-10T05:51:16Z",
+   "http_status": 200,
+   "sha256": "cedeb99c1758c8eaa336055fa78b45405a314784f2610dbf9ef4eb0307069b1e",
+   "previous_sha256": "cedeb99c1758c8eaa336055fa78b45405a314784f2610dbf9ef4eb0307069b1e",
+   "previous_sha256_from": "2026-12-08",
+   "previous_sha256_2026_12_03": "e551cca9b81143b058eb0b1fc469dd144e37c565eb1bef5553087e434493e35e",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_NOR40213432.html",
+   "finding": "Holiday list unchanged: 1 Jan, 6 Jan, Easter Monday, 1 May, Ascension, Whit Monday, Corpus Christi, 15 Aug, 26 Oct, 1 Nov, 8 Dec, 25 Dec, 26 Dec. sha256 equals 8 Dec retrieval.",
+   "applicability": "AT nationwide"
+  },
+  {
+   "evidence_id": "A10-AT-03b",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10008168&Fassung.FassungVom=2026-12-10",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BrKons Gesetzesnummer 10008168 FassungVom=2026-12-10",
+   "retrieved_utc": "2026-12-10T05:50:21Z",
+   "http_status": 200,
+   "sha256": "800f334a1c40a5dd7141e08ab1479d358578b6538e79bdcf3b5869cdfd54b947",
+   "previous_sha256": "800f334a1c40a5dd7141e08ab1479d358578b6538e79bdcf3b5869cdfd54b947",
+   "previous_sha256_from": "2026-12-03 (same query with FassungVom=2026-12-03: Applikation=BrKons&Gesetzesnummer=10008168&Fassung.FassungVom=2026-12-03)",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_ftrg_q.json",
+   "finding": "Identical sha256 to 3 Dec: no new version of FTRG.",
+   "applicability": "AT"
+  },
+  {
+   "evidence_id": "A10-AT-03c",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10008168&Fassung.FassungVom=2027-03-31",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BrKons Gesetzesnummer 10008168 FassungVom=2027-03-31",
+   "retrieved_utc": "2026-12-10T05:50:22Z",
+   "http_status": 200,
+   "sha256": "800f334a1c40a5dd7141e08ab1479d358578b6538e79bdcf3b5869cdfd54b947",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_ftrg_q2027mar.json",
+   "finding": "Identical sha256 to A10-AT-03b: no amendment promulgated with effect by 2027-03-31.",
+   "applicability": "AT 2027"
+  },
+  {
+   "evidence_id": "A10-AT-04",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Landesnormen/LTI40045051/LTI40045051.html",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at (Landesrecht Tirol)",
+   "role": "PRIMARY",
+   "document_version": "Tyrol LGBl. 64/2010 §3 idF LGBl. 121/2020 (IG-L Nachtfahrverbot A12)",
+   "retrieved_utc": "2026-12-10T05:51:22Z",
+   "http_status": 200,
+   "sha256": "33df425d965d38a28d1775d6567dff943a39bb132bc7c12cd1c1ea605f159ccc",
+   "previous_sha256": "33df425d965d38a28d1775d6567dff943a39bb132bc7c12cd1c1ea605f159ccc",
+   "previous_sha256_from": "2026-12-08",
+   "previous_sha256_2026_12_03": "c4e7344565c5e97a48a57a731872ec5f5f2bdff602e25edfccee2be555c8267e",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_LTI40045051.html",
+   "finding": "Text re-read: A12 km 6.35 (Langkampfen) - km 90.00 (Zirl), both carriageways; lorries/self-propelled work machines/articulated MAM >7.5 t and lorry or machine + trailer (sum >7.5 t) unless pure battery-electric or H2 fuel cell; 1 May-31 Oct working days 22:00-05:00, Sun/holidays 23:00-05:00; 1 Nov-30 Apr working days 20:00-05:00, Sun/holidays 23:00-05:00. Recurring every year. sha256 equals 8 Dec.",
+   "applicability": "Tyrol A12 section only"
+  },
+  {
+   "evidence_id": "A10-AT-04b",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LrKons&Gesetzesnummer=20000313&Fassung.FassungVom=2026-12-10",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "LrKons Gesetzesnummer 20000313 FassungVom=2026-12-10",
+   "retrieved_utc": "2026-12-10T05:50:28Z",
+   "http_status": 200,
+   "sha256": "55006199ba6cf5426658df2f96b860876cb70e381d8a82cfc37d54e00b894697",
+   "previous_sha256": "55006199ba6cf5426658df2f96b860876cb70e381d8a82cfc37d54e00b894697",
+   "previous_sha256_from": "2026-12-03 (same query with FassungVom=2026-12-03: Applikation=LrKons&Gesetzesnummer=20000313&Fassung.FassungVom=2026-12-03)",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_lr_igl_q.json",
+   "finding": "Identical sha256 to 3 Dec: no new version of the IG-L A12 ordinance.",
+   "applicability": "Tyrol"
+  },
+  {
+   "evidence_id": "A10-AT-04c",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LrKons&Gesetzesnummer=20000313&Fassung.FassungVom=2027-03-31",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "LrKons Gesetzesnummer 20000313 FassungVom=2027-03-31",
+   "retrieved_utc": "2026-12-10T05:51:23Z",
+   "http_status": 200,
+   "sha256": "55006199ba6cf5426658df2f96b860876cb70e381d8a82cfc37d54e00b894697",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_lr_igl_q2027mar.json",
+   "finding": "Identical sha256 to A10-AT-04b: no promulgated amendment with effect by 2027-03-31.",
+   "applicability": "Tyrol 2027"
+  },
+  {
+   "evidence_id": "A10-AT-05",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Landesnormen/LTI40042511/LTI40042511.html",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at (Landesrecht Tirol)",
+   "role": "PRIMARY",
+   "document_version": "Sektorales Fahrverbot-Verordnung LGBl. 44/2016 §3 (document version idF LGBl. 81/2019)",
+   "retrieved_utc": "2026-12-10T05:51:23Z",
+   "http_status": 200,
+   "sha256": "e92bba7035eab35c96b7ebd21332d0d9f614a2ad0166b2845c80c22429071a2c",
+   "previous_sha256": "3c5999c67b5ba20d5ddf4bd0f87466de80383ca7f0fd26cc9ef04160d66670cb",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_LTI40042511.html",
+   "finding": "Text re-read: A12 km 6.35 (Langkampfen) - km 72.00 (Ampass), both carriageways, all hours, lorries/articulated MAM >7.5 t and lorry+trailer sum >7.5 t carrying listed goods (waste per EWC, stones/earth, round timber, vehicles L1e-N1, etc.). Content unchanged vs 3 Dec finding; still not encoded as a rule.",
+   "applicability": "Tyrol A12 section only"
+  },
+  {
+   "evidence_id": "A10-AT-05b",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LrKons&Bundesland.SucheInTirol=true&Titel=Fahrverbot&Fassung.FassungVom=2026-12-10&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "LrKons Tirol title \"Fahrverbot\" FassungVom=2026-12-10, 21 hits",
+   "retrieved_utc": "2026-12-10T05:50:28Z",
+   "http_status": 200,
+   "sha256": "482b826a8f591b95248ebc56852cd1759ebb49e7b07d9ddec2fd585c8d91b61d",
+   "previous_sha256": "482b826a8f591b95248ebc56852cd1759ebb49e7b07d9ddec2fd585c8d91b61d",
+   "previous_sha256_from": "2026-12-03 (same query with FassungVom=2026-12-03: Applikation=LrKons&Bundesland.SucheInTirol=true&Titel=Fahrverbot&Fassung.FassungVom=2026-12-03&DokumenteProSeite=OneHundred)",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_lr_tirol_fahrverbot.json",
+   "finding": "Identical sha256 to 3 Dec: newest consolidated Tyrol Fahrverbot instrument still LGBl. 54/2026 (Sektorales Fahrverbot-Verordnung amendment).",
+   "applicability": "Tyrol"
+  },
+  {
+   "evidence_id": "A10-AT-05c",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LrKons&Bundesland.SucheInTirol=true&Titel=Fahrverbot&Fassung.FassungVom=2027-03-31&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "LrKons Tirol title \"Fahrverbot\" FassungVom=2027-03-31",
+   "retrieved_utc": "2026-12-10T05:51:24Z",
+   "http_status": 200,
+   "sha256": "482b826a8f591b95248ebc56852cd1759ebb49e7b07d9ddec2fd585c8d91b61d",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_lr_tirol_fahrverbot_2027.json",
+   "finding": "Identical sha256 to A10-AT-05b: no promulgated Tyrol change with effect by 2027-03-31.",
+   "applicability": "Tyrol 2027"
+  },
+  {
+   "evidence_id": "A10-AT-05d",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LgblAuth&Bundesland=Tirol&Titel=Fahrverbot&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "LgblAuth title \"Fahrverbot\" (all Laender), 21 hits",
+   "retrieved_utc": "2026-12-10T05:50:29Z",
+   "http_status": 200,
+   "sha256": "198cf87a08bf41d988be7924eaa61bb04835167592aa4e5dccca1c792a9e0f7b",
+   "previous_sha256": "198cf87a08bf41d988be7924eaa61bb04835167592aa4e5dccca1c792a9e0f7b",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_lgbl_t.json",
+   "finding": "Identical sha256 to 3 Dec: no new Land gazette Fahrverbot item.",
+   "applicability": "AT Laender gazettes"
+  },
+  {
+   "evidence_id": "A10-AT-05e",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LgblAuth&Bundesland=Tirol&ImRisSeit=EinemMonat&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "LgblAuth newest 100 items (ImRisSeit filter not applied by API, 12170 hits)",
+   "retrieved_utc": "2026-12-10T05:51:25Z",
+   "http_status": 200,
+   "sha256": "7112ad78252a35fc025a5152b98100dd29017c50e4692724872ef22f409c6fbd",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_lgbl_tirol_recent.json",
+   "finding": "Newest Tyrol gazette items to LGBl. 96/2026 (2026-12-03, TBMAG): none concerns lorry traffic bans.",
+   "applicability": "Tyrol and other Laender"
+  },
+  {
+   "evidence_id": "A10-AT-06",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40224238/NOR40224238.html",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BGBl. II 289/2020 §1, in force 2020-07-01, no Ausserkrafttreten",
+   "retrieved_utc": "2026-12-10T05:51:17Z",
+   "http_status": 200,
+   "sha256": "f1f8bc84c3f447718d82b44482abadc2937eec1a4116d5f063e1d71744546a3a",
+   "previous_sha256": "2c73c9cea58569d18d49e0f2dd3132f7d45e9b827ad804e0237b3eb8205fd56f",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_NOR40224238.html",
+   "finding": "Text re-read: A12 AS Wattens exit ramps of both carriageways Mon-Sat 06-10 h banned where length of lorry, trailer or combination >12 m.",
+   "applicability": "A12 AS Wattens exit ramps"
+  },
+  {
+   "evidence_id": "A10-AT-06b",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40224239/NOR40224239.html",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BGBl. II 289/2020 §2",
+   "retrieved_utc": "2026-12-10T05:51:17Z",
+   "http_status": 200,
+   "sha256": "f322819bd7242c9b00f656eb202cfcacc0ea465ca5e402e118eebb39f966f4c8",
+   "previous_sha256": "733fdd0421b0df3782684b316920076c68ef51efbe8d62675a27777b645e6abc",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_NOR40224239.html",
+   "finding": "Metadata unchanged (zuletzt aktualisiert 01.07.2020): local origin/destination exemptions (Baumkirchen, Fritzens, Kolsass, Kolsassberg, Volders, Wattens, Wattenberg, Weer).",
+   "applicability": "A12 AS Wattens"
+  },
+  {
+   "evidence_id": "A10-AT-06c",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40224241/NOR40224241.html",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BGBl. II 290/2020 §1, in force 2020-07-01, no Ausserkrafttreten",
+   "retrieved_utc": "2026-12-10T05:51:18Z",
+   "http_status": 200,
+   "sha256": "331ebca6151413a32e635a885797a94f62742baff0e18c99711354a3f2f8505c",
+   "previous_sha256": "bfb18a8b221f96c7494ce602a36ed096e00490664107b6e9632db935505fa24a",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_NOR40224241.html",
+   "finding": "Text re-read: A13 AS Innsbruck Sued exit ramps of both carriageways Mon-Sat 07-11 h and 15-18 h banned where length >12 m.",
+   "applicability": "A13 AS Innsbruck Sued exit ramps"
+  },
+  {
+   "evidence_id": "A10-AT-06d",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40224242/NOR40224242.html",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BGBl. II 290/2020 §2",
+   "retrieved_utc": "2026-12-10T05:51:19Z",
+   "http_status": 200,
+   "sha256": "a28564644c94579100d7fc584b0b5df2eb7b255f4dfeda4c2f0bc6a6a1df13d9",
+   "previous_sha256": "a79bc35e9502fa8130fc5c1b8a44a63c9fb8b1b61052634a67758d13fc26e1f3",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_NOR40224242.html",
+   "finding": "Metadata unchanged (zuletzt aktualisiert 01.07.2020): local origin/destination exemptions (Stubai/Wipptal municipalities).",
+   "applicability": "A13 AS Innsbruck Sued"
+  },
+  {
+   "evidence_id": "A10-AT-06e",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=20011207&Fassung.FassungVom=2026-12-10",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BrKons Gesetzesnummer 20011207 FassungVom=2026-12-10",
+   "retrieved_utc": "2026-12-10T05:50:30Z",
+   "http_status": 200,
+   "sha256": "61f7ed0268e0228efe7221a7764476151729f79a4cc93409e8545ea559296862",
+   "previous_sha256": "61f7ed0268e0228efe7221a7764476151729f79a4cc93409e8545ea559296862",
+   "previous_sha256_from": "2026-12-03 (same query with FassungVom=2026-12-03: Applikation=BrKons&Gesetzesnummer=20011207&Fassung.FassungVom=2026-12-03)",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_g20011207.json",
+   "finding": "Identical sha256 to 3 Dec: BGBl. II 289/2020 still in force.",
+   "applicability": "A12 Wattens"
+  },
+  {
+   "evidence_id": "A10-AT-06f",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=20011208&Fassung.FassungVom=2026-12-10",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BrKons Gesetzesnummer 20011208 FassungVom=2026-12-10",
+   "retrieved_utc": "2026-12-10T05:50:31Z",
+   "http_status": 200,
+   "sha256": "7c83efd769f43864755bca95aec50a2c5437268d3b1ad95b24c3046c25201c49",
+   "previous_sha256": "7c83efd769f43864755bca95aec50a2c5437268d3b1ad95b24c3046c25201c49",
+   "previous_sha256_from": "2026-12-03 (same query with FassungVom=2026-12-03: Applikation=BrKons&Gesetzesnummer=20011208&Fassung.FassungVom=2026-12-03)",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_g20011208.json",
+   "finding": "Identical sha256 to 3 Dec: BGBl. II 290/2020 still in force.",
+   "applicability": "A13 Innsbruck Sued"
+  },
+  {
+   "evidence_id": "A10-AT-06g",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Titel=Fahrverbot&Fassung.FassungVom=2026-12-10&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BrKons title \"Fahrverbot\" FassungVom=2026-12-10, 10 hits",
+   "retrieved_utc": "2026-12-10T05:50:25Z",
+   "http_status": 200,
+   "sha256": "7dae79e631f26469437558d263ef69dcdd731ac6b8701284d0a7627561c9f3f5",
+   "previous_sha256": "7dae79e631f26469437558d263ef69dcdd731ac6b8701284d0a7627561c9f3f5",
+   "previous_sha256_from": "2026-12-03 (same query with FassungVom=2026-12-03: Applikation=BrKons&Titel=Fahrverbot&Fassung.FassungVom=2026-12-03&DokumenteProSeite=OneHundred)",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_brkons_fahrverbot.json",
+   "finding": "Identical sha256 to 3 Dec: in force II 289/2020, II 290/2020 (open-ended) and 2026 instruments II 338/2025 (Luegbruecke), II 77/2026, II 121/2026, II 190/2026, all with Ausserkrafttreten 2026-12-31.",
+   "applicability": "AT federal route ordinances"
+  },
+  {
+   "evidence_id": "A10-AT-06h",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Titel=Fahrverbot&Fassung.FassungVom=2027-01-15&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BrKons title \"Fahrverbot\" FassungVom=2027-01-15, 6 hits",
+   "retrieved_utc": "2026-12-10T05:50:26Z",
+   "http_status": 200,
+   "sha256": "36c6b0e542d5beb5834151a5f697ffb423775e14974051d30ceedb890c137f2e",
+   "previous_sha256": "36c6b0e542d5beb5834151a5f697ffb423775e14974051d30ceedb890c137f2e",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_brkons_fahrverbot_2027.json",
+   "finding": "Identical sha256 to 3 Dec: only II 289/2020 and II 290/2020 in force on 2027-01-15; no 2027 Lueg/calendar instrument.",
+   "applicability": "AT Jan 2027"
+  },
+  {
+   "evidence_id": "A10-AT-06i",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Titel=Fahrverbot&Fassung.FassungVom=2027-03-31&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BrKons title \"Fahrverbot\" FassungVom=2027-03-31, 6 hits",
+   "retrieved_utc": "2026-12-10T05:50:26Z",
+   "http_status": 200,
+   "sha256": "36c6b0e542d5beb5834151a5f697ffb423775e14974051d30ceedb890c137f2e",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_brkons_fahrverbot_2027mar.json",
+   "finding": "Same sha256 as A10-AT-06h: only the 2020 ramp bans in force on 2027-03-31.",
+   "applicability": "AT Mar 2027"
+  },
+  {
+   "evidence_id": "A10-AT-07",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276795/NOR40276795.html",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BGBl. II 338/2025 idF II 70/2026 §1 (Lkw-Fahrverbote Generalerneuerung Luegbruecke 2026); Inkrafttreten 28.03.2026, Ausserkrafttreten 31.12.2026 (Anwendungszeitraum erschoepft)",
+   "retrieved_utc": "2026-12-10T05:51:20Z",
+   "http_status": 200,
+   "sha256": "7571107fa3870c1b091f6102a231539eaa2ae84e556051a065e5a3992eb203c7",
+   "previous_sha256": "3411c7394ab9df4e77189a2d9952cdcbcda3dfa05f89d0a1e3c70c8fe9b4e0dc",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_NOR40276795.html",
+   "finding": "Text re-read: §1(1) A12, A13 and A14 >7.5 t (lorry+trailer sum >7.5 t) on all Saturdays 10 Jan-14 Mar 2026, 28 Mar, 23 May-6 Jun, 27 Jun-26 Sep, 3 Oct 2026 07-15 h and on 2 Apr, 3 Apr, 13 May, 22 May, 3 Jun, 2 Oct 2026 07-22 h (route/destination condition as in ordinance); §1(2) A13 from the IT/AT state border to AS Noesslach (northbound) Saturdays 10 Jan-14 Mar 2026, 4 Apr, 4 Jul-29 Aug 2026 07-15 h and Fri 10 Apr 2026 07-22 h. No Nov/Dec 2026 date. The Luegbruecke is on the A13 Brenner Autobahn (not A10).",
+   "applicability": "A12/A13/A14 (Lueg construction regime) - 2026 only"
+  },
+  {
+   "evidence_id": "A10-AT-08",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276924/NOR40276924.html",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "Fahrverbotskalender 2026 BGBl. II 77/2026 §1, Ausserkrafttreten 31.12.2026",
+   "retrieved_utc": "2026-12-10T05:51:20Z",
+   "http_status": 200,
+   "sha256": "83272846ba06f59499b297eec5f3955db1d6bb73c930dbfa2a7c99be995bd823",
+   "previous_sha256": "e8144933a442837a3f76999a7c581298f422e300fa8f529174314225b6d752f0",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_NOR40276924.html",
+   "finding": "Metadata/text re-read: last dated entries 3 Oct 2026 (A12/A13 destination Germany 00-15 h); no Nov/Dec 2026 date.",
+   "applicability": "AT routes 2026"
+  },
+  {
+   "evidence_id": "A10-AT-08b",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40279329/NOR40279329.html",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "Sommer-Fahrverbotskalender A10 2026 BGBl. II 190/2026 §1, Ausserkrafttreten 31.12.2026",
+   "retrieved_utc": "2026-12-10T05:51:21Z",
+   "http_status": 200,
+   "sha256": "33459123f57d2a010355ad00eefb0d20d688b3f22b34dfd3cddcfde05a9becad",
+   "previous_sha256": "c40d894f2657e2c67ef9eaee145751965eee8abb3f4e05f4034cc0335041efdf",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_NOR40279329.html",
+   "finding": "No Dec 2026 or 2027 date (zuletzt aktualisiert 13.07.2026).",
+   "applicability": "A10"
+  },
+  {
+   "evidence_id": "A10-AT-08c",
+   "jurisdiction": "AT",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40277822/NOR40277822.html",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "Fruehjahrs-Fahrverbotskalender A10 2026 BGBl. II 121/2026 §1, Ausserkrafttreten 31.12.2026",
+   "retrieved_utc": "2026-12-10T05:51:21Z",
+   "http_status": 200,
+   "sha256": "37d8cf52611a22ec76db92efee9f773ff450942648d29789e138a0d8442bf283",
+   "previous_sha256": "2f2c62a8855af2dd94ed20bbf975c57baacbd00ab1341d019f2ca966f21b9127",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_NOR40277822.html",
+   "finding": "No Dec 2026 or 2027 date (zuletzt aktualisiert 15.05.2026).",
+   "applicability": "A10"
+  },
+  {
+   "evidence_id": "A10-AT-09",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Titel=Fahrverbot&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BgblAuth title \"Fahrverbot\", 58 hits, newest BGBl. II 190/2026 (2026-07-10)",
+   "retrieved_utc": "2026-12-10T05:50:23Z",
+   "http_status": 200,
+   "sha256": "c27b4acc5b92663a48fe8355eb8ccf9afbb5d8e97dd6f8b3a132642b382ab60d",
+   "previous_sha256": "c27b4acc5b92663a48fe8355eb8ccf9afbb5d8e97dd6f8b3a132642b382ab60d",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_bgbl_fahrverbot.json",
+   "finding": "Identical sha256 to 3 Dec: no new Fahrverbot ordinance published - no Fahrverbotskalender 2027, no Lueg 2027, no A10 winter calendar 2026/27, no A12/A13 winter Saturday calendar 2027.",
+   "applicability": "AT federal"
+  },
+  {
+   "evidence_id": "A10-AT-09b",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Fahrverbotskalender&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BgblAuth Suchworte \"Fahrverbotskalender\", 31 hits",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "0b917909e6369ad47c85ef14fb29d30fb37f5b4b0e75549da136a1e7522d7748",
+   "previous_sha256": "0b917909e6369ad47c85ef14fb29d30fb37f5b4b0e75549da136a1e7522d7748",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_bgbl_fvk.json",
+   "finding": "Identical sha256 to 3 Dec: nothing new.",
+   "applicability": "AT federal"
+  },
+  {
+   "evidence_id": "A10-AT-09c",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Luegbr%C3%BCcke&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BgblAuth Suchworte \"Luegbruecke\"",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 200,
+   "sha256": "6040114adf32d9f9afa0f65b8b6f555ebc922b82461d1cda8f30a3e7f5d71521",
+   "previous_sha256": "6040114adf32d9f9afa0f65b8b6f555ebc922b82461d1cda8f30a3e7f5d71521",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_bgbl_luegbruecke.json",
+   "finding": "Identical sha256 to 3 Dec: no Luegbruecke 2027 ordinance.",
+   "applicability": "A13 Lueg"
+  },
+  {
+   "evidence_id": "A10-AT-09d",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Lueg&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BgblAuth Suchworte \"Lueg\", 3 hits (2004-2018)",
+   "retrieved_utc": "2026-12-10T05:50:35Z",
+   "http_status": 200,
+   "sha256": "5b3d1a717ad128a19a68682b84ff7e51eface3af3eb2d864745c22aa27be5e64",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_bgbl_lueg.json",
+   "finding": "No 2026/2027 hit for the bare term; covered by A10-AT-09/09c (title search).",
+   "applicability": "A13 Lueg"
+  },
+  {
+   "evidence_id": "A10-AT-09e",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Brennerautobahn&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BgblAuth Suchworte \"Brennerautobahn\", 35 hits, newest II 77/2026",
+   "retrieved_utc": "2026-12-10T05:50:36Z",
+   "http_status": 200,
+   "sha256": "adcc4f4f8d067b3ca6f67dbf246909a614de06fc041d9cc229a60cfdd7b1a036",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_bgbl_brenner.json",
+   "finding": "No new A13 instrument; historical winter calendars II 41/2022 (2022-02-02), II 3/2023 (2023-01-05), II 2/2024 (2024-01-08) show January publication pattern (lead only).",
+   "applicability": "A13"
+  },
+  {
+   "evidence_id": "A10-AT-09f",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Tauernautobahn&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BgblAuth Suchworte \"Tauernautobahn\", 5 hits (newest 2018)",
+   "retrieved_utc": "2026-12-10T05:50:36Z",
+   "http_status": 200,
+   "sha256": "2bdbed36d80c1c5fd4f92c8312a19d80301966a6dbc56368960311711f6ef7f8",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_bgbl_tauern.json",
+   "finding": "No hit for 2026/27; A10 calendars are titled \"Fahrverbotskalender A 10\" and are covered by A10-AT-09.",
+   "applicability": "A10"
+  },
+  {
+   "evidence_id": "A10-AT-09g",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Wochenendfahrverbot&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BgblAuth Suchworte \"Wochenendfahrverbot\"",
+   "retrieved_utc": "2026-12-10T05:50:37Z",
+   "http_status": 200,
+   "sha256": "dba2b01f90d21a6ecae214a3b89d2feeab07e9c735973e728a943877a4075d85",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_bgbl_wochenend.json",
+   "finding": "0 hits (101-byte empty result) - not evidence of absence; covered by title search A10-AT-09.",
+   "applicability": "AT"
+  },
+  {
+   "evidence_id": "A10-AT-09h",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Ferienreiseverkehr&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BgblAuth Suchworte \"Ferienreiseverkehr\"",
+   "retrieved_utc": "2026-12-10T05:50:37Z",
+   "http_status": 200,
+   "sha256": "dba2b01f90d21a6ecae214a3b89d2feeab07e9c735973e728a943877a4075d85",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_bgbl_ferien.json",
+   "finding": "0 hits (empty result) - not evidence of absence; covered by A10-AT-09.",
+   "applicability": "AT"
+  },
+  {
+   "evidence_id": "A10-AT-09i",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Titel=Stra%C3%9Fenverkehrsordnung&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BgblAuth title \"Strassenverkehrsordnung\", 36 hits, newest BGBl. I 62/2026 (2026-07-29)",
+   "retrieved_utc": "2026-12-10T05:50:27Z",
+   "http_status": 200,
+   "sha256": "374ef51278004caabc20f48a49ad487e66476cc9e57c06ee0e1b0f4de0d57cff",
+   "previous_sha256": "374ef51278004caabc20f48a49ad487e66476cc9e57c06ee0e1b0f4de0d57cff",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_bgbl_stvo.json",
+   "finding": "Identical sha256 to 3 Dec: no new StVO amendment published.",
+   "applicability": "AT"
+  },
+  {
+   "evidence_id": "A10-AT-09j",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&ImRisSeit=EinerWoche&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BgblAuth newest 100 items (API ignored ImRisSeit=EinerWoche; 19102 hits) covering 2026-11-12..2026-12-09, up to BGBl. II 365/2026",
+   "retrieved_utc": "2026-12-10T05:50:31Z",
+   "http_status": 200,
+   "sha256": "774ec06576b76924064867486e55255087f75a05704c5c16aad59dce98513fc6",
+   "previous_sha256": "ec2369e573973b5ee421ddce2643d5a4550bb96f40f5013af6fc235560d53612",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_bgbl_recent_week.json",
+   "finding": "No traffic-ban ordinance among BGBl. II 330-365/2026 (titles read: wages, wine law, courts, fuel price, Mauttarifverordnung 2026, vehicle type data II 359/2026 - none a Fahrverbot).",
+   "applicability": "AT federal, publications to 2026-12-09"
+  },
+  {
+   "evidence_id": "A10-AT-09k",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&ImRisSeit=ZweiWochen&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BgblAuth ImRisSeit=ZweiWochen",
+   "retrieved_utc": "2026-12-10T05:50:33Z",
+   "http_status": 200,
+   "sha256": "774ec06576b76924064867486e55255087f75a05704c5c16aad59dce98513fc6",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_bgbl_recent_2weeks.json",
+   "finding": "Byte-identical to A10-AT-09j (filter ignored by API).",
+   "applicability": "AT federal"
+  },
+  {
+   "evidence_id": "A10-AT-09l",
+   "jurisdiction": "AT",
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Lastkraftfahrzeuge&DokumenteProSeite=OneHundred",
+   "authority": "Bundeskanzleramt - RIS OGD API v2.6 / ogd.ris.bka.gv.at",
+   "role": "PRIMARY",
+   "document_version": "BgblAuth Suchworte \"Lastkraftfahrzeuge\" (no date filter)",
+   "retrieved_utc": "2026-12-10T05:51:26Z",
+   "http_status": 200,
+   "sha256": "226341a805fcb1e44a0207e7449b5a346837e8ce77182de9312ba025ba01fbd1",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/at_bgbl_luftguete.json",
+   "finding": "Byte-identical to the 3 Dec query with ImRisSeit=EinemMonat (sha 226341a8...), confirming the date filter is ignored; result unchanged since 3 Dec.",
+   "applicability": "AT federal"
+  },
+  {
+   "evidence_id": "A10-DE-00",
+   "jurisdiction": "DE",
+   "url": "https://www.gesetze-im-internet.de/stvo_2013/__30.html",
+   "authority": "BMJ / juris - gesetze-im-internet.de",
+   "role": "PRIMARY",
+   "document_version": "not retrieved",
+   "retrieved_utc": "2026-12-10T05:51:51Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": null,
+   "finding": "SOURCE_FAILURE: TLS connection reset by peer (curl 35). Same as 3 Dec. Substituted NeuRIS (A10-DE-01).",
+   "applicability": "DE",
+   "error": "curl: (35) Recv failure: Connection reset by peer"
+  },
+  {
+   "evidence_id": "A10-DE-00b",
+   "jurisdiction": "DE",
+   "url": "https://www.gesetze-im-internet.de/ferreisev_1985/__1.html",
+   "authority": "BMJ / juris - gesetze-im-internet.de",
+   "role": "PRIMARY",
+   "document_version": "not retrieved",
+   "retrieved_utc": "2026-12-10T05:52:02Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": null,
+   "finding": "SOURCE_FAILURE: TLS connection reset by peer (curl 35). Substituted NeuRIS (A10-DE-02).",
+   "applicability": "DE",
+   "error": "curl: (35) Recv failure: Connection reset by peer"
+  },
+  {
+   "evidence_id": "A10-DE-01",
+   "jurisdiction": "DE",
+   "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s367/2024-12-11/1/deu/2026-04-01/regelungstext-1.html",
+   "authority": "Bundesministerium der Justiz - Rechtsinformationsportal des Bundes (NeuRIS, testphase.rechtsinformationen.bund.de)",
+   "role": "PRIMARY",
+   "document_version": "StVO ELI bgbl-1/2013/s367/2024-12-11/1/deu, expression in force 2026-04-01",
+   "retrieved_utc": "2026-12-10T05:52:15Z",
+   "http_status": 200,
+   "sha256": "9ded12f040c39c33be1332b9171dbbd7eb4d7b9214920df5da5ae8333d25429e",
+   "previous_sha256": "f959c4c5b08c15dea62f014530abdb7568ab5f085f464ebfe237cb35cacb184c",
+   "previous_sha256_from": "2026-12-08",
+   "previous_sha256_2026_12_03": "7fe3b740ad8ea23ee605690725bb263e246b559047ed0453e6101d3038a47aee",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_neuris_stvo.html",
+   "finding": "Text re-read: §30(3) Sundays and holidays 00:00-22:00, commercial goods carriage incl. empty runs, lorries MAM >7.5 t and trailers behind lorries; exemptions 1-9 (combined rail <=200 km, port <=150 km, fresh milk/meat/fish/perishable fruit & veg, animal by-products cat. 1/2, recovery/breakdown, live bees, related empty runs, Bundesleistungsgesetz, Bundeswehr, NATO/EU troops). §30(4) holidays: Neujahr, Karfreitag, Ostermontag, 1 May, Christi Himmelfahrt, Pfingstmontag, Fronleichnam (BW, BY, HE, NW, RP, SL only), 3 Oct, Reformationstag (BB, HB, HH, MV, NI, SN, ST, SH, TH only), Allerheiligen (BW, BY, NW, RP, SL only), 25 and 26 Dec. Unchanged vs 3/8 Dec (byte difference is page rendering).",
+   "applicability": "DE nationwide (+ Land-specific holidays)"
+  },
+  {
+   "evidence_id": "A10-DE-01b",
+   "jurisdiction": "DE",
+   "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation?searchTerm=Stra%C3%9Fenverkehrs-Ordnung&size=10",
+   "authority": "Bundesministerium der Justiz - Rechtsinformationsportal des Bundes (NeuRIS, testphase.rechtsinformationen.bund.de)",
+   "role": "PRIMARY",
+   "document_version": "legislation search \"Strassenverkehrs-Ordnung\"",
+   "retrieved_utc": "2026-12-10T05:52:13Z",
+   "http_status": 200,
+   "sha256": "96e955c819ef428096defe2a318aba9f9185460205ab8208df243e2dbda9855c",
+   "previous_sha256": "96e955c819ef428096defe2a318aba9f9185460205ab8208df243e2dbda9855c",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_neuris_stvo_search.json",
+   "finding": "Identical sha256 to 3 Dec: newest StVO expression still 2024-12-11/1 (in force 2026-04-01); no newer expression listed.",
+   "applicability": "DE"
+  },
+  {
+   "evidence_id": "A10-DE-02",
+   "jurisdiction": "DE",
+   "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1985/s774/2026-06-17/1/deu/2026-06-23/regelungstext-1.html",
+   "authority": "Bundesministerium der Justiz - Rechtsinformationsportal des Bundes (NeuRIS, testphase.rechtsinformationen.bund.de)",
+   "role": "PRIMARY",
+   "document_version": "FerReiseV ELI bgbl-1/1985/s774/2026-06-17/1/deu, in force 2026-06-23",
+   "retrieved_utc": "2026-12-10T05:52:17Z",
+   "http_status": 200,
+   "sha256": "44fc7f8dadb79b079e6a0efff939dfea5cd60a6aca7d61848b4b49d7f027ee21",
+   "previous_sha256": "401b952d70d223c70e303141f8bab79256e70caf41da21fe2c80460789d3f5a6",
+   "previous_sha256_from": "2026-12-08",
+   "previous_sha256_2026_12_03": "b5b1d97227b98177c7d5f4d21b9f12ae3cf3d6bbbfd5c5121e7c52a7d95fcd0c",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_neuris_ferreisev.html",
+   "finding": "Text re-read: §1(1) lorries MAM >7.5 t and lorries with trailer, commercial goods carriage, all Saturdays 1 Jul-31 Aug each year 07:00-20:00 on the listed motorway sections (both directions, §1(2) items 1-16 incl. A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, A45, A61, A67, A81, A92, A93) and federal roads in §1(3). Recurring annually; 2027 Saturdays: 3,10,17,24,31 Jul and 7,14,21,28 Aug.",
+   "applicability": "DE listed motorways/federal roads"
+  },
+  {
+   "evidence_id": "A10-DE-02b",
+   "jurisdiction": "DE",
+   "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation?searchTerm=Ferienreiseverordnung&size=10",
+   "authority": "Bundesministerium der Justiz - Rechtsinformationsportal des Bundes (NeuRIS, testphase.rechtsinformationen.bund.de)",
+   "role": "PRIMARY",
+   "document_version": "legislation search \"Ferienreiseverordnung\"",
+   "retrieved_utc": "2026-12-10T05:52:14Z",
+   "http_status": 200,
+   "sha256": "a312e0af5e7ba069767eb7460491562e91a63f85bafff2f758514e2b5b7ae051",
+   "previous_sha256": "a312e0af5e7ba069767eb7460491562e91a63f85bafff2f758514e2b5b7ae051",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_neuris_ferreisev_search.json",
+   "finding": "Identical sha256 to 3 Dec: newest expression 2026-06-17/1.",
+   "applicability": "DE"
+  },
+  {
+   "evidence_id": "A10-DE-03",
+   "jurisdiction": "DE",
+   "url": "https://vm.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/baden-wuerttemberg-verlaengert-erleichterungen-fuer-lkw-transporte",
+   "authority": "Ministerium fuer Verkehr Baden-Wuerttemberg",
+   "role": "PRIMARY",
+   "document_version": "Press release \"Baden-Wuerttemberg verlaengert Erleichterungen fuer Lkw-Transporte\"",
+   "retrieved_utc": "2026-12-10T05:52:30Z",
+   "http_status": 200,
+   "sha256": "21a4ce5aecc33aa600221b625519d5a2d82f4f3678c00fefc647afcb9c4af017",
+   "previous_sha256": "df2cb2ee9437aa7b68abf60e9dec9338c546c2e2ad4ef66edc204bad7649ad6d",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_bw_pm.html",
+   "finding": "Still states extension of the low-water exemption from the Sunday/holiday ban to end of October 2026 (would otherwise have expired 30.9.2026); no further extension text.",
+   "applicability": "BW"
+  },
+  {
+   "evidence_id": "A10-DE-03b",
+   "jurisdiction": "DE",
+   "url": "https://vm.baden-wuerttemberg.de/de/service/presse",
+   "authority": "Ministerium fuer Verkehr Baden-Wuerttemberg",
+   "role": "PRIMARY",
+   "document_version": "Press listing",
+   "retrieved_utc": "2026-12-10T05:52:29Z",
+   "http_status": 200,
+   "sha256": "db909c708c4cd28521691a4c5e91fb38853b13e25d6ed3d124f5b1c3fa112598",
+   "previous_sha256": "578d38ffdacde7503c856667474606f035b117ce8b7618faf1c907c737a913f1",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_bw_presse.html",
+   "finding": "No item on Niedrigwasser/Sonntagsfahrverbot/Lkw exemption found in the listing text.",
+   "applicability": "BW"
+  },
+  {
+   "evidence_id": "A10-DE-04",
+   "jurisdiction": "DE",
+   "url": "https://mdi.rlp.de/service/pressemitteilungen",
+   "authority": "Ministerium des Innern und fuer Sport Rheinland-Pfalz",
+   "role": "PRIMARY",
+   "document_version": "Press listing page 1 (items to 09.12.2026)",
+   "retrieved_utc": "2026-12-10T05:52:35Z",
+   "http_status": 200,
+   "sha256": "55047032e4362fb6211bdc30e686874d9397a43772897a0324ed7df5ca30382a",
+   "previous_sha256": "43072c5deb4c03cecf10b7940d7bde20028f33aa901b4be124798e968efa0902",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_rp_presse.html",
+   "finding": "No low-water or Sunday-ban exemption item.",
+   "applicability": "RP"
+  },
+  {
+   "evidence_id": "A10-DE-04b",
+   "jurisdiction": "DE",
+   "url": "https://mdi.rlp.de/service/pressemitteilungen/seite-2",
+   "authority": "Ministerium des Innern und fuer Sport Rheinland-Pfalz",
+   "role": "PRIMARY",
+   "document_version": "Press listing page 2",
+   "retrieved_utc": "2026-12-10T05:52:36Z",
+   "http_status": 200,
+   "sha256": "8f2bb9c425e2a8e062556cb837e630fb3d7013e60a697326e35f2b8f2e6ce90e",
+   "previous_sha256": "742e087aa584c02fb64381f4d86bd4fb8d1ceddc5123546dfb36b5a4811edda5",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_rp_presse2.html",
+   "finding": "No low-water or Sunday-ban exemption item.",
+   "applicability": "RP"
+  },
+  {
+   "evidence_id": "A10-DE-04c",
+   "jurisdiction": "DE",
+   "url": "https://lbm.rlp.de/service/presse-aktuelles",
+   "authority": "Landesbetrieb Mobilitaet Rheinland-Pfalz",
+   "role": "PRIMARY",
+   "document_version": "Press listing (items to 09.12.2026)",
+   "retrieved_utc": "2026-12-10T05:52:37Z",
+   "http_status": 200,
+   "sha256": "220bcac620a70225bfb1e7e4eb18fe701058fd1a98f109991c81edbfc6de8a4e",
+   "previous_sha256": "8326b2c744c2bc39e64605ff915bd0fd8737d8f5141c5db6271b2055b6437a77",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_lbm_presse.html",
+   "finding": "Only unrelated bridge item (K 41 Moselbruecke Alken-Loef); no exemption extension.",
+   "applicability": "RP"
+  },
+  {
+   "evidence_id": "A10-DE-05",
+   "jurisdiction": "DE",
+   "url": "https://www.umwelt.nrw.de/presse/aktuelle-meldungen?volltext=Niedrigwasser",
+   "authority": "Ministerium fuer Umwelt, Naturschutz und Verkehr NRW",
+   "role": "PRIMARY",
+   "document_version": "Press search \"Niedrigwasser\", 5 hits",
+   "retrieved_utc": "2026-12-10T05:52:40Z",
+   "http_status": 200,
+   "sha256": "d00e64e086bf55b67a2086c78d0b2aac494f4bd036ef389d4e0c478ad1b67071",
+   "previous_sha256": "de34c64e68dc34bc6ee6a116174da1ab64557198c76b8e4d90c7a57bf93ea2e0",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_nrw_search2.html",
+   "finding": "Newest relevant item still \"NRW verlaengert Ausnahme vom Sonn- und Feiertagsfahrverbot bis Ende Oktober\" (to 31 Oct 2026); no later extension.",
+   "applicability": "NW"
+  },
+  {
+   "evidence_id": "A10-DE-05b",
+   "jurisdiction": "DE",
+   "url": "https://www.umwelt.nrw.de/presse/aktuelle-meldungen",
+   "authority": "Ministerium fuer Umwelt, Naturschutz und Verkehr NRW",
+   "role": "PRIMARY",
+   "document_version": "Current press listing",
+   "retrieved_utc": "2026-12-10T05:52:39Z",
+   "http_status": 200,
+   "sha256": "0dc087ada32aec4bf622ac3e808bda5d7d18624279f60eb07d05fc45e5893b3e",
+   "previous_sha256": "61aa3dffdc3e54c2e547b641e841c34999bb16d449a4ad45ff61082267122d52",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_nrw_aktuell.html",
+   "finding": "No exemption item.",
+   "applicability": "NW"
+  },
+  {
+   "evidence_id": "A10-DE-05c",
+   "jurisdiction": "DE",
+   "url": "https://www.umwelt.nrw.de/themen/verkehr/strasse/strassenverkehr/gueterverkehr",
+   "authority": "Ministerium fuer Umwelt, Naturschutz und Verkehr NRW",
+   "role": "PRIMARY",
+   "document_version": "Gueterverkehr topic page",
+   "retrieved_utc": "2026-12-10T05:52:42Z",
+   "http_status": 200,
+   "sha256": "54bbb5f629194973d145e5592a64c7ea9377f8af0da8067c0a4c70bc12b7fdfc",
+   "previous_sha256": "aa678ce8f6469ad90c89c0c9e9b328a4ae407548595bf60a1d9d45dd8890d736",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_nrw_gv.html",
+   "finding": "Still states: exemptions from the Sunday/holiday ban extended until 31 Oct 2026; no later date.",
+   "applicability": "NW"
+  },
+  {
+   "evidence_id": "A10-DE-06",
+   "jurisdiction": "DE",
+   "url": "https://wirtschaft.hessen.de/presse",
+   "authority": "Hessisches Ministerium fuer Wirtschaft, Energie, Verkehr",
+   "role": "PRIMARY",
+   "document_version": "Press listing (items to 09.12.2026)",
+   "retrieved_utc": "2026-12-10T05:52:44Z",
+   "http_status": 200,
+   "sha256": "025dfe69bf2db732aae7fb8f1f0eddbe24f988f33957edd1ba0e5cc87bf4ad0d",
+   "previous_sha256": "cc77848770eaca9afabb1cc7496fb649e545b74bdc1bc0b2ca42e183a2e93cdc",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_he_presse.html",
+   "finding": "No low-water/Sunday-ban exemption item; Hessen status remains undeterminable (no searchable decree list).",
+   "applicability": "HE"
+  },
+  {
+   "evidence_id": "A10-DE-07",
+   "jurisdiction": "DE",
+   "url": "https://www.saarland.de/mwide/DE/home/home_node.html",
+   "authority": "Saarland MWIDE",
+   "role": "PRIMARY",
+   "document_version": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:52:46Z",
+   "http_status": 403,
+   "sha256": "ef1e32450cc3936bb61f166fa0259117a521517b7fef28e99ed921e3b9214b2a",
+   "previous_sha256": "2dac82289a5e33946ecdc2ebb882b60b453142323c018c145a7ea13aac4a09a9",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/de_saar.html",
+   "finding": "SOURCE_UNAVAILABLE (bot protection); not bypassed.",
+   "applicability": "SL"
+  },
+  {
+   "evidence_id": "A10-CH-01",
+   "jurisdiction": "CH",
+   "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de/html/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20261001-de-html.html",
+   "authority": "Fedlex (Bundeskanzlei) - VRV SR 741.11",
+   "role": "PRIMARY",
+   "document_version": "Consolidation Stand 1 Oct 2026",
+   "retrieved_utc": "2026-12-10T05:53:01Z",
+   "http_status": 200,
+   "sha256": "d8772688f6736f3fd393c14e5cc4bafe0609f081717369345db25cd290544139",
+   "previous_sha256": "d8772688f6736f3fd393c14e5cc4bafe0609f081717369345db25cd290544139",
+   "previous_sha256_from": "2026-12-08",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/ch_vrv_20261001.html",
+   "finding": "Identical sha256 to 3 Dec and 8 Dec. Art. 91(1) re-read: Sunday ban all Sundays + Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, 1 August, Weihnachten, and 26 Dec if Christmas is not Monday or Friday; canton may disapply a non-celebrated day. Art. 91(2) night 22:00-05:00. Art. 91(3) scope heavy motor vehicles, commercial tractors/work vehicles, articulated MAM-train >5 t, vehicles towing trailer >3.5 t. Art. 91a exceptions as amended 1 Jul 2026 (AS 2026 226).",
+   "applicability": "CH nationwide"
+  },
+  {
+   "evidence_id": "A10-CH-02",
+   "jurisdiction": "CH",
+   "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX%20jolux%3A%20%3Chttp%3A//data.legilux.public.lu/resource/ontology/jolux%23%3E%20SELECT%20%3Fc%20%3Fd%20WHERE%20%7B%20%3Fc%20jolux%3AisMemberOf%20%3Chttps%3A//fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420%3E%20.%20%3Fc%20jolux%3AdateApplicability%20%3Fd%20.%20FILTER%28%3Fd%20%3E%3D%20%222026-01-01%22%5E%5E%3Chttp%3A//www.w3.org/2001/XMLSchema%23date%3E%29%20%7D%20ORDER%20BY%20%3Fd&format=json",
+   "authority": "Fedlex SPARQL endpoint",
+   "role": "PRIMARY",
+   "document_version": "Consolidations of eli/cc/1962/1364_1409_1420 with applicability >=2026-01-01",
+   "retrieved_utc": "2026-12-10T05:53:02Z",
+   "http_status": 200,
+   "sha256": "5a746c0238f5a1e1f26cde38035e84776e3bb7a25e42d68ca13b209cfad46ac9",
+   "previous_sha256": "5a746c0238f5a1e1f26cde38035e84776e3bb7a25e42d68ca13b209cfad46ac9",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/ch_sparql_consolidations.json",
+   "finding": "Identical sha256 to 3 Dec: 20260401, 20260701, 20261001, 20310101 - no new consolidation.",
+   "applicability": "CH"
+  },
+  {
+   "evidence_id": "A10-CH-02b",
+   "jurisdiction": "CH",
+   "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX%20jolux%3A%20%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E%20SELECT%20%3Fact%20%3Fd%20%3Ftitle%20WHERE%20%7B%20%3Fact%20jolux%3Aimpacts%20%3Fimp%20.%20%3Fimp%20jolux%3AimpactToLegalResource%20%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F1962%2F1364_1409_1420%3E%20.%20%3Fact%20jolux%3AdateDocument%20%3Fd%20.%20OPTIONAL%20%7B%20%3Fact%20jolux%3AisRealizedBy%20%3Fe%20.%20%3Fe%20jolux%3Alanguage%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FDEU%3E%20.%20%3Fe%20jolux%3Atitle%20%3Ftitle%20%7D%20FILTER%28%3Fd%20%3E%3D%20%222026-01-01%22%5E%5E%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23date%3E%29%20%7D%20ORDER%20BY%20%3Fd&format=json",
+   "authority": "Fedlex SPARQL endpoint",
+   "role": "PRIMARY",
+   "document_version": "jolux:impacts query for acts amending VRV since 2026-01-01",
+   "retrieved_utc": "2026-12-10T05:53:03Z",
+   "http_status": 200,
+   "sha256": "bfc9bcfff6c3a7ce16bcef57e4d13a2012a7d4a1502afc622e5130583f3cd23a",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/ch_sparql_amending_acts.json",
+   "finding": "0 rows - query model not confirmed (it also misses AS 2026 226); NOT evidence of absence of unconsolidated amendments.",
+   "applicability": "CH"
+  },
+  {
+   "evidence_id": "A10-CH-02c",
+   "jurisdiction": "CH",
+   "url": "https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX%20jolux%3A%20%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E%20SELECT%20DISTINCT%20%3Fact%20%3Fd%20WHERE%20%7B%20%3Fimp%20jolux%3AimpactToLegalResource%20%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F1962%2F1364_1409_1420%3E%20.%20%3Fimp%20jolux%3AimpactFromLegalResource%20%3Fact%20.%20OPTIONAL%20%7B%20%3Fact%20jolux%3AdateDocument%20%3Fd%20%7D%20FILTER%28%21BOUND%28%3Fd%29%20%7C%7C%20%3Fd%20%3E%3D%20%222026-01-01%22%5E%5E%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23date%3E%29%20%7D%20ORDER%20BY%20%3Fd&format=json",
+   "authority": "Fedlex SPARQL endpoint",
+   "role": "PRIMARY",
+   "document_version": "jolux:impactToLegalResource query",
+   "retrieved_utc": "2026-12-10T05:53:10Z",
+   "http_status": 200,
+   "sha256": "a610ae5f56e45fbabb0f140ad9deaa91c6e682be929d82068918c4a5a045f3f3",
+   "previous_sha256": null,
+   "previous_sha256_from": null,
+   "sha256_unchanged": null,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/ch_sparql_impacts.json",
+   "finding": "0 rows - inconclusive (same caveat).",
+   "applicability": "CH"
+  },
+  {
+   "evidence_id": "A10-LI-01",
+   "jurisdiction": "LI",
+   "url": "https://www.gesetze.li/konso/pdf/1978019000?version=59",
+   "authority": "Lilex / Regierung des Fuerstentums Liechtenstein - VRV LR 741.11",
+   "role": "PRIMARY",
+   "document_version": "Consolidated version 59, Fassung 01.11.2026",
+   "retrieved_utc": "2026-12-10T05:53:18Z",
+   "http_status": 200,
+   "sha256": "36e39da89f51f671d8fda03f98e7529b392e1be356b31c5ec0defac9b1432338",
+   "previous_sha256": "36e39da89f51f671d8fda03f98e7529b392e1be356b31c5ec0defac9b1432338",
+   "previous_sha256_from": "2026-12-08",
+   "sha256_unchanged": true,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/li_vrv_v59.pdf",
+   "finding": "Identical sha256 to 3 Dec and 8 Dec: Art. 89-91a unchanged (Sunday/holiday list incl. 6 Jan, Corpus Christi, 15 Aug, 8 Sep, 1 Nov, 8 Dec, 25/26 Dec; night 22-05).",
+   "applicability": "LI nationwide"
+  },
+  {
+   "evidence_id": "A10-LI-02",
+   "jurisdiction": "LI",
+   "url": "https://www.gesetze.li/konso/1978019000",
+   "authority": "Lilex",
+   "role": "PRIMARY",
+   "document_version": "Version selector",
+   "retrieved_utc": "2026-12-10T05:53:16Z",
+   "http_status": 200,
+   "sha256": "e226f4deec7253bb8b0b68ba231f1320845db6f29eb53312fe92e048b2903c09",
+   "previous_sha256": "a9d0c0772d4dd8ddf96a525c08b4ce325dcfbaa93ee03d8578fcf62a0d6a5669",
+   "previous_sha256_from": "2026-12-08",
+   "previous_sha256_2026_12_03": "d2ee49a545692c096b19a68b02ed6cebbb06f40bedfb939d0661276a3a276528",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/li_vrv_current.html",
+   "finding": "Latest version still \"01.11.2026\" (previous 01.09.2025-31.10.2026); no newer version.",
+   "applicability": "LI"
+  },
+  {
+   "evidence_id": "A10-LI-03",
+   "jurisdiction": "LI",
+   "url": "https://www.gesetze.li/konso/pdf/1978019000?version=60",
+   "authority": "Lilex",
+   "role": "PRIMARY",
+   "document_version": "version=60",
+   "retrieved_utc": "2026-12-10T05:53:20Z",
+   "http_status": 500,
+   "sha256": "058b9fc826a2e804274c81f6803e2d014f39937e2ffa867a75c7bf3118c82418",
+   "previous_sha256": "c814b6316bbf2180b303ffd745fbef092f2abbf3028622e234f77f5640a0b6c3",
+   "previous_sha256_from": "2026-12-03",
+   "sha256_unchanged": false,
+   "local_file": "/tmp/claude-0/-home-user-dajc-eu/5f6485d1-4123-5d61-986f-5a42dbf80cc2/scratchpad/downloads/A/li_vrv_v60.pdf",
+   "finding": "HTTP 500 - version 60 not published (expected, consistent with A10-LI-02).",
+   "applicability": "LI"
+  }
+ ],
+ "findings": [
+  {
+   "jurisdiction": "AT",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "StVO §42 (idF I 17/2026) and FTRG §1 unchanged (sha256 identical to 8 Dec / API query identical to 3 Dec). Dec 2026: holidays 8 (Tue), 25 (Fri), 26 (Sat) 00:00-22:00; Saturdays 5/12/19/26 15:00-24:00; Sundays 6/13/20/27 00:00-22:00; night 22:00-05:00 >7.5 t. 12 and 19 Dec = last two Saturdays before 24 Dec (built-up-area exemption only).",
+   "evidence_ids": [
+    "A10-AT-01",
+    "A10-AT-02",
+    "A10-AT-03",
+    "A10-AT-03b"
+   ],
+   "encoded_in_registry": "yes - at-holidays-2026-12, at-saturday, at-sunday, at-night"
+  },
+  {
+   "jurisdiction": "AT",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Tyrol IG-L A12 (km 6.35-90.00) winter regime working days 20:00-05:00, Sun/holidays 23:00-05:00 unchanged; also no promulgated change for FassungVom 2027-03-31.",
+   "evidence_ids": [
+    "A10-AT-04",
+    "A10-AT-04b",
+    "A10-AT-04c"
+   ],
+   "encoded_in_registry": "yes - at-igl-a12-winter-*"
+  },
+  {
+   "jurisdiction": "AT",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "No new BGBl. II traffic-ban ordinance since 3 Dec: title search \"Fahrverbot\" byte-identical (58 hits, newest II 190/2026); newest BGBl. II overall is 365/2026 (2026-12-09), none a Fahrverbot. No Winter-Fahrverbotskalender A10 2026/27 for the pre-Christmas weekends (historically published 18-21 Dec in 2023/2024; none for 2025/26).",
+   "evidence_ids": [
+    "A10-AT-09",
+    "A10-AT-09b",
+    "A10-AT-09j",
+    "A10-AT-06g"
+   ],
+   "encoded_in_registry": "yes (absence of Dec route rule)"
+  },
+  {
+   "jurisdiction": "AT",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Standing ramp bans BGBl. II 289/2020 (A12 AS Wattens exit ramps Mon-Sat 06-10) and 290/2020 (A13 AS Innsbruck Sued exit ramps Mon-Sat 07-11 and 15-18), vehicles/trailers/combinations longer than 12 m, local exemptions; still in force (FassungVom 2026-12-10, 2027-01-15, 2027-03-31). Still NOT encoded (coverage failure AT_A12_A13_EXIT_BANS_OVER_12M_LENGTH_NOT_ENCODED stays).",
+   "evidence_ids": [
+    "A10-AT-06",
+    "A10-AT-06b",
+    "A10-AT-06c",
+    "A10-AT-06d",
+    "A10-AT-06e",
+    "A10-AT-06f",
+    "A10-AT-06i"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "AT",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Tyrol sectoral ban A12 km 6.35-72.00 (goods list, >7.5 t, all hours) unchanged; newest amendment still LGBl. 54/2026; still not encoded (AT_TYROL_SECTORAL_BAN_GOODS_LIST_NOT_ENCODED).",
+   "evidence_ids": [
+    "A10-AT-05",
+    "A10-AT-05b",
+    "A10-AT-05c",
+    "A10-AT-05d",
+    "A10-AT-05e"
+   ],
+   "encoded_in_registry": "no (coverage failure)"
+  },
+  {
+   "jurisdiction": "AT",
+   "month": "2027-01..2027-03",
+   "type": "AWAITING_PUBLICATION",
+   "summary": "Lueg (A13 Luegbruecke) 2027 ordinance not published; consolidated federal law for 2027-01-15 and 2027-03-31 contains only the 2020 ramp bans. 2026 order (II 338/2025 idF II 70/2026) banned >7.5 t on A12/A13/A14 all Saturdays 10 Jan-14 Mar 2026 07-15 (+28 Mar, Easter Thu/Fri 07-22) and A13 border-Noesslach northbound Saturdays 10 Jan-14 Mar 2026. Predecessor orders were published 27-30 Dec. Jan-Mar 2027 Saturday route bans = UNKNOWN until publication, never NO_BAN.",
+   "evidence_ids": [
+    "A10-AT-06h",
+    "A10-AT-06i",
+    "A10-AT-07",
+    "A10-AT-09",
+    "A10-AT-09c"
+   ],
+   "encoded_in_registry": "yes - awaiting_publication 2027-01-01..2027-03-31"
+  },
+  {
+   "jurisdiction": "AT",
+   "month": "2027-01..2027-03",
+   "type": "STATUS_CHANGE",
+   "summary": "Registry awaiting_publication instrument label says \"A10 Lueg-Bruecke winter Saturday ordinance 2027\"; the Luegbruecke ordinance concerns A12/A13/A14 (bridge on the A13 Brenner Autobahn), not the A10 Tauern Autobahn. Metadata correction only; dates unaffected. Also the 2026 Lueg order ran to 3 Oct 2026, so the awaiting_publication span should extend beyond March once the horizon is extended.",
+   "evidence_ids": [
+    "A10-AT-07"
+   ],
+   "encoded_in_registry": "partly - label wrong"
+  },
+  {
+   "jurisdiction": "AT",
+   "month": "2027-03..2027-12",
+   "type": "NEW_BAN",
+   "summary": "Recurring law for the horizon extension (not encoded; window ends 2027-02-28): holidays 29 Mar (Mon), 1 May (Sat), 6 May (Thu), 17 May (Mon), 27 May (Thu), 26 Oct (Tue), 1 Nov (Mon), 8 Dec (Wed) 00:00-22:00 (15 Aug is Sunday; 25/26 Dec after horizon); IG-L summer regime 1 May-31 Oct 22:00/23:00-05:00 and winter regime again from 1 Nov 2027 with holiday 23:00 exclusions (1 Nov, 8 Dec).",
+   "evidence_ids": [
+    "A10-AT-01c",
+    "A10-AT-01d",
+    "A10-AT-02",
+    "A10-AT-03",
+    "A10-AT-03c",
+    "A10-AT-04"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "AT",
+   "month": "2027-04..2027-10",
+   "type": "AWAITING_PUBLICATION",
+   "summary": "Fahrverbotskalender 2027 (§42(5) summer/holiday route bans), A10 Fruehjahrs-/Sommer-Fahrverbotskalender 2027 and Lueg 2027 not published (2026 instruments appeared 31 Mar, 15 May, 10 Jul 2026).",
+   "evidence_ids": [
+    "A10-AT-09",
+    "A10-AT-09b",
+    "A10-AT-06i"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "DE",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "§30(3)/(4) StVO unchanged (NeuRIS search byte-identical to 3 Dec; text re-read). Sundays 6/13/20/27 and 25 (Fri)/26 (Sat) Dec 00:00-22:00.",
+   "evidence_ids": [
+    "A10-DE-01",
+    "A10-DE-01b"
+   ],
+   "encoded_in_registry": "yes - de-sunday, de-holiday-2026-12-25-26"
+  },
+  {
+   "jurisdiction": "DE",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Low-water exemptions: BW press release and NRW Gueterverkehr page still end 31 Oct 2026; NRW \"Niedrigwasser\" search still 5 hits with no later extension; RP MDI/LBM and HE press listings (items to 09.12.2026) show no exemption notice. No primary extension (incl. VMK-proposed 20 Dec 2026) found. Status UNKNOWN; do not encode any Nov/Dec exemption.",
+   "evidence_ids": [
+    "A10-DE-03",
+    "A10-DE-03b",
+    "A10-DE-04",
+    "A10-DE-04b",
+    "A10-DE-04c",
+    "A10-DE-05",
+    "A10-DE-05b",
+    "A10-DE-05c",
+    "A10-DE-06",
+    "A10-DE-07"
+   ],
+   "encoded_in_registry": "coverage failures stay"
+  },
+  {
+   "jurisdiction": "DE",
+   "month": "2027-01..2027-02",
+   "type": "NO_CHANGE",
+   "summary": "1 Jan 2027 (Fri) and Sundays as encoded; 6 Jan is not a §30(4) day; no February holiday.",
+   "evidence_ids": [
+    "A10-DE-01"
+   ],
+   "encoded_in_registry": "yes - de-holiday-2027-01-01, de-sunday"
+  },
+  {
+   "jurisdiction": "DE",
+   "month": "2027-03..2027-12",
+   "type": "NEW_BAN",
+   "summary": "Horizon extension (not encoded): Karfreitag 26 Mar, Ostermontag 29 Mar, 1 May (Sat), 6 May, 17 May nationwide; 27 May Fronleichnam only BW/BY/HE/NW/RP/SL; 3 Oct and 31 Oct are Sundays; 1 Nov (Mon) only BW/BY/NW/RP/SL; all 00:00-22:00. FerReiseV Saturdays 3/10/17/24/31 Jul and 7/14/21/28 Aug 2027 07:00-20:00 on listed motorways/federal roads (both directions).",
+   "evidence_ids": [
+    "A10-DE-01",
+    "A10-DE-02",
+    "A10-DE-02b"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "CH",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "VRV Stand 1 Oct 2026 byte-identical; 25 Dec (Fri) 00-24 ban; 26 Dec 2026 not a ban day; Sundays; night 22-05.",
+   "evidence_ids": [
+    "A10-CH-01",
+    "A10-CH-02"
+   ],
+   "encoded_in_registry": "yes"
+  },
+  {
+   "jurisdiction": "CH",
+   "month": "2027-01..2027-02",
+   "type": "NO_CHANGE",
+   "summary": "1 Jan (Fri) 00-24; no Feb holiday.",
+   "evidence_ids": [
+    "A10-CH-01"
+   ],
+   "encoded_in_registry": "yes - ch-holidays-2027-01"
+  },
+  {
+   "jurisdiction": "CH",
+   "month": "2027-03..2027-12",
+   "type": "NEW_BAN",
+   "summary": "Horizon extension (not encoded): 26 Mar (Karfreitag), 29 Mar (Ostermontag), 6 May (Auffahrt), 17 May (Pfingstmontag) 00-24; 1 Aug and 26 Dec 2027 are Sundays; 25 Dec 2027 (Sat) after horizon end.",
+   "evidence_ids": [
+    "A10-CH-01"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "LI",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "VRV v59 byte-identical; still latest version (01.11.2026); v60 not published. 8/25/26 Dec 00-24.",
+   "evidence_ids": [
+    "A10-LI-01",
+    "A10-LI-02",
+    "A10-LI-03"
+   ],
+   "encoded_in_registry": "yes"
+  },
+  {
+   "jurisdiction": "LI",
+   "month": "2027-01..2027-02",
+   "type": "NO_CHANGE",
+   "summary": "1 and 6 Jan 00-24 as encoded; no Feb holiday.",
+   "evidence_ids": [
+    "A10-LI-01"
+   ],
+   "encoded_in_registry": "yes - li-holidays-2027-01"
+  },
+  {
+   "jurisdiction": "LI",
+   "month": "2027-03..2027-12",
+   "type": "NEW_BAN",
+   "summary": "Horizon extension (not encoded): 29 Mar, 1 May (Sat), 6 May, 17 May, 27 May, 8 Sep (Wed), 1 Nov (Mon), 8 Dec (Wed) 00-24; 15 Aug is Sunday; no Karfreitag in LI list.",
+   "evidence_ids": [
+    "A10-LI-01"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "DE",
+   "month": "all",
+   "type": "SOURCE_FAILURE",
+   "summary": "gesetze-im-internet.de TLS reset (curl 35) for StVO §30 and FerReiseV; substituted official NeuRIS. saarland.de HTTP 403 (SOURCE_UNAVAILABLE).",
+   "evidence_ids": [
+    "A10-DE-00",
+    "A10-DE-00b",
+    "A10-DE-07"
+   ],
+   "encoded_in_registry": "n/a"
+  },
+  {
+   "jurisdiction": "CH",
+   "month": "all",
+   "type": "SOURCE_VERSION",
+   "summary": "No new fedlex consolidation; SPARQL amendment/impact queries returned 0 rows (query model unconfirmed) - unconsolidated AS amendments after 1 Oct 2026 cannot be positively excluded.",
+   "evidence_ids": [
+    "A10-CH-02",
+    "A10-CH-02b",
+    "A10-CH-02c"
+   ],
+   "encoded_in_registry": "n/a"
+  }
+ ],
+ "month_status": {
+  "AT": {
+   "2026-12": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "StVO 1960 §42 idF BGBl. I 17/2026 + Feiertagsruhegesetz §1 + Tyrol IG-L A12 (LGBl. 64/2010 idF 121/2020) + sectoral ban (LGBl. 44/2016) + ramp bans BGBl. II 289/2020, 290/2020 (all recurring/standing law); 2026 route ordinances (II 338/2025, 77/2026, 121/2026, 190/2026) contain no Dec date",
+    "note": "Holidays 8 (Tue), 25 (Fri), 26 (Sat) Dec 00-22; Sat 5/12/19/26 15-24; Sun 6/13/20/27 00-22; night 22-05 >7.5 t; IG-L winter. Short-notice A10 winter/pre-Christmas calendar: none published as of BGBl. II 365/2026 (2026-12-09) - re-check RIS ~15-23 Dec. Jurisdiction coverage still incomplete (regional/exceptional UNVERIFIED; sectoral ban and ramp bans not encoded).",
+    "encoded_in_registry": "yes (statutory dates); ramp bans and sectoral ban no"
+   },
+   "2027-01": {
+    "status": "AWAITING_PUBLICATION",
+    "instrument": "Lueg/A12-A13-A14 winter Saturday ordinance 2027 not published (2026: BGBl. II 338/2025, Saturdays 10 Jan-14 Mar); recurring law StVO 1960 §42 idF BGBl. I 17/2026 + Feiertagsruhegesetz §1 + Tyrol IG-L A12 (LGBl. 64/2010 idF 121/2020) + sectoral ban (LGBl. 44/2016) + ramp bans BGBl. II 289/2020, 290/2020 (all recurring/standing law)",
+    "note": "Recurring part VERIFIED_NO_CHANGE: 1 Jan (Fri), 6 Jan (Wed) 00-22; Sat 2/9/16/23/30 15-24; Sun 3/10/17/24/31 00-22; IG-L holidays 23:00. Saturday route bans on A12/A13/A14 UNKNOWN until publication (not NO_BAN).",
+    "encoded_in_registry": "recurring yes (at-holidays-2027-01, at-igl-a12-winter-holiday-2027-01, open-ended at-saturday/sunday/night)"
+   },
+   "2027-02": {
+    "status": "AWAITING_PUBLICATION",
+    "instrument": "Lueg 2027 winter Saturdays (not published); recurring law verified",
+    "note": "No AT statutory holiday in Feb 2027; Sat 6/13/20/27 15-24, Sun 7/14/21/28 00-22.",
+    "encoded_in_registry": "recurring yes"
+   },
+   "2027-03": {
+    "status": "AWAITING_PUBLICATION",
+    "instrument": "Lueg 2027 (2026 pattern: Saturdays to 14 Mar + 28 Mar + Easter Thu/Fri); Fahrverbotskalender 2027 (Easter entries in 2026); recurring law verified to 2027-03-31",
+    "note": "Easter Monday 29 Mar 2027 00-22 (holiday). IG-L: 29 Mar is a holiday (23:00 rule; already excluded in at-igl-a12-winter-weekday-2026).",
+    "encoded_in_registry": "no (window ends 2027-02-28)"
+   },
+   "2027-04": {
+    "status": "AWAITING_PUBLICATION",
+    "instrument": "Fahrverbotskalender 2027, Lueg 2027 (not published); recurring law",
+    "note": "IG-L winter regime ends 30 Apr.",
+    "encoded_in_registry": "no"
+   },
+   "2027-05": {
+    "status": "AWAITING_PUBLICATION",
+    "instrument": "Fahrverbotskalender 2027, A10 Fruehjahrs-Fahrverbotskalender 2027, Lueg 2027 (not published); recurring law",
+    "note": "Holidays 1 May (Sat; 00-22 overrides Sat 15-24), 6 May (Thu), 17 May (Mon), 27 May (Thu) 00-22. IG-L summer regime from 1 May (22-05 working days, 23-05 Sun/holidays).",
+    "encoded_in_registry": "no"
+   },
+   "2027-06": {
+    "status": "AWAITING_PUBLICATION",
+    "instrument": "Fahrverbotskalender 2027, A10 2027, Lueg 2027 (not published); recurring law",
+    "encoded_in_registry": "no"
+   },
+   "2027-07": {
+    "status": "AWAITING_PUBLICATION",
+    "instrument": "Fahrverbotskalender 2027, A10 Sommer 2027, Lueg 2027 (not published); recurring law",
+    "encoded_in_registry": "no"
+   },
+   "2027-08": {
+    "status": "AWAITING_PUBLICATION",
+    "instrument": "Fahrverbotskalender 2027, A10 Sommer 2027, Lueg 2027 (not published); recurring law",
+    "note": "15 Aug 2027 is a Sunday.",
+    "encoded_in_registry": "no"
+   },
+   "2027-09": {
+    "status": "AWAITING_PUBLICATION",
+    "instrument": "Fahrverbotskalender 2027, A10 2027, Lueg 2027 (2026 entries ran to 3 Oct); recurring law",
+    "encoded_in_registry": "no"
+   },
+   "2027-10": {
+    "status": "AWAITING_PUBLICATION",
+    "instrument": "Fahrverbotskalender 2027 / Lueg 2027 (2026 had 2-3 Oct entries); recurring law",
+    "note": "Holiday 26 Oct (Tue) 00-22; IG-L winter regime from 1 Nov.",
+    "encoded_in_registry": "no"
+   },
+   "2027-11": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "StVO 1960 §42 idF BGBl. I 17/2026 + Feiertagsruhegesetz §1 + Tyrol IG-L A12 (LGBl. 64/2010 idF 121/2020) + sectoral ban (LGBl. 44/2016) + ramp bans BGBl. II 289/2020, 290/2020 (all recurring/standing law) (StVO FassungVom 2027-12-10 identical)",
+    "note": "Holiday 1 Nov (Mon) 00-22; no annual route instrument historically covered November. Future amendments not excludable; jurisdiction coverage incomplete (regional/exceptional).",
+    "encoded_in_registry": "no"
+   },
+   "2027-12": {
+    "status": "AWAITING_PUBLICATION",
+    "instrument": "Possible A10 winter/pre-Christmas calendar 2027 (historic: II 414/2023, II 383/2024); recurring law",
+    "note": "Holidays 8 Dec (Wed), 25 (Sat), 26 (Sun). Horizon ends 2027-12-10.",
+    "encoded_in_registry": "no"
+   }
+  },
+  "DE": {
+   "2026-12": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "Sundays 6/13/20/27, 25 (Fri) and 26 (Sat) Dec 00-22. Laender low-water exemptions after 31 Oct 2026: UNKNOWN (BW/RP/NRW no extension published; HE undeterminable; SL SOURCE_UNAVAILABLE).",
+    "encoded_in_registry": "yes (de-sunday, de-holiday-2026-12-25-26)"
+   },
+   "2027-01": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "1 Jan (Fri) 00-22; Sundays 3/10/17/24/31. 6 Jan not a §30(4) day.",
+    "encoded_in_registry": "yes (de-holiday-2027-01-01, de-sunday open-ended)"
+   },
+   "2027-02": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "Sundays only (7/14/21/28).",
+    "encoded_in_registry": "yes (de-sunday)"
+   },
+   "2027-03": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "NEW for horizon: Karfreitag 26 Mar (Fri), Ostermontag 29 Mar (Mon) 00-22 nationwide.",
+    "encoded_in_registry": "no (window ends 2027-02-28)"
+   },
+   "2027-04": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "Sundays only.",
+    "encoded_in_registry": "no"
+   },
+   "2027-05": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "1 May (Sat), 6 May (Thu), 17 May (Mon) nationwide; 27 May (Thu, Fronleichnam) only BW, BY, HE, NW, RP, SL.",
+    "encoded_in_registry": "no"
+   },
+   "2027-06": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "Sundays only.",
+    "encoded_in_registry": "no"
+   },
+   "2027-07": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "FerReiseV Saturdays 3/10/17/24/31 Jul 07-20 on listed routes.",
+    "encoded_in_registry": "no"
+   },
+   "2027-08": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "FerReiseV Saturdays 7/14/21/28 Aug 07-20 on listed routes.",
+    "encoded_in_registry": "no"
+   },
+   "2027-09": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "Sundays only.",
+    "encoded_in_registry": "no"
+   },
+   "2027-10": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "3 Oct and 31 Oct 2027 are Sundays (ban applies anyway).",
+    "encoded_in_registry": "no"
+   },
+   "2027-11": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "1 Nov (Mon, Allerheiligen) only BW, BY, NW, RP, SL.",
+    "encoded_in_registry": "no"
+   },
+   "2027-12": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "§30(3)/(4) StVO (expression in force 2026-04-01) + FerReiseV (expression 2026-06-17, in force 2026-06-23), via NeuRIS",
+    "note": "25 Dec (Sat), 26 Dec (Sun) - after horizon end 2027-12-10.",
+    "encoded_in_registry": "no"
+   }
+  },
+  "CH": {
+   "2026-12": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "note": "25 Dec (Fri) 00-24; 26 Dec 2026 NOT a ban day (Christmas on Friday); Sundays; night 22-05.",
+    "encoded_in_registry": "yes (ch-holidays-2026-12, ch-sunday, ch-night)"
+   },
+   "2027-01": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "note": "1 Jan (Fri) 00-24; 2 and 6 Jan not federal ban days.",
+    "encoded_in_registry": "yes (ch-holidays-2027-01)"
+   },
+   "2027-02": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "note": "Sundays + night only.",
+    "encoded_in_registry": "yes"
+   },
+   "2027-03": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "note": "NEW for horizon: Karfreitag 26 Mar, Ostermontag 29 Mar 00-24.",
+    "encoded_in_registry": "no"
+   },
+   "2027-04": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "encoded_in_registry": "no"
+   },
+   "2027-05": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "note": "Auffahrt 6 May (Thu), Pfingstmontag 17 May (Mon) 00-24.",
+    "encoded_in_registry": "no"
+   },
+   "2027-06": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "encoded_in_registry": "no"
+   },
+   "2027-07": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "encoded_in_registry": "no"
+   },
+   "2027-08": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "note": "1 Aug 2027 is a Sunday.",
+    "encoded_in_registry": "no"
+   },
+   "2027-09": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "encoded_in_registry": "no"
+   },
+   "2027-10": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "encoded_in_registry": "no"
+   },
+   "2027-11": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "encoded_in_registry": "no"
+   },
+   "2027-12": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV SR 741.11 Art. 91-91a, consolidation Stand 1 Oct 2026 (no newer consolidation before 2031-01-01 listed)",
+    "note": "25 Dec (Sat) and 26 Dec (Sun) ban days - after horizon end.",
+    "encoded_in_registry": "no"
+   }
+  },
+  "LI": {
+   "2026-12": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "note": "8 (Tue), 25 (Fri), 26 (Sat) Dec 00-24; Sundays; night 22-05.",
+    "encoded_in_registry": "yes (li-holidays-2026-12, li-sunday, li-night)"
+   },
+   "2027-01": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "note": "1 Jan (Fri), 6 Jan (Wed) 00-24.",
+    "encoded_in_registry": "yes (li-holidays-2027-01)"
+   },
+   "2027-02": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "note": "Sundays + night only.",
+    "encoded_in_registry": "yes"
+   },
+   "2027-03": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "note": "NEW for horizon: Ostermontag 29 Mar 00-24 (no Karfreitag in LI list).",
+    "encoded_in_registry": "no"
+   },
+   "2027-04": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "encoded_in_registry": "no"
+   },
+   "2027-05": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "note": "1 May (Sat), 6 May (Thu), 17 May (Mon), 27 May (Thu, Fronleichnam) 00-24.",
+    "encoded_in_registry": "no"
+   },
+   "2027-06": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "encoded_in_registry": "no"
+   },
+   "2027-07": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "encoded_in_registry": "no"
+   },
+   "2027-08": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "note": "15 Aug is a Sunday.",
+    "encoded_in_registry": "no"
+   },
+   "2027-09": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "note": "8 Sep (Wed, Mariae Geburt) 00-24.",
+    "encoded_in_registry": "no"
+   },
+   "2027-10": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "encoded_in_registry": "no"
+   },
+   "2027-11": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "note": "1 Nov (Mon) 00-24.",
+    "encoded_in_registry": "no"
+   },
+   "2027-12": {
+    "status": "VERIFIED_NO_CHANGE",
+    "instrument": "VRV LR 741.11 Art. 89-91a, consolidated version 59 (Fassung 01.11.2026)",
+    "note": "8 Dec (Wed) 00-24 (inside horizon); 25 (Sat), 26 (Sun) after horizon end.",
+    "encoded_in_registry": "no"
+   }
+  }
+ },
+ "scope_checks": {
+  "AT": {
+   "weekend": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-AT-01",
+     "A10-AT-01d",
+     "A10-AT-02"
+    ],
+    "note": "§42(1)/(2) unchanged through FassungVom 2027-12-10."
+   },
+   "holidays": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-AT-02",
+     "A10-AT-03",
+     "A10-AT-03c"
+    ],
+    "note": "FTRG list unchanged; dates computed for Dec 2026-Dec 2027."
+   },
+   "holiday_eves": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-AT-02",
+     "A10-AT-09"
+    ],
+    "note": "No eve rule in §42; no calendar instrument for 2027 published (eve entries, e.g. Easter Thursday in Lueg 2026, AWAITING_PUBLICATION for 2027)."
+   },
+   "seasonal": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [
+     "A10-AT-09",
+     "A10-AT-06h",
+     "A10-AT-06i"
+    ],
+    "note": "Annual Fahrverbotskalender 2027, A10 spring/summer 2027 and Lueg 2027 not yet published -> AWAITING_PUBLICATION for Jan-Oct and Dec 2027; Dec 2026 PRIMARY_VERIFIED (no instrument with Dec dates)."
+   },
+   "summer_winter": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-AT-04",
+     "A10-AT-04b",
+     "A10-AT-04c"
+    ],
+    "note": "IG-L A12 winter/summer regime unchanged."
+   },
+   "regional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [
+     "A10-AT-05b",
+     "A10-AT-05d",
+     "A10-AT-05e"
+    ],
+    "note": "Tyrol instruments unchanged; other Laender secondary-road orders and Tyrol Euroklassen-Fahrverbot (LGBl. 141/2021 family) not enumerated this week."
+   },
+   "corridors": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-AT-05",
+     "A10-AT-06",
+     "A10-AT-06c",
+     "A10-AT-07"
+    ],
+    "note": "Sectoral ban A12 km 6.35-72.00 and ramp bans unchanged (both still NOT encoded). 2027 Lueg corridor AWAITING_PUBLICATION."
+   },
+   "directional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [
+     "A10-AT-07",
+     "A10-AT-09c"
+    ],
+    "note": "Directional Lueg rules (A13 northbound border-Noesslach; destination conditions) for 2027 AWAITING_PUBLICATION."
+   },
+   "night": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-AT-02",
+     "A10-AT-04"
+    ],
+    "note": "§42(6) 22-05 >7.5 t; IG-L A12."
+   },
+   "weight_specific": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-AT-02",
+     "A10-AT-06",
+     "A10-AT-06c"
+    ],
+    "note": ">3.5 t trailer combos, >7.5 t; ramp bans by length >12 m."
+   },
+   "special_calendar": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [
+     "A10-AT-09",
+     "A10-AT-09j"
+    ],
+    "note": "Short-notice A10 winter calendar (Dec) and 2027 calendars not published as of 2026-12-09."
+   },
+   "exceptional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "KFG §101(5) special-transport permit conditions not reviewed (unchanged coverage failure)."
+   }
+  },
+  "DE": {
+   "weekend": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-DE-01",
+     "A10-DE-01b"
+    ],
+    "note": "§30(3)."
+   },
+   "holidays": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-DE-01"
+    ],
+    "note": "§30(4) exhaustive list incl. Land-specific days."
+   },
+   "holiday_eves": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-DE-01"
+    ],
+    "note": "No eve rule."
+   },
+   "seasonal": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-DE-02",
+     "A10-DE-02b"
+    ],
+    "note": "FerReiseV Saturdays 1 Jul-31 Aug 07-20."
+   },
+   "summer_winter": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-DE-01",
+     "A10-DE-02"
+    ],
+    "note": "No winter rule in federal law."
+   },
+   "regional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [
+     "A10-DE-03",
+     "A10-DE-04",
+     "A10-DE-05",
+     "A10-DE-06",
+     "A10-DE-07"
+    ],
+    "note": "Laender low-water exemptions after 31 Oct 2026 not primary-confirmed; HE undeterminable; SL SOURCE_UNAVAILABLE."
+   },
+   "corridors": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-DE-02"
+    ],
+    "note": "FerReiseV route list."
+   },
+   "directional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-DE-02"
+    ],
+    "note": "FerReiseV both directions."
+   },
+   "night": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-DE-01"
+    ],
+    "note": "No general federal night ban."
+   },
+   "weight_specific": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-DE-01",
+     "A10-DE-02"
+    ],
+    "note": ">7.5 t and lorry trailers."
+   },
+   "special_calendar": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-DE-01",
+     "A10-DE-02"
+    ],
+    "note": "Statutory calendar only."
+   },
+   "exceptional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [
+     "A10-DE-03",
+     "A10-DE-05c"
+    ],
+    "note": "Low-water-related Grossraum/Schwertransport easing scope and other Laender exceptional transport not reviewed."
+   }
+  },
+  "CH": {
+   "weekend": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-CH-01",
+     "A10-CH-02"
+    ],
+    "note": "VRV Art. 91-92 Stand 1 Oct 2026, unchanged sha256; unconsolidated AS amendments after 1 Oct 2026 not excludable via SPARQL (A10-CH-02b/c inconclusive)."
+   },
+   "holidays": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-CH-01",
+     "A10-CH-02"
+    ],
+    "note": "VRV Art. 91-92 Stand 1 Oct 2026, unchanged sha256; unconsolidated AS amendments after 1 Oct 2026 not excludable via SPARQL (A10-CH-02b/c inconclusive)."
+   },
+   "holiday_eves": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-CH-01",
+     "A10-CH-02"
+    ],
+    "note": "VRV Art. 91-92 Stand 1 Oct 2026, unchanged sha256; unconsolidated AS amendments after 1 Oct 2026 not excludable via SPARQL (A10-CH-02b/c inconclusive)."
+   },
+   "seasonal": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-CH-01",
+     "A10-CH-02"
+    ],
+    "note": "VRV Art. 91-92 Stand 1 Oct 2026, unchanged sha256; unconsolidated AS amendments after 1 Oct 2026 not excludable via SPARQL (A10-CH-02b/c inconclusive)."
+   },
+   "summer_winter": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-CH-01",
+     "A10-CH-02"
+    ],
+    "note": "VRV Art. 91-92 Stand 1 Oct 2026, unchanged sha256; unconsolidated AS amendments after 1 Oct 2026 not excludable via SPARQL (A10-CH-02b/c inconclusive)."
+   },
+   "regional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-CH-01",
+     "A10-CH-02"
+    ],
+    "note": "Art. 91(1) last sentence: canton may disapply a listed holiday not celebrated there (no canton-specific additions). VRV Art. 91-92 Stand 1 Oct 2026, unchanged sha256; unconsolidated AS amendments after 1 Oct 2026 not excludable via SPARQL (A10-CH-02b/c inconclusive)."
+   },
+   "corridors": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-CH-01",
+     "A10-CH-02"
+    ],
+    "note": "VRV Art. 91-92 Stand 1 Oct 2026, unchanged sha256; unconsolidated AS amendments after 1 Oct 2026 not excludable via SPARQL (A10-CH-02b/c inconclusive)."
+   },
+   "directional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-CH-01",
+     "A10-CH-02"
+    ],
+    "note": "VRV Art. 91-92 Stand 1 Oct 2026, unchanged sha256; unconsolidated AS amendments after 1 Oct 2026 not excludable via SPARQL (A10-CH-02b/c inconclusive)."
+   },
+   "night": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-CH-01",
+     "A10-CH-02"
+    ],
+    "note": "VRV Art. 91-92 Stand 1 Oct 2026, unchanged sha256; unconsolidated AS amendments after 1 Oct 2026 not excludable via SPARQL (A10-CH-02b/c inconclusive)."
+   },
+   "weight_specific": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-CH-01",
+     "A10-CH-02"
+    ],
+    "note": "VRV Art. 91-92 Stand 1 Oct 2026, unchanged sha256; unconsolidated AS amendments after 1 Oct 2026 not excludable via SPARQL (A10-CH-02b/c inconclusive)."
+   },
+   "special_calendar": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-CH-01",
+     "A10-CH-02"
+    ],
+    "note": "VRV Art. 91-92 Stand 1 Oct 2026, unchanged sha256; unconsolidated AS amendments after 1 Oct 2026 not excludable via SPARQL (A10-CH-02b/c inconclusive)."
+   },
+   "exceptional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-CH-01",
+     "A10-CH-02"
+    ],
+    "note": "VRV Art. 91-92 Stand 1 Oct 2026, unchanged sha256; unconsolidated AS amendments after 1 Oct 2026 not excludable via SPARQL (A10-CH-02b/c inconclusive)."
+   }
+  },
+  "LI": {
+   "weekend": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-LI-01",
+     "A10-LI-02"
+    ],
+    "note": "VRV version 59 (Fassung 01.11.2026) still latest; Art. 89-91a unchanged."
+   },
+   "holidays": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-LI-01",
+     "A10-LI-02"
+    ],
+    "note": "VRV version 59 (Fassung 01.11.2026) still latest; Art. 89-91a unchanged."
+   },
+   "holiday_eves": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-LI-01",
+     "A10-LI-02"
+    ],
+    "note": "VRV version 59 (Fassung 01.11.2026) still latest; Art. 89-91a unchanged."
+   },
+   "seasonal": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-LI-01",
+     "A10-LI-02"
+    ],
+    "note": "VRV version 59 (Fassung 01.11.2026) still latest; Art. 89-91a unchanged."
+   },
+   "summer_winter": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-LI-01",
+     "A10-LI-02"
+    ],
+    "note": "VRV version 59 (Fassung 01.11.2026) still latest; Art. 89-91a unchanged."
+   },
+   "regional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-LI-01",
+     "A10-LI-02"
+    ],
+    "note": "VRV version 59 (Fassung 01.11.2026) still latest; Art. 89-91a unchanged."
+   },
+   "corridors": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-LI-01",
+     "A10-LI-02"
+    ],
+    "note": "VRV version 59 (Fassung 01.11.2026) still latest; Art. 89-91a unchanged."
+   },
+   "directional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-LI-01",
+     "A10-LI-02"
+    ],
+    "note": "VRV version 59 (Fassung 01.11.2026) still latest; Art. 89-91a unchanged."
+   },
+   "night": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-LI-01",
+     "A10-LI-02"
+    ],
+    "note": "VRV version 59 (Fassung 01.11.2026) still latest; Art. 89-91a unchanged."
+   },
+   "weight_specific": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-LI-01",
+     "A10-LI-02"
+    ],
+    "note": "VRV version 59 (Fassung 01.11.2026) still latest; Art. 89-91a unchanged."
+   },
+   "special_calendar": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-LI-01",
+     "A10-LI-02"
+    ],
+    "note": "VRV version 59 (Fassung 01.11.2026) still latest; Art. 89-91a unchanged."
+   },
+   "exceptional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "A10-LI-01",
+     "A10-LI-02"
+    ],
+    "note": "VRV version 59 (Fassung 01.11.2026) still latest; Art. 89-91a unchanged."
+   }
+  }
+ },
+ "source_failures": [
+  {
+   "url": "https://www.gesetze-im-internet.de/stvo_2013/__30.html",
+   "error": "curl 35 Recv failure: connection reset by peer (2026-12-10T05:51:51Z); also ferreisev_1985/__1.html (05:52:02Z). Same as 3 Dec. NeuRIS used instead.",
+   "evidence_ids": [
+    "A10-DE-00",
+    "A10-DE-00b"
+   ],
+   "state": "SOURCE_UNAVAILABLE (substituted)"
+  },
+  {
+   "url": "https://www.saarland.de/mwide/DE/home/home_node.html",
+   "error": "HTTP 403 - bot protection; not bypassed.",
+   "evidence_ids": [
+    "A10-DE-07"
+   ],
+   "state": "SOURCE_UNAVAILABLE"
+  },
+  {
+   "url": "https://wirtschaft.hessen.de/presse",
+   "error": "No searchable decree list (search returned 404 / ignored query on 3 Dec); Hessen low-water status undeterminable.",
+   "evidence_ids": [
+    "A10-DE-06"
+   ],
+   "state": "UNKNOWN"
+  },
+  {
+   "url": "https://www.gesetze.li/konso/pdf/1978019000?version=60",
+   "error": "HTTP 500 - version not published (expected).",
+   "evidence_ids": [
+    "A10-LI-03"
+   ],
+   "state": "EXPECTED"
+  },
+  {
+   "url": "https://fedlex.data.admin.ch/sparqlendpoint (amending-act/impact queries)",
+   "error": "0 rows; query model not validated - inconclusive, not evidence of absence.",
+   "evidence_ids": [
+    "A10-CH-02b",
+    "A10-CH-02c"
+   ],
+   "state": "INCONCLUSIVE"
+  },
+  {
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?...ImRisSeit=...",
+   "error": "ImRisSeit filter ignored by API (EinerWoche == ZweiWochen; Lastkraftfahrzeuge with/without EinemMonat identical). Newest-100 sort used instead (covers to BGBl. II 365/2026).",
+   "evidence_ids": [
+    "A10-AT-09j",
+    "A10-AT-09k",
+    "A10-AT-09l"
+   ],
+   "state": "WORKAROUND"
+  },
+  {
+   "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Wochenendfahrverbot|Ferienreiseverkehr",
+   "error": "0 hits (search-term form) - not evidence of absence; covered by Titel=Fahrverbot.",
+   "evidence_ids": [
+    "A10-AT-09g",
+    "A10-AT-09h"
+   ],
+   "state": "INCONCLUSIVE"
+  },
+  {
+   "url": "https://www.ris.bka.gv.at/",
+   "error": "Not contacted (Security Check / HTTP 503 for automated clients); Austrian law read only via RIS OGD API.",
+   "evidence_ids": [],
+   "state": "NOT_USED_BY_RULE"
+  }
+ ],
+ "notes": [
+  "No legal change found for AT, DE, CH or LI in Dec 2026-Feb 2027 compared with the registry.",
+  "AT stays coverage_complete=false: regional and exceptional UNVERIFIED; 2027 route ordinances AWAITING_PUBLICATION; sectoral ban and ramp bans not encoded.",
+  "DE stays coverage_complete=false: Laender low-water exemption status after 31 Oct 2026 UNKNOWN; SL SOURCE_UNAVAILABLE.",
+  "Months Mar-Dec 2027 are outside the dataset window (to 2027-02-28); recurring-law dates above are evidence for a future extension only.",
+  "AT: re-check RIS ~15-23 Dec 2026 for a short-notice A10 winter calendar and ~27-31 Dec for Lueg 2027."
+ ]
+}
