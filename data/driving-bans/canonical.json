@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "dataset_version": "2026-12-08.r10-jan-feb-2027.geo50",
+ "dataset_version": "2026-12-10.r11-thursday-sweep.geo50",
  "window": {
   "from": "2026-09-01",
   "to": "2027-02-28"
@@ -11,7 +11,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:51:30.000Z",
+   "last_checked": "2026-12-10T05:51:26.000Z",
    "last_verified": null,
    "source_ids": [
     "at-stvo42",
@@ -154,6 +154,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:51:26.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2026-12-31",
@@ -161,7 +166,7 @@
     {
      "from": "2027-01-01",
      "to": "2027-03-31",
-     "instrument": "A10 Lueg-Brücke winter Saturday ordinance 2027 (2026: BGBl. II 338/2025 as amended, Saturdays 10 Jan - 14 Mar)"
+     "instrument": "A13 Lueg-Brücke (Brenner corridor A12/A13/A14) Saturday ordinance 2027 (2026: BGBl. II 338/2025 as amended, Saturdays 10 Jan - 14 Mar; regime ran until 3 Oct 2026)"
     }
    ]
   },
@@ -169,7 +174,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_checked": "2026-12-10T05:53:20.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "li-vrv",
@@ -296,6 +301,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "FULL_SCOPE_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:53:20.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -304,7 +314,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_checked": "2026-12-10T05:55:06.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "lu-police",
@@ -440,6 +450,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "FULL_SCOPE_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:55:06.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -448,7 +463,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:58:57.000Z",
+   "last_checked": "2026-12-10T05:53:26.000Z",
    "last_verified": null,
    "source_ids": [
     "me-police",
@@ -537,6 +552,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:58:57.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:53:26.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -544,7 +564,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T06:01:28.000Z",
+   "last_checked": "2026-12-10T05:53:26.000Z",
    "last_verified": null,
    "source_ids": [
     "bg-api",
@@ -648,6 +668,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T06:01:28.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:53:26.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -655,7 +680,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:56:33.000Z",
+   "last_checked": "2026-12-10T05:51:02.000Z",
    "last_verified": null,
    "source_ids": [
     "es-boe",
@@ -812,6 +837,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:51:02.000Z",
+     "scope": "THURSDAY_FULL_SWEEP (Feb 2027 N-230 prorogued Annex II rows recorded as evidence only: February awaits the 2027 DGT resolution)"
     }
    ],
    "reviewed_through": "2026-12-31",
@@ -827,7 +857,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:54:29.000Z",
+   "last_checked": "2026-12-10T05:52:46.000Z",
    "last_verified": null,
    "source_ids": [
     "de-stvo30",
@@ -974,6 +1004,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:52:46.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -982,7 +1017,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-03T05:54:34.000Z",
+   "last_checked": "2026-12-10T05:53:30.000Z",
    "last_verified": "2026-10-27T11:20:00.000Z",
    "source_ids": [
     "fr-arrete-2021",
@@ -1101,6 +1136,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:53:30.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2026-12-31",
@@ -1116,7 +1156,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-03T05:56:00.000Z",
+   "last_checked": "2026-12-10T05:55:25.000Z",
    "last_verified": "2026-10-27T11:20:00.000Z",
    "source_ids": [
     "it-calendar-asti",
@@ -1241,6 +1281,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:55:25.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2026-12-31",
@@ -1256,7 +1301,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_checked": "2026-12-10T05:53:10.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "ch-vrv",
@@ -1382,6 +1427,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "FULL_SCOPE_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:53:10.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -1390,7 +1440,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_checked": "2026-12-10T05:50:34.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "cz-361",
@@ -1539,6 +1589,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "FULL_SCOPE_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:34.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -1547,7 +1602,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_checked": "2026-12-10T05:51:55.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "sk-8",
@@ -1697,6 +1752,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "FULL_SCOPE_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:51:55.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -1705,7 +1765,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_checked": "2026-12-10T05:55:14.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "pl-2423",
@@ -1845,6 +1905,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "FULL_SCOPE_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:55:14.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -1853,7 +1918,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_checked": "2026-12-10T05:52:53.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "hu-190",
@@ -2004,6 +2069,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "FULL_SCOPE_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:52:53.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -2012,7 +2082,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_checked": "2026-12-10T05:53:26.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "si-odredba-2011",
@@ -2221,6 +2291,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "FULL_SCOPE_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:53:26.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -2229,7 +2304,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-08T01:00:00.000Z",
+   "last_checked": "2026-12-10T05:50:24.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "hr-naredba",
@@ -2383,6 +2458,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "FULL_SCOPE_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:24.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -2391,7 +2471,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:54:07.000Z",
+   "last_checked": "2026-12-10T05:51:34.000Z",
    "last_verified": null,
    "source_ids": [
     "pt-dl-155a-2026",
@@ -2491,6 +2571,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:51:34.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -2499,7 +2584,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:53:11.000Z",
+   "last_checked": "2026-12-10T05:54:30.000Z",
    "last_verified": null,
    "source_ids": [
     "gr-fek-912b-2026",
@@ -2613,6 +2698,11 @@
      "review_id": "2026-12-08.r10-jan-feb-2027",
      "reviewed_at": "2026-12-08T01:00:00.000Z",
      "scope": "INDIVIDUAL_RULES_JAN_FEB_2027"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:54:30.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -2620,7 +2710,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T06:01:00.000Z",
+   "last_checked": "2026-12-10T05:54:30.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2697,6 +2787,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T06:01:00.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:54:30.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -2704,7 +2799,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:21.000Z",
+   "last_checked": "2026-12-10T05:50:24.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2781,6 +2876,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:21.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:24.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -2788,7 +2888,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:21.000Z",
+   "last_checked": "2026-12-10T05:50:24.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2865,6 +2965,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:21.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:24.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -2872,7 +2977,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T06:01:00.000Z",
+   "last_checked": "2026-12-10T05:50:33.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2949,6 +3054,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T06:01:00.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:33.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -2956,7 +3066,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:22.000Z",
+   "last_checked": "2026-12-10T05:50:24.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3033,6 +3143,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:22.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:24.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3040,7 +3155,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:56:07.000Z",
+   "last_checked": "2026-12-10T05:54:19.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3117,6 +3232,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:56:07.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:54:19.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3124,7 +3244,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T06:01:00.000Z",
+   "last_checked": "2026-12-10T05:50:34.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3201,6 +3321,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T06:01:00.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:34.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3208,7 +3333,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T06:00:59.000Z",
+   "last_checked": "2026-12-10T05:50:34.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3285,6 +3410,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T06:00:59.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:34.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3292,7 +3422,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:23.000Z",
+   "last_checked": "2026-12-10T05:50:23.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3369,6 +3499,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:23.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:23.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3376,7 +3511,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:23.000Z",
+   "last_checked": "2026-12-10T05:50:24.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3453,6 +3588,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:23.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:24.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3460,7 +3600,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:24.000Z",
+   "last_checked": "2026-12-10T05:50:25.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3537,6 +3677,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:24.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:25.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3544,7 +3689,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T06:00:59.000Z",
+   "last_checked": "2026-12-10T05:50:34.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3621,6 +3766,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T06:00:59.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:34.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3628,7 +3778,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:24.000Z",
+   "last_checked": "2026-12-10T05:50:26.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3705,6 +3855,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:24.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:26.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3712,7 +3867,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:25.000Z",
+   "last_checked": "2026-12-10T05:50:25.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3789,6 +3944,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:25.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:25.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3796,7 +3956,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:25.000Z",
+   "last_checked": "2026-12-10T05:54:30.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3873,6 +4033,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:25.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:54:30.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3880,7 +4045,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:56.000Z",
+   "last_checked": "2026-12-10T05:50:28.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3957,6 +4122,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:56.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:28.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3964,7 +4134,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:57.000Z",
+   "last_checked": "2026-12-10T05:50:27.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4041,6 +4211,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:57.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:27.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4048,7 +4223,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:57.000Z",
+   "last_checked": "2026-12-10T05:50:28.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4125,6 +4300,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:57.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:28.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4132,7 +4312,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:57.000Z",
+   "last_checked": "2026-12-10T05:50:28.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4209,6 +4389,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:57.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:28.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4216,7 +4401,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:58.000Z",
+   "last_checked": "2026-12-10T05:50:29.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4293,6 +4478,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:58.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:29.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4300,7 +4490,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:58.000Z",
+   "last_checked": "2026-12-10T05:50:29.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4377,6 +4567,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:58.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:29.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4384,7 +4579,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:57:57.000Z",
+   "last_checked": "2026-12-10T05:54:19.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4461,6 +4656,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:57:57.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:54:19.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4468,7 +4668,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:59.000Z",
+   "last_checked": "2026-12-10T05:50:32.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4545,6 +4745,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:59.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:32.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4552,7 +4757,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:59.000Z",
+   "last_checked": "2026-12-10T05:54:30.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4629,6 +4834,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:59.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:54:30.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4636,7 +4846,7 @@
    "verification_state": "SOURCE_UNAVAILABLE",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:56:39.000Z",
+   "last_checked": "2026-12-10T05:53:45.000Z",
    "last_verified": null,
    "source_ids": [
     "ro-cnair-note",
@@ -4722,6 +4932,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:56:39.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:53:45.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4729,7 +4944,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T05:59:59.000Z",
+   "last_checked": "2026-12-10T05:54:30.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4806,6 +5021,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T05:59:59.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:54:30.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4813,7 +5033,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T06:00:00.000Z",
+   "last_checked": "2026-12-10T05:54:30.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4890,6 +5110,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T06:00:00.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:54:30.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4897,7 +5122,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T06:00:00.000Z",
+   "last_checked": "2026-12-10T05:50:31.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4974,6 +5199,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T06:00:00.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:31.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4981,7 +5211,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T06:00:01.000Z",
+   "last_checked": "2026-12-10T05:54:30.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -5058,6 +5288,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T06:00:01.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:54:30.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -5065,7 +5300,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T06:00:38.000Z",
+   "last_checked": "2026-12-10T05:53:26.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -5142,6 +5377,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T06:00:38.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:53:26.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -5149,7 +5389,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T06:01:00.000Z",
+   "last_checked": "2026-12-10T05:50:33.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -5226,6 +5466,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T06:01:00.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:50:33.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -5233,7 +5478,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-03T06:05:00.000Z",
+   "last_checked": "2026-12-10T05:54:19.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -5310,6 +5555,11 @@
      "review_id": "2026-12-03.thursday-sweep",
      "reviewed_at": "2026-12-03T06:05:00.000Z",
      "scope": "THURSDAY_SWEEP_APPLIED_2026_12_08"
+    },
+    {
+     "review_id": "2026-12-10.r11-thursday-sweep",
+     "reviewed_at": "2026-12-10T05:54:19.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   }
@@ -17731,6 +17981,136 @@
    ],
    "evidence_log": "data/driving-bans/source-reviews/2026-12-08-jan-feb-2027.json",
    "notes": "January then February 2027. Every primary text re-read on 2026-12-08 (33 retrievals, all HTTP 200, SHA-256 compared with 3 Dec). Standing rules no longer end on 31 Dec 2026 (valid_to null + validity_basis); publication stays bounded by each rule's review_window. window.to moved to 2027-02-28; each jurisdiction carries its own reviewed_through so that extending the window never verifies a jurisdiction that was not reviewed."
+  },
+  {
+   "review_id": "2026-12-10.r11-thursday-sweep",
+   "reviewed_at": "2026-12-10T05:55:25.000Z",
+   "kind": "THURSDAY_FULL_SWEEP",
+   "full_registry_sweep": true,
+   "sweep_result": "PARTIAL",
+   "period": {
+    "from": "2026-12-10",
+    "to": "2027-12-10"
+   },
+   "full_scope_jurisdictions": [],
+   "individual_rule_jurisdictions": [],
+   "checked_jurisdictions": [
+    "AT",
+    "LI",
+    "LU",
+    "ME",
+    "BG",
+    "ES",
+    "DE",
+    "FR",
+    "IT",
+    "CH",
+    "CZ",
+    "SK",
+    "PL",
+    "HU",
+    "SI",
+    "HR",
+    "PT",
+    "GR",
+    "AL",
+    "AD",
+    "AM",
+    "AZ",
+    "BY",
+    "BE",
+    "BA",
+    "CY",
+    "DK",
+    "EE",
+    "FI",
+    "GE",
+    "IS",
+    "IE",
+    "KZ",
+    "XK",
+    "LV",
+    "LT",
+    "MT",
+    "MD",
+    "MC",
+    "NL",
+    "MK",
+    "NO",
+    "RO",
+    "RU",
+    "SM",
+    "RS",
+    "SE",
+    "TR",
+    "UA",
+    "UK"
+   ],
+   "deep_review_jurisdictions": [
+    "AT",
+    "DE",
+    "CH",
+    "LI",
+    "ES",
+    "PT",
+    "FR",
+    "IT",
+    "BE",
+    "UK",
+    "LU",
+    "NL",
+    "CZ",
+    "SK",
+    "PL",
+    "HU",
+    "SI",
+    "HR",
+    "GR",
+    "BG",
+    "RO",
+    "ME",
+    "TR"
+   ],
+   "quick_pass_jurisdictions": [
+    "AL",
+    "AD",
+    "AM",
+    "AZ",
+    "BY",
+    "BA",
+    "CY",
+    "DK",
+    "EE",
+    "FI",
+    "GE",
+    "IS",
+    "IE",
+    "KZ",
+    "XK",
+    "LV",
+    "LT",
+    "MT",
+    "MD",
+    "MC",
+    "MK",
+    "NO",
+    "RU",
+    "SM",
+    "RS",
+    "SE",
+    "UA"
+   ],
+   "awaiting_publication_jurisdictions": [
+    "AT",
+    "FR",
+    "IT",
+    "GR",
+    "ES",
+    "BG"
+   ],
+   "last_checked_policy": "Full Thursday sweep: last_checked refreshed for all 50 identities from actual retrieval times; last_verified and reviewed_through unchanged (no new period fully re-verified).",
+   "evidence_log": "data/driving-bans/source-reviews/2026-12-10-thursday/",
+   "notes": "Thursday 10 Dec 2026: 365 logged retrievals in four groups (A 64, B 84, C 60, D 157). Dec 2026-Feb 2027 primary texts unchanged (SHA-256 identical or re-read) for AT, DE, CH, LI, ES, PT, FR, IT, CZ, SK, PL, HU, SI, HR, LU, GR. No rule added or changed: the February 2027 N-230 prorogued Annex II rows (B10-ES-01) stay evidence only because February awaits the 2027 DGT resolution (r10 policy). AT awaiting_publication label corrected (Lueg bridge is on the A13). window.to stays 2027-02-28; March 2027 determinations kept as evidence only. Unreachable sources stay SOURCE_UNAVAILABLE/UNKNOWN, never NO_BAN."
   }
  ]
 }
