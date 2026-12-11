@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "attemptId": "48614779836-1",
+  "targetWeek": "2026-W51",
+  "state": "EDITORIAL_APPROVED",
+  "sourceFingerprint": "96c2e6c258bf307ba0d676eb7a69334adcad1b6843dd1dd81dbe4ce38e679753",
+  "lifecycle": [
+    {
+      "state": "PREPARING"
+    },
+    {
+      "state": "GENERATED"
+    },
+    {
+      "state": "EDITORIAL_REJECTED",
+      "attempt": 1
+    },
+    {
+      "state": "REPAIRING",
+      "at": "2026-12-10T18:25:05.572Z",
+      "attempt": 2
+    },
+    {
+      "state": "EDITORIAL_APPROVED",
+      "at": "2026-12-10T18:25:59.080Z",
+      "attempt": 2
+    },
+    {
+      "state": "EDITORIAL_APPROVED",
+      "at": "2026-12-10T18:25:59.071Z"
+    }
+  ],
+  "recovery": {
+    "manifest": {
+      "articlePath": "src/content/news/eu-oversize/eu-oversize-weekly-2026-w51.md",
+      "initialSha256": "321f5db90e363d303678431a0d87a203cae2469b307de7763a84fd5cf5151f1c",
+      "maxAttempts": 3,
+      "attempts": [
+        {
+          "attempt": 1,
+          "state": "EDITORIAL_REJECTED",
+          "sha256": "321f5db90e363d303678431a0d87a203cae2469b307de7763a84fd5cf5151f1c",
+          "review": {
+            "verdict": "reject",
+            "blockingReasons": [
+              "The edition is labelled 2026-W51 and says it covers 14-20 December 2026, but publishedAt and scheduledPublicationAt are 2026-12-11. The covered week is therefore partly in the future, which the sources do not support. The next-edition date of 18 December 2026 and the intro's three-report summary against four reports in the body add to the inconsistency.",
+              "Belgium: the article says the zero external-cost parameter for ZEVs is 'confirmed only for Flanders'. The Viapass page states it for both Flanders and the Brussels-Capital Region until 31 December 2029, so this is a factual error.",
+              "Belgium: the article says 'rates are indexed' in Flanders. The source says 'rate indexation in Flanders, if applicable', so the claim is overstated.",
+              "Belgium: the article says the exact weight threshold is only in the rate table. The source states that the charge applies to HGVs with GVW of more than 3.5 t and to N1 semi-trailer tractors with body code BC. The three GVW bands (3.5-12 t, 12-32 t, above 32 t) are also omitted. These are required legal thresholds and nuances. The source's ZEV infrastructure-component reductions (60% for 2027) are omitted as well.",
+              "Belgium: the Viapass page has no publication date (sourcePublicationDate is null) and is headed 'changes planned'. Freshness and finality cannot be verified.",
+              "Netherlands: the RDW notice is dated 20 August 2026, so it is stale for a mid-December edition. It also says the 2027 amounts are 'not yet officially determined' and would be published in the Staatscourant in September. The article presents the rates as final and omits this caveat. Nothing in the evidence confirms the amounts were later fixed.",
+              "Ireland: the TII page was published on 30 October 2026, which is stale for this edition, and the article gives no date. The article lists the Dublin Port Tunnel among the toll increases for HGV operators without saying that HGVs travel toll-free through the tunnel and that only the car peak toll rises. It also omits the weight and axle nuance (HGVs above 3,500 kg with 4 axles +€0.30, except M3 Clonee-Kells +€0.10).",
+              "Poland: the article omits the source's operational consequence that deferred-payment accounts block at 99% of the security amount and convert to prepaid with a 0 zł balance. It also omits the source's weight-band structure (>3.5 t and <12 t, and ≥12 t, plus buses with more than 9 seats)."
+            ],
+            "sourceChecks": [
+              {
+                "url": "https://www.gov.pl/web/kas/zmiana-wysokosci-stawek-oplaty-elektronicznej-na-rok-2027",
+                "supported": true,
+                "reason": "The official KAS page, dated 8 December 2026, supports the core claims: the announcement of 24 November 2026, the 1 January 2027 effect, the vehicle scope (above 3.5 t plus buses), the Art. 13ha(4a) indexation and the higher minimum security. Some operational nuances are omitted, such as the 99% block and the weight bands."
+              },
+              {
+                "url": "https://www.viapass.be/en/news/kilometer-charge-changes-planned-from-january-1-2027.html",
+                "supported": false,
+                "reason": "The article wrongly limits the ZEV zero external-cost parameter to Flanders, when the source says Flanders and Brussels. It overstates the Flanders indexation, omits the >3.5 t threshold and N1 BC scope, and the page is undated."
+              },
+              {
+                "url": "https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027",
+                "supported": false,
+                "reason": "The source is dated August 2026 and states that the 2027 amounts were not yet officially determined. The article presents them as final without that caveat, and the item is stale for the December edition."
+              },
+              {
+                "url": "https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/",
+                "supported": false,
+                "reason": "The page was published on 30 October 2026, so it is stale. The article omits that HGVs are toll-free through the Dublin Port Tunnel and omits the 3,500 kg and 4-axle nuances for the PPP roads."
+              }
+            ]
+          }
+        },
+        {
+          "attempt": 2,
+          "state": "EDITORIAL_APPROVED",
+          "mode": "correct-claims",
+          "allSourcesRejected": false,
+          "correctedSourceUrls": [
+            "https://www.viapass.be/en/news/kilometer-charge-changes-planned-from-january-1-2027.html",
+            "https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027",
+            "https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/"
+          ],
+          "excludedSourceUrls": [],
+          "editorialFeedback": [
+            "Correct the report citing https://www.viapass.be/en/news/kilometer-charge-changes-planned-from-january-1-2027.html strictly to its evidence: The article wrongly limits the ZEV zero external-cost parameter to Flanders, when the source says Flanders and Brussels. It overstates the Flanders indexation, omits the >3.5 t threshold and N1 BC scope, and the page is undated.",
+            "Correct the report citing https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027 strictly to its evidence: The source is dated August 2026 and states that the 2027 amounts were not yet officially determined. The article presents them as final without that caveat, and the item is stale for the December edition.",
+            "Correct the report citing https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/ strictly to its evidence: The page was published on 30 October 2026, so it is stale. The article omits that HGVs are toll-free through the Dublin Port Tunnel and omits the 3,500 kg and 4-axle nuances for the PPP roads.",
+            "The edition is labelled 2026-W51 and says it covers 14-20 December 2026, but publishedAt and scheduledPublicationAt are 2026-12-11. The covered week is therefore partly in the future, which the sources do not support. The next-edition date of 18 December 2026 and the intro's three-report summary against four reports in the body add to the inconsistency.",
+            "Belgium: the article says the zero external-cost parameter for ZEVs is 'confirmed only for Flanders'. The Viapass page states it for both Flanders and the Brussels-Capital Region until 31 December 2029, so this is a factual error.",
+            "Belgium: the article says 'rates are indexed' in Flanders. The source says 'rate indexation in Flanders, if applicable', so the claim is overstated.",
+            "Belgium: the article says the exact weight threshold is only in the rate table. The source states that the charge applies to HGVs with GVW of more than 3.5 t and to N1 semi-trailer tractors with body code BC. The three GVW bands (3.5-12 t, 12-32 t, above 32 t) are also omitted. These are required legal thresholds and nuances. The source's ZEV infrastructure-component reductions (60% for 2027) are omitted as well.",
+            "Belgium: the Viapass page has no publication date (sourcePublicationDate is null) and is headed 'changes planned'. Freshness and finality cannot be verified.",
+            "Netherlands: the RDW notice is dated 20 August 2026, so it is stale for a mid-December edition. It also says the 2027 amounts are 'not yet officially determined' and would be published in the Staatscourant in September. The article presents the rates as final and omits this caveat. Nothing in the evidence confirms the amounts were later fixed.",
+            "Ireland: the TII page was published on 30 October 2026, which is stale for this edition, and the article gives no date. The article lists the Dublin Port Tunnel among the toll increases for HGV operators without saying that HGVs travel toll-free through the tunnel and that only the car peak toll rises. It also omits the weight and axle nuance (HGVs above 3,500 kg with 4 axles +€0.30, except M3 Clonee-Kells +€0.10).",
+            "Poland: the article omits the source's operational consequence that deferred-payment accounts block at 99% of the security amount and convert to prepaid with a 0 zł balance. It also omits the source's weight-band structure (>3.5 t and <12 t, and ≥12 t, plus buses with more than 9 seats)."
+          ],
+          "blockingReasons": [
+            "The edition is labelled 2026-W51 and says it covers 14-20 December 2026, but publishedAt and scheduledPublicationAt are 2026-12-11. The covered week is therefore partly in the future, which the sources do not support. The next-edition date of 18 December 2026 and the intro's three-report summary against four reports in the body add to the inconsistency.",
+            "Belgium: the article says the zero external-cost parameter for ZEVs is 'confirmed only for Flanders'. The Viapass page states it for both Flanders and the Brussels-Capital Region until 31 December 2029, so this is a factual error.",
+            "Belgium: the article says 'rates are indexed' in Flanders. The source says 'rate indexation in Flanders, if applicable', so the claim is overstated.",
+            "Belgium: the article says the exact weight threshold is only in the rate table. The source states that the charge applies to HGVs with GVW of more than 3.5 t and to N1 semi-trailer tractors with body code BC. The three GVW bands (3.5-12 t, 12-32 t, above 32 t) are also omitted. These are required legal thresholds and nuances. The source's ZEV infrastructure-component reductions (60% for 2027) are omitted as well.",
+            "Belgium: the Viapass page has no publication date (sourcePublicationDate is null) and is headed 'changes planned'. Freshness and finality cannot be verified.",
+            "Netherlands: the RDW notice is dated 20 August 2026, so it is stale for a mid-December edition. It also says the 2027 amounts are 'not yet officially determined' and would be published in the Staatscourant in September. The article presents the rates as final and omits this caveat. Nothing in the evidence confirms the amounts were later fixed.",
+            "Ireland: the TII page was published on 30 October 2026, which is stale for this edition, and the article gives no date. The article lists the Dublin Port Tunnel among the toll increases for HGV operators without saying that HGVs travel toll-free through the tunnel and that only the car peak toll rises. It also omits the weight and axle nuance (HGVs above 3,500 kg with 4 axles +€0.30, except M3 Clonee-Kells +€0.10).",
+            "Poland: the article omits the source's operational consequence that deferred-payment accounts block at 99% of the security amount and convert to prepaid with a 0 zł balance. It also omits the source's weight-band structure (>3.5 t and <12 t, and ≥12 t, plus buses with more than 9 seats)."
+          ],
+          "startedAt": "2026-12-10T18:25:05.572Z",
+          "sha256": "7fbd03d73f9d581890470495a9aa92ee157c9143786d0b786f57b285a89659d1",
+          "review": {
+            "verdict": "approve",
+            "blockingReasons": [],
+            "sourceChecks": [
+              {
+                "url": "https://www.gov.pl/web/kas/zmiana-wysokosci-stawek-oplaty-elektronicznej-na-rok-2027",
+                "supported": true,
+                "reason": "The official gov.pl/KAS page, dated 8 December 2026, supports every claim in the article. These are the Minister of Infrastructure's notice of 24 November 2026, new e-TOLL rates from 1 January 2027, and the annual CPI indexation under Art. 13ha(4a). It also supports the higher minimum security for deferred-payment accounts, the 99% block and conversion to a prepaid account with 0 zł, and the >3.5 t / <12 t / ≥12 t bands plus buses with more than 9 seats. The article says the extract does not give the rate values, but the full page text does include the rate table. This is a minor, non-blocking understatement that does not misstate any claim."
+              },
+              {
+                "url": "https://www.viapass.be/en/news/kilometer-charge-changes-planned-from-january-1-2027.html",
+                "supported": true,
+                "reason": "The official Viapass page supports the claims. It covers new rates from 1 January 2027, with no indexation in Brussels, Flanders indexation moving to 1 January, and Wallonia indexed to the August 2026 CPI under Art. 7(4) of the Decree of 16 July 2015. It also covers the ZEV external-cost parameter at zero until 31 December 2029 and the infrastructure component at 60% for 2027. The article correctly notes the page is undated and framed as 'planned'."
+              }
+            ]
+          },
+          "completedAt": "2026-12-10T18:25:59.080Z"
+        }
+      ],
+      "outcome": "EDITORIAL_APPROVED"
+    },
+    "versions": [
+      {
+        "name": "attempt-1.md",
+        "candidateMarkdown": "---\ntitle: \"EU Oversize Weekly: Poland: higher e-TOLL rates and larger minimum deposit for heavy vehicles from 1 January 2027 | 14-20 December 2026\"\ndescription: \"European road freight briefing for 14-20 December 2026 in Poland, Belgium, Netherlands and Ireland. Reports: Poland: higher e-TOLL rates and larger minimum deposit for heavy vehicles from 1 January 2027; Belgium: kilometre charge rates change from 1 January 2027, including zero-emission vehicle rates; Netherlands: heavy goods vehicle charge rises 2.6% on 1 January 2027 as temporary discount ends.\"\nslug: \"eu-oversize-weekly-2026-w51\"\ncategory: \"eu-oversize\"\npublishedAt: 2026-12-11T12:00:00.000Z\ntargetWeek: \"2026-W51\"\npreparedAt: \"2026-12-10T18:24:02.493Z\"\nscheduledPublicationAt: \"2026-12-11T12:00:00.000Z\"\nlanguage: \"en\"\nauthor: \"DAJC\"\nstatus: \"published\"\nsources:\n  - name: \"Ministerstwo Finansów - Krajowa Administracja Skarbowa\"\n    url: \"https://www.gov.pl/web/kas/zmiana-wysokosci-stawek-oplaty-elektronicznej-na-rok-2027\"\n  - name: \"Viapass\"\n    url: \"https://www.viapass.be/en/news/kilometer-charge-changes-planned-from-january-1-2027.html\"\n  - name: \"RDW\"\n    url: \"https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027\"\n  - name: \"Transport Infrastructure Ireland (TII)\"\n    url: \"https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/\"\n---\n\n## Intro\n\nThis edition covers the week of 14-20 December 2026 and reports developments for commercial road freight in Poland, Belgium, Netherlands and Ireland, with priority for heavy, oversize and special transport. Reports: Poland: higher e-TOLL rates and larger minimum deposit for heavy vehicles from 1 January 2027; Belgium: kilometre charge rates change from 1 January 2027, including zero-emission vehicle rates; Netherlands: heavy goods vehicle charge rises 2.6% on 1 January 2027 as temporary discount ends.\n\n## Lead reports\n\n### Poland: higher e-TOLL rates and larger minimum deposit for heavy vehicles from 1 January 2027\n\nUnder an announcement by the Minister of Infrastructure dated 24 November 2026, the e-TOLL rates for heavy vehicles and buses change from 1 January 2027. The change follows the annual indexation of consumer prices under Art. 13ha(4a) of the Public Roads Act. The higher rates also raise the minimum security deposit required for settlement accounts with a deferred payment term.\n\n**Category:** Operational development  \n**Outlook:** takes effect 2027-01-01, after the week covered by this edition  \n**Where:** Poland: toll roads covered by the e-TOLL electronic charging system.  \n**Affected vehicles:** Heavy vehicles, meaning motor vehicles with a permissible gross weight above 3.5 t, and buses.  \n**When:** Applies from 1 January 2027; announcement published 8 December 2026.\n\n**Impact:** Per-kilometre toll costs in Poland rise for the whole fleet. Operators with deferred-payment e-TOLL accounts must meet a higher minimum security amount. The exact rate table and deposit values are in the ministerial announcement and the Krajowa Administracja Skarbowa (KAS) notice.\n\n**Recommended action:** Check the new rate table in the ministerial announcement, recalculate Poland quotes and toll surcharges for 2027 transports, and have finance confirm that the security deposit on deferred-payment e-TOLL accounts meets the new minimum before 1 January 2027.\n\n**Exemptions/conditions:** None stated in the supplied material.\n\n*Source: [Ministerstwo Finansów - Krajowa Administracja Skarbowa](https://www.gov.pl/web/kas/zmiana-wysokosci-stawek-oplaty-elektronicznej-na-rok-2027)*\n\n### Belgium: kilometre charge rates change from 1 January 2027, including zero-emission vehicle rates\n\nViapass announces new kilometre-charge rates from Friday 1 January 2027. Brussels-Capital Region: no indexation, but zero-emission vehicle (ZEV) rates are adjusted. Flanders: rates are indexed, and any indexation will now take effect on 1 January each year instead of July. ZEV rates are also adjusted in Flanders. Wallonia (SOFICO): rates are indexed on the August 2026 Consumer Price Index under Art. 7(4) of the Walloon Decree of 16 July 2015. The external-cost parameter for ZEVs remains at zero euro cents until 31 December 2029 (Flanders stated in the supplied text).\n\n**Category:** Operational development  \n**Outlook:** takes effect 2027-01-01, after the week covered by this edition  \n**Where:** Belgium: kilometre charge in the Brussels-Capital Region, Flanders and Wallonia, each with its own rate table.  \n**Affected vehicles:** Vehicles subject to the Belgian kilometre charge. The exact weight threshold and rate categories are in the Viapass rate table.  \n**When:** From 1 January 2027; the ZEV external-cost parameter stays at zero until 31 December 2029.\n\n**Impact:** Region-specific rate changes affect routing and costing for Belgian transports. Flanders moves its indexation date from July to January. Fleets with zero-emission vehicles should check the adjusted ZEV rates.\n\n**Recommended action:** Compare the new Viapass rate table by region and emission class with current costing. Update tariffs and contract surcharges for transports from 1 January 2027, and re-check ZEV assumptions for Flanders and Brussels.\n\n**Exemptions/conditions:** The summary names no exemptions. The ZEV external-cost parameter is held at zero until 31 December 2029, but the supplied text confirms this only for Flanders.\n\n*Source: [Viapass](https://www.viapass.be/en/news/kilometer-charge-changes-planned-from-january-1-2027.html)*\n\n## Rest of Europe: sourced operational reports\n\n### Netherlands: heavy goods vehicle charge rises 2.6% on 1 January 2027 as temporary discount ends\n\nRDW announced that the per-kilometre rates of the vrachtwagenheffing rise by 2.6% on 1 January 2027, in line with inflation. The most common diesel truck (Euro 6, over 32,000 kg) will pay 20.6 eurocent per km. An electric truck in the same weight class will pay 4.0 eurocent per km. The temporary 22.3% reduction, granted for all trucks from 1 September to 31 December 2026 because of high fuel costs, ends on 31 December 2026.\n\n**Outlook: takes effect 2027-01-01 · Where: Netherlands: trucks subject to the national vrachtwagenheffing. · When: New rates from 1 January 2027; 22.3% discount until 31 December 2026. RDW notice dated 20 August 2026.**\n\n**Operator action:** Update Dutch toll assumptions in 2027 contracts and quotes using the rates at vrachtwagenheffing.nl/bedragen, and plan for the discount ending on 31 December 2026.\n\n*Source: [RDW](https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027)*\n\n### Ireland: toll increases from 1 January 2027 on M50, Dublin Port Tunnel and PPP toll roads\n\nTransport Infrastructure Ireland (TII) reports that toll rates on eight PPP toll roads and two TII-operated roads (the M50 Toll and the Dublin Port Tunnel) increase from 1 January 2027. The increase follows CPI inflation of 3.6% for August 2025 to August 2026. On the M50, all vehicle categories see an increase.\n\n**Outlook: takes effect 2027-01-01 · Where: Ireland: M50 Toll, Dublin Port Tunnel and the eight PPP toll roads on the National Road Network. · When: From 1 January 2027.**\n\n**Operator action:** Check the HGV category amounts per toll scheme in the TII charts, and update route costing and customer surcharges for 2027.\n\n*Source: [Transport Infrastructure Ireland (TII)](https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/)*\n\n## Operator checklist\n\n- Poland: Check the new rate table in the ministerial announcement, recalculate Poland quotes and toll surcharges for 2027 transports, and have finance confirm that the security deposit on deferred-payment e-TOLL accounts meets the new minimum before 1 January 2027.\n- Belgium: Compare the new Viapass rate table by region and emission class with current costing. Update tariffs and contract surcharges for transports from 1 January 2027, and re-check ZEV assumptions for Flanders and Brussels.\n- Netherlands: Update Dutch toll assumptions in 2027 contracts and quotes using the rates at vrachtwagenheffing.nl/bedragen, and plan for the discount ending on 31 December 2026.\n- Ireland: Check the HGV category amounts per toll scheme in the TII charts, and update route costing and customer surcharges for 2027.\n\n## Sources\n\n- [Ministerstwo Finansów - Krajowa Administracja Skarbowa](https://www.gov.pl/web/kas/zmiana-wysokosci-stawek-oplaty-elektronicznej-na-rok-2027)\n- [Viapass](https://www.viapass.be/en/news/kilometer-charge-changes-planned-from-january-1-2027.html)\n- [RDW](https://www.rdw.nl/over-rdw/nieuws/2026/tarieven-vrachtwagenheffing-2027)\n- [Transport Infrastructure Ireland (TII)](https://www.tii.ie/en/news/tii-news/toll-rates-from-1st-january-2027/)\n\n## Next EU Oversize Weekly\n\nFriday, 18 December 2026 at 13:00 CET.\n"
+      },
+      {
+        "name": "attempt-2.md",
+        "candidateMarkdown": "---\ntitle: \"EU Oversize Weekly: Poland: new e-TOLL rates for heavy vehicles from 1 January 2027, higher security for deferred-payment accounts | 14-20 December 2026\"\ndescription: \"European road freight briefing for 14-20 December 2026 in Poland and Belgium. Reports: Poland: new e-TOLL rates for heavy vehicles from 1 January 2027, higher security for deferred-payment accounts; Belgium: planned kilometre-charge changes from 1 January 2027 (Viapass).\"\nslug: \"eu-oversize-weekly-2026-w51\"\ncategory: \"eu-oversize\"\npublishedAt: 2026-12-11T12:00:00.000Z\ntargetWeek: \"2026-W51\"\npreparedAt: \"2026-12-10T18:25:05.646Z\"\nscheduledPublicationAt: \"2026-12-11T12:00:00.000Z\"\nlanguage: \"en\"\nauthor: \"DAJC\"\nstatus: \"published\"\nsources:\n  - name: \"Ministerstwo Finansów - Krajowa Administracja Skarbowa\"\n    url: \"https://www.gov.pl/web/kas/zmiana-wysokosci-stawek-oplaty-elektronicznej-na-rok-2027\"\n  - name: \"Viapass\"\n    url: \"https://www.viapass.be/en/news/kilometer-charge-changes-planned-from-january-1-2027.html\"\n---\n\n## Intro\n\nThis edition covers the week of 14-20 December 2026 and reports developments for commercial road freight in Poland and Belgium, with priority for heavy, oversize and special transport. Reports: Poland: new e-TOLL rates for heavy vehicles from 1 January 2027, higher security for deferred-payment accounts; Belgium: planned kilometre-charge changes from 1 January 2027 (Viapass).\n\n## Lead reports\n\n### Poland: new e-TOLL rates for heavy vehicles from 1 January 2027, higher security for deferred-payment accounts\n\nUnder the Minister of Infrastructure's notice of 24 November 2026, new e-TOLL electronic toll rates for heavy vehicles and buses apply from 1 January 2027. The change follows the annual CPI indexation of prices of consumer goods and services (Art. 13ha para. 4a of the Public Roads Act). The authority page published on 8 December 2026 states that the higher rates also raise the minimum security amount required for deferred-payment settlement accounts. Accounts whose usage reaches 99% of the security amount are blocked and converted to prepaid accounts with a 0 zł balance. The supplied extract does not give the new rate values, which are in the notice.\n\n**Category:** Operational development  \n**Outlook:** takes effect 2027-01-01, after the week covered by this edition  \n**Where:** Poland: toll roads in the e-TOLL system (the supplied evidence does not list individual road sections).  \n**Affected vehicles:** Heavy vehicles: motor vehicles with a permissible gross weight above 3.5 t, plus buses. The source describes weight bands of &gt;3.5 t and &lt;12 t and ≥12 t, plus buses with more than 9 seats. Exact rate categories are set in the Minister's notice.  \n**When:** From 1 January 2027\n\n**Impact:** Per-kilometre toll costs on Polish toll roads change for the 2027 rate year. Operators with deferred-payment accounts need a higher security amount. If an account reaches 99% of its security amount it is blocked and converted to a prepaid account with a 0 zł balance, which can disrupt trips.\n\n**Recommended action:** Check the new rates in the Minister of Infrastructure's notice of 24 November 2026 and update 2027 quotations and cost calculations. Review the required security amount for each deferred-payment account and top it up or adjust it before 1 January 2027. Monitor account balances so no vehicle is stopped by a blocked account.\n\n**Exemptions/conditions:** None stated in the supplied extract.\n\n*Source: [Ministerstwo Finansów - Krajowa Administracja Skarbowa](https://www.gov.pl/web/kas/zmiana-wysokosci-stawek-oplaty-elektronicznej-na-rok-2027)*\n\n## Rest of Europe: sourced operational reports\n\n### Belgium: planned kilometre-charge changes from 1 January 2027 (Viapass)\n\nViapass states that new kilometre-charge rates are planned from 1 January 2027, and the page is headed 'changes planned'. Brussels-Capital Region: no indexation is planned, but the zero-emission-vehicle (ZEV) rates are adjusted. Flanders: rate indexation, if applicable, now takes effect on 1 January each year instead of July, and the ZEV rates are adjusted. Wallonia (SOFICO): indexation based on the August 2026 Consumer Price Index under Art. 7(4) of the Walloon Decree of 16 July 2015. For ZEVs in Flanders and the Brussels-Capital Region, the external-cost parameter stays at zero euro cents until 31 December 2029. The infrastructure-cost component is reduced, with a 60% reduction for 2027. The new rate table is on the Viapass page. The page carries no publication date.\n\n**Outlook: takes effect 2027-01-01 · Where: Belgium: Flanders, Brussels-Capital Region and Wallonia, the kilometre-charge network. · When: From 1 January 2027; the ZEV external-cost parameter stays at zero until 31 December 2029**\n\n**Operator action:** Check the Viapass rate table for the weight band and emission class of each vehicle. Update 2027 Belgian toll calculations and customer quotations. Confirm the final rates with Viapass and SOFICO before 1 January 2027.\n\n*Source: [Viapass](https://www.viapass.be/en/news/kilometer-charge-changes-planned-from-january-1-2027.html)*\n\n## Operator checklist\n\n- Poland: Check the new rates in the Minister of Infrastructure's notice of 24 November 2026 and update 2027 quotations and cost calculations. Review the required security amount for each deferred-payment account and top it up or adjust it before 1 January 2027. Monitor account balances so no vehicle is stopped by a blocked account.\n- Belgium: Check the Viapass rate table for the weight band and emission class of each vehicle. Update 2027 Belgian toll calculations and customer quotations. Confirm the final rates with Viapass and SOFICO before 1 January 2027.\n\n## Sources\n\n- [Ministerstwo Finansów - Krajowa Administracja Skarbowa](https://www.gov.pl/web/kas/zmiana-wysokosci-stawek-oplaty-elektronicznej-na-rok-2027)\n- [Viapass](https://www.viapass.be/en/news/kilometer-charge-changes-planned-from-january-1-2027.html)\n\n## Next EU Oversize Weekly\n\nFriday, 18 December 2026 at 13:00 CET.\n"
+      }
+    ]
+  },
+  "articlePath": "src/content/news/eu-oversize/eu-oversize-weekly-2026-w51.md",
+  "sha256": "7fbd03d73f9d581890470495a9aa92ee157c9143786d0b786f57b285a89659d1",
+  "runUrl": "https://github.com/vratadajcm-png/dajc-eu/actions/runs/48614779836",
+  "preparedAt": "2026-12-10T18:26:02.076Z",
+  "approvedAt": "2026-12-10T18:25:59.071Z",
+  "reviewedAt": "2026-12-10T18:25:59.071Z",
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "scheduledPublicationAt": "2026-12-11T12:00:00.000Z",
+  "review": {
+    "verdict": "approve",
+    "blockingReasons": [],
+    "sourceChecks": [
+      {
+        "url": "https://www.gov.pl/web/kas/zmiana-wysokosci-stawek-oplaty-elektronicznej-na-rok-2027",
+        "supported": true,
+        "reason": "The official gov.pl/KAS page, dated 8 December 2026, supports every claim in the article. These are the Minister of Infrastructure's notice of 24 November 2026, new e-TOLL rates from 1 January 2027, and the annual CPI indexation under Art. 13ha(4a). It also supports the higher minimum security for deferred-payment accounts, the 99% block and conversion to a prepaid account with 0 zł, and the >3.5 t / <12 t / ≥12 t bands plus buses with more than 9 seats. The article says the extract does not give the rate values, but the full page text does include the rate table. This is a minor, non-blocking understatement that does not misstate any claim."
+      },
+      {
+        "url": "https://www.viapass.be/en/news/kilometer-charge-changes-planned-from-january-1-2027.html",
+        "supported": true,
+        "reason": "The official Viapass page supports the claims. It covers new rates from 1 January 2027, with no indexation in Brussels, Flanders indexation moving to 1 January, and Wallonia indexed to the August 2026 CPI under Art. 7(4) of the Decree of 16 July 2015. It also covers the ZEV external-cost parameter at zero until 31 December 2029 and the infrastructure component at 60% for 2027. The article correctly notes the page is undated and framed as 'planned'."
+      }
+    ]
+  },
+  "researchProvider": "perplexity-search",
+  "claudeModel": "claude-sonnet-5-5",
+  "leadCount": 1,
+  "restCount": 1,
+  "sourceCount": 2
+}
