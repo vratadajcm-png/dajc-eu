@@ -37,11 +37,11 @@
       "publishedAt": "2026-12-05T20:51:05.910Z"
     },
     "eu-oversize-weekly-2026-w51": {
-      "approvedText": "Toll cost changes can hit transport margins before the first load of the new year is even booked. Our EU Oversize Weekly for 14-20 December 2026 looks at two reported developments for road freight operators: Poland's new e-TOLL rates for heavy vehicles from 1 January 2027, including higher security requirements for deferred-payment accounts, and planned kilometre-charge changes in Belgium from 1 January 2027 (Viapass).\n\nFor dispatchers, carriers and oversize drivers, the practical question is how these reported changes could affect route planning, quoting and account administration for cross-border heavy transport. Please note that this is industry reporting and not a substitute for the official tariff and legal texts.\n\nRead the COMPLETE briefing, including the sourced operational reports and source links, on DAJC.eu:\nhttps://www.dajc.eu/news/eu-oversize/eu-oversize-weekly-2026-w51",
-      "status": "pending",
+      "status": "published",
       "sourceUrl": "https://www.dajc.eu/news/eu-oversize/eu-oversize-weekly-2026-w51",
-      "reservedByRunId": "48939756681",
-      "reservedAt": "2026-12-12T06:06:22.454Z"
+      "postId": "6b1ce464eb81417f37f103de",
+      "postUrl": null,
+      "publishedAt": "2026-12-12T06:06:29.532Z"
     }
   }
 }
