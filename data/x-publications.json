@@ -37,11 +37,11 @@
       "publishedAt": "2026-12-05T20:31:41.581Z"
     },
     "eu-oversize-weekly-2026-w51": {
-      "approvedText": "Poland's new e-TOLL rates for heavy vehicles start 1 Jan 2027, with higher security for deferred-payment accounts. Belgium's kilometre-charge changes are also reported. Read the full Weekly: https://www.dajc.eu/news/eu-oversize/eu-oversize-weekly-2026-w51",
-      "status": "pending",
+      "status": "published",
       "sourceUrl": "https://www.dajc.eu/news/eu-oversize/eu-oversize-weekly-2026-w51",
-      "reservedByRunId": "48938617156",
-      "reservedAt": "2026-12-12T05:53:43.660Z"
+      "postId": "6b1ce16dbc9ba00e324be95b",
+      "postUrl": null,
+      "publishedAt": "2026-12-12T05:53:50.637Z"
     }
   }
 }
