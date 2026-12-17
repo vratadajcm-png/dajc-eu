@@ -155,8 +155,9 @@ describe('approved geographic scope and data preservation', () => {
     expect(targetedSourceReview.full_registry_sweep).toBe(false);
     expect(targetedSourceReview.calendar_rules_updated).toBe(false);
     expect(targetedSourceReview.jurisdictions.every(row=>row.remaining.length && row.sources.every(source=>source.role==='PRIMARY'))).toBe(true);
-    // UK was only checked by the 3 Dec 2026 sweep (quick official-source pass): a check is recorded, never a verification.
-    expect(active.jurisdiction_reviews.UK.last_checked).toBe('2026-12-03T06:05:00.000Z');
+    // UK is only checked by the Thursday sweeps (3 and 10 Dec 2026, official-source pass): a check is recorded, never a verification.
+    expect(active.jurisdiction_reviews.UK.last_checked).toBe('2026-12-10T05:54:19.000Z');
+    expect(active.jurisdiction_reviews.UK.review_log.map(r=>r.review_id)).toEqual(['2026-12-03.thursday-sweep','2026-12-10.r11-thursday-sweep']);
     expect(active.jurisdiction_reviews.UK.last_verified).toBeNull();
     expect(active.jurisdiction_reviews.UK.coverage_complete).toBe(false);
     expect(active.jurisdiction_reviews.UK.ban_state).not.toBe('NO_BAN');

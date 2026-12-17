@@ -1,0 +1,4327 @@
+{
+ "group": "D_GR_BG_RO_ME_REST",
+ "generated_utc": "2026-12-10T06:00:00Z",
+ "reviewer_note": "Read-only review for Thursday 2026-12-10; no repository data/code edited except this evidence file and fetchlog. Downloads in scratchpad/downloads/D (fetchlog.tsv: name/url/time/status/size/sha256/error). Registry compared: canonical.json dataset_version 2026-12-08.r10-jan-feb-2027.geo50, window 2026-09-01..2027-02-28. Horizon reviewed 2026-12..2027-12 (to 2027-12-10). Weekdays computed with Python datetime. HTTP 200 alone proves nothing; inaccessible sources are not cancellations; absence of results is never NO_BAN. Process note: 72 of this group's re-fetches were executed through a shared scratchpad helper and were first logged in downloads/C.fetchlog.tsv / downloads/C/ (prefixes gr-,bg-,ro-,me-,tr- and quick-pass country prefixes); they were copied into downloads/D and this fetchlog.",
+ "reviewed_window": {
+  "from": "2026-12-01",
+  "to": "2027-12-10",
+  "priority_order": [
+   "2026-12",
+   "2027-01",
+   "2027-02",
+   "2027-03..2027-12"
+  ]
+ },
+ "registry_baseline": {
+  "dataset_version": "2026-12-08.r10-jan-feb-2027.geo50",
+  "window": {
+   "from": "2026-09-01",
+   "to": "2027-02-28"
+  },
+  "base_sha": "fe8c5210f100eecb0e74855a1682e0e4eaca54e1"
+ },
+ "retrievals": [
+  {
+   "evidence_id": "D10-bg-bta-om",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages",
+   "authority": "БТА – официални съобщения (API press releases)",
+   "role": "PRIMARY",
+   "document_version": "listing",
+   "retrieved_utc": "2026-12-10T05:50:10Z",
+   "http_status": 403,
+   "sha256": "ded5317448e3a14ef71df9979ee9a372c8575446120e510f52681ba8c624ae0d",
+   "previous_sha256": "3c73f500250ecdfa71c1b0d66a12bc72fb087144bf0fa7ba47e189f8f4062981",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-bta-om.html",
+   "finding": "HTTP 403 Cloudflare \"Just a moment...\" challenge – SOURCE_UNAVAILABLE this week (was 200 on 03.12). Not bypassed.",
+   "applicability": "BG API official messages."
+  },
+  {
+   "evidence_id": "D10-me-sluzbeni",
+   "jurisdiction": "ME",
+   "url": "https://www.sluzbenilist.me/",
+   "authority": "Official site (www.sluzbenilist.me)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:10Z",
+   "http_status": 200,
+   "sha256": "f8a3dde6050e59bea64c63b88050709a09909fd1ae2da47973f1fbe75c61ece0",
+   "previous_sha256": "f8a3dde6050e59bea64c63b88050709a09909fd1ae2da47973f1fbe75c61ece0",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/me-sluzbeni.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "ME"
+  },
+  {
+   "evidence_id": "D10-ro-legis",
+   "jurisdiction": "RO",
+   "url": "https://legislatie.just.ro/",
+   "authority": "Official site (legislatie.just.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:10Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-gr-fek-912b-2026",
+   "jurisdiction": "GR",
+   "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260200912.pdf",
+   "authority": "Εθνικό Τυπογραφείο – ΦΕΚ Β΄ 912/18.02.2026, ΚΥΑ Δ30/Δ5α/27316",
+   "role": "PRIMARY",
+   "document_version": "Official gazette PDF signed 19.02.2026; byte-identical to 2026-11-19 and 2026-12-03 copies",
+   "retrieved_utc": "2026-12-10T05:50:10Z",
+   "http_status": 200,
+   "sha256": "31404788b69181136c1e4715dfb53aec864bc2e3d36fd502ddc6e3301ee150b3",
+   "previous_sha256": "31404788b69181136c1e4715dfb53aec864bc2e3d36fd502ddc6e3301ee150b3",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/gr-fek-912b-2026.pdf",
+   "finding": "Re-downloaded; sha256 unchanged. B8 (Christmas/New Year/Epiphany) >3.5t: Thu 24.12.2026 16:00-22:00 (Ch. A1), Sun 27.12.2026 15:00-22:00 (Ch. A2), Thu 31.12.2026 15:00-21:00 (A1), Fri 01.01.2027 16:00-22:00 (A1), Sun 03.01.2027 15:00-21:00 (A2), Wed 06.01.2027 15:00-21:00 (A2). Weekdays checked with Python datetime. Text not re-read beyond hash identity (content identical to 03.12 review).",
+   "applicability": "Goods vehicles >3,500 kg on Chapter A1/A2 directional motorway/national-road segments; Section C exemptions; local police may suspend/extend (art.1(3))."
+  },
+  {
+   "evidence_id": "D10-gr-fek-1218b-2017",
+   "jurisdiction": "GR",
+   "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2017/20170201218.pdf",
+   "authority": "Εθνικό Τυπογραφείο – ΦΕΚ Β΄ 1218/2017, ΔΝΣγ/οικ.19875/ΦΝ393",
+   "role": "PRIMARY",
+   "document_version": "Official gazette PDF signed 07.04.2017; sha256 unchanged",
+   "retrieved_utc": "2026-12-10T05:50:10Z",
+   "http_status": 200,
+   "sha256": "2e163fadcc345f4fa771104f95fe93cdcd5a302e041aa31ff0d4fc7b724d8eee",
+   "previous_sha256": "2e163fadcc345f4fa771104f95fe93cdcd5a302e041aa31ff0d4fc7b724d8eee",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/gr-fek-1218b-2017.pdf",
+   "finding": "Exemptions to Β΄ 3769/2017 (destination access between nearest junctions); unchanged.",
+   "applicability": "Exemptions to Β΄ 3769/2017."
+  },
+  {
+   "evidence_id": "D10-ro-andnet",
+   "jurisdiction": "RO",
+   "url": "https://www.andnet.ro/",
+   "authority": "Official site (www.andnet.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:10Z",
+   "http_status": 200,
+   "sha256": "e7e77aceb5330a157fa69e8bc6771a842ce28d356ae9e4e19b64dd6768db32f4",
+   "previous_sha256": "e7e77aceb5330a157fa69e8bc6771a842ce28d356ae9e4e19b64dd6768db32f4",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/ro-andnet.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-bg-mrrb-home",
+   "jurisdiction": "BG",
+   "url": "https://www.mrrb.bg/",
+   "authority": "Official site (www.mrrb.bg)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:10Z",
+   "http_status": 200,
+   "sha256": "879eb2106a2a530c048e0653ef2f90181d5f1979d7763ff67e2e78bb9b2e2e6a",
+   "previous_sha256": "bfa2cfa8c895f28791e8c6643ff962f2edee87078330a9e0725f2afdf92a5dea",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-mrrb-home.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-gr-diavgeia-search",
+   "jurisdiction": "GR",
+   "url": "https://diavgeia.gov.gr/opendata/search.json?q=%22%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%BF%CF%8D%20%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD%22&from_issue_date=2026-09-01&size=50",
+   "authority": "Official site (diavgeia.gov.gr)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:11Z",
+   "http_status": 200,
+   "sha256": "be1a8bc8626157d478ea17efd04f98825b40f6923de711c892d3c746a6f77df5",
+   "previous_sha256": "b269c26782cb5bacc46175052a8851861db4f8b6b0a5269c160bb44854f032d0",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/gr-diavgeia-search.json",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "GR"
+  },
+  {
+   "evidence_id": "D10-gr-yme-home",
+   "jurisdiction": "GR",
+   "url": "https://www.yme.gov.gr/",
+   "authority": "Official site (www.yme.gov.gr)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:10Z",
+   "http_status": 200,
+   "sha256": "713715d7872cd27f76733054993b9147a31f2ddea2dec05418495f0d47fd4211",
+   "previous_sha256": "186f6317e447741cf76a6de3985556c6d7601b785f2f8bbf5bc19c02feecb220",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/gr-yme-home.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "GR"
+  },
+  {
+   "evidence_id": "D10-bg-bta-search-2",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/search?q=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B0%D0%B2%D0%B0%20%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%D1%82%D0%BE%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%B6%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8%D1%82%D0%B5",
+   "authority": "БТА – official messages of Агенция \"Пътна инфраструктура\"",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:12Z",
+   "http_status": 403,
+   "sha256": "8ed92f5695eaaaf6759bd2cb56bb895bcc7ed8195d5240772af7775600d683b1",
+   "previous_sha256": "b958380ee592e173074848a80ad6038e316b64e68df3d3a1fc1a427d3b3ef66c",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-bta-search-2.html",
+   "finding": "HTTP 403 Cloudflare challenge page (\"Just a moment...\") – SOURCE_UNAVAILABLE; not bypassed. Content from 03.12 copy not re-confirmed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-bg-bta-search-1",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/search?q=%D0%90%D0%9F%D0%98%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%B8%20%D0%BF%D1%80%D0%B0%D0%B7%D0%BD%D0%B8%D1%86%D0%B8%202027",
+   "authority": "БТА – official messages of Агенция \"Пътна инфраструктура\"",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:12Z",
+   "http_status": 403,
+   "sha256": "e269c676570077cfa63f2483e09f67790ba732431a1370d4fd370526c05516de",
+   "previous_sha256": "279c9f6ac07aa231cbed39478762ef37a5bdfb6818e80b97485bac541c50552b",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-bta-search-1.html",
+   "finding": "HTTP 403 Cloudflare challenge page (\"Just a moment...\") – SOURCE_UNAVAILABLE; not bypassed. Content from 03.12 copy not re-confirmed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-gr-search-et",
+   "jurisdiction": "GR",
+   "url": "https://search.et.gr/el/search-legislation/?legislationCatalogues=2&selectYear=2026&documentNumber=&textSearch=%22%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%BF%CF%8D%20%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD%22",
+   "authority": "Official site (search.et.gr)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:11Z",
+   "http_status": 200,
+   "sha256": "b9ac38e7f3bb3692d3dcb198310503d8a8c22a49da384a45d687ee94e572fab6",
+   "previous_sha256": "411f3c5a066f437a74c404c10cad90341360b37c7edb4cd7400a3cafff919317",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/gr-search-et.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "GR"
+  },
+  {
+   "evidence_id": "D10-bg-bta-search-3",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/search?q=%D1%82%D0%B5%D0%B6%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8%20%D0%BD%D0%B0%D0%B4%2012%20%D1%82",
+   "authority": "БТА – official messages of Агенция \"Пътна инфраструктура\"",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:13Z",
+   "http_status": 403,
+   "sha256": "0b183203af08479dd7cb141a39c715adfdcf1e2ea4e1a56254f3993c4f9677c8",
+   "previous_sha256": "88dd85dc2f0116d94fca8422aac52c21f07a83996df8a696f5b15d569506b1b5",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-bta-search-3.html",
+   "finding": "HTTP 403 Cloudflare challenge page (\"Just a moment...\") – SOURCE_UNAVAILABLE; not bypassed. Content from 03.12 copy not re-confirmed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-gr-et-home",
+   "jurisdiction": "GR",
+   "url": "https://www.et.gr/",
+   "authority": "Official site (www.et.gr)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:10Z",
+   "http_status": 200,
+   "sha256": "52a6bf56000c5f02b2e5b60e776dc981b22f4a763f1fdd3bca1472cfd6d1ee66",
+   "previous_sha256": "af875c4085dfecae5a7f77fd4b71942bd4d596422b3deea8874140be060d099c",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/gr-et-home.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "GR"
+  },
+  {
+   "evidence_id": "D10-bg-api-draft2026",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1005565-api-pri-ofitsialni-praznitsi-prez-2026-g-v-pikovite-chasove-se-predvizhda-vrem",
+   "authority": "Official site (www.bta.bg)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:13Z",
+   "http_status": 403,
+   "sha256": "ceb9e75b5ab6ee5aee6e1596186f09c0e4ae785b0e5397247189ff60601a7fbf",
+   "previous_sha256": "0a767480112eef7b7af7145383a64687fba426b1b261e1c32c76335642c662c3",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-api-draft2026.html",
+   "finding": "HTTP 403 (access denied/bot protection) – SOURCE_UNAVAILABLE; not bypassed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-bg-bta-search-4",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/search?q=%D0%90%D0%9F%D0%98%20%D0%9A%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0%20%D1%82%D0%B5%D0%B6%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8",
+   "authority": "БТА – official messages of Агенция \"Пътна инфраструктура\"",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:13Z",
+   "http_status": 403,
+   "sha256": "134aa3c2030da555e9058e598d105447dfe32f843748fd4b0c37783318cf81e5",
+   "previous_sha256": "87fe9c5c724062b89e3031f833bfb8af8bd2b248978a884bcd49a26b3d4d2bf9",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-bta-search-4.html",
+   "finding": "HTTP 403 Cloudflare challenge page (\"Just a moment...\") – SOURCE_UNAVAILABLE; not bypassed. Content from 03.12 copy not re-confirmed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-gr-diavgeia-subj-2026h2",
+   "jurisdiction": "GR",
+   "url": "https://diavgeia.gov.gr/opendata/search.json?subject=%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%BF%CF%8D%20%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD&from_issue_date=2026-07-01&to_issue_date=2026-12-03&size=50",
+   "authority": "Διαύγεια OpenData API",
+   "role": "PRIMARY",
+   "document_version": "same URL as 03.12 (to 2026-12-03)",
+   "retrieved_utc": "2026-12-10T05:50:12Z",
+   "http_status": 200,
+   "sha256": "5f0deaa66111af703abe224de930fa90504af401fde4513707387ebf8e8beb50",
+   "previous_sha256": "86503bbfb062c7bd69fa87efd2397f14f8524224f339476ed7f7bcf60799f7aa",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/gr-diavgeia-subj-2026h2.json",
+   "finding": "0 results (unchanged).",
+   "applicability": "GR KYA search."
+  },
+  {
+   "evidence_id": "D10-bg-bta-om-p2",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages?page=2",
+   "authority": "БТА – official messages of Агенция \"Пътна инфраструктура\"",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:13Z",
+   "http_status": 403,
+   "sha256": "841f41b2fc1d04e46cc8369e32c705b4c382dd1c7a9d489bd3100c51a4feb3f6",
+   "previous_sha256": "7d6eb09f953a7f8242755be253836a174f6a175e303cee9282e9f0bcd9d52e16",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-bta-om-p2.html",
+   "finding": "HTTP 403 Cloudflare challenge page (\"Just a moment...\") – SOURCE_UNAVAILABLE; not bypassed. Content from 03.12 copy not re-confirmed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-gr-yme-fortiga",
+   "jurisdiction": "GR",
+   "url": "https://www.yme.gov.gr/metafores/odiki-kykloforia-kai-asfaleia/perioristika-metra-kykloforias-fortigon-se-tmimata-ethnikon-odon",
+   "authority": "Υπουργείο Υποδομών και Μεταφορών",
+   "role": "PRIMARY",
+   "document_version": "web page (dynamic; sha differs)",
+   "retrieved_utc": "2026-12-10T05:50:11Z",
+   "http_status": 200,
+   "sha256": "d256f4478adcc77368d7b1011d55a769bf79347bbac45cfc00db7dd98440650f",
+   "previous_sha256": "10e141af073133fd3dd8e8066b2c2745ccb8bce1b2dc82ab62dadf7178d849a9",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/gr-yme-fortiga.html",
+   "finding": "Page still attaches only \"Μέτρα περιορισμού κυκλοφορίας Φορτηγών αυτοκινήτων 2022\" – stale; not authoritative for 2026/2027.",
+   "applicability": "GR"
+  },
+  {
+   "evidence_id": "D10-gr-diavgeia-subj",
+   "jurisdiction": "GR",
+   "url": "https://diavgeia.gov.gr/opendata/search.json?subject=%CE%9C%CE%AD%CF%84%CF%81%CE%B1%20%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%BF%CF%8D%20%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD&from_issue_date=2025-01-01&size=50",
+   "authority": "Διαύγεια OpenData API",
+   "role": "PRIMARY",
+   "document_version": "from 2025-01-01",
+   "retrieved_utc": "2026-12-10T05:50:11Z",
+   "http_status": 200,
+   "sha256": "4e3b7f200dd003ef316473b3c6a00ed1d67a09727ea9ccc4e7fd9f85209fa0d8",
+   "previous_sha256": "6e94fa58ccb43d3ac8f75acdc1148f9ceccd995e6c5069f72a66a43ee70c84cd",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/gr-diavgeia-subj.json",
+   "finding": "1 result shown (63ΔΧ465ΧΘΞ-Β25, 2025 KYA).",
+   "applicability": "GR KYA search."
+  },
+  {
+   "evidence_id": "D10-ro-andnet-restrictii",
+   "jurisdiction": "RO",
+   "url": "https://andnet.ro/restrictii/",
+   "authority": "Official site (andnet.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:13Z",
+   "http_status": 200,
+   "sha256": "670794cf8fce50ae95116ca2b61a668582adc576c324bde28a6a7fc4fc182bb2",
+   "previous_sha256": "670794cf8fce50ae95116ca2b61a668582adc576c324bde28a6a7fc4fc182bb2",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/ro-andnet-restrictii.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-gr-diavgeia-subj-2026h1",
+   "jurisdiction": "GR",
+   "url": "https://diavgeia.gov.gr/opendata/search.json?subject=%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%BF%CF%8D%20%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD&from_issue_date=2026-01-01&to_issue_date=2026-06-30&size=50",
+   "authority": "Διαύγεια OpenData API",
+   "role": "PRIMARY",
+   "document_version": "2026 H1",
+   "retrieved_utc": "2026-12-10T05:50:12Z",
+   "http_status": 200,
+   "sha256": "6131de39247cd6913565b95693ec5879dc3c91a39d7eaa8a1ec5e0f1891e4604",
+   "previous_sha256": "6c1ae20ec73fd14aac7806647871914d082108379863d974fca90f3f4269d44b",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/gr-diavgeia-subj-2026h1.json",
+   "finding": "1 result: 99Φ7465ΧΘΞ-Υ74 (2026 KYA, = ΦΕΚ Β΄912/2026).",
+   "applicability": "GR KYA search."
+  },
+  {
+   "evidence_id": "D10-ro-cnair-home",
+   "jurisdiction": "RO",
+   "url": "https://www.cnair.ro/",
+   "authority": "Official site (www.cnair.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:10Z",
+   "http_status": 200,
+   "sha256": "448633c66997edce12d364242a4786035236588fd4ba9cfa479e17ffed3e237b",
+   "previous_sha256": "938122048ce1ec8930e71c20cdeb43d837ceec5fd3aa5603688992cb17ea09f5",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/ro-cnair-home.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-ro-politia-infotrafic",
+   "jurisdiction": "RO",
+   "url": "https://www.politiaromana.ro/ro/info-trafic",
+   "authority": "Official site (www.politiaromana.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:14Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslce) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-ro-andnet-home2",
+   "jurisdiction": "RO",
+   "url": "https://andnet.ro/",
+   "authority": "Official site (andnet.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:15Z",
+   "http_status": 200,
+   "sha256": "e7e77aceb5330a157fa69e8bc6771a842ce28d356ae9e4e19b64dd6768db32f4",
+   "previous_sha256": "e7e77aceb5330a157fa69e8bc6771a842ce28d356ae9e4e19b64dd6768db32f4",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/ro-andnet-home2.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-bg-mrrb-search",
+   "jurisdiction": "BG",
+   "url": "https://www.mrrb.bg/bg/search/?q=%D1%82%D0%B5%D0%B6%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8%202027",
+   "authority": "Official site (www.mrrb.bg)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:13Z",
+   "http_status": 200,
+   "sha256": "102e05ec53e933d761f5dc1fab1cd9e219af3e504a5237fb2096b358271b8b6b",
+   "previous_sha256": "135b18f5601d1c588c6b0b8d599b99f7ec69cb4778faec00ffe4f428cabbdd14",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-mrrb-search.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-me-sluzbenilist-reg",
+   "jurisdiction": "ME",
+   "url": "https://www.sluzbenilist.me/registri",
+   "authority": "Official site (www.sluzbenilist.me)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:17Z",
+   "http_status": 200,
+   "sha256": "2c4b13fe7e45a8ef69c481dfd81caf6538b1a08b6f4e7baf0f112d0a7736446e",
+   "previous_sha256": "2355c7a59d05bb96ffc38bd4849e05a769ffadbe2dbac31c4a4367d160203c43",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/me-sluzbenilist-reg.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "ME"
+  },
+  {
+   "evidence_id": "D10-bg-bta-1255826",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1255826-api-ogranichava-se-dvizhenieto-na-tezhkotovarni-avtomobili-s-remarketa-i-polure",
+   "authority": "БТА – official messages of Агенция \"Пътна инфраструктура\"",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:17Z",
+   "http_status": 403,
+   "sha256": "147f22f94a491716b438485fbe59739aa4754587e1283da402e68960feb452cf",
+   "previous_sha256": "df5390157d42b362285b7580c1efaa573ee79f23d0d5ee9734ac1fd36540d285",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-bta-1255826.html",
+   "finding": "HTTP 403 Cloudflare challenge page (\"Just a moment...\") – SOURCE_UNAVAILABLE; not bypassed. Content from 03.12 copy not re-confirmed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-bg-bta-1256721",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256721-api-poetapno-shte-se-ogranichava-dvizhenieto-na-kamioni-nad-12-t-po-patni-uchas",
+   "authority": "БТА – official messages of Агенция \"Пътна инфраструктура\"",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:18Z",
+   "http_status": 403,
+   "sha256": "7a791b72e439f8650706a19f05348f7d67f0de57171edf769ec1323259dfa6ba",
+   "previous_sha256": "11d8f2602e64143c4dfcfaad7256df900067c8cf2b0fd9346f438fbc1b081707",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-bta-1256721.html",
+   "finding": "HTTP 403 Cloudflare challenge page (\"Just a moment...\") – SOURCE_UNAVAILABLE; not bypassed. Content from 03.12 copy not re-confirmed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-bg-bta-1259031",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1259031-api-patnata-obstanovka-v-stranata-se-normalizira-zhalt-kod-za-niski-temperatur",
+   "authority": "БТА – official messages of Агенция \"Пътна инфраструктура\"",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:18Z",
+   "http_status": 403,
+   "sha256": "cd19defcc862cc259a58df49fc94d4f71ce172113a1cfc4b800ac77738d90c6c",
+   "previous_sha256": "fdefab8d8368e452bf8109cbab87af2459f247f569f4a6b130f1566f1342cec9",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-bta-1259031.html",
+   "finding": "HTTP 403 Cloudflare challenge page (\"Just a moment...\") – SOURCE_UNAVAILABLE; not bypassed. Content from 03.12 copy not re-confirmed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-bg-bta-1251031",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1251031-api-v-petak-nedelya-i-ponedelnik-za-povishavane-na-bezopasnostta-na-dvizhenie",
+   "authority": "БТА – official messages of Агенция \"Пътна инфраструктура\"",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:18Z",
+   "http_status": 403,
+   "sha256": "375d350455557c2e1fb176a602fc50687a326fd517a83317011c97577c67c2a6",
+   "previous_sha256": "4594e3fe15fa2859b2d72d37885c045904261605662095d3f1b7614803bcdc26",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-bta-1251031.html",
+   "finding": "HTTP 403 Cloudflare challenge page (\"Just a moment...\") – SOURCE_UNAVAILABLE; not bypassed. Content from 03.12 copy not re-confirmed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-bg-bta-1256500",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256500-api-ot-dnes-28-noemvri-do-11-yanuari-se-puska-dvizhenieto-v-trabata-za-sofiya",
+   "authority": "БТА – official messages of Агенция \"Пътна инфраструктура\"",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:18Z",
+   "http_status": 403,
+   "sha256": "4a83818bb2da0e3cc5460b55921ce1860c24acd8ee93ea1f2a59868705df5fbe",
+   "previous_sha256": "5ea19baf89b6de7a81904f72fa26dc91177d8b61bf84b7c58d20d6cd05a5c882",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-bta-1256500.html",
+   "finding": "HTTP 403 Cloudflare challenge page (\"Just a moment...\") – SOURCE_UNAVAILABLE; not bypassed. Content from 03.12 copy not re-confirmed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-bg-traffic-api",
+   "jurisdiction": "BG",
+   "url": "https://traffic.api.bg/road-status/",
+   "authority": "Агенция \"Пътна инфраструктура\" – traffic.api.bg",
+   "role": "PRIMARY",
+   "document_version": "SPA shell (sha unchanged)",
+   "retrieved_utc": "2026-12-10T05:50:18Z",
+   "http_status": 200,
+   "sha256": "c8d614fa2753a378999f92fe14f8445c32e85de17e58a5cc1dd806610feee35f",
+   "previous_sha256": "c8d614fa2753a378999f92fe14f8445c32e85de17e58a5cc1dd806610feee35f",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/bg-traffic-api.html",
+   "finding": "JavaScript application shell only; no restriction data in static HTML.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-me-sl-propisi",
+   "jurisdiction": "ME",
+   "url": "https://www.sluzbenilist.me/propisi?search=saobra%C4%87aja",
+   "authority": "Official site (www.sluzbenilist.me)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:18Z",
+   "http_status": 200,
+   "sha256": "53a6420675c9ca1dc186b19a01da2cbe1fd4253ba0fd849b15cc942f2021bc6d",
+   "previous_sha256": "1dbd61f6c90e61a6a7d1ed250adff5167a75c4bf6fff651367d783c99305d41a",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/me-sl-propisi.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "ME"
+  },
+  {
+   "evidence_id": "D10-al-infrastruktura",
+   "jurisdiction": "AL",
+   "url": "https://www.infrastruktura.gov.al/",
+   "authority": "Official site (www.infrastruktura.gov.al)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:19Z",
+   "http_status": 200,
+   "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+   "previous_sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/al-infrastruktura.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "AL quick pass"
+  },
+  {
+   "evidence_id": "D10-ad-mobilitat",
+   "jurisdiction": "AD",
+   "url": "https://www.mobilitat.ad/",
+   "authority": "Official site (www.mobilitat.ad)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:19Z",
+   "http_status": 200,
+   "sha256": "49efd91955f4ca80e1043be5ca34577d1860937a0b4cd0f7c299267dd0534862",
+   "previous_sha256": "0ab9563b43dd3d9226509f6e648c4c5a6c4c6f0489d799571e02024871abd195",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/ad-mobilitat.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "AD quick pass"
+  },
+  {
+   "evidence_id": "D10-al-arrsh",
+   "jurisdiction": "AL",
+   "url": "https://www.arrsh.gov.al/",
+   "authority": "Official site (www.arrsh.gov.al)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:19Z",
+   "http_status": 200,
+   "sha256": "69898ebd3c2d1f10cba040842a6f6e78818464b2b83a338573c24f2c6b350008",
+   "previous_sha256": "d1660390e42c38808a3b4ef4ee19af18e214205e6c92f9431827ed8b4738ed0f",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/al-arrsh.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "AL quick pass"
+  },
+  {
+   "evidence_id": "D10-az-aayda",
+   "jurisdiction": "AZ",
+   "url": "https://aayda.gov.az/",
+   "authority": "Official site (aayda.gov.az)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:20Z",
+   "http_status": 200,
+   "sha256": "4b9c36be9fcc275a2daaaa72a47a68b8473c01d0b4c99164bae8461f91c7fe5e",
+   "previous_sha256": null,
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/az-aayda.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "AZ quick pass"
+  },
+  {
+   "evidence_id": "D10-ba-mkt",
+   "jurisdiction": "BA",
+   "url": "https://www.mkt.gov.ba/",
+   "authority": "Official site (www.mkt.gov.ba)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:21Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (60) SSL: no alternative certificate subject name matches target host name 'www.mkt.gov.ba' More details here: htt) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "BA quick pass"
+  },
+  {
+   "evidence_id": "D10-dk-retsinfo",
+   "jurisdiction": "DK",
+   "url": "https://www.retsinformation.dk/",
+   "authority": "Official site (www.retsinformation.dk)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:22Z",
+   "http_status": 200,
+   "sha256": "eba9b08e9d0958c8fce4fe56e7938bc2680e28312f65adcdcbe38285b86023db",
+   "previous_sha256": "32b60151cb7467f93a0d3a69c3cc69cabf912fb863c3fdc73de92e7f5253cbc0",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/dk-retsinfo.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "DK quick pass"
+  },
+  {
+   "evidence_id": "D10-ee-transpordiamet",
+   "jurisdiction": "EE",
+   "url": "https://www.transpordiamet.ee/",
+   "authority": "Official site (www.transpordiamet.ee)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:22Z",
+   "http_status": 200,
+   "sha256": "3364e10714d0e80807a4fceefdb686d4df9c99401e9958cf89665d52aa77627f",
+   "previous_sha256": "0dd9ea6521d5f8bbbbd1922ef08865352809436d7d222e2399c720e7bee06d56",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/ee-transpordiamet.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "EE quick pass"
+  },
+  {
+   "evidence_id": "D10-cy-police",
+   "jurisdiction": "CY",
+   "url": "https://www.police.gov.cy/",
+   "authority": "Official site (www.police.gov.cy)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:22Z",
+   "http_status": 403,
+   "sha256": "bba681acf6242ea85a6edb5a8e6cb5068756839497926401454e0782451390c0",
+   "previous_sha256": "c78f8295649df0415e14b354500ec4f0ee0509c779788b83bed0ddce446d3f00",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/cy-police.html",
+   "finding": "HTTP 403 (access denied/bot protection) – SOURCE_UNAVAILABLE; not bypassed.",
+   "applicability": "CY quick pass"
+  },
+  {
+   "evidence_id": "D10-am-mtad",
+   "jurisdiction": "AM",
+   "url": "https://www.mtad.am/",
+   "authority": "Official site (www.mtad.am)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:21Z",
+   "http_status": 200,
+   "sha256": "c8c41f40c4fb717ef5a70be888e87e5a1dbaae7b6b07b7927533de658592009b",
+   "previous_sha256": "bf66e499fed84c647e93a4cc1b36a8ff73d6e619c7b4835d418eebd4fd9f78de",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/am-mtad.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "AM quick pass"
+  },
+  {
+   "evidence_id": "D10-az-mincom",
+   "jurisdiction": "AZ",
+   "url": "https://mincom.gov.az/",
+   "authority": "Official site (mincom.gov.az)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:22Z",
+   "http_status": 200,
+   "sha256": "e2e9b0d052d93360fc08d0239b1730805c1c38a41e848b3baf0100641ead0454",
+   "previous_sha256": "e4b573b561dcfde79c9dbf2d5152034953b0e23d003583eb7a3df20dc3bde198",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/az-mincom.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "AZ quick pass"
+  },
+  {
+   "evidence_id": "D10-fi-finlex",
+   "jurisdiction": "FI",
+   "url": "https://www.finlex.fi/",
+   "authority": "Official site (www.finlex.fi)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "a9d9bfa04f05998baadb74d5ed54b2d9b4a3067f6533065b8b73983b9d717772",
+   "previous_sha256": "c836b5c22c7c4659421d20e085d01cf043b04f39dc9fffe07e36a2d662698418",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/fi-finlex.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "FI quick pass"
+  },
+  {
+   "evidence_id": "D10-dk-vejdirektoratet",
+   "jurisdiction": "DK",
+   "url": "https://www.vejdirektoratet.dk/",
+   "authority": "Official site (www.vejdirektoratet.dk)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:23Z",
+   "http_status": 200,
+   "sha256": "48d87c54e2fa5b91676dc7f667676b2b36e21bec662cca6d609d72e275b74744",
+   "previous_sha256": "6a48972931a9d55199a655e10387787883a635cbcb34cae4a9cdee3e7cf1eb3e",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/dk-vejdirektoratet.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "DK quick pass"
+  },
+  {
+   "evidence_id": "D10-ie-rsa",
+   "jurisdiction": "IE",
+   "url": "https://www.rsa.ie/",
+   "authority": "Official site (www.rsa.ie)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:25Z",
+   "http_status": 403,
+   "sha256": "f967569b14c7d1519e6c745195a122b3de1f08e1375293d51d3af8af097c0758",
+   "previous_sha256": "ec0fa7e80c464ee6b69de500836367d139dc540e750fdb0aff8bfa70f169dc2a",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/ie-rsa.html",
+   "finding": "HTTP 403 (access denied/bot protection) – SOURCE_UNAVAILABLE; not bypassed.",
+   "applicability": "IE quick pass"
+  },
+  {
+   "evidence_id": "D10-ee-riigiteataja",
+   "jurisdiction": "EE",
+   "url": "https://www.riigiteataja.ee/",
+   "authority": "Official site (www.riigiteataja.ee)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "8d0c9341e6ef5c24b73278a9bc79de8e51ea860fde791f1d6d63f824712570a7",
+   "previous_sha256": "630d0f5c5940df0d85f7c0e23e95bfbc759efa167fbe695c1c6d1c1b161c63e5",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/ee-riigiteataja.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "EE quick pass"
+  },
+  {
+   "evidence_id": "D10-ie-gov-transport",
+   "jurisdiction": "IE",
+   "url": "https://www.gov.ie/en/department-of-transport/",
+   "authority": "Official site (www.gov.ie)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:25Z",
+   "http_status": 200,
+   "sha256": "eb3dfe5ecbec1e24e5bf047f69992ca2431b75f1d7b1c854c54f9fc602c88391",
+   "previous_sha256": "1f62c5b2eb3eed027c2db92ec3fdaa8a8a33b8dadf60ad89d33bc6b256e1028a",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/ie-gov-transport.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "IE quick pass"
+  },
+  {
+   "evidence_id": "D10-by-pravo",
+   "jurisdiction": "BY",
+   "url": "https://pravo.by/",
+   "authority": "Official site (pravo.by)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:23Z",
+   "http_status": 200,
+   "sha256": "51e990e5f9a6ab9bf53706d3d2cab8f8678b768ed6215c051db7595ecf4bcda2",
+   "previous_sha256": "50467047d3c2dc812b59c1264e9a798221b49d898bd59e78339932eded48cbe8",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/by-pravo.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "BY quick pass"
+  },
+  {
+   "evidence_id": "D10-kz-adilet",
+   "jurisdiction": "KZ",
+   "url": "https://adilet.zan.kz/",
+   "authority": "Official site (adilet.zan.kz)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:25Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": "439984898e507c9012974fed2697d40fa97ec63dc103ca361b540881550ab462",
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslce) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "KZ quick pass"
+  },
+  {
+   "evidence_id": "D10-fi-traficom",
+   "jurisdiction": "FI",
+   "url": "https://www.traficom.fi/",
+   "authority": "Official site (www.traficom.fi)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:25Z",
+   "http_status": 200,
+   "sha256": "162fae3819dfaae96da5fea0a3a3706895b282df0cfdf3e06bb50032f1b91e43",
+   "previous_sha256": "9d143e90980c73d9431917a015ad26fe7d7381f5d8faf49f3b45d0b73b0045e5",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/fi-traficom.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "FI quick pass"
+  },
+  {
+   "evidence_id": "D10-by-mintrans",
+   "jurisdiction": "BY",
+   "url": "https://www.mintrans.gov.by/",
+   "authority": "Official site (www.mintrans.gov.by)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "f09a81a88c423d2d6cbf19026215a31ce57f4ae38679055eda4daec3b57783e9",
+   "previous_sha256": "baeb2f76b341d641f8cbc724d1f665abb85c1c3b336a3b541b8b7d6a6ae5bce4",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/by-mintrans.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "BY quick pass"
+  },
+  {
+   "evidence_id": "D10-ad-govern",
+   "jurisdiction": "AD",
+   "url": "https://www.govern.ad/",
+   "authority": "Official site (www.govern.ad)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "4e47f21e87207629071d98bc7fc3e1b564f62020b552bf4025bcfb6536c6397a",
+   "previous_sha256": "7cb2d4a23bcd00021c6f2efa39cbb5b875ef20579c35e08404535dbcc3435145",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/ad-govern.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "AD quick pass"
+  },
+  {
+   "evidence_id": "D10-kz-gov",
+   "jurisdiction": "KZ",
+   "url": "https://www.gov.kz/",
+   "authority": "Official site (www.gov.kz)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:26Z",
+   "http_status": 200,
+   "sha256": "b0913069a7b29a4d9751323777f43fe09c2d1fed73bad45dd291cbf675a1062c",
+   "previous_sha256": "98986aecc4098cfe83f423da5dfb57d66b2551cac3b144beb496e4b91f55976a",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/kz-gov.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "KZ quick pass"
+  },
+  {
+   "evidence_id": "D10-is-vegagerdin",
+   "jurisdiction": "IS",
+   "url": "https://www.vegagerdin.is/",
+   "authority": "Official site (www.vegagerdin.is)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:26Z",
+   "http_status": 200,
+   "sha256": "00b797005341ae08469e9c8d8ac79a42c32685d2ec349921c36c6ec4477fae83",
+   "previous_sha256": "9a21b831d2122d249843f4b5a6d137877cf3fdf954e12934b486e2fef55abae4",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/is-vegagerdin.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "IS quick pass"
+  },
+  {
+   "evidence_id": "D10-am-police",
+   "jurisdiction": "AM",
+   "url": "https://www.police.am/",
+   "authority": "Official site (www.police.am)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "74844813899ad67bf52e8357620eeb424b46bdc5cae7079ad4d720ba76fb9ace",
+   "previous_sha256": "0ac65f0a05eb6eb131f48902eff4cab7b93791e7723d5b1ee3e7a68ff630080c",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/am-police.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "AM quick pass"
+  },
+  {
+   "evidence_id": "D10-lv-likumi",
+   "jurisdiction": "LV",
+   "url": "https://likumi.lv/",
+   "authority": "Official site (likumi.lv)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:27Z",
+   "http_status": 200,
+   "sha256": "c4c5b0bab9b213dc157a83b2b704e1effa75b84495f5034cf076f4abf310524e",
+   "previous_sha256": "e6261f845f2392a0d3440f88cf112230b98b7b1d23753854cc6b84fd396eb301",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/lv-likumi.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "LV quick pass"
+  },
+  {
+   "evidence_id": "D10-mt-transport",
+   "jurisdiction": "MT",
+   "url": "https://www.transport.gov.mt/",
+   "authority": "Official site (www.transport.gov.mt)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:27Z",
+   "http_status": 403,
+   "sha256": "f2f2f4a0d14b12abc86c8a28747b715e8f7fe242baf262bd12ce99ada6f49611",
+   "previous_sha256": "10e9d2cd0eac8e9a79c8ca0b2453687edcaf5daf62ca2ac867963bdaa757be0a",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/mt-transport.html",
+   "finding": "HTTP 403 (access denied/bot protection) – SOURCE_UNAVAILABLE; not bypassed.",
+   "applicability": "MT quick pass"
+  },
+  {
+   "evidence_id": "D10-lt-etar",
+   "jurisdiction": "LT",
+   "url": "https://www.e-tar.lt/",
+   "authority": "Official site (www.e-tar.lt)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:27Z",
+   "http_status": 403,
+   "sha256": "326c064877fbb0920b9a07f95d8dfcc14c16d88736f3d1b26e3389b93478b175",
+   "previous_sha256": "a8509e9829d867e112ea24fdefe6a3f81b593050631ac6a0cf5de90095b968b1",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/lt-etar.html",
+   "finding": "HTTP 403 (access denied/bot protection) – SOURCE_UNAVAILABLE; not bypassed.",
+   "applicability": "LT quick pass"
+  },
+  {
+   "evidence_id": "D10-md-legis",
+   "jurisdiction": "MD",
+   "url": "https://www.legis.md/",
+   "authority": "Official site (www.legis.md)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:28Z",
+   "http_status": 403,
+   "sha256": "0f36ef40e1a4751fd0688a7adb9a0d82f54f361b726add270d9d752b46732af2",
+   "previous_sha256": "9b5eb73f2ed4c026f4b96802972a497bc2cad39e9bff02b8a6a6f44ccc35463c",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/md-legis.html",
+   "finding": "HTTP 403 (access denied/bot protection) – SOURCE_UNAVAILABLE; not bypassed.",
+   "applicability": "MD quick pass"
+  },
+  {
+   "evidence_id": "D10-lt-vialietuva",
+   "jurisdiction": "LT",
+   "url": "https://vialietuva.lt/",
+   "authority": "Official site (vialietuva.lt)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:28Z",
+   "http_status": 200,
+   "sha256": "79fadd4807e00bb6424f5dfa7a274d5bdba583945b70342b1b6de45a17dc83bf",
+   "previous_sha256": "5cafb373013f8a537f914d52bec7d8e9abe060710f354513d09dd3ec80e350c7",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/lt-vialietuva.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "LT quick pass"
+  },
+  {
+   "evidence_id": "D10-xk-mmphi",
+   "jurisdiction": "XK",
+   "url": "https://mmphi.rks-gov.net/",
+   "authority": "Official site (mmphi.rks-gov.net)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:27Z",
+   "http_status": 200,
+   "sha256": "ffaefa588caec4db8339a48b4bc52eda33297bacb8dbee1295c061d58d3eeffb",
+   "previous_sha256": "6550ec687c0f7ec81af7b12a5efe82891be1afa17c039a98f46c3dae71a00413",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/xk-mmphi.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "XK quick pass"
+  },
+  {
+   "evidence_id": "D10-lv-lvceli",
+   "jurisdiction": "LV",
+   "url": "https://lvceli.lv/",
+   "authority": "Official site (lvceli.lv)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:27Z",
+   "http_status": 200,
+   "sha256": "fbbc674656e9df15a3dc40fde98ba27dc08df2e4171099e060fece937d7a78c0",
+   "previous_sha256": "b3a8e892cebf79535453cf372c5b9729a8f207eac15134ce96d30bb9e1a0ad92",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/lv-lvceli.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "LV quick pass"
+  },
+  {
+   "evidence_id": "D10-xk-gzk",
+   "jurisdiction": "XK",
+   "url": "https://gzk.rks-gov.net/",
+   "authority": "Official site (gzk.rks-gov.net)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:28Z",
+   "http_status": 200,
+   "sha256": "8ae670e6e1c11e5da8558bfcc6fc89767f044209f3fb6856c50dd956d06bb259",
+   "previous_sha256": "379690497c8621e3eca5d1f94c54e925697e8dedc3215dfe294d7ac0aed5bd49",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/xk-gzk.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "XK quick pass"
+  },
+  {
+   "evidence_id": "D10-ru-pravo",
+   "jurisdiction": "RU",
+   "url": "http://publication.pravo.gov.ru/",
+   "authority": "Official site (publication.pravo.gov.ru)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:29Z",
+   "http_status": 200,
+   "sha256": "1b12b039cad9aeb4f2debc2cdab14fd37a8887ef8a9e84aa492efc7409f11ec0",
+   "previous_sha256": "041601669b188cc1652cc99d67e66d10c39949d3aa1183fddd5fd4d6419f85a8",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/ru-pravo.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "RU quick pass"
+  },
+  {
+   "evidence_id": "D10-mt-legislation",
+   "jurisdiction": "MT",
+   "url": "https://legislation.mt/",
+   "authority": "Official site (legislation.mt)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:28Z",
+   "http_status": 200,
+   "sha256": "9d8e44a055e7ce91c78fbc3ae32a762bc568ed51cad876daf6520f25c28ff90d",
+   "previous_sha256": "0000fe68f41ed5e3bdabe8af26891f902a4d4d260447660e50d8da3c7668533f",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/mt-legislation.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "MT quick pass"
+  },
+  {
+   "evidence_id": "D10-no-lovdata",
+   "jurisdiction": "NO",
+   "url": "https://lovdata.no/",
+   "authority": "Official site (lovdata.no)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:28Z",
+   "http_status": 200,
+   "sha256": "bd595e16b5e6cdddc93719172adf69f3cb0810ceddc86ad3683dd0e3a1b87112",
+   "previous_sha256": "4e0006649da77490ea2efcc8a068faa9f692108c45c53e1a9b225a63aed6c823",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/no-lovdata.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "NO quick pass"
+  },
+  {
+   "evidence_id": "D10-no-vegvesen",
+   "jurisdiction": "NO",
+   "url": "https://www.vegvesen.no/",
+   "authority": "Official site (www.vegvesen.no)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:28Z",
+   "http_status": 200,
+   "sha256": "62eb63ca123554ccb22e0512df420ff65c681f5f708355ffbfe68c637fa382a1",
+   "previous_sha256": "eb617692c9030d756eb06f7d34956e76a5a0bf25314e4c7b91323506f12cbb11",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/no-vegvesen.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "NO quick pass"
+  },
+  {
+   "evidence_id": "D10-ua-ukravtodor",
+   "jurisdiction": "UA",
+   "url": "https://ukravtodor.gov.ua/",
+   "authority": "Official site (ukravtodor.gov.ua)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:29Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (56) CONNECT tunnel failed, response 502) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "UA quick pass"
+  },
+  {
+   "evidence_id": "D10-ua-rada",
+   "jurisdiction": "UA",
+   "url": "https://zakon.rada.gov.ua/",
+   "authority": "Official site (zakon.rada.gov.ua)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:29Z",
+   "http_status": 200,
+   "sha256": "f77c053c46f2738ef8ae0328407de329ea22f16d6319cfbdbbc9214e475d3840",
+   "previous_sha256": "f77c053c46f2738ef8ae0328407de329ea22f16d6319cfbdbbc9214e475d3840",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/ua-rada.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "UA quick pass"
+  },
+  {
+   "evidence_id": "D10-mc-gouv",
+   "jurisdiction": "MC",
+   "url": "https://www.gouv.mc/",
+   "authority": "Official site (www.gouv.mc)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:28Z",
+   "http_status": 200,
+   "sha256": "02d7091536360273812e3341187a22696e06dca50a9ece6cd061bbade34b01e6",
+   "previous_sha256": "4cf447de9104893191cacd44f8d6a26ccdc2ea3d575907332fd4844346e9191b",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/mc-gouv.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "MC quick pass"
+  },
+  {
+   "evidence_id": "D10-sm-consiglio",
+   "jurisdiction": "SM",
+   "url": "https://www.consigliograndeegenerale.sm/",
+   "authority": "Official site (www.consigliograndeegenerale.sm)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:29Z",
+   "http_status": 200,
+   "sha256": "9a9d8dacf73258d30849e85a9912d6cba1c49f8cd603b5a34131d3eeb6d9f52c",
+   "previous_sha256": "6cb96aa073a2e64599589cb1fe99a3499cec217bb25713ce9e6a75fe6e9d57fc",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/sm-consiglio.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "SM quick pass"
+  },
+  {
+   "evidence_id": "D10-se-trafikverket",
+   "jurisdiction": "SE",
+   "url": "https://www.trafikverket.se/",
+   "authority": "Official site (www.trafikverket.se)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:29Z",
+   "http_status": 200,
+   "sha256": "791683cfcb9959a750dd3a8c3f90b6a357023f4d66a7362ee8f2cdd773f2e2e2",
+   "previous_sha256": "c9b2f4049fcd128a280df05ee9de65c4d1a94add62576fa07f763910403443bb",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/se-trafikverket.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "SE quick pass"
+  },
+  {
+   "evidence_id": "D10-mc-legimonaco",
+   "jurisdiction": "MC",
+   "url": "https://www.legimonaco.mc/",
+   "authority": "Official site (www.legimonaco.mc)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:29Z",
+   "http_status": 200,
+   "sha256": "0bac0614e42a0be772324ff83b87159bbd1128501bc959481e5150db9fa71af5",
+   "previous_sha256": "1ffd2918ef7c7a8c0a303f5b578430d6a57e85bd08b668db84d3529bb15e19d7",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/mc-legimonaco.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "MC quick pass"
+  },
+  {
+   "evidence_id": "D10-md-asd",
+   "jurisdiction": "MD",
+   "url": "https://asd.md/",
+   "authority": "Official site (asd.md)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:29Z",
+   "http_status": 200,
+   "sha256": "108c3d68f19aacb08ec6d5be68f262f9845e8f61e8953a88e5c3995b2d49e89f",
+   "previous_sha256": "d5794d0335111821be36581c5ad2077d3ea17f2f5526189f45115900b472a392",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/md-asd.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "MD quick pass"
+  },
+  {
+   "evidence_id": "D10-ba-autoceste",
+   "jurisdiction": "BA",
+   "url": "https://www.autoceste.ba/",
+   "authority": "Official site (www.autoceste.ba)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:20Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "BA quick pass"
+  },
+  {
+   "evidence_id": "D10-rs-mup",
+   "jurisdiction": "RS",
+   "url": "https://www.mup.gov.rs/",
+   "authority": "Official site (www.mup.gov.rs)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:30Z",
+   "http_status": 200,
+   "sha256": "c702a18a49065c22d917fb6b4b1902b2c61388c1df55dbb12bcb6827a20bc571",
+   "previous_sha256": "0719ee0c742fe0ae3ba3ff25c36169ffffcbc0d1146c222396cac9397dc7e67b",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/rs-mup.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "RS quick pass"
+  },
+  {
+   "evidence_id": "D10-ge-roads",
+   "jurisdiction": "GE",
+   "url": "https://www.roads.gov.ge/",
+   "authority": "Official site (www.roads.gov.ge)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:26Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (56) CONNECT tunnel failed, response 502) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "GE quick pass"
+  },
+  {
+   "evidence_id": "D10-tr-egm",
+   "jurisdiction": "TR",
+   "url": "https://www.egm.gov.tr/",
+   "authority": "Official site (www.egm.gov.tr)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:30Z",
+   "http_status": 200,
+   "sha256": "90e61897a763ad77c94eb41c83666f99320fee4e57f5da10e0af31c795620d07",
+   "previous_sha256": "7a3b371c6e38313b7171a49cb8d6dd5ebf081dc2cdf41d5ace0edf8ed89117ca",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/tr-egm.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "TR"
+  },
+  {
+   "evidence_id": "D10-ba-msb",
+   "jurisdiction": "BA",
+   "url": "https://www.msb.gov.ba/",
+   "authority": "Official site (www.msb.gov.ba)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:33Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (60) SSL: no alternative certificate subject name matches target host name 'www.msb.gov.ba' More details here: htt) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "BA quick pass"
+  },
+  {
+   "evidence_id": "D10-mk-mvr",
+   "jurisdiction": "MK",
+   "url": "https://mvr.gov.mk/",
+   "authority": "Official site (mvr.gov.mk)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:30Z",
+   "http_status": 200,
+   "sha256": "c2af8e458cb7fdbb580a88a7b6b2e717fab59b29b6398b627fff2c9f7d392dd3",
+   "previous_sha256": "9d277ccdf263dc645307372e86c02971eb6cfc1ff9a7dcb5f7ec71ff1ff02482",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/mk-mvr.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "MK quick pass"
+  },
+  {
+   "evidence_id": "D10-se-transportstyrelsen",
+   "jurisdiction": "SE",
+   "url": "https://www.transportstyrelsen.se/",
+   "authority": "Official site (www.transportstyrelsen.se)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:30Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": "e9066e25875ffbe2d92bb9176e46b097d6719edc072b9358d43eecad64349dfb",
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "SE quick pass"
+  },
+  {
+   "evidence_id": "D10-tr-kgm",
+   "jurisdiction": "TR",
+   "url": "https://www.kgm.gov.tr/",
+   "authority": "Official site (www.kgm.gov.tr)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:31Z",
+   "http_status": 200,
+   "sha256": "588159dbaee172a867612431487b4bfc13ad1c27b1ba836d6611ec7a0631059a",
+   "previous_sha256": "e16fe2b99a12edf1a6039be182239f97b5d348005a835e419bc54f6a8cb6250f",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/tr-kgm.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "TR"
+  },
+  {
+   "evidence_id": "D10-rs-putevi",
+   "jurisdiction": "RS",
+   "url": "https://www.putevi-srbije.rs/",
+   "authority": "Official site (www.putevi-srbije.rs)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:31Z",
+   "http_status": 200,
+   "sha256": "3e64806883e041a80a4feb3e79ab7c429d5b354656d459f7e27f11dca5a398e3",
+   "previous_sha256": "b97f2ae98657122b94a1f80e7be6ae1305ad670c21adb966035b3e9b24c82ad1",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/rs-putevi.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "RS quick pass"
+  },
+  {
+   "evidence_id": "D10-az-e-qanun",
+   "jurisdiction": "AZ",
+   "url": "https://e-qanun.az/",
+   "authority": "Official site (e-qanun.az)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:33Z",
+   "http_status": 200,
+   "sha256": "8d3fefa51c6ecbeee2660a3a8c9a643ca9243c741841da1b6fd502db96301c07",
+   "previous_sha256": "8d3fefa51c6ecbeee2660a3a8c9a643ca9243c741841da1b6fd502db96301c07",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/az-e-qanun.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "AZ quick pass"
+  },
+  {
+   "evidence_id": "D10-bg-bta-1247240",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1247240-api-dnes-obhodniyat-marshrut-za-tezhkotovarni-avtomobili-nad-12-t-prez-prohoda-",
+   "authority": "БТА – official messages of Агенция \"Пътна инфраструктура\"",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 403,
+   "sha256": "790b46a3123148731292d6e29656c2d4e9bdaa2c866be6b8d0800fb3c1e755a0",
+   "previous_sha256": "02e84010a3694905241e07945a7174137ded240b5f43e3342697da2c61fd0693",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/bg-bta-1247240.html",
+   "finding": "HTTP 403 Cloudflare challenge page (\"Just a moment...\") – SOURCE_UNAVAILABLE; not bypassed. Content from 03.12 copy not re-confirmed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-tr-kgm-kisitlamalar",
+   "jurisdiction": "TR",
+   "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/KisitlamalarKanunlar.aspx",
+   "authority": "Karayolları Genel Müdürlüğü (KGM) – Otoyollar: Kısıtlamalar ve Yasaklamalar",
+   "role": "PRIMARY",
+   "document_version": "SharePoint page (sha differs due to dynamic tokens; text identical in substance)",
+   "retrieved_utc": "2026-12-10T05:50:32Z",
+   "http_status": 200,
+   "sha256": "2303152c3d4531fdc93441132ade227b067a85fcd350abdb3e7fa380be195367",
+   "previous_sha256": "fad3b85714f9c24f718d76418546e026cad7e88aa122d02d91d4f0a1e16a184d",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/tr-kgm-kisitlamalar.html",
+   "finding": "Same as 03.12: (6) ADR (tehlikeli madde) vehicles prohibited on motorway tunnel sections Abant–Kaynaşlı (O-4), Düziçi–Nurdağı, Cengizhan–Onur, Belevi–Söke, Eminlik–Pozantı Kuzey; (7) Yavuz Sultan Selim Bridge: special-load (Özel Yük) and chemical/dangerous goods vehicles need KGM permit by criteria; (8) Istanbul suspension bridges: 15 Temmuz Şehitler and Fatih Sultan Mehmet Bridges – no trucks (class 2 excl. all trucks and buses; only listed vehicle classes), YSS Bridge – all motor vehicle classes. No weekend/holiday HGV calendar ban stated.",
+   "applicability": "Istanbul Bosphorus crossings (O-1 15 Temmuz, O-2 FSM, O-7 YSS) and listed motorway tunnel sections; permanent."
+  },
+  {
+   "evidence_id": "D10-al-qbz",
+   "jurisdiction": "AL",
+   "url": "https://qbz.gov.al/",
+   "authority": "Official site (qbz.gov.al)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 200,
+   "sha256": "b651e1240c0b9fec23a0c57888c1a63d9a7c51b3e65efd46f8fdc77d31eda662",
+   "previous_sha256": "d1660390e42c38808a3b4ef4ee19af18e214205e6c92f9431827ed8b4738ed0f",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/al-qbz.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "AL quick pass"
+  },
+  {
+   "evidence_id": "D10-ba-sllist",
+   "jurisdiction": "BA",
+   "url": "https://www.sluzbenilist.ba/",
+   "authority": "Official site (www.sluzbenilist.ba)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 200,
+   "sha256": "0d5f9930c0e7c2e66837d938e0f358d227729b7e410422995d176b57cdc396eb",
+   "previous_sha256": "2b007fe5bb3be175d370c53f608f306a2630553106f208299c729b139eb7da43",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/ba-sllist.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "BA quick pass"
+  },
+  {
+   "evidence_id": "D10-ua-kmu",
+   "jurisdiction": "UA",
+   "url": "https://www.kmu.gov.ua/",
+   "authority": "Official site (www.kmu.gov.ua)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:33Z",
+   "http_status": 200,
+   "sha256": "207e885327ba403ba46f0e316a678ca7034acbcd5b0f02c79f8c9fca842f0959",
+   "previous_sha256": "440c7f4fc70195a7e43d4692f0b7aedf6512b2447e999c3307d8a88421a42aae",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/ua-kmu.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "UA quick pass"
+  },
+  {
+   "evidence_id": "D10-cy-rtd",
+   "jurisdiction": "CY",
+   "url": "https://www.mcw.gov.cy/mcw/rtd/rtd.nsf/home_gr/home_gr",
+   "authority": "Official site (www.mcw.gov.cy)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 404,
+   "sha256": "4949059194f094222ff95f6fa30216d7ce162c62c32a3e6dd6012d2e705e4269",
+   "previous_sha256": null,
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/cy-rtd.html",
+   "finding": "HTTP 404 – SOURCE_UNAVAILABLE at this URL.",
+   "applicability": "CY quick pass"
+  },
+  {
+   "evidence_id": "D10-mk-roads",
+   "jurisdiction": "MK",
+   "url": "https://www.roads.org.mk/",
+   "authority": "Official site (www.roads.org.mk)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:32Z",
+   "http_status": 200,
+   "sha256": "66ba010d62eeae1cc39b7035b902fede81b0e33e8b7a5b8c12190546e1225754",
+   "previous_sha256": "00e84df2ceb390ba016071f43dca5ceb86e4e1d9e6aa99ccf4954dfbc973023f",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/mk-roads.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "MK quick pass"
+  },
+  {
+   "evidence_id": "D10-ge-matsne",
+   "jurisdiction": "GE",
+   "url": "https://matsne.gov.ge/",
+   "authority": "Official site (matsne.gov.ge)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 200,
+   "sha256": "474793ec3eb9aa576e8f90f481ef646c16f0bce861d7768488434bb606ec365d",
+   "previous_sha256": "add78cb7113cb7fb04f29d2d10e17ca563bc1d4438968dbfae767130d449a57f",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/ge-matsne.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "GE quick pass"
+  },
+  {
+   "evidence_id": "D10-ge-police",
+   "jurisdiction": "GE",
+   "url": "https://police.ge/",
+   "authority": "Official site (police.ge)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:27Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "GE quick pass"
+  },
+  {
+   "evidence_id": "D10-cy-mcw",
+   "jurisdiction": "CY",
+   "url": "https://www.mcw.gov.cy/",
+   "authority": "Official site (www.mcw.gov.cy)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:26Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (52) Empty reply from server) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "CY quick pass"
+  },
+  {
+   "evidence_id": "D10-sm-gov",
+   "jurisdiction": "SM",
+   "url": "https://www.gov.sm/",
+   "authority": "Official site (www.gov.sm)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:30Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": "7fe2f662c4cf8532b0ab42a6ae1e0aee391df9ef2a877f240fb90078054b94f8",
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "SM quick pass"
+  },
+  {
+   "evidence_id": "D10-ru-rosavtodor",
+   "jurisdiction": "RU",
+   "url": "https://rosavtodor.gov.ru/",
+   "authority": "Official site (rosavtodor.gov.ru)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:50:32Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RU quick pass"
+  },
+  {
+   "evidence_id": "D10-me-sluzbeni-search",
+   "jurisdiction": "ME",
+   "url": "https://www.sluzbenilist.me/pretraga?q=zabrana+saobra%C4%87aja",
+   "authority": "Official site (www.sluzbenilist.me)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 404,
+   "sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+   "previous_sha256": "8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/me-sluzbeni-search.html",
+   "finding": "HTTP 404 – SOURCE_UNAVAILABLE at this URL.",
+   "applicability": "ME"
+  },
+  {
+   "evidence_id": "D10-me-amscg",
+   "jurisdiction": "ME",
+   "url": "https://www.amscg.org/",
+   "authority": "Official site (www.amscg.org)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 200,
+   "sha256": "7afa4b3f1c134d8ddb0f49f3945a15ef495a1565aac97b65b89e839a112c7e3e",
+   "previous_sha256": "251eda4a0f5aa150743310f7547f065fc30f177de41f340a9552fa439b2f09b5",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/me-amscg.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "ME"
+  },
+  {
+   "evidence_id": "D10-bg-api-home",
+   "jurisdiction": "BG",
+   "url": "https://www.api.bg/",
+   "authority": "Official site (www.api.bg)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-me-gov-nowww",
+   "jurisdiction": "ME",
+   "url": "https://gov.me/",
+   "authority": "Official site (gov.me)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "ME"
+  },
+  {
+   "evidence_id": "D10-me-gov",
+   "jurisdiction": "ME",
+   "url": "https://www.gov.me/",
+   "authority": "Official site (www.gov.me)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "ME"
+  },
+  {
+   "evidence_id": "D10-bg-api-nowww",
+   "jurisdiction": "BG",
+   "url": "https://api.bg/",
+   "authority": "Official site (api.bg)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-ro-cnadnr-nowww",
+   "jurisdiction": "RO",
+   "url": "https://cnadnr.ro/",
+   "authority": "Official site (cnadnr.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-ro-cnadnr",
+   "jurisdiction": "RO",
+   "url": "https://www.cnadnr.ro/",
+   "authority": "Official site (www.cnadnr.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-ro-mt",
+   "jurisdiction": "RO",
+   "url": "https://www.mt.ro/",
+   "authority": "Official site (www.mt.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-ro-cnadnr-http",
+   "jurisdiction": "RO",
+   "url": "http://www.cnadnr.ro/",
+   "authority": "Official site (www.cnadnr.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 503,
+   "sha256": "bf979f8e946d90de52c7c561b82ea1e5ae0f3fcf9b0fdb9a4370bca5b77d49de",
+   "previous_sha256": "bf979f8e946d90de52c7c561b82ea1e5ae0f3fcf9b0fdb9a4370bca5b77d49de",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/ro-cnadnr-http.html",
+   "finding": "HTTP 503 – SOURCE_UNAVAILABLE.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-me-gov-http",
+   "jurisdiction": "ME",
+   "url": "http://www.gov.me/",
+   "authority": "Official site (www.gov.me)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 503,
+   "sha256": "bf979f8e946d90de52c7c561b82ea1e5ae0f3fcf9b0fdb9a4370bca5b77d49de",
+   "previous_sha256": "bf979f8e946d90de52c7c561b82ea1e5ae0f3fcf9b0fdb9a4370bca5b77d49de",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/me-gov-http.html",
+   "finding": "HTTP 503 – SOURCE_UNAVAILABLE.",
+   "applicability": "ME"
+  },
+  {
+   "evidence_id": "D10-bg-api-http",
+   "jurisdiction": "BG",
+   "url": "http://www.api.bg/",
+   "authority": "Official site (www.api.bg)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 503,
+   "sha256": "bf979f8e946d90de52c7c561b82ea1e5ae0f3fcf9b0fdb9a4370bca5b77d49de",
+   "previous_sha256": "bf979f8e946d90de52c7c561b82ea1e5ae0f3fcf9b0fdb9a4370bca5b77d49de",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/bg-api-http.html",
+   "finding": "HTTP 503 – SOURCE_UNAVAILABLE.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-gr-fek-3769b-2017",
+   "jurisdiction": "GR",
+   "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2017/20170203769.pdf",
+   "authority": "Εθνικό Τυπογραφείο – ΦΕΚ Β΄ 3769/26.10.2017, ΔΝΣγ/οικ.70849/ΦΝ 393",
+   "role": "PRIMARY",
+   "document_version": "Official gazette PDF (304 pp.), signed 27.10.2017; sha256 unchanged vs 03.12",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 200,
+   "sha256": "a7390fd5f31a00efa6853b55f96bb4f2da1d3304302c07bcba9c59d5b28b0b6c",
+   "previous_sha256": "a7390fd5f31a00efa6853b55f96bb4f2da1d3304302c07bcba9c59d5b28b0b6c",
+   "hash_vs_previous": "SAME",
+   "local_file": "downloads/D/gr-fek-3769b-2017.pdf",
+   "finding": "Permanent >3.5t prohibition on roads parallel/alternative to motorways; unchanged. Section tables still not transcribed.",
+   "applicability": ">3.5t gross on listed parallel roads, all days/hours; exemptions Β΄ 1218/2017."
+  },
+  {
+   "evidence_id": "D10-ro-politia-home",
+   "jurisdiction": "RO",
+   "url": "https://www.politiaromana.ro/",
+   "authority": "Official site (www.politiaromana.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": null,
+   "finding": "No response (curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslce) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-ro-infotrafic-igpr",
+   "jurisdiction": "RO",
+   "url": "https://www.politiaromana.ro/ro/info-trafic",
+   "authority": "Official site (www.politiaromana.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslce) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-gr-astynomia-home",
+   "jurisdiction": "GR",
+   "url": "https://www.astynomia.gr/",
+   "authority": "Ελληνική Αστυνομία (astynomia.gr)",
+   "role": "PRIMARY",
+   "document_version": "home",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 403,
+   "sha256": "52d40136f85f3684ddeb8f12a13c05c899c77c14766514e9d08656b0f46a0367",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/gr-astynomia-home.html",
+   "finding": "HTTP 403 (access denied to automated client) – SOURCE_UNAVAILABLE; not bypassed.",
+   "applicability": "GR police announcements."
+  },
+  {
+   "evidence_id": "D10-gr-diavgeia-subj-2026h2-d10",
+   "jurisdiction": "GR",
+   "url": "https://diavgeia.gov.gr/opendata/search.json?subject=%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%BF%CF%8D%20%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD&from_issue_date=2026-07-01&to_issue_date=2026-12-10&size=50",
+   "authority": "Διαύγεια (diavgeia.gov.gr) OpenData API",
+   "role": "PRIMARY",
+   "document_version": "search.json subject query, issue dates 2026-07-01..2026-12-10",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 200,
+   "sha256": "be535c6df0faeb403c5831763bdc1f4eec2801a41a7331d507ef1c6db4bc71d1",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/gr-diavgeia-subj-2026h2-d10.json",
+   "finding": "0 decisions with subject \"περιορισμού κυκλοφορίας φορτηγών\" issued 01.07-10.12.2026: no new truck-restriction ΚΥΑ (incl. none for 2027) posted. Absence is not NO_BAN.",
+   "applicability": "GR national truck-restriction KYA search."
+  },
+  {
+   "evidence_id": "D10-me-policija",
+   "jurisdiction": "ME",
+   "url": "https://www.policija.me/",
+   "authority": "policija.me",
+   "role": "PRIMARY",
+   "document_version": "root",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 200,
+   "sha256": "804c60c7183ff950fc14027907bd83a81f6506374bac2b5ecf2581297ed767d7",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/me-policija.html",
+   "finding": "Returns Apache \"Index of /\" directory listing – no content; not an announcement source.",
+   "applicability": "ME"
+  },
+  {
+   "evidence_id": "D10-gr-diavgeia-xmas",
+   "jurisdiction": "GR",
+   "url": "https://diavgeia.gov.gr/opendata/search.json?subject=%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD&from_issue_date=2026-11-01&to_issue_date=2026-12-10&size=100",
+   "authority": "Διαύγεια OpenData API",
+   "role": "PRIMARY",
+   "document_version": "subject \"φορτηγών\", issue 2026-11-01..2026-12-10, first 100 of 1092",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 200,
+   "sha256": "c09c902bb5fcf0c4edecb0b7bb2d92bffe5d3cc1d5811b39d8fc556de65657e1",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/gr-diavgeia-xmas.json",
+   "finding": "Only circulation-fee/vehicle-procurement items among the first 100 hits; no traffic-restriction decision for Christmas 2026/2027 seen. Partial (100/1092) – not proof of absence.",
+   "applicability": "GR"
+  },
+  {
+   "evidence_id": "D10-tr-resmigazete",
+   "jurisdiction": "TR",
+   "url": "https://www.resmigazete.gov.tr/",
+   "authority": "Resmî Gazete",
+   "role": "PRIMARY",
+   "document_version": "home (10.12.2026 issue)",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 200,
+   "sha256": "3db8239a2e0d1ad9f5f727eefaa65098ce8b75628cab03605a8b913fce77e6d0",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/tr-resmigazete.html",
+   "finding": "Static home page; no HGV restriction item identified.",
+   "applicability": "TR"
+  },
+  {
+   "evidence_id": "D10-tr-kgm-trafik",
+   "jurisdiction": "TR",
+   "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Trafik/TrafikDuzenlemeleri.aspx",
+   "authority": "KGM",
+   "role": "PRIMARY",
+   "document_version": "guessed URL",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 404,
+   "sha256": "374fcffeb8bf606c9353040e62f12385bc5437106c48182192d96520a82ff4ff",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/tr-kgm-trafik.html",
+   "finding": "HTTP 404.",
+   "applicability": "TR"
+  },
+  {
+   "evidence_id": "D10-bg-gov-news",
+   "jurisdiction": "BG",
+   "url": "https://www.gov.bg/bg/prestsentar/novini",
+   "authority": "Министерски съвет – gov.bg",
+   "role": "PRIMARY",
+   "document_version": "news listing",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 200,
+   "sha256": "079980888d1bd219bb08b9d8ba22fc181f606c9c4306b819d26315750689d62f",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/bg-gov-news.html",
+   "finding": "No HGV restriction item found in static listing.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-gr-diavgeia-2027",
+   "jurisdiction": "GR",
+   "url": "https://diavgeia.gov.gr/opendata/search.json?subject=%CE%AD%CF%84%CE%BF%CF%85%CF%82%202027%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD&from_issue_date=2026-10-01&to_issue_date=2026-12-10&size=50",
+   "authority": "Διαύγεια OpenData API",
+   "role": "PRIMARY",
+   "document_version": "subject \"έτους 2027 φορτηγών\", 2026-10-01..2026-12-10",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 200,
+   "sha256": "7aabcad04dafa2128d536806de13418af10f87df70a30eaf0cb1b211e768a750",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/gr-diavgeia-2027.json",
+   "finding": "5 hits, all 2027 circulation fees – no 2027 truck-restriction KYA.",
+   "applicability": "GR 2027 KYA search."
+  },
+  {
+   "evidence_id": "D10-bg-mvr-traffic",
+   "jurisdiction": "BG",
+   "url": "https://www.mvr.bg/",
+   "authority": "МВР – mvr.bg",
+   "role": "PRIMARY",
+   "document_version": "home",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 200,
+   "sha256": "3add05e1808c5d0be8a887970e4bb21fba6ace2bdc873e23bc4bbd44faaccc0a",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/bg-mvr-traffic.html",
+   "finding": "No HGV restriction item found in static page.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-bg-mrrb-news",
+   "jurisdiction": "BG",
+   "url": "https://www.mrrb.bg/bg/novini/",
+   "authority": "Official site (www.mrrb.bg)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 404,
+   "sha256": "eff141b87aeae0de7efe7544791681f54f4f07a621d4663fed74146fd44f4add",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/bg-mrrb-news.html",
+   "finding": "HTTP 404 – SOURCE_UNAVAILABLE at this URL.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-gr-search-et-2026b",
+   "jurisdiction": "GR",
+   "url": "https://search.et.gr/el/search-legislation/?legislationCatalogues=2&selectYear=2026&textSearch=%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD%20%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%AD%CE%BD%CE%BD%CF%89%CE%BD",
+   "authority": "Official site (search.et.gr)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 200,
+   "sha256": "1b5230204aaa4b3b393082feea7d226b4e8f75ff95a59a3740e22422168ecc9f",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/gr-search-et-2026b.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "GR"
+  },
+  {
+   "evidence_id": "D10-tr-mevzuat",
+   "jurisdiction": "TR",
+   "url": "https://www.mevzuat.gov.tr/",
+   "authority": "mevzuat.gov.tr",
+   "role": "PRIMARY",
+   "document_version": "home",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 200,
+   "sha256": "0a4d487478bac02a71bb5162f767430a6d4a16e4b0b85497e48a4fc72377f7b0",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/tr-mevzuat.html",
+   "finding": "Legal database reachable; no targeted text retrieved.",
+   "applicability": "TR"
+  },
+  {
+   "evidence_id": "D10-me-gov2",
+   "jurisdiction": "ME",
+   "url": "https://www.gov.me/mup",
+   "authority": "Official site (www.gov.me)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "ME"
+  },
+  {
+   "evidence_id": "D10-bg-api-alt",
+   "jurisdiction": "BG",
+   "url": "https://www.api.bg/index.php/bg/",
+   "authority": "Official site (www.api.bg)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-ro-monitoruloficial",
+   "jurisdiction": "RO",
+   "url": "https://www.monitoruloficial.ro/",
+   "authority": "Official site (www.monitoruloficial.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-ro-mt-gov",
+   "jurisdiction": "RO",
+   "url": "https://www.mt.gov.ro/",
+   "authority": "Official site (www.mt.gov.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:52:31Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-bg-api-road-closures",
+   "jurisdiction": "BG",
+   "url": "https://traffic.api.bg/EsriBg.RIA.Public.WebApi/api/road-closures/newsletter",
+   "authority": "Агенция \"Пътна инфраструктура\" – traffic.api.bg public API",
+   "role": "PRIMARY",
+   "document_version": "EsriBg.RIA.Public.WebApi road-closures/newsletter",
+   "retrieved_utc": "2026-12-10T05:53:14Z",
+   "http_status": 403,
+   "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/bg-api-road-closures.json",
+   "finding": "HTTP 403 nginx – SOURCE_UNAVAILABLE; not bypassed.",
+   "applicability": "BG dynamic closures."
+  },
+  {
+   "evidence_id": "D10-bg-bta-en",
+   "jurisdiction": "BG",
+   "url": "https://www.bta.bg/en/news/bulgaria",
+   "authority": "БТА – official messages of Агенция \"Пътна инфраструктура\"",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 403,
+   "sha256": "70461ebd6ab85166d2318848f5603c1c821a9564459114d44228692fd2a44285",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/bg-bta-en.html",
+   "finding": "HTTP 403 Cloudflare challenge page (\"Just a moment...\") – SOURCE_UNAVAILABLE; not bypassed. Content from 03.12 copy not re-confirmed.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-ro-legis-h11",
+   "jurisdiction": "RO",
+   "url": "https://legislatie.just.ro/",
+   "authority": "Official site (legislatie.just.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NO_CONTENT",
+   "local_file": null,
+   "finding": "No response (curl: (52) Empty reply from server) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-ro-legis-search-h11",
+   "jurisdiction": "RO",
+   "url": "https://legislatie.just.ro/Public/RezultateCautare?titlu=restrictii%20circulatie&an=2026",
+   "authority": "Official site (legislatie.just.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": null,
+   "finding": "No response (curl: (52) Empty reply from server) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-me-sluzbenilist-propisi2",
+   "jurisdiction": "ME",
+   "url": "https://www.sluzbenilist.me/propisi?search=teretnih",
+   "authority": "Službeni list Crne Gore",
+   "role": "PRIMARY",
+   "document_version": "propisi search \"teretnih\"",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 200,
+   "sha256": "4e23a4cd6dd781f591223f1b23f6768302e7baf0a0a2cf1a6e85871cd9be7d05",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/me-sluzbenilist-propisi2.html",
+   "finding": "No regulation hit text extracted for teretna vozila in static result.",
+   "applicability": "ME"
+  },
+  {
+   "evidence_id": "D10-bg-dv",
+   "jurisdiction": "BG",
+   "url": "https://dv.parliament.bg/",
+   "authority": "Official site (dv.parliament.bg)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 200,
+   "sha256": "e7af3640c73335b735a5fdbac571501464cdde978b3ca35bf739d118dde82f5e",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/bg-dv.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-tr-kgm-duyuru",
+   "jurisdiction": "TR",
+   "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Duyurular/Duyurular.aspx",
+   "authority": "KGM",
+   "role": "PRIMARY",
+   "document_version": "guessed URL",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 404,
+   "sha256": "9ab5d8c93e69fd268fa51fef33c7affdb13f665292f7c9db5a5e9413a85f4940",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/tr-kgm-duyuru.html",
+   "finding": "HTTP 404.",
+   "applicability": "TR"
+  },
+  {
+   "evidence_id": "D10-ro-cestrin",
+   "jurisdiction": "RO",
+   "url": "https://www.cestrin.ro/",
+   "authority": "CNAIR – CESTRIN",
+   "role": "PRIMARY",
+   "document_version": "home",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 200,
+   "sha256": "1c2e9e4dfeac6728767658d8ce32b3aa50f554870e70869de663fc02230f7d2d",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/ro-cestrin.html",
+   "finding": "Home page links \"Restricții de circulație\".",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-tr-kgm-otoyol",
+   "jurisdiction": "TR",
+   "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/Otoyollar.aspx",
+   "authority": "KGM",
+   "role": "PRIMARY",
+   "document_version": "Otoyollar page",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 200,
+   "sha256": "c82b46a056142f1b838c2e59a9bfca687d63205b9922c4f94102a2887cd2ba94",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/tr-kgm-otoyol.html",
+   "finding": "Navigation only; links to Kısıtlamalar ve Yasaklamalar.",
+   "applicability": "TR"
+  },
+  {
+   "evidence_id": "D10-bg-mrrb-api",
+   "jurisdiction": "BG",
+   "url": "https://www.mrrb.bg/bg/agenciya-patna-infrastruktura/",
+   "authority": "Official site (www.mrrb.bg)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 404,
+   "sha256": "41546da536d56bd2e4f003def7c8768bc27f1a0688b3268419392ae2d0514e39",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/bg-mrrb-api.html",
+   "finding": "HTTP 404 – SOURCE_UNAVAILABLE at this URL.",
+   "applicability": "BG"
+  },
+  {
+   "evidence_id": "D10-tr-egm-trafik",
+   "jurisdiction": "TR",
+   "url": "https://www.trafik.gov.tr/",
+   "authority": "Emniyet Genel Müdürlüğü – Trafik Başkanlığı (trafik.gov.tr)",
+   "role": "PRIMARY",
+   "document_version": "home",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 200,
+   "sha256": "03cca785bc57ff823d7f756c341c5dbd2b7214e4ce374bb2767f21e7822a000b",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/tr-egm-trafik.html",
+   "finding": "No HGV holiday restriction announcement found in static page.",
+   "applicability": "TR"
+  },
+  {
+   "evidence_id": "D10-ro-mai",
+   "jurisdiction": "RO",
+   "url": "https://www.mai.gov.ro/",
+   "authority": "Official site (www.mai.gov.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 200,
+   "sha256": "ece31e045548de1ebccf04a3611bd09fd7bdb2e7c6fcd6050072e184479eada3",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/ro-mai.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-me-gov-saobracaj",
+   "jurisdiction": "ME",
+   "url": "https://www.gov.me/clanak/zabrana-saobracaja-teretnih-vozila",
+   "authority": "Official site (www.gov.me)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "ME"
+  },
+  {
+   "evidence_id": "D10-ro-gov",
+   "jurisdiction": "RO",
+   "url": "https://gov.ro/",
+   "authority": "Official site (gov.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-ro-cnair-restr",
+   "jurisdiction": "RO",
+   "url": "https://www.cnadnr.ro/ro/restrictii-de-circulatie",
+   "authority": "Official site (www.cnadnr.ro)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": null,
+   "finding": "No response (curl: (35) Recv failure: Connection reset by peer) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-ro-cestrin-restrictii",
+   "jurisdiction": "RO",
+   "url": "https://www.cestrin.ro/restrictii/",
+   "authority": "CNAIR – CESTRIN (Centrul de Studii Tehnice Rutiere şi Informatică), Restricții de circulație",
+   "role": "PRIMARY",
+   "document_version": "index page Dec 2026",
+   "retrieved_utc": "2026-12-10T05:53:39Z",
+   "http_status": 200,
+   "sha256": "d1d90139ae7765e89eb578131a1360884574372bcf057670ea34b8a50c32fd7b",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/ro-cestrin-restrictii.html",
+   "finding": "NEW accessible primary source: index of CNAIR restriction lists for national roads: (1) OG 43/1997 mass/dimension restrictions DECEMBER 2026; (2) temporary restrictions centralizer DECEMBER 2026; (3) total-mass restrictions NOVEMBER 2026; (4) permanent restrictions 2026.",
+   "applicability": "RO national roads/motorways (A, DN)."
+  },
+  {
+   "evidence_id": "D10-ro-cestrin-acte",
+   "jurisdiction": "RO",
+   "url": "https://www.cestrin.ro/acte%20normative.html",
+   "authority": "CNAIR – CESTRIN",
+   "role": "PRIMARY",
+   "document_version": "acte normative page",
+   "retrieved_utc": "2026-12-10T05:53:40Z",
+   "http_status": 200,
+   "sha256": "7413dca217d64266a18bddc665579826a026f04c0e696718242e1de03f7f692c",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/ro-cestrin-acte.html",
+   "finding": "Lists OG 15/2002, Ord. 1463/2018, 1836/2018 (toll) – no HGV calendar-ban order (Ord. 1249/132/2018 not linked).",
+   "applicability": "RO"
+  },
+  {
+   "evidence_id": "D10-ro-cestrin-og43-dec2026",
+   "jurisdiction": "RO",
+   "url": "https://www.cestrin.ro/restrictii/restrictii/2026/OG43/12%20Decembrie/Restrictii%20decembrie%202026_OG43.htm",
+   "authority": "CNAIR – CESTRIN",
+   "role": "PRIMARY",
+   "document_version": "\"Restrictiile de circulatie pentru mase si dimensiuni mai mici decat cele maxime admise ... pe luna DECEMBRIE 2026\"",
+   "retrieved_utc": "2026-12-10T05:53:45Z",
+   "http_status": 200,
+   "sha256": "e4b355ce1a4c6ad9bdb212c09e58a91c9b8f7e38261c3a5ac6125258e28acd8d",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/ro-cestrin-og43-dec2026.htm",
+   "finding": "193 entries of mass (tonaj 7.5–40 t), width (1.0–3.0 m) or closure restrictions by road/km with diversions, e.g. DN7C km 108-116+808 Transfăgărășan closed; DN7 km 207+830, 210+509, 215+041, 223+186 (Vâlcea) bridges tonaj 40 t; DN73C km 44+700-61+434 7.5 t; DN54 km 62/64 7.5 t; DN2 km 269+859 Cleja width 2.5 m (diversion DN2H/DN2E). No time-of-day/weekend/holiday prohibitions in this list.",
+   "applicability": "Vehicles above posted mass/width on listed A/DN sections, December 2026; relevant to weight_specific and exceptional transport (OG 43/1997)."
+  },
+  {
+   "evidence_id": "D10-ro-cestrin-temp-dec2026",
+   "jurisdiction": "RO",
+   "url": "https://www.cestrin.ro/restrictii/restrictii/2026/Centralizator/Temporare/12%20Decembrie/Centralizator%20decembrie%202026.htm",
+   "authority": "CNAIR – CESTRIN",
+   "role": "PRIMARY",
+   "document_version": "\"Centralizator restrictii de circulatie temporare ... DECEMBRIE 2026\"",
+   "retrieved_utc": "2026-12-10T05:53:45Z",
+   "http_status": 200,
+   "sha256": "fddccd14f38b77c0e28c76a181a4d02d9b84c759f38d8ca80cc288ba3ecab56b",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/ro-cestrin-temp-dec2026.htm",
+   "finding": "323 temporary restriction rows (works/weather/bridges): e.g. A3-SJ km 66+500-79+854 Nușfalău–Suplacu de Barcău closed (works); A2 km 143+125-148+315 Fetești Borcea bridge works tonaj/speed 50; DN1C km 15+035 Apahida 16 t & width 4.5 m; DN1R km 58+550-62 closed (weather); DN17D Cârlibaba closed; DN5 km 19+220 60 t; DN1 km 137+200-137+700 Azuga width 6.5 m. No weekend/holiday HGV calendar ban in list.",
+   "applicability": "Temporary infrastructure restrictions Dec 2026 on A/DN."
+  },
+  {
+   "evidence_id": "D10-ro-cestrin-masa-nov2026",
+   "jurisdiction": "RO",
+   "url": "https://www.cestrin.ro/restrictii/restrictii/2026/Centralizator/Masa%20maxima%20admisa/11%20Noiembrie/Centralizator%20restrictii%20privind%20masa%20totala%20noiembrie%202026.htm",
+   "authority": "CNAIR – CESTRIN",
+   "role": "PRIMARY",
+   "document_version": "\"Centralizator restrictii ... privind masa totala maxima admisa ... NOIEMBRIE 2026\" (December edition not yet posted)",
+   "retrieved_utc": "2026-12-10T05:53:45Z",
+   "http_status": 200,
+   "sha256": "2a6d4a2f691f4dfe580b3c7296d56ae4907b4ba021760351b58a4c621941d0b4",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/ro-cestrin-masa-nov2026.htm",
+   "finding": "Total-mass restriction list November 2026 (~558 rows incl. county sub-tables); December edition not listed on index on 10.12.",
+   "applicability": "RO weight-specific."
+  },
+  {
+   "evidence_id": "D10-ro-cestrin-perm-2026",
+   "jurisdiction": "RO",
+   "url": "https://www.cestrin.ro/restrictii/restrictii/2026/Centralizator/Permanente/Centralizator%202026.htm",
+   "authority": "CNAIR – CESTRIN",
+   "role": "PRIMARY",
+   "document_version": "\"Centralizator restricții de circulație permanente ... 2026\" (12 MB HTML)",
+   "retrieved_utc": "2026-12-10T05:53:45Z",
+   "http_status": 200,
+   "sha256": "bdb38fdd70c730373299da55e66dfed8e703bc1ee07eff8fbfe720660e5d3ea4",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/ro-cestrin-perm-2026.htm",
+   "finding": "Permanent restriction register 2026 downloaded; not transcribed in this review.",
+   "applicability": "RO permanent network restrictions."
+  },
+  {
+   "evidence_id": "D10-kz-adilet2",
+   "jurisdiction": "KZ",
+   "url": "https://adilet.zan.kz/rus",
+   "authority": "Official site (adilet.zan.kz)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:54:30Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": null,
+   "finding": "No response (curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslce) – SOURCE_UNAVAILABLE; TLS verification not disabled.",
+   "applicability": "KZ quick pass"
+  },
+  {
+   "evidence_id": "D10-sm-consiglio2",
+   "jurisdiction": "SM",
+   "url": "https://www.consigliograndeegenerale.sm/on-line/home.html",
+   "authority": "Official site (www.consigliograndeegenerale.sm)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:54:30Z",
+   "http_status": 200,
+   "sha256": "9a9d8dacf73258d30849e85a9912d6cba1c49f8cd603b5a34131d3eeb6d9f52c",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/sm-consiglio2.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "SM quick pass"
+  },
+  {
+   "evidence_id": "D10-no-lovdata-trafikkregler",
+   "jurisdiction": "NO",
+   "url": "https://lovdata.no/dokument/SF/forskrift/1986-03-21-747",
+   "authority": "Lovdata – Trafikkregler (FOR-1986-03-21-747)",
+   "role": "PRIMARY",
+   "document_version": "consolidated regulation page",
+   "retrieved_utc": "2026-12-10T05:54:30Z",
+   "http_status": 200,
+   "sha256": "e151b58b89536099a42b4f09207309ed08fe0367251951125abf77fa498eb95a",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/no-lovdata-trafikkregler.html",
+   "finding": "Regulation retrieved; not reviewed for HGV calendar bans. No conclusion drawn.",
+   "applicability": "NO"
+  },
+  {
+   "evidence_id": "D10-al-qbz2",
+   "jurisdiction": "AL",
+   "url": "https://qbz.gov.al/share",
+   "authority": "Official site (qbz.gov.al)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:54:30Z",
+   "http_status": 200,
+   "sha256": "b651e1240c0b9fec23a0c57888c1a63d9a7c51b3e65efd46f8fdc77d31eda662",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/al-qbz2.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "AL quick pass"
+  },
+  {
+   "evidence_id": "D10-ru-pravo2",
+   "jurisdiction": "RU",
+   "url": "http://publication.pravo.gov.ru/search?q=%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%B2%D1%8B%D1%85",
+   "authority": "Official site (publication.pravo.gov.ru)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:54:30Z",
+   "http_status": 200,
+   "sha256": "eaa7518e0e00762d0eaa822fba7c5783e4544848aa470acce96cb71204a909cd",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/ru-pravo2.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "RU quick pass"
+  },
+  {
+   "evidence_id": "D10-se-riksdagen-trafikfo",
+   "jurisdiction": "SE",
+   "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/",
+   "authority": "Sveriges riksdag – Trafikförordning (1998:1276)",
+   "role": "PRIMARY",
+   "document_version": "SFS consolidated text page",
+   "retrieved_utc": "2026-12-10T05:54:30Z",
+   "http_status": 200,
+   "sha256": "aaa5ae7566d966b03d810e1d7bd9a1dd1348682dd582b0d62f5997f0c9968645",
+   "previous_sha256": null,
+   "hash_vs_previous": "NEW_URL",
+   "local_file": "downloads/D/se-riksdagen-trafikfo.html",
+   "finding": "Statute text retrieved; not reviewed section-by-section for HGV calendar bans. No conclusion drawn.",
+   "applicability": "SE"
+  },
+  {
+   "evidence_id": "D10-gr-et-fek-912b-portal",
+   "jurisdiction": "GR",
+   "url": "https://www.et.gr/",
+   "authority": "Official site (www.et.gr)",
+   "role": "PRIMARY",
+   "document_version": "home/landing page",
+   "retrieved_utc": "2026-12-10T05:54:30Z",
+   "http_status": 200,
+   "sha256": "52a6bf56000c5f02b2e5b60e776dc981b22f4a763f1fdd3bca1472cfd6d1ee66",
+   "previous_sha256": "af875c4085dfecae5a7f77fd4b71942bd4d596422b3deea8874140be060d099c",
+   "hash_vs_previous": "DIFFERENT",
+   "local_file": "downloads/D/gr-et-fek-912b-portal.html",
+   "finding": "Reachable; no page text retrieved states an HGV weekend/holiday/seasonal ban or proves absence. Quick pass only.",
+   "applicability": "GR"
+  }
+ ],
+ "findings": [
+  {
+   "jurisdiction": "GR",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "ΦΕΚ Β΄912/2026 re-downloaded, sha256 31404788…150b3 identical to 19.11 and 03.12. B8(a)-(c): Thu 24.12.2026 16:00-22:00 (Ch. A1 outbound), Sun 27.12.2026 15:00-22:00 (Ch. A2 return), Thu 31.12.2026 15:00-21:00 (A1); goods vehicles >3.5t. Matches registry.",
+   "evidence_ids": [
+    "D10-gr-fek-912b-2026"
+   ],
+   "encoded_in_registry": "yes: gr-christmas-eve-outbound-2026, gr-christmas-return-2026, gr-new-year-eve-outbound-2026"
+  },
+  {
+   "jurisdiction": "GR",
+   "month": "2027-01",
+   "type": "NO_CHANGE",
+   "summary": "B8(d)-(f): Fri 01.01.2027 16:00-22:00 (A1), Sun 03.01.2027 15:00-21:00 (A2), Wed 06.01.2027 15:00-21:00 (A2), >3.5t – hash-identical instrument; registry now carries them (window to 2027-02-28). Weekdays verified with Python.",
+   "evidence_ids": [
+    "D10-gr-fek-912b-2026"
+   ],
+   "encoded_in_registry": "yes: gr-new-year-day-outbound-2027, gr-new-year-return-2027-01-03, gr-epiphany-return-2027-01-06"
+  },
+  {
+   "jurisdiction": "GR",
+   "month": "2027-01..2027-12",
+   "type": "AWAITING_PUBLICATION",
+   "summary": "No new truck-restriction ΚΥΑ for Christmas/New Year 2026-27 or for year 2027 on Diavgeia (subject query 01.07-10.12.2026: 0; \"έτους 2027 φορτηγών\": only circulation-fee items). 2025 ΚΥΑ issued 20.01.2025, 2026 ΚΥΑ 17.02.2026 – 2027 instrument expected Jan/Feb 2027. Feb–Dec 2027 (incl. Orthodox Easter 02.05.2027, 15 Aug, summer weekends) cannot be encoded. Absence ≠ NO_BAN.",
+   "evidence_ids": [
+    "D10-gr-diavgeia-subj-2026h2-d10",
+    "D10-gr-diavgeia-2027",
+    "D10-gr-diavgeia-xmas"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "GR",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Permanent >3.5t ban on roads parallel/alternative to motorways (ΦΕΚ Β΄3769/2017) and exemptions (Β΄1218/2017): both PDFs hash-identical to 03.12. Section tables still not encoded (coverage_failure remains).",
+   "evidence_ids": [
+    "D10-gr-fek-3769b-2017",
+    "D10-gr-fek-1218b-2017"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "GR",
+   "month": "2026-12",
+   "type": "SOURCE_FAILURE",
+   "summary": "astynomia.gr HTTP 403 (no access to police announcements of local suspension/extension under art.1(3)); yme.gov.gr truck page still only offers 2022 measures (stale).",
+   "evidence_ids": [
+    "D10-gr-astynomia-home",
+    "D10-gr-yme-fortiga"
+   ],
+   "encoded_in_registry": "n/a"
+  },
+  {
+   "jurisdiction": "BG",
+   "month": "2026-12",
+   "type": "SOURCE_FAILURE",
+   "summary": "All BTA official-message pages (incl. API releases 1255826, 1256721, 1259031, 1251031, 1256500, 1247240, 1005565 draft) now return HTTP 403 Cloudflare challenge; api.bg connection reset/503; traffic.api.bg public API 403. Not bypassed. Final 2026 holiday order (draft: Wed 23.12 14:00-20:00 & Thu 24.12 09:00-14:00 outbound from Sofia, Mon 28.12 12:00-20:00 towards Sofia, >12t, AM Trakia/Hemus/Struma, I-1 Simitli-Kresna) still NOT verified – registry must not encode draft.",
+   "evidence_ids": [
+    "D10-bg-bta-om",
+    "D10-bg-api-draft2026",
+    "D10-bg-api-home",
+    "D10-bg-api-road-closures"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "BG",
+   "month": "2026-12",
+   "type": "UNKNOWN",
+   "summary": "III-801 Vakarel–Belitsa–Panagyurishte km 0-22 trailer/semi-trailer ban until 30.04.2027 (API via BTA 27.11.2026) could not be re-retrieved (403); status unchanged as far as known, not re-confirmed. Weather-triggered >12t bans remain dynamic.",
+   "evidence_ids": [
+    "D10-bg-bta-1255826",
+    "D10-bg-bta-1256721",
+    "D10-bg-bta-1259031"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "BG",
+   "month": "2027-01..2027-12",
+   "type": "AWAITING_PUBLICATION",
+   "summary": "No 2027 API annual holiday order found (sources unavailable). Orthodox Easter 02.05.2027 (Fri 30.04 / Mon 03.05 pattern) and other 2027 holidays cannot be encoded.",
+   "evidence_ids": [
+    "D10-bg-bta-om",
+    "D10-bg-gov-news"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "RO",
+   "month": "2026-12",
+   "type": "SOURCE_VERSION",
+   "summary": "NEW accessible PRIMARY source: CNAIR restriction lists via CESTRIN (www.cestrin.ro/restrictii/). December 2026 OG 43/1997 list: 193 mass/width/closure entries (e.g. DN7C km 108+000-116+808 Transfăgărășan closed; DN7 km 207+830/210+509/215+041/223+186 Vâlcea bridges max 40 t; DN73C km 44+700-61+434 7.5 t; DN54 km 62+093 & 64+000 Islaz 7.5 t; DN2 km 269+859 Cleja width 2.5 m via DN2H/DN2E). Temporary list Dec 2026: 323 rows (e.g. A3-SJ km 66+500-79+854 closed; A2 km 143+125-148+315 Borcea bridge works; DN1C km 15+035 Apahida 16 t/4.5 m; DN1 km 137+200-137+700 Azuga width 6.5 m; DN5 km 19+220 60 t). These are infrastructure mass/dimension restrictions, not weekend/holiday HGV bans. Not encoded in registry.",
+   "evidence_ids": [
+    "D10-ro-cestrin-restrictii",
+    "D10-ro-cestrin-og43-dec2026",
+    "D10-ro-cestrin-temp-dec2026",
+    "D10-ro-cestrin-masa-nov2026",
+    "D10-ro-cestrin-perm-2026"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "RO",
+   "month": "2026-12",
+   "type": "SOURCE_FAILURE",
+   "summary": "Holiday/weekend HGV orders (CNAIR press releases, Ord. MT/MAI 1249/132/2018) still not retrievable: cnadnr.ro (reset/503, /ro/restrictii-de-circulatie reset), legislatie.just.ro (HTTP/2 protocol error; HTTP/1.1 empty reply), mt.ro & mt.gov.ro reset, monitoruloficial.ro reset, gov.ro reset, politiaromana.ro TLS chain not verifiable (not bypassed). DN7 Valea Oltului events remain secondary-only.",
+   "evidence_ids": [
+    "D10-ro-cnadnr",
+    "D10-ro-legis-h11",
+    "D10-ro-mt",
+    "D10-ro-politia-home"
+   ],
+   "encoded_in_registry": "n/a"
+  },
+  {
+   "jurisdiction": "ME",
+   "month": "2026-12",
+   "type": "SOURCE_FAILURE",
+   "summary": "gov.me (incl. /mup) connection reset; policija.me returns empty directory index; Službeni list searches yield no HGV naredba. Summer 2026 rules expired (registry consistent). Winter/holiday regime UNKNOWN.",
+   "evidence_ids": [
+    "D10-me-gov",
+    "D10-me-gov2",
+    "D10-me-policija",
+    "D10-me-sluzbenilist-propisi2"
+   ],
+   "encoded_in_registry": "partly (expired summer rules)"
+  },
+  {
+   "jurisdiction": "TR",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "KGM \"Kısıtlamalar ve Yasaklamalar\" text unchanged in substance: trucks excluded from 15 Temmuz Şehitler and Fatih Sultan Mehmet bridges (Istanbul, O-1/O-2); Yavuz Sultan Selim Bridge (O-7/KMO) open to all classes, special-load & dangerous-goods vehicles by KGM permit; ADR banned on motorway tunnel sections Abant–Kaynaşlı (O-4), Düziçi–Nurdağı, Cengizhan–Onur, Belevi–Söke, Eminlik–Pozantı Kuzey. No weekend/holiday HGV ban stated. Bayram (Ramazan ~Mar 2027, Kurban ~May 2027) measures UNKNOWN.",
+   "evidence_ids": [
+    "D10-tr-kgm-kisitlamalar"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "AL",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 4 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-al-infrastruktura",
+    "D10-al-arrsh",
+    "D10-al-qbz",
+    "D10-al-qbz2"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "AD",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-ad-mobilitat",
+    "D10-ad-govern"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "AM",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-am-mtad",
+    "D10-am-police"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "AZ",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 3 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-az-aayda",
+    "D10-az-mincom",
+    "D10-az-e-qanun"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "BY",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-by-pravo",
+    "D10-by-mintrans"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "BA",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 1 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-ba-mkt",
+    "D10-ba-autoceste",
+    "D10-ba-msb",
+    "D10-ba-sllist"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "CY",
+   "month": "2026-12..2027-12",
+   "type": "SOURCE_FAILURE",
+   "summary": "Quick pass only. All attempted official sources failed. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-cy-police",
+    "D10-cy-rtd",
+    "D10-cy-mcw"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "DK",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-dk-retsinfo",
+    "D10-dk-vejdirektoratet"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "EE",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-ee-transpordiamet",
+    "D10-ee-riigiteataja"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "FI",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-fi-finlex",
+    "D10-fi-traficom"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "GE",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 1 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-ge-roads",
+    "D10-ge-matsne",
+    "D10-ge-police"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "IS",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 1 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-is-vegagerdin"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "IE",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 1 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-ie-rsa",
+    "D10-ie-gov-transport"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "KZ",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 1 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way. Scope: approved corridor motorways/main roads only.",
+   "evidence_ids": [
+    "D10-kz-adilet",
+    "D10-kz-gov",
+    "D10-kz-adilet2"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "XK",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-xk-mmphi",
+    "D10-xk-gzk"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "LV",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-lv-likumi",
+    "D10-lv-lvceli"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "LT",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 1 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-lt-etar",
+    "D10-lt-vialietuva"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "MT",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 1 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-mt-transport",
+    "D10-mt-legislation"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "MD",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 1 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-md-legis",
+    "D10-md-asd"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "MC",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-mc-gouv",
+    "D10-mc-legimonaco"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "MK",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-mk-mvr",
+    "D10-mk-roads"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "NO",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 3 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-no-lovdata",
+    "D10-no-vegvesen",
+    "D10-no-lovdata-trafikkregler"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "RU",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way. Scope: approved corridor motorways/main roads only.",
+   "evidence_ids": [
+    "D10-ru-pravo",
+    "D10-ru-rosavtodor",
+    "D10-ru-pravo2"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "SM",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-sm-consiglio",
+    "D10-sm-gov",
+    "D10-sm-consiglio2"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "RS",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-rs-mup",
+    "D10-rs-putevi"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "SE",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-se-trafikverket",
+    "D10-se-transportstyrelsen",
+    "D10-se-riksdagen-trafikfo"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "UA",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Quick pass only. 2 official source(s) reachable, but no retrieved primary text states or excludes an HGV weekend/holiday/seasonal ban. Status stays UNKNOWN; nothing proven either way.",
+   "evidence_ids": [
+    "D10-ua-ukravtodor",
+    "D10-ua-rada",
+    "D10-ua-kmu"
+   ],
+   "encoded_in_registry": "no"
+  }
+ ],
+ "month_status": {
+  "GR": {
+   "2026-12": "VERIFIED_NO_CHANGE – ΦΕΚ Β΄912/2026 B8(a)-(c) 24/27/31 Dec >3.5t (hash identical) + permanent Β΄3769/2017 network ban (tables not encoded)",
+   "2027-01": "VERIFIED_NO_CHANGE for 1, 3, 6 Jan (ΦΕΚ Β΄912/2026 B8(d)-(f), now in registry); all other January dates AWAITING_PUBLICATION (2027 ΚΥΑ not on Diavgeia by 10.12.2026); Β΄3769/2017 permanent",
+   "2027-02": "AWAITING_PUBLICATION – annual 2027 ΚΥΑ not published (Diavgeia 0 hits to 10.12.2026); permanent Β΄3769/2017 network ban RECURRING_LAW_PROMULGATED (tables not encoded)",
+   "2027-03": "AWAITING_PUBLICATION – annual 2027 ΚΥΑ not published (Diavgeia 0 hits to 10.12.2026); permanent Β΄3769/2017 network ban RECURRING_LAW_PROMULGATED (tables not encoded)",
+   "2027-04": "AWAITING_PUBLICATION – annual 2027 ΚΥΑ not published (Diavgeia 0 hits to 10.12.2026); permanent Β΄3769/2017 network ban RECURRING_LAW_PROMULGATED (tables not encoded)",
+   "2027-05": "AWAITING_PUBLICATION – annual 2027 ΚΥΑ not published (Diavgeia 0 hits to 10.12.2026); permanent Β΄3769/2017 network ban RECURRING_LAW_PROMULGATED (tables not encoded)",
+   "2027-06": "AWAITING_PUBLICATION – annual 2027 ΚΥΑ not published (Diavgeia 0 hits to 10.12.2026); permanent Β΄3769/2017 network ban RECURRING_LAW_PROMULGATED (tables not encoded)",
+   "2027-07": "AWAITING_PUBLICATION – annual 2027 ΚΥΑ not published (Diavgeia 0 hits to 10.12.2026); permanent Β΄3769/2017 network ban RECURRING_LAW_PROMULGATED (tables not encoded)",
+   "2027-08": "AWAITING_PUBLICATION – annual 2027 ΚΥΑ not published (Diavgeia 0 hits to 10.12.2026); permanent Β΄3769/2017 network ban RECURRING_LAW_PROMULGATED (tables not encoded)",
+   "2027-09": "AWAITING_PUBLICATION – annual 2027 ΚΥΑ not published (Diavgeia 0 hits to 10.12.2026); permanent Β΄3769/2017 network ban RECURRING_LAW_PROMULGATED (tables not encoded)",
+   "2027-10": "AWAITING_PUBLICATION – annual 2027 ΚΥΑ not published (Diavgeia 0 hits to 10.12.2026); permanent Β΄3769/2017 network ban RECURRING_LAW_PROMULGATED (tables not encoded)",
+   "2027-11": "AWAITING_PUBLICATION – annual 2027 ΚΥΑ not published (Diavgeia 0 hits to 10.12.2026); permanent Β΄3769/2017 network ban RECURRING_LAW_PROMULGATED (tables not encoded)",
+   "2027-12": "AWAITING_PUBLICATION – annual 2027 ΚΥΑ not published (Diavgeia 0 hits to 10.12.2026); permanent Β΄3769/2017 network ban RECURRING_LAW_PROMULGATED (tables not encoded)"
+  },
+  "BG": {
+   "2026-12": "SOURCE_UNAVAILABLE – final 2026 API holiday order (draft: 23.12 14-20, 24.12 09-14, 28.12 12-20, >12t) still not retrieved; BTA now Cloudflare 403, api.bg reset; III-801 trailer ban (to 30.04.2027) per 27.11 BTA copy not re-confirmed this week",
+   "2027-01": "AWAITING_PUBLICATION (no 2027 API order found; sources unavailable); III-801 trailer ban continues per 27.11 notice (not re-confirmed); weather bans dynamic; Topli Dol works frozen to 11.01.2027 (03.12 evidence)",
+   "2027-02": "AWAITING_PUBLICATION – annual API holiday order 2027 not published/retrievable",
+   "2027-03": "AWAITING_PUBLICATION – annual API holiday order 2027 not published/retrievable",
+   "2027-04": "AWAITING_PUBLICATION; III-801 trailer ban ends 30.04.2027 (per 27.11 notice); Orthodox Easter 02.05.2027 order not published",
+   "2027-05": "AWAITING_PUBLICATION (Orthodox Easter 02.05.2027, 01.05, 06.05, 24.05 orders not published)",
+   "2027-06": "AWAITING_PUBLICATION – annual API holiday order 2027 not published/retrievable",
+   "2027-07": "AWAITING_PUBLICATION – annual API holiday order 2027 not published/retrievable",
+   "2027-08": "AWAITING_PUBLICATION – annual API holiday order 2027 not published/retrievable",
+   "2027-09": "AWAITING_PUBLICATION – annual API holiday order 2027 not published/retrievable",
+   "2027-10": "AWAITING_PUBLICATION – annual API holiday order 2027 not published/retrievable",
+   "2027-11": "AWAITING_PUBLICATION – annual API holiday order 2027 not published/retrievable",
+   "2027-12": "AWAITING_PUBLICATION – annual API holiday order 2027 not published/retrievable"
+  },
+  "RO": {
+   "2026-12": "PARTIAL – CNAIR/CESTRIN December 2026 mass/dimension (193) and temporary (323) restriction lists PRIMARY retrieved (weight/width/closures, no calendar ban); holiday/weekend HGV orders (DN1/DN7 etc.) SOURCE_UNAVAILABLE (cnadnr.ro, legislatie.just.ro, mt.ro, politiaromana.ro unreachable)",
+   "2027-01": "SOURCE_UNAVAILABLE for holiday/ad-hoc orders; monthly CNAIR lists for January 2027 AWAITING_PUBLICATION (published monthly)",
+   "2027-02": "UNKNOWN – CNAIR holiday orders are ad hoc; monthly lists not yet published; legislatie.just.ro unreachable",
+   "2027-03": "UNKNOWN – CNAIR holiday orders are ad hoc; monthly lists not yet published; legislatie.just.ro unreachable",
+   "2027-04": "UNKNOWN – CNAIR holiday orders are ad hoc; monthly lists not yet published; legislatie.just.ro unreachable",
+   "2027-05": "UNKNOWN – CNAIR holiday orders are ad hoc; monthly lists not yet published; legislatie.just.ro unreachable",
+   "2027-06": "UNKNOWN – CNAIR holiday orders are ad hoc; monthly lists not yet published; legislatie.just.ro unreachable",
+   "2027-07": "UNKNOWN – CNAIR holiday orders are ad hoc; monthly lists not yet published; legislatie.just.ro unreachable",
+   "2027-08": "UNKNOWN – CNAIR holiday orders are ad hoc; monthly lists not yet published; legislatie.just.ro unreachable",
+   "2027-09": "UNKNOWN – CNAIR holiday orders are ad hoc; monthly lists not yet published; legislatie.just.ro unreachable",
+   "2027-10": "UNKNOWN – CNAIR holiday orders are ad hoc; monthly lists not yet published; legislatie.just.ro unreachable",
+   "2027-11": "UNKNOWN – CNAIR holiday orders are ad hoc; monthly lists not yet published; legislatie.just.ro unreachable",
+   "2027-12": "UNKNOWN – CNAIR holiday orders are ad hoc; monthly lists not yet published; legislatie.just.ro unreachable"
+  },
+  "ME": {
+   "2026-12": "SOURCE_UNAVAILABLE (gov.me reset; policija.me directory listing only)",
+   "2027-01": "SOURCE_UNAVAILABLE",
+   "2027-02": "UNKNOWN – statutory regime not reviewed; gov.me unreachable",
+   "2027-03": "UNKNOWN – statutory regime not reviewed; gov.me unreachable",
+   "2027-04": "UNKNOWN – statutory regime not reviewed; gov.me unreachable",
+   "2027-05": "UNKNOWN – statutory regime not reviewed; gov.me unreachable",
+   "2027-06": "AWAITING_PUBLICATION – 2027 summer police order (2026 order issued May/June 2026)",
+   "2027-07": "AWAITING_PUBLICATION – 2027 summer order",
+   "2027-08": "AWAITING_PUBLICATION – 2027 summer order",
+   "2027-09": "AWAITING_PUBLICATION – 2027 summer order",
+   "2027-10": "AWAITING_PUBLICATION – 2027 summer order (R1 rule ran to 15.10 in 2026)",
+   "2027-11": "UNKNOWN – statutory regime not reviewed; gov.me unreachable",
+   "2027-12": "UNKNOWN – statutory regime not reviewed; gov.me unreachable"
+  },
+  "TR": {
+   "2026-12": "UNKNOWN – permanent KGM Istanbul bridge truck exclusion & ADR tunnel bans re-confirmed (NO_CHANGE); no weekend/holiday HGV ban stated; full scope not verified",
+   "2027-01": "UNKNOWN – permanent KGM corridor restrictions continue; no calendar ban instrument found",
+   "2027-02": "UNKNOWN – permanent KGM corridor restrictions continue; no calendar ban instrument found",
+   "2027-03": "UNKNOWN – Ramazan Bayramı 2027 measures (if any) AWAITING_PUBLICATION; permanent KGM restrictions continue",
+   "2027-04": "UNKNOWN – permanent KGM corridor restrictions continue; no calendar ban instrument found",
+   "2027-05": "UNKNOWN – Kurban Bayramı 2027 measures (if any) AWAITING_PUBLICATION; permanent KGM restrictions continue",
+   "2027-06": "UNKNOWN – permanent KGM corridor restrictions continue; no calendar ban instrument found",
+   "2027-07": "UNKNOWN – permanent KGM corridor restrictions continue; no calendar ban instrument found",
+   "2027-08": "UNKNOWN – permanent KGM corridor restrictions continue; no calendar ban instrument found",
+   "2027-09": "UNKNOWN – permanent KGM corridor restrictions continue; no calendar ban instrument found",
+   "2027-10": "UNKNOWN – permanent KGM corridor restrictions continue; no calendar ban instrument found",
+   "2027-11": "UNKNOWN – permanent KGM corridor restrictions continue; no calendar ban instrument found",
+   "2027-12": "UNKNOWN – permanent KGM corridor restrictions continue; no calendar ban instrument found"
+  },
+  "AL": {
+   "2026-12": "SOURCE_UNAVAILABLE",
+   "2027-01": "SOURCE_UNAVAILABLE",
+   "2027-02": "SOURCE_UNAVAILABLE",
+   "2027-03": "SOURCE_UNAVAILABLE",
+   "2027-04": "SOURCE_UNAVAILABLE",
+   "2027-05": "SOURCE_UNAVAILABLE",
+   "2027-06": "SOURCE_UNAVAILABLE",
+   "2027-07": "SOURCE_UNAVAILABLE",
+   "2027-08": "SOURCE_UNAVAILABLE",
+   "2027-09": "SOURCE_UNAVAILABLE",
+   "2027-10": "SOURCE_UNAVAILABLE",
+   "2027-11": "SOURCE_UNAVAILABLE",
+   "2027-12": "SOURCE_UNAVAILABLE"
+  },
+  "AD": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "AM": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "AZ": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "BY": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "BA": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "CY": {
+   "2026-12": "SOURCE_UNAVAILABLE",
+   "2027-01": "SOURCE_UNAVAILABLE",
+   "2027-02": "SOURCE_UNAVAILABLE",
+   "2027-03": "SOURCE_UNAVAILABLE",
+   "2027-04": "SOURCE_UNAVAILABLE",
+   "2027-05": "SOURCE_UNAVAILABLE",
+   "2027-06": "SOURCE_UNAVAILABLE",
+   "2027-07": "SOURCE_UNAVAILABLE",
+   "2027-08": "SOURCE_UNAVAILABLE",
+   "2027-09": "SOURCE_UNAVAILABLE",
+   "2027-10": "SOURCE_UNAVAILABLE",
+   "2027-11": "SOURCE_UNAVAILABLE",
+   "2027-12": "SOURCE_UNAVAILABLE"
+  },
+  "DK": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "EE": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "FI": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "GE": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "IS": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "IE": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "KZ": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "XK": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "LV": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "LT": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "MT": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "MD": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "MC": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "MK": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "NO": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "RU": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "SM": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "RS": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "SE": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  },
+  "UA": {
+   "2026-12": "UNKNOWN",
+   "2027-01": "UNKNOWN",
+   "2027-02": "UNKNOWN",
+   "2027-03": "UNKNOWN",
+   "2027-04": "UNKNOWN",
+   "2027-05": "UNKNOWN",
+   "2027-06": "UNKNOWN",
+   "2027-07": "UNKNOWN",
+   "2027-08": "UNKNOWN",
+   "2027-09": "UNKNOWN",
+   "2027-10": "UNKNOWN",
+   "2027-11": "UNKNOWN",
+   "2027-12": "UNKNOWN"
+  }
+ },
+ "scope_checks": {
+  "GR": {
+   "weekend": {
+    "status": "UNVERIFIED",
+    "evidence_ids": [
+     "D10-gr-fek-912b-2026"
+    ],
+    "note": "2026 weekend dates in 912/2026 are past; 2027 KYA awaiting"
+   },
+   "holidays": {
+    "status": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "D10-gr-fek-912b-2026"
+    ],
+    "note": "to 06.01.2027 only"
+   },
+   "holiday_eves": {
+    "status": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "D10-gr-fek-912b-2026"
+    ],
+    "note": "24.12, 31.12"
+   },
+   "seasonal": {
+    "status": "UNVERIFIED",
+    "evidence_ids": [
+     "D10-gr-diavgeia-2027"
+    ],
+    "note": "2027 KYA not published"
+   },
+   "summer_winter": {
+    "status": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": ""
+   },
+   "regional": {
+    "status": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "D10-gr-fek-912b-2026"
+    ],
+    "note": "Chapter A1/A2 segments; Thessaloniki/EO18 regional items past"
+   },
+   "corridors": {
+    "status": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "D10-gr-fek-912b-2026",
+     "D10-gr-fek-3769b-2017"
+    ],
+    "note": "3769/2017 tables not encoded"
+   },
+   "directional": {
+    "status": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "D10-gr-fek-912b-2026"
+    ],
+    "note": "A1 outbound / A2 return"
+   },
+   "night": {
+    "status": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": ""
+   },
+   "weight_specific": {
+    "status": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "D10-gr-fek-912b-2026",
+     "D10-gr-fek-3769b-2017"
+    ],
+    "note": ">3.5t"
+   },
+   "special_calendar": {
+    "status": "UNVERIFIED",
+    "evidence_ids": [
+     "D10-gr-diavgeia-2027"
+    ],
+    "note": "Orthodox Easter 2027 etc. awaiting"
+   },
+   "exceptional_oversize": {
+    "status": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "GR_EXCEPTIONAL_TRANSPORT_REGIME_NOT_REVIEWED"
+   }
+  },
+  "BG": {
+   "weekend": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-bg-bta-om",
+     "D10-bg-api-home"
+    ],
+    "note": ""
+   },
+   "holidays": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-bg-bta-om",
+     "D10-bg-api-home"
+    ],
+    "note": ""
+   },
+   "holiday_eves": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-bg-bta-om",
+     "D10-bg-api-home"
+    ],
+    "note": ""
+   },
+   "seasonal": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-bg-bta-om",
+     "D10-bg-api-home"
+    ],
+    "note": ""
+   },
+   "summer_winter": {
+    "status": "UNVERIFIED",
+    "evidence_ids": []
+   },
+   "regional": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-bg-bta-om",
+     "D10-bg-api-home"
+    ],
+    "note": ""
+   },
+   "corridors": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-bg-bta-om",
+     "D10-bg-api-home"
+    ],
+    "note": ""
+   },
+   "directional": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-bg-bta-om",
+     "D10-bg-api-home"
+    ],
+    "note": ""
+   },
+   "night": {
+    "status": "UNVERIFIED",
+    "evidence_ids": []
+   },
+   "weight_specific": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-bg-bta-1255826"
+    ],
+    "note": ">12t holiday orders; III-801 trailer ban not re-confirmed"
+   },
+   "special_calendar": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-bg-bta-om"
+    ],
+    "note": ""
+   },
+   "exceptional_oversize": {
+    "status": "UNVERIFIED",
+    "evidence_ids": []
+   }
+  },
+  "RO": {
+   "weekend": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-ro-cnadnr",
+     "D10-ro-legis-h11"
+    ],
+    "note": ""
+   },
+   "holidays": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-ro-cnadnr",
+     "D10-ro-legis-h11"
+    ],
+    "note": ""
+   },
+   "holiday_eves": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-ro-cnadnr",
+     "D10-ro-legis-h11"
+    ],
+    "note": ""
+   },
+   "seasonal": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-ro-cnadnr",
+     "D10-ro-legis-h11"
+    ],
+    "note": ""
+   },
+   "summer_winter": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-ro-cnadnr",
+     "D10-ro-legis-h11"
+    ],
+    "note": ""
+   },
+   "regional": {
+    "status": "UNVERIFIED",
+    "evidence_ids": [
+     "D10-ro-cestrin-temp-dec2026"
+    ],
+    "note": ""
+   },
+   "corridors": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-ro-cnadnr",
+     "D10-ro-legis-h11"
+    ],
+    "note": ""
+   },
+   "directional": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-ro-cnadnr",
+     "D10-ro-legis-h11"
+    ],
+    "note": ""
+   },
+   "night": {
+    "status": "UNVERIFIED",
+    "evidence_ids": []
+   },
+   "weight_specific": {
+    "status": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "D10-ro-cestrin-og43-dec2026",
+     "D10-ro-cestrin-temp-dec2026"
+    ],
+    "note": "Dec 2026 infrastructure mass/width lists only"
+   },
+   "special_calendar": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-ro-cnadnr",
+     "D10-ro-legis-h11"
+    ],
+    "note": ""
+   },
+   "exceptional_oversize": {
+    "status": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "D10-ro-cestrin-og43-dec2026"
+    ],
+    "note": "OG 43/1997 mass/dimension restriction list Dec 2026; permit regime itself not reviewed"
+   }
+  },
+  "ME": {
+   "weekend": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-me-gov",
+     "D10-me-gov2"
+    ],
+    "note": ""
+   },
+   "holidays": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-me-gov",
+     "D10-me-gov2"
+    ],
+    "note": ""
+   },
+   "holiday_eves": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-me-gov",
+     "D10-me-gov2"
+    ],
+    "note": ""
+   },
+   "seasonal": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-me-gov",
+     "D10-me-gov2"
+    ],
+    "note": ""
+   },
+   "summer_winter": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-me-gov",
+     "D10-me-gov2"
+    ],
+    "note": ""
+   },
+   "regional": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-me-gov",
+     "D10-me-gov2"
+    ],
+    "note": ""
+   },
+   "corridors": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-me-gov",
+     "D10-me-gov2"
+    ],
+    "note": ""
+   },
+   "directional": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-me-gov",
+     "D10-me-gov2"
+    ],
+    "note": ""
+   },
+   "night": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-me-gov",
+     "D10-me-gov2"
+    ],
+    "note": ""
+   },
+   "weight_specific": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-me-gov",
+     "D10-me-gov2"
+    ],
+    "note": ""
+   },
+   "special_calendar": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-me-gov",
+     "D10-me-gov2"
+    ],
+    "note": ""
+   },
+   "exceptional_oversize": {
+    "status": "SOURCE_UNAVAILABLE",
+    "evidence_ids": [
+     "D10-me-gov",
+     "D10-me-gov2"
+    ],
+    "note": ""
+   }
+  },
+  "TR": {
+   "weekend": {
+    "status": "UNVERIFIED",
+    "evidence_ids": []
+   },
+   "holidays": {
+    "status": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "bayram measures unknown"
+   },
+   "holiday_eves": {
+    "status": "UNVERIFIED",
+    "evidence_ids": []
+   },
+   "seasonal": {
+    "status": "UNVERIFIED",
+    "evidence_ids": []
+   },
+   "summer_winter": {
+    "status": "UNVERIFIED",
+    "evidence_ids": []
+   },
+   "regional": {
+    "status": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "D10-tr-kgm-kisitlamalar"
+    ],
+    "note": "Istanbul Bosphorus crossings"
+   },
+   "corridors": {
+    "status": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "D10-tr-kgm-kisitlamalar"
+    ],
+    "note": "Istanbul bridges O-1/O-2 truck exclusion; ADR tunnel sections"
+   },
+   "directional": {
+    "status": "UNVERIFIED",
+    "evidence_ids": []
+   },
+   "night": {
+    "status": "UNVERIFIED",
+    "evidence_ids": []
+   },
+   "weight_specific": {
+    "status": "UNVERIFIED",
+    "evidence_ids": [
+     "D10-tr-kgm-kisitlamalar"
+    ],
+    "note": "vehicle classes, no tonnage thresholds"
+   },
+   "special_calendar": {
+    "status": "UNVERIFIED",
+    "evidence_ids": []
+   },
+   "exceptional_oversize": {
+    "status": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "D10-tr-kgm-kisitlamalar"
+    ],
+    "note": "YSS bridge special-load permit"
+   }
+  }
+ },
+ "source_failures": [
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-om",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:10Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-legis",
+   "url": "https://legislatie.just.ro/",
+   "error": "HTTP 000; curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)",
+   "retrieved_utc": "2026-12-10T05:50:10Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-search-2",
+   "url": "https://www.bta.bg/bg/search?q=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B0%D0%B2%D0%B0%20%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%D1%82%D0%BE%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%B6%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8%D1%82%D0%B5",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:12Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-search-1",
+   "url": "https://www.bta.bg/bg/search?q=%D0%90%D0%9F%D0%98%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%B8%20%D0%BF%D1%80%D0%B0%D0%B7%D0%BD%D0%B8%D1%86%D0%B8%202027",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:12Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-search-3",
+   "url": "https://www.bta.bg/bg/search?q=%D1%82%D0%B5%D0%B6%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8%20%D0%BD%D0%B0%D0%B4%2012%20%D1%82",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:13Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-api-draft2026",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1005565-api-pri-ofitsialni-praznitsi-prez-2026-g-v-pikovite-chasove-se-predvizhda-vrem",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:13Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-search-4",
+   "url": "https://www.bta.bg/bg/search?q=%D0%90%D0%9F%D0%98%20%D0%9A%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0%20%D1%82%D0%B5%D0%B6%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:13Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-om-p2",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages?page=2",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:13Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-politia-infotrafic",
+   "url": "https://www.politiaromana.ro/ro/info-trafic",
+   "error": "HTTP 000; curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore could",
+   "retrieved_utc": "2026-12-10T05:50:14Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-1255826",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1255826-api-ogranichava-se-dvizhenieto-na-tezhkotovarni-avtomobili-s-remarketa-i-polure",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:17Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-1256721",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256721-api-poetapno-shte-se-ogranichava-dvizhenieto-na-kamioni-nad-12-t-po-patni-uchas",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:18Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-1259031",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1259031-api-patnata-obstanovka-v-stranata-se-normalizira-zhalt-kod-za-niski-temperatur",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:18Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-1251031",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1251031-api-v-petak-nedelya-i-ponedelnik-za-povishavane-na-bezopasnostta-na-dvizhenie",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:18Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-1256500",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256500-api-ot-dnes-28-noemvri-do-11-yanuari-se-puska-dvizhenieto-v-trabata-za-sofiya",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:18Z"
+  },
+  {
+   "jurisdiction": "BA",
+   "evidence_id": "D10-ba-mkt",
+   "url": "https://www.mkt.gov.ba/",
+   "error": "HTTP 000; curl: (60) SSL: no alternative certificate subject name matches target host name 'www.mkt.gov.ba' More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the ser",
+   "retrieved_utc": "2026-12-10T05:50:21Z"
+  },
+  {
+   "jurisdiction": "CY",
+   "evidence_id": "D10-cy-police",
+   "url": "https://www.police.gov.cy/",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:22Z"
+  },
+  {
+   "jurisdiction": "IE",
+   "evidence_id": "D10-ie-rsa",
+   "url": "https://www.rsa.ie/",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:25Z"
+  },
+  {
+   "jurisdiction": "KZ",
+   "evidence_id": "D10-kz-adilet",
+   "url": "https://adilet.zan.kz/",
+   "error": "HTTP 000; curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore could",
+   "retrieved_utc": "2026-12-10T05:50:25Z"
+  },
+  {
+   "jurisdiction": "MT",
+   "evidence_id": "D10-mt-transport",
+   "url": "https://www.transport.gov.mt/",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:27Z"
+  },
+  {
+   "jurisdiction": "LT",
+   "evidence_id": "D10-lt-etar",
+   "url": "https://www.e-tar.lt/",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:27Z"
+  },
+  {
+   "jurisdiction": "MD",
+   "evidence_id": "D10-md-legis",
+   "url": "https://www.legis.md/",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:28Z"
+  },
+  {
+   "jurisdiction": "UA",
+   "evidence_id": "D10-ua-ukravtodor",
+   "url": "https://ukravtodor.gov.ua/",
+   "error": "HTTP 000; curl: (56) CONNECT tunnel failed, response 502",
+   "retrieved_utc": "2026-12-10T05:50:29Z"
+  },
+  {
+   "jurisdiction": "BA",
+   "evidence_id": "D10-ba-autoceste",
+   "url": "https://www.autoceste.ba/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:50:20Z"
+  },
+  {
+   "jurisdiction": "GE",
+   "evidence_id": "D10-ge-roads",
+   "url": "https://www.roads.gov.ge/",
+   "error": "HTTP 000; curl: (56) CONNECT tunnel failed, response 502",
+   "retrieved_utc": "2026-12-10T05:50:26Z"
+  },
+  {
+   "jurisdiction": "BA",
+   "evidence_id": "D10-ba-msb",
+   "url": "https://www.msb.gov.ba/",
+   "error": "HTTP 000; curl: (60) SSL: no alternative certificate subject name matches target host name 'www.msb.gov.ba' More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the ser",
+   "retrieved_utc": "2026-12-10T05:50:33Z"
+  },
+  {
+   "jurisdiction": "SE",
+   "evidence_id": "D10-se-transportstyrelsen",
+   "url": "https://www.transportstyrelsen.se/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:50:30Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-1247240",
+   "url": "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1247240-api-dnes-obhodniyat-marshrut-za-tezhkotovarni-avtomobili-nad-12-t-prez-prohoda-",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:50:34Z"
+  },
+  {
+   "jurisdiction": "CY",
+   "evidence_id": "D10-cy-rtd",
+   "url": "https://www.mcw.gov.cy/mcw/rtd/rtd.nsf/home_gr/home_gr",
+   "error": "HTTP 404",
+   "retrieved_utc": "2026-12-10T05:50:34Z"
+  },
+  {
+   "jurisdiction": "GE",
+   "evidence_id": "D10-ge-police",
+   "url": "https://police.ge/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:50:27Z"
+  },
+  {
+   "jurisdiction": "CY",
+   "evidence_id": "D10-cy-mcw",
+   "url": "https://www.mcw.gov.cy/",
+   "error": "HTTP 000; curl: (52) Empty reply from server",
+   "retrieved_utc": "2026-12-10T05:50:26Z"
+  },
+  {
+   "jurisdiction": "SM",
+   "evidence_id": "D10-sm-gov",
+   "url": "https://www.gov.sm/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:50:30Z"
+  },
+  {
+   "jurisdiction": "RU",
+   "evidence_id": "D10-ru-rosavtodor",
+   "url": "https://rosavtodor.gov.ru/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:50:32Z"
+  },
+  {
+   "jurisdiction": "ME",
+   "evidence_id": "D10-me-sluzbeni-search",
+   "url": "https://www.sluzbenilist.me/pretraga?q=zabrana+saobra%C4%87aja",
+   "error": "HTTP 404",
+   "retrieved_utc": "2026-12-10T05:51:08Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-api-home",
+   "url": "https://www.api.bg/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:51:08Z"
+  },
+  {
+   "jurisdiction": "ME",
+   "evidence_id": "D10-me-gov-nowww",
+   "url": "https://gov.me/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:51:08Z"
+  },
+  {
+   "jurisdiction": "ME",
+   "evidence_id": "D10-me-gov",
+   "url": "https://www.gov.me/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:51:08Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-api-nowww",
+   "url": "https://api.bg/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:51:08Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-cnadnr-nowww",
+   "url": "https://cnadnr.ro/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:51:08Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-cnadnr",
+   "url": "https://www.cnadnr.ro/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:51:08Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-mt",
+   "url": "https://www.mt.ro/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:51:08Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-cnadnr-http",
+   "url": "http://www.cnadnr.ro/",
+   "error": "HTTP 503",
+   "retrieved_utc": "2026-12-10T05:51:08Z"
+  },
+  {
+   "jurisdiction": "ME",
+   "evidence_id": "D10-me-gov-http",
+   "url": "http://www.gov.me/",
+   "error": "HTTP 503",
+   "retrieved_utc": "2026-12-10T05:51:08Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-api-http",
+   "url": "http://www.api.bg/",
+   "error": "HTTP 503",
+   "retrieved_utc": "2026-12-10T05:51:08Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-politia-home",
+   "url": "https://www.politiaromana.ro/",
+   "error": "HTTP 000; curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore could",
+   "retrieved_utc": "2026-12-10T05:52:31Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-infotrafic-igpr",
+   "url": "https://www.politiaromana.ro/ro/info-trafic",
+   "error": "HTTP 000; curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore could",
+   "retrieved_utc": "2026-12-10T05:52:31Z"
+  },
+  {
+   "jurisdiction": "GR",
+   "evidence_id": "D10-gr-astynomia-home",
+   "url": "https://www.astynomia.gr/",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:52:31Z"
+  },
+  {
+   "jurisdiction": "TR",
+   "evidence_id": "D10-tr-kgm-trafik",
+   "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Trafik/TrafikDuzenlemeleri.aspx",
+   "error": "HTTP 404",
+   "retrieved_utc": "2026-12-10T05:52:31Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-mrrb-news",
+   "url": "https://www.mrrb.bg/bg/novini/",
+   "error": "HTTP 404",
+   "retrieved_utc": "2026-12-10T05:52:31Z"
+  },
+  {
+   "jurisdiction": "ME",
+   "evidence_id": "D10-me-gov2",
+   "url": "https://www.gov.me/mup",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:52:31Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-api-alt",
+   "url": "https://www.api.bg/index.php/bg/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:52:31Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-monitoruloficial",
+   "url": "https://www.monitoruloficial.ro/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:52:31Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-mt-gov",
+   "url": "https://www.mt.gov.ro/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:52:31Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-api-road-closures",
+   "url": "https://traffic.api.bg/EsriBg.RIA.Public.WebApi/api/road-closures/newsletter",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:53:14Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-bta-en",
+   "url": "https://www.bta.bg/en/news/bulgaria",
+   "error": "HTTP 403",
+   "retrieved_utc": "2026-12-10T05:53:26Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-legis-h11",
+   "url": "https://legislatie.just.ro/",
+   "error": "HTTP 000; curl: (52) Empty reply from server",
+   "retrieved_utc": "2026-12-10T05:53:26Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-legis-search-h11",
+   "url": "https://legislatie.just.ro/Public/RezultateCautare?titlu=restrictii%20circulatie&an=2026",
+   "error": "HTTP 000; curl: (52) Empty reply from server",
+   "retrieved_utc": "2026-12-10T05:53:26Z"
+  },
+  {
+   "jurisdiction": "TR",
+   "evidence_id": "D10-tr-kgm-duyuru",
+   "url": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Duyurular/Duyurular.aspx",
+   "error": "HTTP 404",
+   "retrieved_utc": "2026-12-10T05:53:26Z"
+  },
+  {
+   "jurisdiction": "BG",
+   "evidence_id": "D10-bg-mrrb-api",
+   "url": "https://www.mrrb.bg/bg/agenciya-patna-infrastruktura/",
+   "error": "HTTP 404",
+   "retrieved_utc": "2026-12-10T05:53:26Z"
+  },
+  {
+   "jurisdiction": "ME",
+   "evidence_id": "D10-me-gov-saobracaj",
+   "url": "https://www.gov.me/clanak/zabrana-saobracaja-teretnih-vozila",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:53:26Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-gov",
+   "url": "https://gov.ro/",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:53:26Z"
+  },
+  {
+   "jurisdiction": "RO",
+   "evidence_id": "D10-ro-cnair-restr",
+   "url": "https://www.cnadnr.ro/ro/restrictii-de-circulatie",
+   "error": "HTTP 000; curl: (35) Recv failure: Connection reset by peer",
+   "retrieved_utc": "2026-12-10T05:53:26Z"
+  },
+  {
+   "jurisdiction": "KZ",
+   "evidence_id": "D10-kz-adilet2",
+   "url": "https://adilet.zan.kz/rus",
+   "error": "HTTP 000; curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore could",
+   "retrieved_utc": "2026-12-10T05:54:30Z"
+  }
+ ]
+}
