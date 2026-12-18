@@ -44,11 +44,11 @@
       "publishedAt": "2026-12-12T05:53:50.637Z"
     },
     "eu-oversize-weekly-2026-w52": {
-      "approvedText": "Dutch truck charge: the temporary 22.3% discount ends 31 December, with 2027 rates from 1 January. Plan costs now. Full EU Oversize Weekly with Denmark and Ireland updates: https://www.dajc.eu/news/eu-oversize/eu-oversize-weekly-2026-w52",
-      "status": "pending",
+      "status": "published",
       "sourceUrl": "https://www.dajc.eu/news/eu-oversize/eu-oversize-weekly-2026-w52",
-      "reservedByRunId": "50352526218",
-      "reservedAt": "2026-12-18T17:43:51.744Z"
+      "postId": "6b2570dc582f23ac1bf815f3",
+      "postUrl": null,
+      "publishedAt": "2026-12-18T17:43:58.024Z"
     }
   }
 }
