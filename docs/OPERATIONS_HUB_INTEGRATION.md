@@ -45,7 +45,17 @@ Kód:
     "data_age": { "oldest_jurisdiction_check": "ISO", "oldest_check_age_days": 5.2, "max_age_days": 8,
                   "last_full_registry_sweep": { "review_id": "…", "reviewed_at": "ISO", "result": "PARTIAL" } },
     "last_recorded_review": { "review_id": "…", "kind": "…", "reviewed_at": "ISO" },  // poslední úspěšně zapsaná kontrola
-    "outlook_metric": [{ "month": "2027-03", "verified": 0, "partial": 2, "awaiting_official_publication": 6, "unverified": 42 }]
+    "outlook_metric": [{ "month": "2027-03", "verified": 0, "partial": 2, "awaiting_official_publication": 6, "unverified": 42 }],
+    "operational_coverage": {
+      "geographic_coverage": { "tracked": 50, "corridor_only": ["KZ", "RU", "TR"] },
+      "category_coverage": {},
+      "primary_source_availability": {},
+      "secondary_verified_findings": { "limit": 35, "batches": [] },
+      "unavailable_sources": { "limit": 35, "batches": [] },
+      "partial_reasons": { "limit": 35, "batches": [] },
+      "operational_state": "PARTIAL",
+      "complete": false
+    }
   },
   "weekly": {
     // poslední slot, který už nastal; chybějící vydání zůstává OVERDUE, dokud nevyjde
@@ -73,6 +83,7 @@ Kód:
 | stáří dat | `data_age.oldest_check_age_days`, `data_age.last_full_registry_sweep` |
 | poslední úspěšná kontrola | `last_recorded_review` (nejnovější záznam `review_log`, nikdy z budoucnosti) |
 | čekající rozhodnutí vlastníka | `pending_owner_decisions` (s `as_of`) |
+| geografické pokrytí, kategorie, dostupnost zdrojů, PARTIAL důvody | `driving_bans.operational_coverage` (dávky po 35 záznamech) |
 
 Pravidla pro zobrazení:
 

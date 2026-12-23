@@ -22,6 +22,10 @@ describe('Operations Hub status (contract dajc-eu.operations-status/1)', () => {
     expect(d.data_age.last_full_registry_sweep).toMatchObject({ review_id: '2026-12-03.thursday-sweep', result: 'PARTIAL' });
     expect(d.last_recorded_review).toMatchObject({ review_id: '2026-12-08.r10-jan-feb-2027' });
     expect(d.unknown_jurisdictions.length).toBeGreaterThan(0);
+    expect(d.operational_coverage.geographic_coverage.tracked).toBe(50);
+    expect(d.operational_coverage.complete).toBe(false);
+    expect(d.operational_coverage.operational_state).not.toBe('COMPLETE');
+    expect(d.operational_coverage.partial_reasons.limit).toBe(35);
     expect(s.pending_owner_decisions.items.map((i: any) => i.id)).toContain('merge-driving-bans-r10');
   });
 

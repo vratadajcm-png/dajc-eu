@@ -5,6 +5,9 @@
  */
 import { snapshot } from './driving-bans/core.mjs';
 import { evaluateThursdayGate } from './driving-bans/thursday-gate.mjs';
+import { buildOperationalCoverage, hubOperationalReport } from './driving-bans/operational-coverage.mjs';
+import { operationalWatchPlan } from '../../config/driving-ban-sources/operational-watch.mjs';
+import { existsSync, readFileSync } from 'node:fs';
 import { publicationSlotFor, targetWeekDateFor } from '../../scripts/lib/next-publication.mjs';
 import { isoWeekLabel } from '../../scripts/lib/week.mjs';
 
@@ -36,8 +39,23 @@ export function drivingBansStatus(data, coverage, now) {
     data_age: { oldest_jurisdiction_check: gate.sweep.oldest_jurisdiction_check, oldest_check_age_days: gate.sweep.oldest_check_age_days, max_age_days: gate.sweep.max_age_days, last_full_registry_sweep: lastFull ? { review_id: lastFull.review_id, reviewed_at: lastFull.reviewed_at, result: lastFull.sweep_result ?? null } : null },
     last_recorded_review: last ? { review_id: last.review_id, kind: last.kind, reviewed_at: last.reviewed_at } : null,
     outlook_metric: gate.outlook_metric.months,
+    operational_coverage: hubOperationalReport(
+      buildOperationalCoverage({ canonical: data, view, identities: coverage, watchPlan: operationalWatchPlan, monitorReport: loadTwoHourReport(), now }),
+      loadTwoHourReport(),
+    ),
     note: 'UNKNOWN and UNVERIFIED never mean "no ban". Verified events are published only within each jurisdiction\'s reviewed span.',
   };
+}
+
+function loadTwoHourReport() {
+  const path = 'data/driving-bans-two-hour/latest.json';
+  if (!existsSync(path)) return null;
+  try {
+    const value = JSON.parse(readFileSync(path, 'utf8'));
+    return value?.schema_version === 1 && Array.isArray(value.results) ? value : null;
+  } catch {
+    return null;
+  }
 }
 
 /** @param editions [{ targetWeek, slug, status, publishedAt: Date }] of the eu-oversize collection */
