@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
-import { dajcEuropeCoverage, dajcCoverageCodes, resolveCoverageScope } from '../../../config/europe-coverage.mjs';
+import { dajcEuropeCoverage, dajcCoverageCodes, dajcCoverageMpz, resolveCoverageScope } from '../../../config/europe-coverage.mjs';
 import { oversizeSources } from '../../../config/oversize-sources/index.mjs';
 import { canonicalDrivingBans } from '../../../config/driving-ban-calendars/runtime.mjs';
 import { buildDrivingBanVerificationPlan, targetedSourceReview } from '../../../config/driving-ban-calendars/verification.mjs';
@@ -32,6 +32,17 @@ describe('approved geographic scope and data preservation', () => {
     expect(() => dajcEuropeCoverage.push(['VA','Vatican City'])).toThrow();
     const impostor = dajcEuropeCoverage.map(row => [...row]); impostor[0] = ['VA','Vatican City'];
     expect(() => validateCanonical(canonicalDrivingBans, impostor)).toThrow(/central registry/);
+  });
+
+  it('gives every jurisdiction its current international vehicle sign', () => {
+    expect(Object.keys(dajcCoverageMpz).sort()).toEqual([...expected].sort());
+    for (const signs of Object.values(dajcCoverageMpz)) {
+      expect(signs.length).toBeGreaterThan(0);
+      for (const sign of signs) expect(sign).toMatch(/^[A-Z]{1,3}$/);
+    }
+    // The public page shows the first sign; the UK sign replaced GB on 28 September 2021.
+    expect(dajcCoverageMpz.SM[0]).toBe('RSM');
+    expect(dajcCoverageMpz.UK[0]).toBe('UK');
   });
 
   it('preserves every original rule, legal field, verification date and event UID', () => {
@@ -155,8 +166,9 @@ describe('approved geographic scope and data preservation', () => {
     expect(targetedSourceReview.full_registry_sweep).toBe(false);
     expect(targetedSourceReview.calendar_rules_updated).toBe(false);
     expect(targetedSourceReview.jurisdictions.every(row=>row.remaining.length && row.sources.every(source=>source.role==='PRIMARY'))).toBe(true);
-    // UK was only checked by the 3 Dec 2026 sweep (quick official-source pass): a check is recorded, never a verification.
-    expect(active.jurisdiction_reviews.UK.last_checked).toBe('2026-12-03T06:05:00.000Z');
+    // UK is only checked by the Thursday sweeps (3 and 10 Dec 2026, official-source pass): a check is recorded, never a verification.
+    expect(active.jurisdiction_reviews.UK.last_checked).toBe('2026-12-10T05:54:19.000Z');
+    expect(active.jurisdiction_reviews.UK.review_log.map(r=>r.review_id)).toEqual(['2026-12-03.thursday-sweep','2026-12-10.r11-thursday-sweep']);
     expect(active.jurisdiction_reviews.UK.last_verified).toBeNull();
     expect(active.jurisdiction_reviews.UK.coverage_complete).toBe(false);
     expect(active.jurisdiction_reviews.UK.ban_state).not.toBe('NO_BAN');
