@@ -1,0 +1,108 @@
+{
+ "review_id": "2026-12-23.targeted-2027-evidence",
+ "kind": "TARGETED_EVIDENCE_ONLY",
+ "full_registry_sweep": false,
+ "registry_changed": false,
+ "reviewed_on": "2026-12-23",
+ "registry_compared": "2026-12-10.r11-thursday-sweep.geo50",
+ "method": "Direct retrieval with curl, TLS verified, no bot-protection bypass. Not a Thursday sweep: last_checked, last_verified and reviewed_through are not refreshed.",
+ "findings": [
+  {
+   "id": "T23-ES-NA-01",
+   "jurisdiction": "ES",
+   "region": "Navarra",
+   "type": "NEW_RESTRICTION",
+   "in_registry": false,
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26791",
+   "authority": "Comunidad Foral de Navarra, Servicio de Tráfico; BOE 316, 22 Dec 2026; BON extraordinary 252, 17 Dec 2026",
+   "role": "PRIMARY",
+   "sha256": "fdf0f16234352fa44ddefd722fcc1305c88916ba575058f9ef9418640bb544ee",
+   "instrument": "Resolución 6302E/2026, de 16 de diciembre",
+   "effective_from": "2026-12-18T00:00 Europe/Madrid",
+   "effective_to": null,
+   "end_condition": "Until traffic is fully restored through the Belate and Almandoz tunnels on the N-121-A",
+   "roads": [
+    "N-121-A km 5+400 to 66+000",
+    "NA-1210 (Belate pass) km 26+950 to 34+950",
+    "N-121-B whole length"
+   ],
+   "vehicles": "Goods vehicles and combinations with 4 or more axles AND maximum mass over 7500 kg, in transit",
+   "times": "Every day 06:00-22:00",
+   "night": "22:00-06:00 regulated passage only when weather and alert level allow",
+   "adr": "NA-1210: dangerous goods prohibited 24 h except local fuel-station and medical-gas supply",
+   "exceptions": [
+    "Origin or destination in Ultzama, Baztan, Malerreka, Bertizarana, Bortziriak, Xareta or at companies on the N-121-A/N-121-B axis, proven by DeCA, CMR or delivery note",
+    "Roadside assistance, road maintenance, winter service, emergency, security forces, passenger transport",
+    "Driver or company resident in the affected area"
+   ],
+   "alternative_route": "AP-15, A-15, A-1"
+  },
+  {
+   "id": "T23-FR-01",
+   "jurisdiction": "FR",
+   "type": "EXCEPTION_ADDED",
+   "in_registry": false,
+   "url": "https://www.legifrance.gouv.fr/eli/arrete/2026/12/18/TRAT2634221A/jo/texte",
+   "authority": "JORF 0298, 22 Dec 2026 (text read in DILA open data JORF_20261222-012835.tar.gz)",
+   "role": "PRIMARY",
+   "sha256": "77e8571e2d3b7419691e496f42029dcfc4292e6bd6cf11b76f232bcb7678eecc",
+   "instrument": "Arrêté du 18 décembre 2026, NOR TRAT2634221A",
+   "effective_from": "2026-12-23",
+   "finding": "Art. 4 I of the arrêté of 16 April 2021 gains 15° (vehicles carrying equipment for collecting poultry for slaughter during a ban) and 16° (vehicles depopulating poultry flocks against epizootics). Ban dates and times unchanged. This is not the 2027 complementary calendar."
+  },
+  {
+   "id": "T23-BG-01",
+   "jurisdiction": "BG",
+   "type": "CHRISTMAS_RESTRICTION_REPORTED",
+   "in_registry": false,
+   "role": "SECONDARY",
+   "url": "https://ruse.news/index.php/2026/12/23/do-28-dekemvri-sthe-bade-ogranicheno-dvizhenieto-na-tezhkotovarnite-kamioni-nad-12-tona-po-avtomagistralite-trakiya-hemus-i-struma/",
+   "sha256": "42831d7b6f982d10badfd292e5dcc5f23bda873eb4571f56afa1867b1d8521d5",
+   "primary_state": "SOURCE_UNAVAILABLE: api.bg connection reset, BTA official message 1270767 HTTP 403",
+   "finding": "Press report quoting API: vehicles over 12 t on AM Trakia, AM Hemus km 0-87, AM Struma and I-1 Simitli km 376 - Kresna km 402. 23 Dec 15:00-20:00 leaving Sofia; 24 Dec 09:00-14:00 leaving Sofia; 28 Dec 12:00-20:00 towards Sofia. Exceptions include public passenger transport, ADR, live animals, perishable and temperature-controlled goods (not all on Trakia). Not verified from a primary text."
+  },
+  {
+   "id": "T23-FR-02",
+   "jurisdiction": "FR",
+   "type": "AWAITING_PUBLICATION",
+   "role": "PRIMARY",
+   "finding": "2027 complementary arrêté not found in 11 JORF packages from 17 Dec 01:28 to 22 Dec 21:36; bison-fute TRM_2027.pdf returns 404."
+  },
+  {
+   "id": "T23-IT-01",
+   "jurisdiction": "IT",
+   "type": "AWAITING_PUBLICATION",
+   "role": "PRIMARY",
+   "finding": "2027 decree not found in GU SG 293-297 (17-22 Dec) or on mit.gov.it."
+  },
+  {
+   "id": "T23-ES-01",
+   "jurisdiction": "ES",
+   "type": "AWAITING_PUBLICATION",
+   "role": "PRIMARY",
+   "finding": "No 2027 DGT, Catalan or Basque resolution in BOE summaries of 17-23 Dec."
+  },
+  {
+   "id": "T23-AT-01",
+   "jurisdiction": "AT",
+   "type": "AWAITING_PUBLICATION",
+   "role": "PRIMARY",
+   "finding": "No 2027 Lueg ordinance or Fahrverbotskalender in the RIS OGD federal gazette search. Latest item seen: BGBl. II 378/2026 of 22 Dec (unrelated). ASFINAG has published a 2027 Lueg calendar (search result reports 36 southbound and 30 northbound ban days over 7.5 t), but asfinag.at returns 403, so the dates were not read and the legal basis is not issued."
+  },
+  {
+   "id": "T23-REREAD",
+   "jurisdiction": [
+    "CZ",
+    "SK",
+    "HU",
+    "HR",
+    "LU",
+    "DE"
+   ],
+   "type": "TEXT_REREAD_CONSISTENT",
+   "role": "PRIMARY",
+   "finding": "Pages flagged by the 17 Dec monitor were re-read as text: CZ 361/2000 §43 (current and 2027 versions) and 245/2000 §2; SK 8/2009 §39 (version from 1 Jan 2027); HU 190/2008 §2 and Labour Code §102; HR Naredba NN 64/2009 II-III and holidays act art. 1; LU police page; DE StVO §30(3) and FerienreiseV §1. Weights, times and holidays match the registry rules. Hash changes on these pages are not evidence of a legal change."
+  }
+ ],
+ "not_checked": "Other jurisdictions were only re-downloaded (see fetchlog.tsv); changed hashes there were not evaluated. AT consolidated texts were compared by hash only."
+}
