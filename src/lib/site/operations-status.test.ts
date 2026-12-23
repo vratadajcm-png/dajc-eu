@@ -22,7 +22,9 @@ describe('Operations Hub status (contract dajc-eu.operations-status/1)', () => {
     expect(d.data_age.last_full_registry_sweep).toMatchObject({ review_id: '2026-12-03.thursday-sweep', result: 'PARTIAL' });
     expect(d.last_recorded_review).toMatchObject({ review_id: '2026-12-08.r10-jan-feb-2027' });
     expect(d.unknown_jurisdictions.length).toBeGreaterThan(0);
-    expect(s.pending_owner_decisions.items.map((i: any) => i.id)).toContain('merge-driving-bans-r10');
+    // PR #165 (r10) was merged on 8 Dec 2026: a resolved decision is removed, never left pending.
+    expect(s.pending_owner_decisions.items.map((i: any) => i.id)).toContain('daily-driving-bans-routine-credits');
+    expect(s.pending_owner_decisions.items.map((i: any) => i.id)).not.toContain('merge-driving-bans-r10');
   });
 
   it('the 10 Dec 2026 Thursday sweep counts only from its own time and never refreshes verification', () => {
