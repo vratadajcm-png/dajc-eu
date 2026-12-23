@@ -1,0 +1,3372 @@
+{
+ "group": "C_BE_UK_LU_NL_CEE",
+ "generated_utc": "2026-12-10",
+ "sweep": "Thursday full sweep 2026-12-10 (official-source re-verification, group C)",
+ "base_main_sha": "fe8c5210f100eecb0e74855a1682e0e4eaca54e1",
+ "registry_dataset_version_compared": "2026-12-08.r10-jan-feb-2027.geo50",
+ "registry_window": {
+  "from": "2026-09-01",
+  "to": "2027-02-28"
+ },
+ "horizon_reviewed": {
+  "from": "2026-12-10",
+  "to": "2027-12-10",
+  "order": "Dec 2026, Jan 2027, Feb 2027, then Mar 2027; Apr-Dec 2027 evidence notes only"
+ },
+ "method": "curl via the configured proxy with TLS verification, UA \"Mozilla/5.0 (compatible; DAJC-source-review)\"; no bot-protection bypass. SHA-256 compared with 3 Dec (fetchlog) and 8 Dec (r10 retrievals) for the same URL; byte-different dynamic pages were re-read as text. HTTP 200 alone was not treated as verification; absence of a result never treated as NO_BAN. Weekdays computed with Python datetime; Easter 2027 = 28 Mar (computus).",
+ "note_on_downloads": "Local files are in the session scratchpad downloads/C/ (not committed). Files in that directory without a cz/sk/pl/hu/si/hr/lu/be/uk/nl prefix were written by another group and are not part of this review.",
+ "findings": [
+  {
+   "jurisdiction": "CZ",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Re-verified: Sundays + 24, 25, 26 Dec 13:00-22:00. Primary instrument unchanged since 3/8 Dec.",
+   "evidence_ids": [
+    "C10-cz-361-2027",
+    "C10-cz-361-historie",
+    "C10-cz-361-esb-2027",
+    "C10-cz-245-zpl",
+    "C10-cz-245-esb-2027"
+   ],
+   "encoded_in_registry": "yes"
+  },
+  {
+   "jurisdiction": "CZ",
+   "month": "2027-01..2027-02",
+   "type": "NO_CHANGE",
+   "summary": "Jan/Feb occurrences encoded in r10 (8 Dec) re-confirmed against the same unchanged instruments.",
+   "evidence_ids": [
+    "C10-cz-361-2027",
+    "C10-cz-361-historie",
+    "C10-cz-361-esb-2027",
+    "C10-cz-245-zpl",
+    "C10-cz-245-esb-2027"
+   ],
+   "encoded_in_registry": "yes (r10)"
+  },
+  {
+   "jurisdiction": "SK",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Re-verified: Sundays 06:00-22:00; 27 Dec last day of rest. Primary instrument unchanged since 3/8 Dec.",
+   "evidence_ids": [
+    "C10-sk-8-20270101",
+    "C10-sk-8-index",
+    "C10-sk-241-20261029",
+    "C10-sk-241-index"
+   ],
+   "encoded_in_registry": "yes"
+  },
+  {
+   "jurisdiction": "SK",
+   "month": "2027-01..2027-02",
+   "type": "NO_CHANGE",
+   "summary": "Jan/Feb occurrences encoded in r10 (8 Dec) re-confirmed against the same unchanged instruments.",
+   "evidence_ids": [
+    "C10-sk-8-20270101",
+    "C10-sk-8-index",
+    "C10-sk-241-20261029",
+    "C10-sk-241-index"
+   ],
+   "encoded_in_registry": "yes (r10)"
+  },
+  {
+   "jurisdiction": "PL",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Re-verified: 25-26 Dec 08:00-22:00 only. Primary instrument unchanged since 3/8 Dec.",
+   "evidence_ids": [
+    "C10-pl-2423-text",
+    "C10-pl-2423-refs",
+    "C10-pl-1040-refs"
+   ],
+   "encoded_in_registry": "yes"
+  },
+  {
+   "jurisdiction": "PL",
+   "month": "2027-01..2027-02",
+   "type": "NO_CHANGE",
+   "summary": "Jan/Feb occurrences encoded in r10 (8 Dec) re-confirmed against the same unchanged instruments.",
+   "evidence_ids": [
+    "C10-pl-2423-text",
+    "C10-pl-2423-refs",
+    "C10-pl-1040-refs"
+   ],
+   "encoded_in_registry": "yes (r10)"
+  },
+  {
+   "jurisdiction": "HU",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Re-verified: weekly + 23 Dec 22:00-27 Dec 22:00 + 31 Dec 22:00-1 Jan 22:00; EURO 3+ international exemption. Primary instrument unchanged since 3/8 Dec.",
+   "evidence_ids": [
+    "C10-hu-190",
+    "C10-hu-mt"
+   ],
+   "encoded_in_registry": "yes"
+  },
+  {
+   "jurisdiction": "HU",
+   "month": "2027-01..2027-02",
+   "type": "NO_CHANGE",
+   "summary": "Jan/Feb occurrences encoded in r10 (8 Dec) re-confirmed against the same unchanged instruments.",
+   "evidence_ids": [
+    "C10-hu-190",
+    "C10-hu-mt"
+   ],
+   "encoded_in_registry": "yes (r10)"
+  },
+  {
+   "jurisdiction": "SI",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Re-verified: Sundays + 25, 26 Dec 08:00-22:00. Primary instrument unchanged since 3/8 Dec.",
+   "evidence_ids": [
+    "C10-si-ul-2011-075",
+    "C10-si-ul-2021-195",
+    "C10-si-ul-2025-067",
+    "C10-si-ul-2005-112",
+    "C10-si-zpdpd-i"
+   ],
+   "encoded_in_registry": "yes"
+  },
+  {
+   "jurisdiction": "SI",
+   "month": "2027-01..2027-02",
+   "type": "NO_CHANGE",
+   "summary": "Jan/Feb occurrences encoded in r10 (8 Dec) re-confirmed against the same unchanged instruments.",
+   "evidence_ids": [
+    "C10-si-ul-2011-075",
+    "C10-si-ul-2021-195",
+    "C10-si-ul-2025-067",
+    "C10-si-ul-2005-112",
+    "C10-si-zpdpd-i"
+   ],
+   "encoded_in_registry": "yes (r10)"
+  },
+  {
+   "jurisdiction": "HR",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Re-verified: 24 Dec 15-23, 27 Dec 12-23, 31 Dec 15-23 (Point I); D2 Sundays. Primary instrument unchanged since 3/8 Dec.",
+   "evidence_ids": [
+    "C10-hr-naredba",
+    "C10-hr-blagdani"
+   ],
+   "encoded_in_registry": "yes"
+  },
+  {
+   "jurisdiction": "HR",
+   "month": "2027-01..2027-02",
+   "type": "NO_CHANGE",
+   "summary": "Jan/Feb occurrences encoded in r10 (8 Dec) re-confirmed against the same unchanged instruments.",
+   "evidence_ids": [
+    "C10-hr-naredba",
+    "C10-hr-blagdani"
+   ],
+   "encoded_in_registry": "yes (r10)"
+  },
+  {
+   "jurisdiction": "LU",
+   "month": "2026-12",
+   "type": "NO_CHANGE",
+   "summary": "Re-verified: weekly + Christmas + New Year transit windows. Primary instrument unchanged since 3/8 Dec.",
+   "evidence_ids": [
+    "C10-lu-police",
+    "C10-lu-police-fr"
+   ],
+   "encoded_in_registry": "yes"
+  },
+  {
+   "jurisdiction": "LU",
+   "month": "2027-01..2027-02",
+   "type": "NO_CHANGE",
+   "summary": "Jan/Feb occurrences encoded in r10 (8 Dec) re-confirmed against the same unchanged instruments.",
+   "evidence_ids": [
+    "C10-lu-police",
+    "C10-lu-police-fr"
+   ],
+   "encoded_in_registry": "yes (r10)"
+  },
+  {
+   "jurisdiction": "CZ",
+   "month": "2027-03",
+   "type": "NEW_BAN",
+   "summary": "Law fully determines March 2027 (see march_2027_occurrences); dated occurrences not yet in registry: 2027-03-26, 2027-03-29. Registry may extend reviewed_through to 2027-03-31 for this jurisdiction only after encoding them.",
+   "evidence_ids": [
+    "C10-cz-361-2027",
+    "C10-cz-361-historie",
+    "C10-cz-361-esb-2027",
+    "C10-cz-245-zpl",
+    "C10-cz-245-esb-2027"
+   ],
+   "encoded_in_registry": "no (reviewed_through 2027-02-28)"
+  },
+  {
+   "jurisdiction": "SK",
+   "month": "2027-03",
+   "type": "NEW_BAN",
+   "summary": "Law fully determines March 2027 (see march_2027_occurrences); dated occurrences not yet in registry: 2027-03-26, 2027-03-29. Registry may extend reviewed_through to 2027-03-31 for this jurisdiction only after encoding them.",
+   "evidence_ids": [
+    "C10-sk-8-20270101",
+    "C10-sk-8-index",
+    "C10-sk-241-20261029",
+    "C10-sk-241-index"
+   ],
+   "encoded_in_registry": "no (reviewed_through 2027-02-28)"
+  },
+  {
+   "jurisdiction": "PL",
+   "month": "2027-03",
+   "type": "NEW_BAN",
+   "summary": "Law fully determines March 2027 (see march_2027_occurrences); dated occurrences not yet in registry: 2027-03-27, 2027-03-28, 2027-03-29. Registry may extend reviewed_through to 2027-03-31 for this jurisdiction only after encoding them.",
+   "evidence_ids": [
+    "C10-pl-2423-text",
+    "C10-pl-2423-refs",
+    "C10-pl-1040-refs"
+   ],
+   "encoded_in_registry": "no (reviewed_through 2027-02-28)"
+  },
+  {
+   "jurisdiction": "HU",
+   "month": "2027-03",
+   "type": "NEW_BAN",
+   "summary": "Law fully determines March 2027 (see march_2027_occurrences); dated occurrences not yet in registry: 2027-03-14T22:00-2027-03-15T22:00, 2027-03-25T22:00-2027-03-26T22:00, 2027-03-28T22:00-2027-03-29T22:00. Registry may extend reviewed_through to 2027-03-31 for this jurisdiction only after encoding them.",
+   "evidence_ids": [
+    "C10-hu-190",
+    "C10-hu-mt"
+   ],
+   "encoded_in_registry": "no (reviewed_through 2027-02-28)"
+  },
+  {
+   "jurisdiction": "SI",
+   "month": "2027-03",
+   "type": "NEW_BAN",
+   "summary": "Law fully determines March 2027 (see march_2027_occurrences); dated occurrences not yet in registry: 2027-03-26, 2027-03-29. Registry may extend reviewed_through to 2027-03-31 for this jurisdiction only after encoding them.",
+   "evidence_ids": [
+    "C10-si-ul-2011-075",
+    "C10-si-ul-2021-195",
+    "C10-si-ul-2025-067",
+    "C10-si-ul-2005-112",
+    "C10-si-zpdpd-i"
+   ],
+   "encoded_in_registry": "no (reviewed_through 2027-02-28)"
+  },
+  {
+   "jurisdiction": "HR",
+   "month": "2027-03",
+   "type": "NEW_BAN",
+   "summary": "Law fully determines March 2027 (see march_2027_occurrences); dated occurrences not yet in registry: 2027-03-26, 2027-03-29. Registry may extend reviewed_through to 2027-03-31 for this jurisdiction only after encoding them.",
+   "evidence_ids": [
+    "C10-hr-naredba",
+    "C10-hr-blagdani"
+   ],
+   "encoded_in_registry": "no (reviewed_through 2027-02-28)"
+  },
+  {
+   "jurisdiction": "LU",
+   "month": "2027-03",
+   "type": "NEW_BAN",
+   "summary": "Law fully determines March 2027 (see march_2027_occurrences); dated occurrences not yet in registry: FR 2027-03-28/29, DE 2027-03-25/26, DE 2027-03-28/29. Registry may extend reviewed_through to 2027-03-31 for this jurisdiction only after encoding them.",
+   "evidence_ids": [
+    "C10-lu-police",
+    "C10-lu-police-fr"
+   ],
+   "encoded_in_registry": "no (reviewed_through 2027-02-28)"
+  },
+  {
+   "jurisdiction": "SI",
+   "month": "2027-03",
+   "type": "NEW_BAN",
+   "summary": "Rule type not in registry: Odredba Art.2(1) first indent - Friday before Easter 14:00-22:00 (26 Mar 2027) on Art.4(1) roads, >7.5 t. End time 22 h per UL RS 195/2021 art.1 (amends first and second indent).",
+   "evidence_ids": [
+    "C10-si-ul-2011-075",
+    "C10-si-ul-2021-195"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "SK",
+   "month": "2027-04..2027-12",
+   "type": "SOURCE_VERSION",
+   "summary": "Future consolidations of 8/2009 (01.04.2027 and 01.09.2027) retrieved: §39 identical to the 01.01.2027 text. 241/1993 §4b still limits the 8 May/15 Sep suspension to 2026, so 15 Sep 2027 (Wed) is a day of rest under current text.",
+   "evidence_ids": [
+    "C10-sk-8-20270401",
+    "C10-sk-8-20270901",
+    "C10-sk-241-20261029"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "PL",
+   "month": "2027-06..2027-08",
+   "type": "SOURCE_VERSION",
+   "summary": "Previously failed source resolved: school-year regulation (Dz.U. 2017 poz. 1603, consolidated 2023 poz. 1211) read. 2027 summer regime under §2(3): Fri 25 Jun - Sun 29 Aug 2027 (Fri 18-22, Sat 08-14, Sun 08-22; 15 Aug Sunday 08-22 and eve Sat 14 Aug 18-22). No amendment after 2022 listed by Sejm ELI.",
+   "evidence_ids": [
+    "C10-pl-school-1603",
+    "C10-pl-school-1603-refs",
+    "C10-pl-school-2023-1211",
+    "C10-pl-2423-text"
+   ],
+   "encoded_in_registry": "no"
+  },
+  {
+   "jurisdiction": "SI",
+   "month": "all",
+   "type": "SOURCE_VERSION",
+   "summary": "ZPDPD-UPB1 (UL RS 112/2005) now read via PISRS (uradni-list.si TLS failure persists): Art.2 work-free days include Easter Sunday and Monday, Whit Sunday, 15 Aug, 31 Oct, 25 Dec.",
+   "evidence_ids": [
+    "C10-si-ul-2005-112"
+   ],
+   "encoded_in_registry": "n/a"
+  },
+  {
+   "jurisdiction": "BE",
+   "month": "2026-12..2027-12",
+   "type": "NO_CHANGE",
+   "summary": "Exceptional vehicles only: KB 2010 art.30 unchanged; AWV note (20/12/2022) states the Flemish holiday ban for exceptional transport is lifted when the note is attached to the permit (weekend/peak/weather bans remain). Wallonia AGW version to 31/12/2027 unchanged. General HGV ban remains UNVERIFIED (not NO_BAN). Brussels SOURCE_UNAVAILABLE.",
+   "evidence_ids": [
+    "C10-be-kb-2010-justel",
+    "C10-be-awv-feestdagen",
+    "C10-be-awv-uv",
+    "C10-be-wal-agw-te-2026-2027",
+    "C10-be-bxl-te"
+   ],
+   "encoded_in_registry": "no (BE UNVERIFIED)"
+  },
+  {
+   "jurisdiction": "UK",
+   "month": "2026-12..2027-01",
+   "type": "SOURCE_VERSION",
+   "summary": "National Highways hauliers page changed (52,283 -> 50,308 bytes); current text contains no festive embargo wording - absence is not proof. England festive AIL embargo stays UNVERIFIED; Police Scotland weekday peak rule unchanged; PSNI 403.",
+   "evidence_ids": [
+    "C10-uk-nh-hauliers",
+    "C10-uk-polscot-al",
+    "C10-uk-stgo-sch5",
+    "C10-uk-psni-al",
+    "C10-uk-govuk-search"
+   ],
+   "encoded_in_registry": "no (UK UNVERIFIED)"
+  },
+  {
+   "jurisdiction": "NL",
+   "month": "2026-12..2027-12",
+   "type": "SOURCE_FAILURE",
+   "summary": "wetten.overheid.nl now serves an Anubis JavaScript browser check (not bypassed): RVV 1990 not readable. RDW exceptional-transport time windows unchanged. NL stays UNKNOWN.",
+   "evidence_ids": [
+    "C10-nl-rvv1990",
+    "C10-nl-rdw-rijtijden"
+   ],
+   "encoded_in_registry": "no (NL UNVERIFIED)"
+  },
+  {
+   "jurisdiction": "LU",
+   "month": "all",
+   "type": "SOURCE_FAILURE",
+   "summary": "Legilux RGD 1997 still JavaScript-only; LU determination continues to rest on the Police Grand-Ducale page.",
+   "evidence_ids": [
+    "C10-lu-legilux-rgd1997"
+   ],
+   "encoded_in_registry": "n/a"
+  },
+  {
+   "jurisdiction": "SI",
+   "month": "all",
+   "type": "SOURCE_FAILURE",
+   "summary": "uradni-list.si TLS (self-signed chain) and promet.si connection reset persist; amendment search for the Odredba after 67/2025 not possible (PISRS search needs JavaScript). Absence of a newer amendment is not confirmed.",
+   "evidence_ids": [
+    "C10-si-ul-search",
+    "C10-si-promet"
+   ],
+   "encoded_in_registry": "n/a"
+  },
+  {
+   "jurisdiction": "HU",
+   "month": "all",
+   "type": "SOURCE_FAILURE",
+   "summary": "Generic current-state URL for 190/2008 returns 404; only state 2025.01.01 read (byte-identical).",
+   "evidence_ids": [
+    "C10-hu-190-current",
+    "C10-hu-190"
+   ],
+   "encoded_in_registry": "n/a"
+  }
+ ],
+ "month_status": {
+  "CZ": {
+   "instrument": "Act 361/2000 Sb. §43 (version 65 from 1.1.2027) + Act 245/2000 Sb.",
+   "months": {
+    "2026-12": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Sundays + 24-26 Dec 13-22; matches cz-sunday, cz-holidays-2026-christmas"
+    },
+    "2027-01": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "1 Jan + Sundays 13-22; encoded (cz-holidays-2027-01, cz-sunday)"
+    },
+    "2027-02": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Sundays only; no Feb day of rest; encoded"
+    },
+    "2027-03": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Law unchanged and fully determines March; dated holiday occurrences 26 and 29 Mar NOT yet encoded (registry reviewed_through 2027-02-28)"
+    },
+    "2027-04": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-05": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-06": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-07": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-08": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-09": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-10": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-11": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-12": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    }
+   }
+  },
+  "SK": {
+   "instrument": "Act 8/2009 Z.z. §39 (versions 56/57/58 identical §39) + Act 241/1993 Z.z.",
+   "months": {
+    "2026-12": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Sundays 06-22 (27 Dec last day of rest); matches sk-sunday"
+    },
+    "2027-01": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "1 and 6 Jan 06-22 + Sundays; encoded"
+    },
+    "2027-02": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Sundays only; encoded"
+    },
+    "2027-03": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Law unchanged; fully determines March; 26 and 29 Mar not yet encoded"
+    },
+    "2027-04": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-05": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-06": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-07": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-08": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-09": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-10": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-11": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-12": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    }
+   }
+  },
+  "PL": {
+   "instrument": "Regulation of 31 Jul 2007, consolidated Dz.U. 2023 poz. 2423 (+ Dz.U. 2026 poz. 1110 exemptions)",
+   "months": {
+    "2026-12": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "25-26 Dec 08-22; matches pl-holidays-2026-12"
+    },
+    "2027-01": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "1 Jan 08-22 only; encoded"
+    },
+    "2027-02": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "No ban days in February; no general Sunday ban"
+    },
+    "2027-03": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Law unchanged; fully determines March; 27 Mar 18-22, 28-29 Mar 08-22 not yet encoded"
+    },
+    "2027-04": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-05": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-06": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-07": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-08": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-09": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-10": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-11": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-12": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    }
+   }
+  },
+  "HU": {
+   "instrument": "Govt. Decree 190/2008 §2 (state 2025.01.01) + Labour Code §102(1)",
+   "months": {
+    "2026-12": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Weekly Sat 22-Sun 22; 23 Dec 22:00-27 Dec 22:00; 31 Dec 22:00-1 Jan 22:00; encoded; EURO 3+ international exemption applies"
+    },
+    "2027-01": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Encoded (hu-holiday-2027-01-01, hu-weekend)"
+    },
+    "2027-02": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Weekly only; encoded; EURO 3+ international exemption until 1 Mar"
+    },
+    "2027-03": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Law unchanged; fully determines March; 15 Mar and Easter (26, 29 Mar) holiday windows not yet encoded; EURO 3+ exemption no longer applies after 1 Mar"
+    },
+    "2027-04": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-05": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-06": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-07": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-08": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-09": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-10": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-11": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-12": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    }
+   }
+  },
+  "SI": {
+   "instrument": "Odredba o omejitvi prometa na cestah (UL RS 75/2011, 195/2021, 67/2025) + ZPDPD (UPB1 112/2005 as amended, ZPDPD-I 2026)",
+   "months": {
+    "2026-12": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Sundays + 25, 26 Dec 08-22; encoded"
+    },
+    "2027-01": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "1, 2 Jan + Sundays 08-22; encoded"
+    },
+    "2027-02": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "8 Feb + Sundays 08-22; encoded"
+    },
+    "2027-03": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Law unchanged; fully determines March incl. Friday before Easter 26 Mar 14:00-22:00 (Art.2(1) first indent) and Easter Monday 29 Mar 08-22; not yet encoded"
+    },
+    "2027-04": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-05": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-06": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-07": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-08": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-09": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-10": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-11": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-12": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    }
+   }
+  },
+  "HR": {
+   "instrument": "Naredba o ograničenju prometa na cestama (NN 64/2009) + Zakon o blagdanima (NN 110/2019)",
+   "months": {
+    "2026-12": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "24 Dec 15-23, 27 Dec 12-23, 31 Dec 15-23 coastal; D2 Sundays; encoded"
+    },
+    "2027-01": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "3 Jan 12-23, 5 Jan 15-23, 6 Jan 14-23; D2 Sundays; encoded"
+    },
+    "2027-02": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "D2 Sundays only; no February holiday"
+    },
+    "2027-03": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Law unchanged; fully determines March: 26 Mar 15-23, 29 Mar 14-23 on Point-I roads; D2 Sundays; dated occurrences not yet encoded"
+    },
+    "2027-04": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-05": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-06": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-07": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-08": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-09": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-10": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-11": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-12": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    }
+   }
+  },
+  "LU": {
+   "instrument": "Police Grand-Ducale page on RGD 19 July 1997 (legilux text SOURCE_UNAVAILABLE)",
+   "months": {
+    "2026-12": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Weekend + 24-26 Dec + New Year transit rules; encoded"
+    },
+    "2027-01": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Weekly transit rules (open-ended) + New Year; encoded"
+    },
+    "2027-02": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Weekly only; encoded"
+    },
+    "2027-03": {
+     "status": "VERIFIED_NO_CHANGE",
+     "note": "Police page unchanged; determines March: DE-bound Good Friday and Easter Monday, FR-bound Easter Monday; not yet encoded"
+    },
+    "2027-04": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-05": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-06": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-07": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-08": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-09": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-10": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-11": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    },
+    "2027-12": {
+     "status": "UNKNOWN",
+     "note": "Recurring law is promulgated (not AWAITING_PUBLICATION), but occurrences for this month were not computed and verified in this run; not NO_BAN. See later_month_evidence."
+    }
+   }
+  },
+  "BE": {
+   "instrument": "Federal KB 2 Jun 2010 art.30 (exceptional vehicles) / Flemish AWV note / Walloon AGW (to 31/12/2027); general HGV instrument not read",
+   "months": {
+    "2026-12": {
+     "status": "UNKNOWN",
+     "note": "Exceptional-vehicle rules re-confirmed (Flanders/federal KB, Wallonia); Brussels SOURCE_UNAVAILABLE; general HGV weekend/holiday ban UNVERIFIED"
+    },
+    "2027-01": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-02": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-03": {
+     "status": "UNKNOWN",
+     "note": "same; exceptional vehicles: Easter Monday ban 28 Mar 16:00-29 Mar 24:00 under KB art.30 (liftable in Flanders by AWV note)"
+    },
+    "2027-04": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-05": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-06": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-07": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-08": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-09": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-10": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-11": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-12": {
+     "status": "UNKNOWN",
+     "note": "same"
+    }
+   }
+  },
+  "UK": {
+   "instrument": "STGO 2003 Sch.5 (notice regime); Police Scotland abnormal-load page; no statutory HGV calendar ban found",
+   "months": {
+    "2026-12": {
+     "status": "UNKNOWN",
+     "note": "Police Scotland weekday peak restriction for abnormal loads only; England festive AIL embargo UNVERIFIED; PSNI 403"
+    },
+    "2027-01": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-02": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-03": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-04": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-05": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-06": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-07": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-08": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-09": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-10": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-11": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-12": {
+     "status": "UNKNOWN",
+     "note": "same"
+    }
+   }
+  },
+  "NL": {
+   "instrument": "RDW exceptional-transport conditions; RVV 1990 not readable (bot check)",
+   "months": {
+    "2026-12": {
+     "status": "UNKNOWN",
+     "note": "RDW exemption time windows only; no primary source establishing or excluding a general HGV ban; wetten.overheid.nl SOURCE_UNAVAILABLE"
+    },
+    "2027-01": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-02": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-03": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-04": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-05": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-06": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-07": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-08": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-09": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-10": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-11": {
+     "status": "UNKNOWN",
+     "note": "same"
+    },
+    "2027-12": {
+     "status": "UNKNOWN",
+     "note": "same"
+    }
+   }
+  }
+ },
+ "march_2027_occurrences": {
+  "CZ": {
+   "law_fully_determines_march": true,
+   "instrument": "361/2000 Sb. §43(1)(a); 245/2000 Sb. §2-3",
+   "scope": "Motorways and class I roads; lorries, special-purpose and special vehicles >7,500 kg MAM, and >3,500 kg with trailer; §43(3) exemptions",
+   "occurrences": [
+    {
+     "date": "2027-03-07",
+     "local_time": "13:00-22:00",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-14",
+     "local_time": "13:00-22:00",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-21",
+     "local_time": "13:00-22:00",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-26",
+     "local_time": "13:00-22:00",
+     "basis": "Velký pátek (day of rest)"
+    },
+    {
+     "date": "2027-03-28",
+     "local_time": "13:00-22:00",
+     "basis": "Sunday (Easter Sunday)"
+    },
+    {
+     "date": "2027-03-29",
+     "local_time": "13:00-22:00",
+     "basis": "Velikonoční pondělí (day of rest)"
+    }
+   ],
+   "not_encoded": [
+    "2027-03-26",
+    "2027-03-29"
+   ],
+   "note": "Sundays are covered by open-ended cz-sunday; 26 and 29 Mar need a dated rule. No Fri/Sat summer ban in March; §43(2) starts 15 Apr and concerns non-HGV special vehicles.",
+   "evidence_ids": [
+    "C10-cz-361-2027",
+    "C10-cz-361-historie",
+    "C10-cz-361-esb-2027",
+    "C10-cz-245-zpl",
+    "C10-cz-245-esb-2027"
+   ]
+  },
+  "SK": {
+   "law_fully_determines_march": true,
+   "instrument": "8/2009 Z.z. §39(1)(b), §39(2); 241/1993 Z.z. §2(2)",
+   "scope": "Motorways, expressways, class I roads; >7,500 kg and >3,500 kg with trailer; §39(3) exemptions",
+   "occurrences": [
+    {
+     "date": "2027-03-07",
+     "local_time": "06:00-22:00",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-14",
+     "local_time": "06:00-22:00",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-21",
+     "local_time": "06:00-22:00",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-26",
+     "local_time": "06:00-22:00",
+     "basis": "Veľký piatok: single day of rest following a working day (§39(2))"
+    },
+    {
+     "date": "2027-03-28",
+     "local_time": "06:00-22:00",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-29",
+     "local_time": "06:00-22:00",
+     "basis": "Veľkonočný pondelok: last day of rest (§39(1)(b))"
+    }
+   ],
+   "not_encoded": [
+    "2027-03-26",
+    "2027-03-29"
+   ],
+   "note": "Saturday 27 Mar is not a day of rest under 241/1993; first-day-of-rest/Saturday ban (§39(1)(a)) applies only 1 Jul-31 Aug.",
+   "evidence_ids": [
+    "C10-sk-8-20270101",
+    "C10-sk-8-index",
+    "C10-sk-241-20261029",
+    "C10-sk-241-index"
+   ]
+  },
+  "PL": {
+   "law_fully_determines_march": true,
+   "instrument": "Dz.U. 2023 poz. 2423 §2(1)(b),(c), §2(2)",
+   "scope": "All roads nationwide; vehicles and combinations >12 t MAM excluding buses; §3 exemptions",
+   "occurrences": [
+    {
+     "date": "2027-03-27",
+     "local_time": "18:00-22:00",
+     "basis": "Eve of Easter Sunday (§2(2), item b)"
+    },
+    {
+     "date": "2027-03-28",
+     "local_time": "08:00-22:00",
+     "basis": "Easter Sunday (§2(1)(b)); the 18-22 eve of Easter Monday falls inside this window"
+    },
+    {
+     "date": "2027-03-29",
+     "local_time": "08:00-22:00",
+     "basis": "Easter Monday (§2(1)(c))"
+    }
+   ],
+   "not_encoded": [
+    "2027-03-27",
+    "2027-03-28",
+    "2027-03-29"
+   ],
+   "note": "No Good Friday ban; no ordinary Sunday ban outside the school summer period.",
+   "evidence_ids": [
+    "C10-pl-2423-text",
+    "C10-pl-2423-refs",
+    "C10-pl-1040-refs"
+   ]
+  },
+  "HU": {
+   "law_fully_determines_march": true,
+   "instrument": "190/2008 Korm. rendelet §2(1)(b); Mt. §102(1)",
+   "scope": "All public roads; trucks >7.5 t MAM (per decree scope); §5 exemptions; EURO 3+ international exemption (§2(3)) only 4 Nov-1 Mar, so not applicable from 2 Mar",
+   "occurrences": [
+    {
+     "start": "2027-03-06T22:00",
+     "end": "2027-03-07T22:00",
+     "basis": "Sunday"
+    },
+    {
+     "start": "2027-03-13T22:00",
+     "end": "2027-03-15T22:00",
+     "basis": "Sunday 14 Mar (13 Mar 22:00-14 Mar 22:00) followed by public holiday 15 Mar (14 Mar 22:00-15 Mar 22:00): abutting windows"
+    },
+    {
+     "start": "2027-03-20T22:00",
+     "end": "2027-03-21T22:00",
+     "basis": "Sunday"
+    },
+    {
+     "start": "2027-03-25T22:00",
+     "end": "2027-03-26T22:00",
+     "basis": "Nagypéntek (public holiday); §2(2) continuity not triggered (Good Friday is not the day before Sunday)"
+    },
+    {
+     "start": "2027-03-27T22:00",
+     "end": "2027-03-29T22:00",
+     "basis": "Easter Sunday + Húsvéthétfő: abutting windows"
+    }
+   ],
+   "not_encoded": [
+    "2027-03-14T22:00-2027-03-15T22:00",
+    "2027-03-25T22:00-2027-03-26T22:00",
+    "2027-03-28T22:00-2027-03-29T22:00"
+   ],
+   "note": "Weekly windows covered by open-ended hu-weekend. The hu-weekend rule should not apply the §2(3) exemption after 1 Mar (check runtime notes).",
+   "evidence_ids": [
+    "C10-hu-190",
+    "C10-hu-mt"
+   ]
+  },
+  "SI": {
+   "law_fully_determines_march": true,
+   "instrument": "Odredba UL RS 75/2011 Art.2(1) as amended 195/2021; ZPDPD Art.2",
+   "scope": "Roads listed in Odredba Art.4(1) (motorways A1/A2/A4/A5, H-roads and main roads listed); goods vehicles and combinations >7,500 kg; Art.6 exemptions",
+   "occurrences": [
+    {
+     "date": "2027-03-07",
+     "local_time": "08:00-22:00",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-14",
+     "local_time": "08:00-22:00",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-21",
+     "local_time": "08:00-22:00",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-26",
+     "local_time": "14:00-22:00",
+     "basis": "Friday before Easter (Art.2(1) first indent, end time 22 h per 195/2021)"
+    },
+    {
+     "date": "2027-03-28",
+     "local_time": "08:00-22:00",
+     "basis": "Sunday / velikonočna nedelja"
+    },
+    {
+     "date": "2027-03-29",
+     "local_time": "08:00-22:00",
+     "basis": "velikonočni ponedeljek (work-free day, ZPDPD Art.2)"
+    }
+   ],
+   "not_encoded": [
+    "2027-03-26",
+    "2027-03-29"
+   ],
+   "note": "Friday-before-Easter ban is a distinct rule type not present in the registry today. Art.5 winter-condition ban (non-motorway roads; HGV with trailers, ADR, exceptional) is condition-based, not calendar. Tourist-season rules start last weekend of June.",
+   "evidence_ids": [
+    "C10-si-ul-2011-075",
+    "C10-si-ul-2021-195",
+    "C10-si-ul-2025-067",
+    "C10-si-ul-2005-112",
+    "C10-si-zpdpd-i"
+   ]
+  },
+  "HR": {
+   "law_fully_determines_march": true,
+   "instrument": "Naredba NN 64/2009 Points I-III; Zakon o blagdanima NN 110/2019 art.1",
+   "scope": "Point I: listed coastal/tourist state roads (D8, D9, D21, D23, D39, D66, D200, D300, Ž5002, ferry ports Split/Zadar); goods vehicles >7.5 t or >14 m and others listed. Point III: D2 Varaždin-GP Dubrava Križovljanska >7.5 t",
+   "occurrences": [
+    {
+     "date": "2027-03-26",
+     "local_time": "15:00-23:00",
+     "roads": "Point I",
+     "basis": "Veliki petak; also the Friday-before rule because the Easter holiday falls on Sunday/Monday"
+    },
+    {
+     "date": "2027-03-29",
+     "local_time": "14:00-23:00",
+     "roads": "Point I",
+     "basis": "Last day of the holiday (Uskrsni ponedjeljak)"
+    },
+    {
+     "date": "2027-03-07",
+     "local_time": "06:00-22:00",
+     "roads": "D2",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-14",
+     "local_time": "06:00-22:00",
+     "roads": "D2",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-21",
+     "local_time": "06:00-22:00",
+     "roads": "D2",
+     "basis": "Sunday"
+    },
+    {
+     "date": "2027-03-28",
+     "local_time": "06:00-22:00",
+     "roads": "D2",
+     "basis": "Sunday"
+    }
+   ],
+   "not_encoded": [
+    "2027-03-26",
+    "2027-03-29"
+   ],
+   "note": "No Saturday 27 Mar eve ban: when the holiday falls on Sunday/Monday the eve ban moves to Friday (same reading as the encoded 30 Oct 2026 case). Summer weekend rule only 15 Jun-15 Sep.",
+   "evidence_ids": [
+    "C10-hr-naredba",
+    "C10-hr-blagdani"
+   ]
+  },
+  "LU": {
+   "law_fully_determines_march": true,
+   "law_determination_basis": "Police Grand-Ducale page (official police authority); RGD 1997 legilux text not readable",
+   "instrument": "RGD 19 July 1997 as published by Police Grand-Ducale",
+   "scope": "Transit lorries >7,500 kg towards FR or DE only; not BE-bound or domestic; exemptions per page",
+   "occurrences": [
+    {
+     "direction": "FR",
+     "start": "Sat 21:30",
+     "end": "Sun 21:45",
+     "dates": [
+      "2027-03-06/07",
+      "2027-03-13/14",
+      "2027-03-20/21",
+      "2027-03-27/28"
+     ],
+     "basis": "weekly"
+    },
+    {
+     "direction": "FR",
+     "start": "2027-03-28T21:30",
+     "end": "2027-03-29T21:45",
+     "basis": "Easter Monday"
+    },
+    {
+     "direction": "DE",
+     "start": "Sat 23:30",
+     "end": "Sun 21:45",
+     "dates": [
+      "2027-03-06/07",
+      "2027-03-13/14",
+      "2027-03-20/21",
+      "2027-03-27/28"
+     ],
+     "basis": "weekly"
+    },
+    {
+     "direction": "DE",
+     "start": "2027-03-25T23:30",
+     "end": "2027-03-26T21:45",
+     "basis": "Good Friday"
+    },
+    {
+     "direction": "DE",
+     "start": "2027-03-28T23:30",
+     "end": "2027-03-29T21:45",
+     "basis": "Easter Monday"
+    }
+   ],
+   "not_encoded": [
+    "FR 2027-03-28/29",
+    "DE 2027-03-25/26",
+    "DE 2027-03-28/29"
+   ],
+   "evidence_ids": [
+    "C10-lu-police",
+    "C10-lu-police-fr"
+   ]
+  },
+  "BE": {
+   "law_fully_determines_march": false,
+   "note": "Only exceptional-vehicle rules verified: KB 2010 art.30 Sat 12:00-Sun 24:00 weekly and Easter Monday from 28 Mar 16:00 to 29 Mar 24:00 (Flanders: holiday ban liftable by attaching AWV note); Wallonia Sat 22:00-Sun 24:00. General HGV regime UNVERIFIED.",
+   "evidence_ids": [
+    "C10-be-kb-2010-justel",
+    "C10-be-awv-feestdagen",
+    "C10-be-wal-agw-te-2026-2027"
+   ]
+  },
+  "UK": {
+   "law_fully_determines_march": false,
+   "note": "No statutory HGV calendar ban located; Police Scotland abnormal-load weekday peak restriction Mon-Fri 06:30-09:30/15:30-18:30. Other forces UNVERIFIED.",
+   "evidence_ids": [
+    "C10-uk-stgo-sch5",
+    "C10-uk-polscot-al"
+   ]
+  },
+  "NL": {
+   "law_fully_determines_march": false,
+   "note": "Only RDW exceptional-transport time windows; RVV not readable.",
+   "evidence_ids": [
+    "C10-nl-rdw-rijtijden"
+   ]
+  }
+ },
+ "scope_checks": {
+  "CZ": {
+   "weekend": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-cz-361-2027",
+     "C10-cz-361-historie",
+     "C10-cz-361-esb-2027",
+     "C10-cz-245-zpl",
+     "C10-cz-245-esb-2027"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holidays": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-cz-361-2027",
+     "C10-cz-361-historie",
+     "C10-cz-361-esb-2027",
+     "C10-cz-245-zpl",
+     "C10-cz-245-esb-2027"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holiday_eves": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-cz-361-2027",
+     "C10-cz-361-historie",
+     "C10-cz-361-esb-2027",
+     "C10-cz-245-zpl",
+     "C10-cz-245-esb-2027"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "seasonal": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-cz-361-2027",
+     "C10-cz-361-historie",
+     "C10-cz-361-esb-2027",
+     "C10-cz-245-zpl",
+     "C10-cz-245-esb-2027"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "summer_winter": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-cz-361-2027",
+     "C10-cz-361-historie",
+     "C10-cz-361-esb-2027",
+     "C10-cz-245-zpl",
+     "C10-cz-245-esb-2027"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "regional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-cz-361-2027",
+     "C10-cz-361-historie",
+     "C10-cz-361-esb-2027",
+     "C10-cz-245-zpl",
+     "C10-cz-245-esb-2027"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "corridors": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-cz-361-2027",
+     "C10-cz-361-historie",
+     "C10-cz-361-esb-2027",
+     "C10-cz-245-zpl",
+     "C10-cz-245-esb-2027"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "directional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-cz-361-2027",
+     "C10-cz-361-historie",
+     "C10-cz-361-esb-2027",
+     "C10-cz-245-zpl",
+     "C10-cz-245-esb-2027"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "night": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-cz-361-2027",
+     "C10-cz-361-historie",
+     "C10-cz-361-esb-2027",
+     "C10-cz-245-zpl",
+     "C10-cz-245-esb-2027"
+    ],
+    "note": "No night ban in §43."
+   },
+   "weight_specific": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-cz-361-2027",
+     "C10-cz-361-historie",
+     "C10-cz-361-esb-2027",
+     "C10-cz-245-zpl",
+     "C10-cz-245-esb-2027"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "special_calendar": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-cz-361-2027",
+     "C10-cz-361-historie",
+     "C10-cz-361-esb-2027",
+     "C10-cz-245-zpl",
+     "C10-cz-245-esb-2027"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "exceptional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-cz-361-2027",
+     "C10-cz-361-historie",
+     "C10-cz-361-esb-2027",
+     "C10-cz-245-zpl",
+     "C10-cz-245-esb-2027"
+    ],
+    "note": "§43(1) covers special vehicles >7.5 t; §43(2) non-HGV special vehicles 15 Apr-30 Sep. Special-transport permit conditions not re-read."
+   }
+  },
+  "SK": {
+   "weekend": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-sk-8-20270101",
+     "C10-sk-8-index",
+     "C10-sk-241-20261029",
+     "C10-sk-241-index"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holidays": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-sk-8-20270101",
+     "C10-sk-8-index",
+     "C10-sk-241-20261029",
+     "C10-sk-241-index"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holiday_eves": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-sk-8-20270101",
+     "C10-sk-8-index",
+     "C10-sk-241-20261029",
+     "C10-sk-241-index"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "seasonal": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-sk-8-20270101",
+     "C10-sk-8-index",
+     "C10-sk-241-20261029",
+     "C10-sk-241-index"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "summer_winter": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-sk-8-20270101",
+     "C10-sk-8-index",
+     "C10-sk-241-20261029",
+     "C10-sk-241-index"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "regional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-sk-8-20270101",
+     "C10-sk-8-index",
+     "C10-sk-241-20261029",
+     "C10-sk-241-index"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "corridors": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-sk-8-20270101",
+     "C10-sk-8-index",
+     "C10-sk-241-20261029",
+     "C10-sk-241-index"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "directional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-sk-8-20270101",
+     "C10-sk-8-index",
+     "C10-sk-241-20261029",
+     "C10-sk-241-index"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "night": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-sk-8-20270101",
+     "C10-sk-8-index",
+     "C10-sk-241-20261029",
+     "C10-sk-241-index"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "weight_specific": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-sk-8-20270101",
+     "C10-sk-8-index",
+     "C10-sk-241-20261029",
+     "C10-sk-241-index"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "special_calendar": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-sk-8-20270101",
+     "C10-sk-8-index",
+     "C10-sk-241-20261029",
+     "C10-sk-241-index"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "exceptional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "Not re-read this run; registry state retained."
+   }
+  },
+  "PL": {
+   "weekend": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-pl-2423-text",
+     "C10-pl-2423-refs",
+     "C10-pl-1040-refs"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holidays": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-pl-2423-text",
+     "C10-pl-2423-refs",
+     "C10-pl-1040-refs"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holiday_eves": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-pl-2423-text",
+     "C10-pl-2423-refs",
+     "C10-pl-1040-refs"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "seasonal": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-pl-2423-text",
+     "C10-pl-2423-refs",
+     "C10-pl-1040-refs"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "summer_winter": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-pl-2423-text",
+     "C10-pl-2423-refs",
+     "C10-pl-1040-refs",
+     "C10-pl-school-2023-1211"
+    ],
+    "note": "Summer regime 25 Jun-29 Aug 2027 derived from the school-year regulation."
+   },
+   "regional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-pl-2423-text",
+     "C10-pl-2423-refs",
+     "C10-pl-1040-refs"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "corridors": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-pl-2423-text",
+     "C10-pl-2423-refs",
+     "C10-pl-1040-refs"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "directional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-pl-2423-text",
+     "C10-pl-2423-refs",
+     "C10-pl-1040-refs"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "night": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-pl-2423-text",
+     "C10-pl-2423-refs",
+     "C10-pl-1040-refs"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "weight_specific": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-pl-2423-text",
+     "C10-pl-2423-refs",
+     "C10-pl-1040-refs"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "special_calendar": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-pl-2423-text",
+     "C10-pl-2423-refs",
+     "C10-pl-1040-refs"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "exceptional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "Not re-read this run; registry state retained."
+   }
+  },
+  "HU": {
+   "weekend": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hu-190",
+     "C10-hu-mt"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holidays": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hu-190",
+     "C10-hu-mt"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holiday_eves": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hu-190",
+     "C10-hu-mt"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "seasonal": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hu-190",
+     "C10-hu-mt"
+    ],
+    "note": "Jul-Aug regime (a) and EURO 3+ exemption 4 Nov-1 Mar re-read."
+   },
+   "summer_winter": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hu-190",
+     "C10-hu-mt"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "regional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hu-190",
+     "C10-hu-mt"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "corridors": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hu-190",
+     "C10-hu-mt"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "directional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hu-190",
+     "C10-hu-mt"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "night": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hu-190",
+     "C10-hu-mt"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "weight_specific": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hu-190",
+     "C10-hu-mt"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "special_calendar": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hu-190",
+     "C10-hu-mt"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "exceptional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "Not re-read this run; registry state retained."
+   }
+  },
+  "SI": {
+   "weekend": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-si-ul-2011-075",
+     "C10-si-ul-2021-195",
+     "C10-si-ul-2025-067",
+     "C10-si-ul-2005-112",
+     "C10-si-zpdpd-i"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holidays": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-si-ul-2011-075",
+     "C10-si-ul-2021-195",
+     "C10-si-ul-2025-067",
+     "C10-si-ul-2005-112",
+     "C10-si-zpdpd-i"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holiday_eves": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-si-ul-2011-075",
+     "C10-si-ul-2021-195",
+     "C10-si-ul-2025-067",
+     "C10-si-ul-2005-112",
+     "C10-si-zpdpd-i"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "seasonal": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-si-ul-2011-075",
+     "C10-si-ul-2021-195",
+     "C10-si-ul-2025-067",
+     "C10-si-ul-2005-112",
+     "C10-si-zpdpd-i"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "summer_winter": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-si-ul-2011-075"
+    ],
+    "note": "Tourist season (last weekend of June to first weekend of September); Art.5 winter-condition ban (condition-based)."
+   },
+   "regional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-si-ul-2011-075",
+     "C10-si-ul-2021-195",
+     "C10-si-ul-2025-067",
+     "C10-si-ul-2005-112",
+     "C10-si-zpdpd-i"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "corridors": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-si-ul-2011-075",
+     "C10-si-ul-2021-195",
+     "C10-si-ul-2025-067",
+     "C10-si-ul-2005-112",
+     "C10-si-zpdpd-i"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "directional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-si-ul-2011-075",
+     "C10-si-ul-2021-195",
+     "C10-si-ul-2025-067",
+     "C10-si-ul-2005-112",
+     "C10-si-zpdpd-i"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "night": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-si-ul-2011-075",
+     "C10-si-ul-2021-195",
+     "C10-si-ul-2025-067",
+     "C10-si-ul-2005-112",
+     "C10-si-zpdpd-i"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "weight_specific": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-si-ul-2011-075",
+     "C10-si-ul-2021-195",
+     "C10-si-ul-2025-067",
+     "C10-si-ul-2005-112",
+     "C10-si-zpdpd-i"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "special_calendar": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-si-ul-2011-075",
+     "C10-si-ul-2021-195"
+    ],
+    "note": "Friday before Easter 14-22 (not yet in registry)."
+   },
+   "exceptional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-si-ul-2011-075",
+     "C10-si-ul-2025-067"
+    ],
+    "note": "Art.5 winter conditions and 5.a congestion measures cover exceptional transports; permit conditions not re-read."
+   }
+  },
+  "HR": {
+   "weekend": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hr-naredba",
+     "C10-hr-blagdani"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holidays": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hr-naredba",
+     "C10-hr-blagdani"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holiday_eves": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hr-naredba",
+     "C10-hr-blagdani"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "seasonal": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hr-naredba",
+     "C10-hr-blagdani"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "summer_winter": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hr-naredba",
+     "C10-hr-blagdani"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "regional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hr-naredba",
+     "C10-hr-blagdani"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "corridors": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hr-naredba",
+     "C10-hr-blagdani"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "directional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hr-naredba",
+     "C10-hr-blagdani"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "night": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hr-naredba",
+     "C10-hr-blagdani"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "weight_specific": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hr-naredba",
+     "C10-hr-blagdani"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "special_calendar": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-hr-naredba",
+     "C10-hr-blagdani"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "exceptional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "Not re-read this run; registry state retained."
+   }
+  },
+  "LU": {
+   "weekend": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-lu-police",
+     "C10-lu-police-fr"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holidays": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-lu-police",
+     "C10-lu-police-fr"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "holiday_eves": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-lu-police",
+     "C10-lu-police-fr"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "seasonal": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-lu-police",
+     "C10-lu-police-fr"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "summer_winter": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-lu-police",
+     "C10-lu-police-fr"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "regional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-lu-police",
+     "C10-lu-police-fr"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "corridors": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-lu-police",
+     "C10-lu-police-fr"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "directional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-lu-police",
+     "C10-lu-police-fr"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "night": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-lu-police",
+     "C10-lu-police-fr"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "weight_specific": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-lu-police",
+     "C10-lu-police-fr"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "special_calendar": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-lu-police",
+     "C10-lu-police-fr"
+    ],
+    "note": "Re-read in the governing instrument for Dec 2026-Mar 2027."
+   },
+   "exceptional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "Not re-read this run; registry state retained."
+   }
+  },
+  "BE": {
+   "weekend": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "General HGV instrument not read."
+   },
+   "holidays": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "General HGV instrument not read."
+   },
+   "holiday_eves": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "General HGV instrument not read."
+   },
+   "seasonal": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "General HGV instrument not read."
+   },
+   "summer_winter": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "General HGV instrument not read."
+   },
+   "regional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "General HGV instrument not read."
+   },
+   "corridors": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "General HGV instrument not read."
+   },
+   "directional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "General HGV instrument not read."
+   },
+   "night": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "General HGV instrument not read."
+   },
+   "weight_specific": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "General HGV instrument not read."
+   },
+   "special_calendar": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "General HGV instrument not read."
+   },
+   "exceptional": {
+    "state": "PRIMARY_VERIFIED",
+    "evidence_ids": [
+     "C10-be-kb-2010-justel",
+     "C10-be-awv-feestdagen",
+     "C10-be-wal-agw-te-2026-2027"
+    ],
+    "note": "Flanders/federal KB 2010 art.30 and Wallonia AGW re-confirmed; Brussels SOURCE_UNAVAILABLE -> overall partial."
+   }
+  },
+  "UK": {
+   "weekend": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "No statutory HGV calendar ban located; not proof of absence."
+   },
+   "holidays": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "No statutory HGV calendar ban located; not proof of absence."
+   },
+   "holiday_eves": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "No statutory HGV calendar ban located; not proof of absence."
+   },
+   "seasonal": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "No statutory HGV calendar ban located; not proof of absence."
+   },
+   "summer_winter": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "No statutory HGV calendar ban located; not proof of absence."
+   },
+   "regional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "No statutory HGV calendar ban located; not proof of absence."
+   },
+   "corridors": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "No statutory HGV calendar ban located; not proof of absence."
+   },
+   "directional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "No statutory HGV calendar ban located; not proof of absence."
+   },
+   "night": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "No statutory HGV calendar ban located; not proof of absence."
+   },
+   "weight_specific": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "No statutory HGV calendar ban located; not proof of absence."
+   },
+   "special_calendar": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "No statutory HGV calendar ban located; not proof of absence."
+   },
+   "exceptional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [
+     "C10-uk-stgo-sch5",
+     "C10-uk-polscot-al"
+    ],
+    "note": "Scotland weekday peak rule verified; England/Wales festive embargo and PSNI not verified."
+   }
+  },
+  "NL": {
+   "weekend": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "RVV 1990 not readable (bot check)."
+   },
+   "holidays": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "RVV 1990 not readable (bot check)."
+   },
+   "holiday_eves": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "RVV 1990 not readable (bot check)."
+   },
+   "seasonal": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "RVV 1990 not readable (bot check)."
+   },
+   "summer_winter": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "RVV 1990 not readable (bot check)."
+   },
+   "regional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "RVV 1990 not readable (bot check)."
+   },
+   "corridors": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "RVV 1990 not readable (bot check)."
+   },
+   "directional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "RVV 1990 not readable (bot check)."
+   },
+   "night": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "RVV 1990 not readable (bot check)."
+   },
+   "weight_specific": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "RVV 1990 not readable (bot check)."
+   },
+   "special_calendar": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [],
+    "note": "RVV 1990 not readable (bot check)."
+   },
+   "exceptional": {
+    "state": "UNVERIFIED",
+    "evidence_ids": [
+     "C10-nl-rdw-rijtijden"
+    ],
+    "note": "RDW time windows verified (official agency page), holiday handling not stated."
+   }
+  }
+ },
+ "later_month_evidence": {
+  "CZ": "§43(1)(b),(c) summer Sat 07-13 / Fri 17-21 from 1 Jul to 31 Aug 2027; holidays per 245/2000 (1 May Sat, 8 May Sat, 5-6 Jul Mon-Tue, 28 Sep Tue, 28 Oct Thu, 17 Nov Wed, 24-26 Dec Fri-Sun). Not computed as occurrences.",
+  "SK": "§39 identical in versions to 31.12.2028. Under current §4b text 8 May 2027 (Sat) and 15 Sep 2027 (Wed) are days of rest.",
+  "PL": "Summer regime Fri 25 Jun - Sun 29 Aug 2027 (see SOURCE_VERSION finding); holidays: 1 May (Sat), 3 May (Mon), Whit Sunday 16 May, Corpus Christi 27 May, 15 Aug (Sun), 1 Nov (Mon), 11 Nov (Thu), 25-26 Dec (Sat-Sun).",
+  "HU": "Jul-Aug regime (a); holidays 1 May (Sat), Whit Monday 17 May, 20 Aug (Fri), 23 Oct (Sat), 1 Nov (Mon), 24-26 Dec (Fri-Sun).",
+  "SI": "Tourist season 2027 by Art.2(2): from Sat 26 Jun to Sun 5 Sep 2027 (last weekend of June to first weekend of September); not yet re-checked against any operational announcement.",
+  "HR": "Summer Point-I weekend rule 15 Jun-15 Sep 2027; holidays per NN 110/2019.",
+  "LU": "Police-page holiday lists recurring (Ascension 6 May, Whit Monday 17 May, Corpus Christi 27 May for DE, 14 Jul, 15 Aug for FR, 3 Oct for DE, etc.)."
+ },
+ "retrievals": [
+  {
+   "evidence_id": "C10-cz-361-historie",
+   "jurisdiction": "CZ",
+   "url": "https://www.zakonyprolidi.cz/cs/2000-361/historie",
+   "authority": "zakonyprolidi.cz version history of 361/2000 Sb.",
+   "role": "PRIMARY",
+   "document_version": "Versions 63 (to 30.12.2026), 64 (31.12.2026, 222/2026 Sb.), 65 (from 01.01.2027, 130/2025 Sb.)",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "d87fa96e607e2566a14c78ae747bdff9f23e43e48994585a6202bc762569d782",
+   "previous_sha256": "f5bcbee3930042d0374aa16cc3af302a1d587d86fe64a22e3d552f4d70147c1e",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/cz-361-historie.html",
+   "finding": "No new version or amendment since 3 Dec 2026 (version list identical; bytes differ only in markup).",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-cz-245-zpl",
+   "jurisdiction": "CZ",
+   "url": "https://www.zakonyprolidi.cz/cs/2000-245",
+   "authority": "Act 245/2000 Sb. consolidated (zakonyprolidi.cz)",
+   "role": "PRIMARY",
+   "document_version": "Current consolidated text (last novela 59/2026 Sb.)",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "8f0647a4cce7d5f26a3696a5fe8b6810771e89888c19c100e1b0c3a5c16079e4",
+   "previous_sha256": "00d6b40eae156ae3332085142d6b43117f8cdc532e2d8edaae809ae653cd5670",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/cz-245-zpl.html",
+   "finding": "§2: other holidays include Velký pátek and Velikonoční pondělí, 1 Jan, 1 May, 24-26 Dec; §1 state holidays 1 Jan, 8 May, 5-6 Jul, 28 Sep, 28 Oct, 17 Nov; §3: all are days of rest. No March state holiday.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-sk-241-index",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/1993/241/",
+   "authority": "Slov-Lex - version index of Act 241/1993 Z.z.",
+   "role": "PRIMARY",
+   "document_version": "Version 16 from 29.10.2026 (256/2026 Z.z.), no future version",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "e57abba6cd3bc73d6f17d9a816d4f78f076a16fcec1d8d67fc3129e95055063e",
+   "previous_sha256": "e57abba6cd3bc73d6f17d9a816d4f78f076a16fcec1d8d67fc3129e95055063e",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/sk-241-index.html",
+   "finding": "Byte-identical to 3 Dec; no new version.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-lu-police-fr",
+   "jurisdiction": "LU",
+   "url": "https://police.public.lu/fr/legislation/code-de-la-route/routiers-poids-lourds1.html",
+   "authority": "Police Grand-Ducale (French page)",
+   "role": "PRIMARY",
+   "document_version": "Page last updated 31/07/2025",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "019f05feb45261cf80740c9ac1936f56d08cdfc030d2a69c42f6590e229d783e",
+   "previous_sha256": "019f05feb45261cf80740c9ac1936f56d08cdfc030d2a69c42f6590e229d783e",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/lu-police-fr.html",
+   "finding": "Byte-identical to 3 Dec.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-cz-361-zpl",
+   "jurisdiction": "CZ",
+   "url": "https://www.zakonyprolidi.cz/cs/2000-361",
+   "authority": "Act 361/2000 Sb. consolidated (zakonyprolidi.cz mirror of the Collection of Laws)",
+   "role": "PRIMARY",
+   "document_version": "verze 63, 01.01.2026-30.12.2026",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "11452ed700ea57e1058cca6f24dc43b2efa1562dea0152071f0995be1d2c6747",
+   "previous_sha256": "ca15240f979be2a0746e21a9050ec06724d3c4542279273a4263262fb8fadaa6",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/cz-361-zpl.html",
+   "finding": "Bytes differ from 3 Dec (same length; dynamic markup). §43 text re-read via the 2027 version page: unchanged.",
+   "applicability": "2026-12"
+  },
+  {
+   "evidence_id": "C10-sk-8-index",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/",
+   "authority": "Slov-Lex (Ministry of Justice SR) - version index of Act 8/2009 Z.z.",
+   "role": "PRIMARY",
+   "document_version": "Versions 55 (01.12.2026), 56 (01.01.2027-31.03.2027, 249/2026), 57 (01.04.2027-31.08.2027, 131/2026), 58 (01.09.2027-31.12.2028), 59 (from 01.01.2029)",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "63a57057cc9428a43ccd5cb6c411a4e5f6b5833e2e2fa6f71f6b3a859afdc909",
+   "previous_sha256": "63a57057cc9428a43ccd5cb6c411a4e5f6b5833e2e2fa6f71f6b3a859afdc909",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/sk-8-index.html",
+   "finding": "Byte-identical to 3 Dec; no new version announced.",
+   "applicability": "2026-12..2028-12"
+  },
+  {
+   "evidence_id": "C10-lu-police",
+   "jurisdiction": "LU",
+   "url": "https://police.public.lu/en/legislation/code-de-la-route/routiers-poids-lourds1.html",
+   "authority": "Police Grand-Ducale - Driving bans on heavy goods vehicles (Grand-Ducal regulation of 19 July 1997)",
+   "role": "PRIMARY",
+   "document_version": "Page last updated 31/07/2025",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "8f3700b16add41fe3b2ebb247fcf551e900ba6b1de4d331c14b07453c462bc0c",
+   "previous_sha256": "8f3700b16add41fe3b2ebb247fcf551e900ba6b1de4d331c14b07453c462bc0c",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/lu-police.html",
+   "finding": "Byte-identical to 3/8 Dec. Transit >7,500 kg towards FR from 21:30, towards DE from 23:30 on Saturdays and holiday eves to 21:45 on Sundays/holidays. DE list: 1 Jan, Good Friday, Easter Monday, 1 May, Ascension, Whit Monday, Corpus Christi, 3 Oct, 1 Nov, 25-26 Dec. FR list: 1 Jan, Easter Monday, 1 May, 8 May, Ascension, Whit Monday, 14 Jul, 15 Aug, 1 Nov, 11 Nov, 25 Dec. Not applicable to BE-bound transit and domestic transport.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-pl-2423-text",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/2423/text.pdf",
+   "authority": "Dziennik Ustaw (Sejm ELI API) - Dz.U. 2023 poz. 2423, consolidated Regulation of 31 July 2007",
+   "role": "PRIMARY",
+   "document_version": "Tekst jednolity 2023 (later amendment only Dz.U. 2026 poz. 1110)",
+   "retrieved_utc": "2026-12-10T05:50:32Z",
+   "http_status": 200,
+   "sha256": "9721dda73d1b45b6300f3e636b9db37504908cd8d4c54c2f5092b6bdb3f5457a",
+   "previous_sha256": "9721dda73d1b45b6300f3e636b9db37504908cd8d4c54c2f5092b6bdb3f5457a",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/pl-2423-text.pdf",
+   "finding": "Byte-identical to 3/8 Dec (first attempt empty reply, retry 200). §2(1) 08:00-22:00 on 1 Jan, Easter Sunday, Easter Monday, 1 May, 3 May, Whit Sunday, Corpus Christi, 15 Aug, 1 Nov, 11 Nov, 25-26 Dec; §2(2) 18:00-22:00 on the day before items b-j; §2(3) school summer holidays Fri 18-22, Sat 08-14, Sun 08-22. Vehicles >12 t excluding buses.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-pl-2423-refs",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/2423/references",
+   "authority": "Sejm ELI API - references of Dz.U. 2023 poz. 2423",
+   "role": "PRIMARY",
+   "document_version": "Retrieved 2026-12-10",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "3468fb4a71302b4672303b24d37ac29a0d877197d48ff6cd70f3312eba66779c",
+   "previous_sha256": "00d6f2edd68500221392357d68112e90d71fcf513767b2675c6e25e25d9c281b",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/pl-2423-refs.json",
+   "finding": "Bytes differ from 3 Dec only in a changeDate of the referenced Act 2000/718 (2026-12-08 12:00); the only amendment after the consolidated text is still Dz.U. 2026 poz. 1110.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-hr-naredba",
+   "jurisdiction": "HR",
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2009_06_64_1440.html",
+   "authority": "Narodne novine 64/2009 - Naredba o ograničenju prometa na cestama (Ministry of the Sea, Transport and Infrastructure)",
+   "role": "PRIMARY",
+   "document_version": "NN 64/2009 official text",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "03ebb3a7b8924c510c0b30a3252476882bf5a4aa1320399e9afbf75345580708",
+   "previous_sha256": "f75154ae352c28ea66da76712b81d1aefe99d2228aa702595226418b193e6ff5",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/hr-naredba.html",
+   "finding": "Bytes differ from 8 Dec (dynamic markup, +2 bytes); text re-read: Point I roads (D8 Bakar-Dubrovnik-Karasovići etc., D9, D21, D23, D39, D66, D200, D300, Ž5002, ferry ports Split/Zadar), >7.5 t or >14 m; Point II: 15 Jun-15 Sep Sat 04-14 and Sun 12-23; Veliki petak and eves of holidays 15-23; last day of a holiday 14-23; holiday/last day on Fri/Sat -> Sunday 12-23; holiday on Sun/Mon -> Friday before 15-23. Point III: D2 Varaždin-GP Dubrava Križovljanska Sundays 06-22. Point IV exemptions. Unchanged.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-hu-190",
+   "jurisdiction": "HU",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2008-190-20-22",
+   "authority": "Nemzeti Jogszabálytár - Govt. Decree 190/2008 (VII.29.)",
+   "role": "PRIMARY",
+   "document_version": "Consolidated state 2025.01.01 (state id 20-22)",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "7545a8f13fe033b96cb554b24abbed0a545e92828c618f852e7378d955054182",
+   "previous_sha256": "7545a8f13fe033b96cb554b24abbed0a545e92828c618f852e7378d955054182",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/hu-190.html",
+   "finding": "Byte-identical to 3 Dec. §2(1)(b) 1 Sep-30 Jun: from 22:00 the preceding day to 22:00 on Sundays and public holidays (>7.5 t); (a) 1 Jul-31 Aug: Sat 15:00 (if not a working day) - Sun 22:00 and holidays 22:00-22:00; §2(2) continuity when a holiday falls before Sunday (or before Sat/Sun in summer): 08:00 first day - 22:00 last day; §2(3) EURO 3+ international-traffic exemption from (b)/(2) between 4 Nov and 1 Mar.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-sk-241-20261029",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/1993/241/20261029.html",
+   "authority": "Slov-Lex - Act 241/1993 Z.z. consolidation 29.10.2026",
+   "role": "PRIMARY",
+   "document_version": "Version 16",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "fcbc7050cd2121800e71ec6813c9a42860e71703b89d42854a457f287506bbc5",
+   "previous_sha256": "fcbc7050cd2121800e71ec6813c9a42860e71703b89d42854a457f287506bbc5",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/sk-241-20261029.html",
+   "finding": "Byte-identical to 3/8 Dec. §2(2) days of rest besides Sundays: 6 Jan, Veľký piatok, Veľkonočný pondelok, 1 May, 15 Sep (unless §4b), 1 Nov, 24-26 Dec, 8 May (unless §4b); §4b: only in 2026 are 15 Sep and 8 May not days of rest.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-hr-blagdani",
+   "jurisdiction": "HR",
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html",
+   "authority": "Narodne novine 110/2019 - Zakon o blagdanima, spomendanima i neradnim danima",
+   "role": "PRIMARY",
+   "document_version": "NN 110/2019 text",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "74b6633c45cb996be3a4b967bc18fcaa85208a84b9601bd07d2825290b3a5a61",
+   "previous_sha256": "543574a11b6e7e4c9a968ddc26e5ddb802e765f5e0d890186b9a7ca837a3b4bc",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/hr-blagdani.html",
+   "finding": "Bytes differ from 8 Dec (dynamic markup); text re-read: holidays 1 Jan, 6 Jan, Uskrs i Uskrsni ponedjeljak, Tijelovo, 1 May, 30 May, 22 Jun, 5 Aug, 15 Aug, 1 Nov, 18 Nov, 25-26 Dec. Unchanged.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-sk-8-20270101",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/20270101.html",
+   "authority": "Slov-Lex - Act 8/2009 Z.z. consolidation 01.01.2027",
+   "role": "PRIMARY",
+   "document_version": "Version 56 (01.01.2027-31.03.2027)",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "a7f23168dca8e11126d2fe71ff238569ce0ae2111cf3521a1af9dc165197cd56",
+   "previous_sha256": "a7f23168dca8e11126d2fe71ff238569ce0ae2111cf3521a1af9dc165197cd56",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/sk-8-20270101.html",
+   "finding": "Byte-identical to 3/8 Dec. §39(1): motorways, expressways, class I roads; >7,500 kg and >3,500 kg with trailer; (a) first day of rest and Saturday after a working day 1 Jul-31 Aug 09:00-19:00; (b) Sundays and the last day of rest 06:00-22:00; §39(2) a single day of rest following a working day 06:00-22:00.",
+   "applicability": "2027-01..2027-03"
+  },
+  {
+   "evidence_id": "C10-cz-245-esb-2027",
+   "jurisdiction": "CZ",
+   "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F245%2F2027-01-01",
+   "authority": "e-Sbírka - Act 245/2000 Sb. version metadata",
+   "role": "PRIMARY",
+   "document_version": "Current version effective 2026-05-13 (AKTUALNI; last novela 59/2026 Sb.); query for 2027-01-01 returns the same version",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "d3e6dddb53c077cb432c53d0001312ec99263dfb290837503e85bf00e9e5e184",
+   "previous_sha256": "d3e6dddb53c077cb432c53d0001312ec99263dfb290837503e85bf00e9e5e184",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/cz-245-esb-2027.json",
+   "finding": "Byte-identical to 3/8 Dec. No future version of the holiday act announced.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-cz-361-esb-2027",
+   "jurisdiction": "CZ",
+   "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F361%2F2027-01-01",
+   "authority": "Sbírka zákonů a mezinárodních smluv (e-Sbírka, Ministry of the Interior) - Act 361/2000 Sb. version metadata",
+   "role": "PRIMARY",
+   "document_version": "Version effective 2027-01-01 (typZneni BUDOUCI, novela 130/2025 Sb.)",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "c86c8d2b55d6059491f7cac2ca99f53ec396375143e633332eaa6b2d542be276",
+   "previous_sha256": "c86c8d2b55d6059491f7cac2ca99f53ec396375143e633332eaa6b2d542be276",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/cz-361-esb-2027.json",
+   "finding": "Byte-identical to 3 Dec and 8 Dec retrievals. Version from 2027-01-01 remains the latest announced version; no newer novela listed.",
+   "applicability": "2027-01-01 onward"
+  },
+  {
+   "evidence_id": "C10-hu-mt",
+   "jurisdiction": "HU",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2012-1-00-00",
+   "authority": "Nemzeti Jogszabálytár - Act I of 2012 (Labour Code) consolidated",
+   "role": "PRIMARY",
+   "document_version": "State in force from 2026-11-14",
+   "retrieved_utc": "2026-12-10T05:50:24Z",
+   "http_status": 200,
+   "sha256": "6df43a94da7b9fbb4ec1eb7dd3c97c2fdffe928c0f187311b38ed37886354ff4",
+   "previous_sha256": "6df43a94da7b9fbb4ec1eb7dd3c97c2fdffe928c0f187311b38ed37886354ff4",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/hu-mt.html",
+   "finding": "Byte-identical to 3 Dec. §102(1) public holidays: 1 Jan, 15 Mar, Nagypéntek, Húsvéthétfő, 1 May, Pünkösdhétfő, 20 Aug, 23 Oct, 1 Nov, 24-26 Dec.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-cz-361-2027",
+   "jurisdiction": "CZ",
+   "url": "https://www.zakonyprolidi.cz/cs/2000-361/zneni-20270101",
+   "authority": "Act 361/2000 Sb. consolidated version from 01.01.2027 (zakonyprolidi.cz)",
+   "role": "PRIMARY",
+   "document_version": "verze 65, from 01.01.2027",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 200,
+   "sha256": "02fed42e89e91be59c8222db611ff17875cf5ed2867479c50af0f86c5079ad6f",
+   "previous_sha256": "bc78413f5eea30ad8e4587d964f5d3752ba1b977d8c1bd466c8bb3e016cff0c4",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/cz-361-2027.html",
+   "finding": "Re-read §43: (1) motorways and class I roads; lorries/special vehicles >7,500 kg and >3,500 kg with trailer; (a) Sundays and other days of rest 13:00-22:00; (b) Saturdays 1 Jul-31 Aug 07:00-13:00; (c) Fridays 1 Jul-31 Aug 17:00-21:00. §43(2) (special vehicles >600 mm wide, class I roads outside built-up areas, 15 Apr-30 Sep) and §43(3) exemptions unchanged. Bytes differ from 3 Dec (same length, dynamic markup).",
+   "applicability": "2027-01..2027-12"
+  },
+  {
+   "evidence_id": "C10-pl-2423-meta",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/2423",
+   "authority": "Sejm ELI API",
+   "role": "PRIMARY",
+   "document_version": "",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": null,
+   "finding": "SOURCE_FAILURE: empty reply (metadata only; text retrieved separately).",
+   "applicability": ""
+  },
+  {
+   "evidence_id": "C10-si-zpdpd-i",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u20261567.pdf",
+   "authority": "Uradni list RS 1567/2026 (via PISRS) - ZPDPD-I",
+   "role": "PRIMARY",
+   "document_version": "Adopted 24.9.2026",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 200,
+   "sha256": "e9b77caa3961e54775dd00485f6a71ede2e7661c275be7b81ee9927a58775a76",
+   "previous_sha256": "e9b77caa3961e54775dd00485f6a71ede2e7661c275be7b81ee9927a58775a76",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/si-zpdpd-i.pdf",
+   "finding": "Byte-identical. Lists earlier amendments 52/10, 40/12, 19/15, 83/16, 92/20, 95/24, 24/25, 12/26; adds 7 Aug (not work-free).",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-si-ul-search",
+   "jurisdiction": "SI",
+   "url": "https://www.uradni-list.si/_pdf/2005/Ur/u2005112.pdf",
+   "authority": "Uradni list RS web (uradni-list.si) - ZPDPD-UPB1 PDF",
+   "role": "PRIMARY",
+   "document_version": "",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": null,
+   "finding": "SOURCE_FAILURE: TLS self-signed certificate in chain; verification not disabled. Same document obtained via PISRS (C10-si-ul-2005-112).",
+   "applicability": ""
+  },
+  {
+   "evidence_id": "C10-sk-8-20261201",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261201.html",
+   "authority": "Slov-Lex - Act 8/2009 Z.z. consolidation 01.12.2026",
+   "role": "PRIMARY",
+   "document_version": "Version 55",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 200,
+   "sha256": "6acd9bcd45bda7da68972aac7ce684b9fc9b83ee5d3838c403eaa0315a335892",
+   "previous_sha256": "6acd9bcd45bda7da68972aac7ce684b9fc9b83ee5d3838c403eaa0315a335892",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/sk-8-20261201.html",
+   "finding": "Byte-identical to 3 Dec.",
+   "applicability": "2026-12"
+  },
+  {
+   "evidence_id": "C10-cz-361-esb-20261231",
+   "jurisdiction": "CZ",
+   "url": "https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F361%2F2026-12-31",
+   "authority": "e-Sbírka - Act 361/2000 Sb. version metadata",
+   "role": "PRIMARY",
+   "document_version": "Version 31.12.2026 (novela 222/2026 Sb.)",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 200,
+   "sha256": "d6f5d3b831cd10a211c6da015322083612026b7213cec5aba7aa43ebac43d5f9",
+   "previous_sha256": "d6f5d3b831cd10a211c6da015322083612026b7213cec5aba7aa43ebac43d5f9",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/cz-361-esb-20261231.json",
+   "finding": "Byte-identical to 3 Dec.",
+   "applicability": "2026-12-31"
+  },
+  {
+   "evidence_id": "C10-si-ul-2025-067",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2025067.pdf",
+   "authority": "Uradni list RS 67/2025 (via PISRS) - supplement of the Odredba",
+   "role": "PRIMARY",
+   "document_version": "29.8.2025, in force 30.8.2025",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 200,
+   "sha256": "d2ab806be48b83e04a284967cb376328f863a53582531c3f11dc456d0271b05a",
+   "previous_sha256": "d2ab806be48b83e04a284967cb376328f863a53582531c3f11dc456d0271b05a",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/si-ul-2025-067.pdf",
+   "finding": "Byte-identical. New Art.5.a: dynamic congestion restrictions on motorways/expressways announced by the operator (not a calendar ban).",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-si-ul-2011-075",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2011075.pdf",
+   "authority": "Uradni list RS 75/2011 (via PISRS) - Odredba o omejitvi prometa na cestah",
+   "role": "PRIMARY",
+   "document_version": "Original text 29.9.2011",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 200,
+   "sha256": "6e5ba06ca07d57c8f5e2c3bb1bec3ca44846e1c6aa740246e06ac7554c036a35",
+   "previous_sha256": "6e5ba06ca07d57c8f5e2c3bb1bec3ca44846e1c6aa740246e06ac7554c036a35",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/si-ul-2011-075.pdf",
+   "finding": "Byte-identical to 3/8 Dec. Art.1: goods vehicles >7,500 kg. Art.2(1): on Art.4(1) roads ban 'v petek pred Veliko nočjo' (Friday before Easter) 14-21 h and Sundays and work-free days 08-21 h [end time amended to 22 h in 2021]; (2) tourist season Saturdays 08-13 (season = last weekend of June to first weekend of September inclusive); (3) Art.4 points 11-14 and 22: season Saturdays 06-16, Sundays/work-free days 08-22. Art.5: winter-condition ban on all roads except motorways/expressways for HGV with trailers, ADR and exceptional transports. Art.6 exemptions.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-si-ul-2021-195",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2021195.pdf",
+   "authority": "Uradni list RS 195/2021 (via PISRS) - amendment of the Odredba",
+   "role": "PRIMARY",
+   "document_version": "15.12.2021",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 200,
+   "sha256": "82610c38e1bfb7c8014eaf9c066e97d3d6ec806c6955c1dadb9a3fbe496bfb4d",
+   "previous_sha256": "82610c38e1bfb7c8014eaf9c066e97d3d6ec806c6955c1dadb9a3fbe496bfb4d",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/si-ul-2021-195.pdf",
+   "finding": "Byte-identical. Art.1 replaces 'do 21. ure' by 'do 22. ure' in Art.2(1) first AND second indent -> Friday before Easter 14:00-22:00 and Sundays/work-free days 08:00-22:00.",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-si-promet",
+   "jurisdiction": "SI",
+   "url": "https://www.promet.si/sl/splosne-omejitve",
+   "authority": "promet.si (DARS/DRSI traffic information)",
+   "role": "SECONDARY",
+   "document_version": "",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": null,
+   "finding": "SOURCE_FAILURE: connection reset (as on 3 Dec).",
+   "applicability": ""
+  },
+  {
+   "evidence_id": "C10-si-ul-2016-083",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2016083.pdf",
+   "authority": "Uradni list RS 83/2016 (via PISRS) - ZPDPD-G",
+   "role": "PRIMARY",
+   "document_version": "2016",
+   "retrieved_utc": "2026-12-10T05:50:34Z",
+   "http_status": 200,
+   "sha256": "2a1451a41bae938b5018aea12b6b3b07d5caa040fe024d67de39283b5e8e0277",
+   "previous_sha256": "2a1451a41bae938b5018aea12b6b3b07d5caa040fe024d67de39283b5e8e0277",
+   "previous_retrieval": "2026-12-08",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/si-ul-2016-083.pdf",
+   "finding": "Byte-identical; not re-read (restores 2 January as work-free day).",
+   "applicability": "2027-01"
+  },
+  {
+   "evidence_id": "C10-pl-1040-refs",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2007/1040/references",
+   "authority": "Sejm ELI API - references of Dz.U. 2007 poz. 1040 (base regulation)",
+   "role": "PRIMARY",
+   "document_version": "Retrieved 2026-12-10",
+   "retrieved_utc": "2026-12-10T05:51:07Z",
+   "http_status": 200,
+   "sha256": "627e6511958f0a4fdd9fc6581d0d2377221d2c64f75e253d3c08531852d668e8",
+   "previous_sha256": "7eed806d681a955b67399e897909c940bd547b6b6843be4cd869f8e808a6e564",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/pl-1040-refs.json",
+   "finding": "Amending acts list ends with Dz.U. 2026 poz. 1110 (promulgated 2026-08-20); no new amending act since 3 Dec. Bytes differ from 3 Dec (metadata changeDate).",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-pl-1110-text",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1110/text.pdf",
+   "authority": "Dziennik Ustaw - Dz.U. 2026 poz. 1110",
+   "role": "PRIMARY",
+   "document_version": "In force 2026-08-21",
+   "retrieved_utc": "2026-12-10T05:51:08Z",
+   "http_status": 200,
+   "sha256": "9d42c6528bcd6b1d08055ba7c1a7de218193bf9110ef6cc967244d6501032d39",
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": "downloads/C/pl-1110-text.pdf",
+   "finding": "Downloaded for hash only this run (not re-read); registry finding (exemptions only, §2 unchanged) retained from 27 Oct review.",
+   "applicability": "2026-08-21 onward"
+  },
+  {
+   "evidence_id": "C10-sk-8-20270401",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/20270401.html",
+   "authority": "Slov-Lex - Act 8/2009 Z.z. future consolidation 01.04.2027",
+   "role": "PRIMARY",
+   "document_version": "Version 57 (01.04.2027-31.08.2027)",
+   "retrieved_utc": "2026-12-10T05:51:55Z",
+   "http_status": 200,
+   "sha256": "c4071ba3ca1d39618f3bc86ba436cc6ca779f6e39d501ed73e5caa77a86f18d6",
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": "downloads/C/sk-8-20270401.html",
+   "finding": "NEW retrieval. §39 text identical (string compare) to the 01.01.2027 version.",
+   "applicability": "2027-04..2027-08"
+  },
+  {
+   "evidence_id": "C10-sk-8-20270901",
+   "jurisdiction": "SK",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/2009/8/20270901.html",
+   "authority": "Slov-Lex - Act 8/2009 Z.z. future consolidation 01.09.2027",
+   "role": "PRIMARY",
+   "document_version": "Version 58 (01.09.2027-31.12.2028)",
+   "retrieved_utc": "2026-12-10T05:51:55Z",
+   "http_status": 200,
+   "sha256": "2907afd8737b42340e805957c10c92a997a81e86db0545b9b6d669ded2c6669f",
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": "downloads/C/sk-8-20270901.html",
+   "finding": "NEW retrieval. §39 text identical (string compare) to the 01.01.2027 version.",
+   "applicability": "2027-09..2027-12"
+  },
+  {
+   "evidence_id": "C10-pl-school-search",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/search?publisher=DU&title=organizacji%20roku%20szkolnego&limit=30",
+   "authority": "Sejm ELI API search",
+   "role": "PRIMARY",
+   "document_version": "",
+   "retrieved_utc": "2026-12-10T05:52:33Z",
+   "http_status": 0,
+   "sha256": null,
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": null,
+   "finding": "SOURCE_FAILURE: empty reply; replaced by direct ELI lookups.",
+   "applicability": ""
+  },
+  {
+   "evidence_id": "C10-hu-190-current",
+   "jurisdiction": "HU",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2008-190-00-00",
+   "authority": "Nemzeti Jogszabálytár",
+   "role": "PRIMARY",
+   "document_version": "",
+   "retrieved_utc": "2026-12-10T05:52:53Z",
+   "http_status": 404,
+   "sha256": "11b64d0f968c20ffdd1c615e37a2bb9f6dee86915bdc69814deba5becad4166d",
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": "downloads/C/hu-190-current.html",
+   "finding": "SOURCE_FAILURE: HTTP 404 for the generic current-state URL (2008-190-00-00); the state-specific URL was used instead. Newer consolidated states could not be listed.",
+   "applicability": ""
+  },
+  {
+   "evidence_id": "C10-si-ul-2005-112",
+   "jurisdiction": "SI",
+   "url": "https://pisrs.si/api/uradni-list/objava/u2005112.pdf",
+   "authority": "Uradni list RS 112/2005 (via PISRS) - ZPDPD-UPB1 official consolidated text",
+   "role": "PRIMARY",
+   "document_version": "15.12.2005",
+   "retrieved_utc": "2026-12-10T05:53:26Z",
+   "http_status": 200,
+   "sha256": "f708f61b149a334b4dfe1eb9bcd1ff09c9e4ef8995fe91ce8a03d170bd07ceed",
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": "downloads/C/si-ul-2005-112.pdf",
+   "finding": "NEW retrieval route (uradni-list.si TLS failure persists; PISRS copy obtained). Art.2: work-free days also include velikonočna nedelja in ponedeljek, binkoštna nedelja, 15 Aug, 31 Oct, 25 Dec. Art.3: no transfer to Monday when on Sunday. Later amendments 92/20, 95/24, 24/25, 12/26 not re-read this run (ZPDPD-I art.1 shows they concern non-work-free holidays).",
+   "applicability": "2026-12..2027-12"
+  },
+  {
+   "evidence_id": "C10-uk-govuk-search",
+   "jurisdiction": "UK",
+   "url": "https://www.gov.uk/api/search.json?q=abnormal%20load%20christmas%20embargo&count=20",
+   "authority": "GOV.UK search API",
+   "role": "SECONDARY",
+   "document_version": "Query 'abnormal load christmas embargo'",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "c8dc8066942e4cb268d0ceba80e73deab6b55b0c3c69b05519c57a5ce8cbfd5d",
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": "downloads/C/uk-govuk-search.json",
+   "finding": "No result concerning an abnormal-load festive embargo (only unrelated pages). Search absence is not evidence of no embargo.",
+   "applicability": "UK"
+  },
+  {
+   "evidence_id": "C10-uk-stgo-sch5",
+   "jurisdiction": "UK",
+   "url": "https://www.legislation.gov.uk/uksi/2003/1998/schedule/5",
+   "authority": "legislation.gov.uk - Road Vehicles (Authorisation of Special Types) (General) Order 2003, Schedule 5",
+   "role": "PRIMARY",
+   "document_version": "As retrieved 2026-12-10",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "596b7d44461a1b2f3731a8f517db927f98a3b7fd708f6dce0f1192d58be939b2",
+   "previous_sha256": "596b7d44461a1b2f3731a8f517db927f98a3b7fd708f6dce0f1192d58be939b2",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/uk-stgo-sch5.html",
+   "finding": "Byte-identical to 3 Dec. Notice regime for abnormal loads to police/road/bridge authorities; no calendar movement ban in the text.",
+   "applicability": "GB abnormal indivisible loads"
+  },
+  {
+   "evidence_id": "C10-uk-mygov-al",
+   "jurisdiction": "UK",
+   "url": "https://www.mygov.scot/abnormal-loads",
+   "authority": "mygov.scot - Abnormal loads",
+   "role": "PRIMARY",
+   "document_version": "Retrieved 2026-12-10",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "dc0e6b35129dfeffa4936cb368a72b58923db8609fb4da3c08a9ce1863895ad4",
+   "previous_sha256": "b96ee2f99e0bfee2a23b32180de3d626f34a71db04b031cffc5f827ae41fd401",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/uk-mygov-al.html",
+   "finding": "Bytes differ (same length); no holiday/embargo wording found.",
+   "applicability": "Scotland"
+  },
+  {
+   "evidence_id": "C10-nl-rdw-voordat",
+   "jurisdiction": "NL",
+   "url": "https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/actuele-onderwerpen/voordat-u-de-weg-op-gaat",
+   "authority": "RDW - Exceptioneel transport, actuele onderwerpen 'Voordat u de weg op gaat'",
+   "role": "PRIMARY",
+   "document_version": "Retrieved 2026-12-10",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "edd9636f95bb1da56feb081ca4d8fb858e1353cf01e65850e7980e1cd0210ba1",
+   "previous_sha256": "b69f28094106456477b82808591e6bb49f39457b2087523e1530665fd229905e",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/nl-rdw-voordat.html",
+   "finding": "Bytes differ (+4) from 3 Dec; no holiday/weekend terms found in the text.",
+   "applicability": "Exceptional transport"
+  },
+  {
+   "evidence_id": "C10-be-awv-feestdagen",
+   "jurisdiction": "BE",
+   "url": "https://wegenenverkeer.be/sites/default/files/uploads/documenten/uitzonderlijk%20vervoer/20221220_Afwijking%20rijtijden_%20feestdagen.pdf",
+   "authority": "Agentschap Wegen en Verkeer - note 'Afwijking rijtijden: feestdagen' (20/12/2022, version 1 of 27/10/2022)",
+   "role": "PRIMARY",
+   "document_version": "20/12/2022",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "90992ee1eaf1ee50c7c51f119060adb215c6eb86a3eb7c7a79e4deb79f0ca612",
+   "previous_sha256": "90992ee1eaf1ee50c7c51f119060adb215c6eb86a3eb7c7a79e4deb79f0ca612",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/be-awv-feestdagen.pdf",
+   "finding": "Byte-identical to 3 Dec. Quotes KB 2010 art.30 §1 holiday ban (1 Jan, Easter Monday, 1 May, Ascension, Whit Monday, 21 Jul, 15 Aug, 1 Nov, 11 Nov, 25 Dec; from 16:00 the day before to 24:00) and states that in Flanders this holiday ban is LIFTED when this note is attached to the permit; other bans (weekend, peak, 06-21, weather) remain. Applies only in Flanders.",
+   "applicability": "Flanders, exceptional vehicles"
+  },
+  {
+   "evidence_id": "C10-nl-rdw-actueel",
+   "jurisdiction": "NL",
+   "url": "https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/actuele-onderwerpen",
+   "authority": "RDW - Exceptioneel transport actuele onderwerpen",
+   "role": "PRIMARY",
+   "document_version": "Retrieved 2026-12-10",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "d1c61b7d614c0edd41d774ae318ba0a5fd8477e9bcea64a32945067af190356f",
+   "previous_sha256": "3c32eecd955691e2c53958a14ff7cc35f4fef120c3e50b6cd6e892ceefd6a413",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/nl-rdw-actueel.html",
+   "finding": "Bytes differ (+4); no Christmas/holiday exceptional-transport notice found in text.",
+   "applicability": "Exceptional transport"
+  },
+  {
+   "evidence_id": "C10-nl-rdw-wetregel",
+   "jurisdiction": "NL",
+   "url": "https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/voor-wegbeheerders/wet--en-regelgeving",
+   "authority": "RDW - Wet- en regelgeving (voor wegbeheerders)",
+   "role": "PRIMARY",
+   "document_version": "Retrieved 2026-12-10",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "bd2c78e409743328504ab2139bafb2323f7b58dd0740274fa417dac3fdb7d248",
+   "previous_sha256": "6dc1090b67a82c7e05d53708a7c7ac911f64b1504e96add59f6efc417b56db32",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/nl-rdw-wetregel.html",
+   "finding": "Bytes differ (+4); not substantively re-read.",
+   "applicability": "Exceptional transport"
+  },
+  {
+   "evidence_id": "C10-uk-psni-al",
+   "jurisdiction": "UK",
+   "url": "https://www.psni.police.uk/request-or-apply/abnormal-loads",
+   "authority": "PSNI - Abnormal loads",
+   "role": "PRIMARY",
+   "document_version": "",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 403,
+   "sha256": "428abb9f8b43e12d5c4a7c803af2df5b60e40fc7d9d94fcfb543d1124658d983",
+   "previous_sha256": "159163900823c5ac49e3a0464f193be071b4f77da5da60a47ad2cb63bdedead2",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/uk-psni-al.html",
+   "finding": "SOURCE_UNAVAILABLE: HTTP 403 bot protection (not bypassed).",
+   "applicability": ""
+  },
+  {
+   "evidence_id": "C10-uk-nh-hauliers",
+   "jurisdiction": "UK",
+   "url": "https://nationalhighways.co.uk/roads-and-travel/freight-and-professional-drivers/abnormal-loads-and-the-esdal-system/advice-for-hauliers/",
+   "authority": "National Highways - Abnormal loads and ESDAL: advice for hauliers",
+   "role": "PRIMARY",
+   "document_version": "Retrieved 2026-12-10 (changed vs 3 Dec: 52,283 -> 50,308 bytes)",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "0685efcd1063c36565ca37a6e10fe69140f5f8bb62967935ca70ca480399197c",
+   "previous_sha256": "268beda19d68fc1fe70d7df76e388580663a5da2fe6f542ed40f42d66f322e78",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/uk-nh-hauliers.html",
+   "finding": "Page changed. Current text covers ESDAL guide, lighting/marking code of practice, water-preferred policy, high/heavy load grids; no festive/Christmas embargo wording found (absence is not proof of no embargo).",
+   "applicability": "England SRN abnormal loads"
+  },
+  {
+   "evidence_id": "C10-nl-rdw-rijtijden",
+   "jurisdiction": "NL",
+   "url": "https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/zorgen-voor-een-veilige-rit/aanhouden-rijtijden-en-regelen-begeleiding",
+   "authority": "RDW - Aanhouden rijtijden en regelen begeleiding",
+   "role": "PRIMARY",
+   "document_version": "Retrieved 2026-12-10",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "1810f9b7fabfa07769a0596467a8b580304ce17012c964175d34490e33844d6b",
+   "previous_sha256": "4946365b149bf9e49ad3dc5e48e5fa7963e71120f9325af890f92f6d36059b9e",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/nl-rdw-rijtijden.html",
+   "finding": "Bytes differ (+4); table unchanged: width 4.01-4.50 m 10-15 and 20-06; 4.51-5.00 m 20-06; >=5.01 m 22-06; length 40.01-50 m 10-15 and 20-06; >50 m 20-06; mass >100,000 kg 10-15 and 20-06; Sat/Sun no restriction but road-authority advice decisive. No public-holiday rule stated.",
+   "applicability": "Exceptional transport (exemption conditions)"
+  },
+  {
+   "evidence_id": "C10-nl-rdw-voordat-rijden",
+   "jurisdiction": "NL",
+   "url": "https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/zorgen-voor-een-veilige-rit/voordat-u-gaat-rijden-met-uw-ontheffing",
+   "authority": "RDW - Voordat u gaat rijden met uw ontheffing",
+   "role": "PRIMARY",
+   "document_version": "Retrieved 2026-12-10",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "5ba791c2b73ad4ae84777d1da85ea671b324f16dd44c848670f9681c63df3d6d",
+   "previous_sha256": "fc261556a244544e857d093832918ce8d40abea86365e7f98aba5254ad60c677",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/nl-rdw-voordat-rijden.html",
+   "finding": "Bytes differ (+4); not substantively re-read beyond keyword search (no holiday rule).",
+   "applicability": "Exceptional transport"
+  },
+  {
+   "evidence_id": "C10-nl-rvv1990",
+   "jurisdiction": "NL",
+   "url": "https://wetten.overheid.nl/BWBR0004825/",
+   "authority": "wetten.overheid.nl - RVV 1990 (BWBR0004825)",
+   "role": "PRIMARY",
+   "document_version": "",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "fb7b25d3d4f461757766c91b5c666e8ff03d694f17fcbf90bcbaa602ab55749a",
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": "downloads/C/nl-rvv1990.html",
+   "finding": "SOURCE_UNAVAILABLE: HTTP 200 but 'Anubis' browser-check page requiring JavaScript; not bypassed. RVV text not read.",
+   "applicability": ""
+  },
+  {
+   "evidence_id": "C10-be-awv-uv",
+   "jurisdiction": "BE",
+   "url": "https://wegenenverkeer.be/zakelijk/uitzonderlijk-vervoer",
+   "authority": "Agentschap Wegen en Verkeer (Flanders) - Uitzonderlijk vervoer",
+   "role": "PRIMARY",
+   "document_version": "Retrieved 2026-12-10",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "e7dcdcc196732ae3144f0165ea252d7d0f46281712d95eb8e2a0b28207ef92fd",
+   "previous_sha256": "a368956f808d49f9b3341e209a727579126c13aab5107d818680d3b9c4613e66",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/be-awv-uv.html",
+   "finding": "1 byte differs from 3 Dec; page still links the consolidated KB 2 June 2010 and the note 'Afwijking rijtijden op feestdagen'.",
+   "applicability": "Flanders"
+  },
+  {
+   "evidence_id": "C10-be-kb-2010-justel",
+   "jurisdiction": "BE",
+   "url": "https://www.ejustice.just.fgov.be/eli/besluit/2010/06/02/2010014111/justel",
+   "authority": "Belgisch Staatsblad / Justel - KB 2 June 2010 betreffende het wegverkeer van uitzonderlijke voertuigen (consolidated)",
+   "role": "PRIMARY",
+   "document_version": "Justel consolidated",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "651e296292150998622457dfdf6e25c4308c38615e46c8d58e6a1d2e25489a54",
+   "previous_sha256": "651e296292150998622457dfdf6e25c4308c38615e46c8d58e6a1d2e25489a54",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/be-kb-2010-justel.html",
+   "finding": "Byte-identical to 3 Dec. Art.30 §1: exceptional vehicles banned on the listed holidays from 16:00 the day before to 24:00; Saturday 12:00 - Sunday 24:00 (except cranes <=96 t or <=3.00 m wide); 07-09 and 16-18 (except <=60 t, <=3.50 m, <=27 m); §2 permit may derogate; §3 snow/ice/fog/visibility <200 m.",
+   "applicability": "Exceptional vehicles (regions where the federal KB still applies, incl. Flanders)"
+  },
+  {
+   "evidence_id": "C10-be-wal-agw-te-2026-2027",
+   "jurisdiction": "BE",
+   "url": "https://wallex.wallonie.be/files/pdfs/22/106334_Arr%C3%AAt%C3%A9_du_Gouvernement_wallon_relatif_%C3%A0_la_circulation_routi%C3%A8re_des_v%C3%A9hicules_exceptionnels_et_fixant_les_modalit%C3%A9s_et_conditions_de_d%C3%A9livrance_d'autorisation_pour_le_transport_exceptionnel_13-02-2026-31-12-2027.pdf",
+   "authority": "Wallex - Arrêté du Gouvernement wallon relatif à la circulation routière des véhicules exceptionnels (version 13-02-2026 to 31-12-2027)",
+   "role": "PRIMARY",
+   "document_version": "Consolidated version valid 13/02/2026-31/12/2027",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "97f58e636697d2752ee8e4493d05c1d601f55f107dab722cb17bb817682c485c",
+   "previous_sha256": "97f58e636697d2752ee8e4493d05c1d601f55f107dab722cb17bb817682c485c",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/be-wal-agw-te-2026-2027.pdf",
+   "finding": "Byte-identical to 3 Dec. Exceptional vehicles: >3.50 m wide or >30 m long banned 06:00-21:00 (where applicable); all exceptional vehicles banned Sat 22:00 - Sun 24:00 (except cranes <=108 t or <=3.00 m); working days 07-09 and 16-18 (with exceptions). No holiday list found in the read passages.",
+   "applicability": "Wallonia, exceptional vehicles, to 2027-12-31"
+  },
+  {
+   "evidence_id": "C10-nl-stcrt-2010-1020",
+   "jurisdiction": "NL",
+   "url": "https://zoek.officielebekendmakingen.nl/stcrt-2010-1020.pdf",
+   "authority": "Staatscourant 2010-1020 (officielebekendmakingen.nl)",
+   "role": "PRIMARY",
+   "document_version": "2010",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "f178872e5c15ff428053122aa593fcf2f03a8eb9586d7416548f2348ba0c813c",
+   "previous_sha256": "f178872e5c15ff428053122aa593fcf2f03a8eb9586d7416548f2348ba0c813c",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": true,
+   "local_file": "downloads/C/nl-stcrt-2010-1020.pdf",
+   "finding": "Byte-identical to 3 Dec; not re-read.",
+   "applicability": "Exceptional transport"
+  },
+  {
+   "evidence_id": "C10-uk-polscot-al",
+   "jurisdiction": "UK",
+   "url": "https://www.scotland.police.uk/contact-us/moving-an-abnormal-load/",
+   "authority": "Police Scotland - Moving an abnormal load",
+   "role": "PRIMARY",
+   "document_version": "Retrieved 2026-12-10",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "2f35e84d4d6e0c9bcf61b2b3078a862b0dc6cf865d767fc83486e3e00429dde4",
+   "previous_sha256": "fe1bf091e1a1863ea5dd5e8fe20095549e3d1c049c465a0a3d9b8f62c909d493",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/uk-polscot-al.html",
+   "finding": "Bytes differ (same length). Abnormal loads not permitted Mon-Fri 06:30-09:30 and 15:30-18:30; hours of darkness not permitted in some rural areas; 2 clear working days notice (Sundays/public holidays not counted). No festive embargo stated.",
+   "applicability": "Scotland abnormal loads"
+  },
+  {
+   "evidence_id": "C10-be-bxl-te",
+   "jurisdiction": "BE",
+   "url": "https://mobilite-mobiliteit.brussels/fr/transport-exceptionnel",
+   "authority": "Brussels Mobility",
+   "role": "PRIMARY",
+   "document_version": "",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "249ded4eaf85d6f4d06c5bd73f5dbb28dacc8f96766260896bf6498f9721f23f",
+   "previous_sha256": "0f1d3d3935f76760d05d7eba5bcef17f9370bede7e1b11ffd1c2c4d4a22fed80",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/be-bxl-te.html",
+   "finding": "SOURCE_UNAVAILABLE: URL resolves to the generic 'Transport, mobilité' theme page with no exceptional-transport content (0 occurrences of 'exceptionnel').",
+   "applicability": ""
+  },
+  {
+   "evidence_id": "C10-be-bxl-marchandises",
+   "jurisdiction": "BE",
+   "url": "https://mobilite-mobiliteit.brussels/fr/transport-mobilite/transport-de-marchandises",
+   "authority": "Brussels Mobility",
+   "role": "PRIMARY",
+   "document_version": "",
+   "retrieved_utc": "2026-12-10T05:54:19Z",
+   "http_status": 200,
+   "sha256": "2307d0aec05481bd72d7166f89c179dc6b5b482f2503ef4fa5406d34075d8bf1",
+   "previous_sha256": "47b11d5519b008c8a9e222774db13af442759f1c6d7f7c58780c0e2418c2b8ee",
+   "previous_retrieval": "2026-12-03",
+   "sha_unchanged": false,
+   "local_file": "downloads/C/be-bxl-marchandises.html",
+   "finding": "SOURCE_UNAVAILABLE: same generic theme page; no goods-vehicle restriction content.",
+   "applicability": ""
+  },
+  {
+   "evidence_id": "C10-pl-school-1603-refs",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2017/1603/references",
+   "authority": "Sejm ELI API - references of Dz.U. 2017 poz. 1603",
+   "role": "PRIMARY",
+   "document_version": "Retrieved 2026-12-10",
+   "retrieved_utc": "2026-12-10T05:55:11Z",
+   "http_status": 200,
+   "sha256": "bfd6cb89cf68b3b0d08b77970dfc263fa9a3b8a20a391932f280e94ad7d58333",
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": "downloads/C/pl-school-1603-refs.json",
+   "finding": "NEW source. Amending acts: 2019/318, 2019/1093, 2022/1810 (all within consolidated text 2023/1211); no later amendment listed.",
+   "applicability": "2027"
+  },
+  {
+   "evidence_id": "C10-pl-school-1603",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2017/1603",
+   "authority": "Sejm ELI API - metadata of Dz.U. 2017 poz. 1603 (Regulation of the Minister of National Education of 11 Aug 2017 on the organisation of the school year)",
+   "role": "PRIMARY",
+   "document_version": "status: akt posiada tekst jednolity; inForce IN_FORCE",
+   "retrieved_utc": "2026-12-10T05:55:06Z",
+   "http_status": 200,
+   "sha256": "9ad61bd228ca0490a960d703108a2afd584ccc6d4a4625b5ec27df3c3299f632",
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": "downloads/C/pl-school-1603.json",
+   "finding": "NEW source. Regulation in force; consolidated text Dz.U. 2023 poz. 1211.",
+   "applicability": "school year 2026/27 and 2027/28"
+  },
+  {
+   "evidence_id": "C10-lu-legilux-rgd1997",
+   "jurisdiction": "LU",
+   "url": "https://legilux.public.lu/eli/etat/leg/rgd/1997/07/19/n1/jo",
+   "authority": "Legilux - RGD 19 July 1997",
+   "role": "PRIMARY",
+   "document_version": "",
+   "retrieved_utc": "2026-12-10T05:55:06Z",
+   "http_status": 200,
+   "sha256": "c324e483a38c3f4d7f4a15923318a55b8bf943f90ebaffbc464705491654de17",
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": "downloads/C/lu-legilux-rgd1997.html",
+   "finding": "SOURCE_UNAVAILABLE: HTTP 200 but JavaScript-only application shell (2,118 bytes); legal text not read. No bypass attempted.",
+   "applicability": ""
+  },
+  {
+   "evidence_id": "C10-pl-school-2023-1211",
+   "jurisdiction": "PL",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/1211/text.pdf",
+   "authority": "Dziennik Ustaw - Dz.U. 2023 poz. 1211 (consolidated school-year regulation)",
+   "role": "PRIMARY",
+   "document_version": "Obwieszczenie of 31 May 2023",
+   "retrieved_utc": "2026-12-10T05:55:14Z",
+   "http_status": 200,
+   "sha256": "fa8dbd7d26528c1fb19c92619a2683135b33df3db361653bef9c6044cc472606",
+   "previous_sha256": null,
+   "previous_retrieval": null,
+   "sha_unchanged": null,
+   "local_file": "downloads/C/pl-school-2023-1211.pdf",
+   "finding": "NEW source. §2(1): classes start on the first weekday of September (next Monday if 1 Sep is Fri/Sat) and end on the nearest Friday after 20 June (Wednesday if the preceding Thursday is a statutory day off). For 2027: 20 Jun is Sunday -> classes end Fri 25 Jun 2027; 1 Sep 2027 is Wednesday -> classes start Wed 1 Sep 2027. Under ban regulation §2(3) the summer regime runs Fri 25 Jun - Sun 29 Aug 2027.",
+   "applicability": "2027-06..2027-08"
+  }
+ ],
+ "source_failures": [
+  {
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/2423",
+   "evidence_id": "C10-pl-2423-meta",
+   "error": "curl: (52) Empty reply from server",
+   "consequence": ""
+  },
+  {
+   "url": "https://www.uradni-list.si/_pdf/2005/Ur/u2005112.pdf",
+   "evidence_id": "C10-si-ul-search",
+   "error": "curl: (60) SSL certificate problem: self-signed certificate in certificate chain More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore",
+   "consequence": ""
+  },
+  {
+   "url": "https://www.promet.si/sl/splosne-omejitve",
+   "evidence_id": "C10-si-promet",
+   "error": "curl: (35) Recv failure: Connection reset by peer",
+   "consequence": ""
+  },
+  {
+   "url": "https://api.sejm.gov.pl/eli/acts/search?publisher=DU&title=organizacji%20roku%20szkolnego&limit=30",
+   "evidence_id": "C10-pl-school-search",
+   "error": "curl: (52) Empty reply from server",
+   "consequence": ""
+  },
+  {
+   "url": "https://njt.jog.gov.hu/jogszabaly/2008-190-00-00",
+   "evidence_id": "C10-hu-190-current",
+   "error": "HTTP 404",
+   "consequence": ""
+  },
+  {
+   "url": "https://www.psni.police.uk/request-or-apply/abnormal-loads",
+   "evidence_id": "C10-uk-psni-al",
+   "error": "HTTP 403",
+   "consequence": ""
+  },
+  {
+   "url": "https://wetten.overheid.nl/BWBR0004825/",
+   "evidence_id": "C10-nl-rvv1990",
+   "error": "HTTP 200: SOURCE_UNAVAILABLE: HTTP 200 but 'Anubis' browser-check page requiring JavaScript; not bypassed. RVV text not read.",
+   "consequence": ""
+  },
+  {
+   "url": "https://mobilite-mobiliteit.brussels/fr/transport-exceptionnel",
+   "evidence_id": "C10-be-bxl-te",
+   "error": "HTTP 200: SOURCE_UNAVAILABLE: URL resolves to the generic 'Transport, mobilité' theme page with no exceptional-transport content (0 occurrences of 'exceptionnel').",
+   "consequence": ""
+  },
+  {
+   "url": "https://mobilite-mobiliteit.brussels/fr/transport-mobilite/transport-de-marchandises",
+   "evidence_id": "C10-be-bxl-marchandises",
+   "error": "HTTP 200: SOURCE_UNAVAILABLE: same generic theme page; no goods-vehicle restriction content.",
+   "consequence": ""
+  },
+  {
+   "url": "https://legilux.public.lu/eli/etat/leg/rgd/1997/07/19/n1/jo",
+   "evidence_id": "C10-lu-legilux-rgd1997",
+   "error": "HTTP 200: SOURCE_UNAVAILABLE: HTTP 200 but JavaScript-only application shell (2,118 bytes); legal text not read. No bypass attempted.",
+   "consequence": ""
+  },
+  {
+   "url": "https://www.devon-cornwall.police.uk/... (abnormal loads other information)",
+   "evidence_id": null,
+   "error": "Not retried (HTTP 403 Cloudflare on 3 Dec)",
+   "consequence": "England festive AIL embargo remains UNVERIFIED."
+  },
+  {
+   "url": "https://www.ejustice.just.fgov.be/eli/... (KB 1 Dec 1975 Code de la route)",
+   "evidence_id": null,
+   "error": "Not located/read (3 Dec probes returned shells or empty replies)",
+   "consequence": "General (non-exceptional) BE HGV weekend/holiday ban UNVERIFIED."
+  },
+  {
+   "url": "narodne-novine.nn.hr search for new amendments of the 2009 Naredba",
+   "evidence_id": null,
+   "error": "Not performed this run",
+   "consequence": "New HR amendments since 3 Dec not excluded by search; Naredba text page itself unchanged."
+  },
+  {
+   "url": "Magyar Közlöny / NJT listing of newer states of Decree 190/2008",
+   "evidence_id": "C10-hu-190-current",
+   "error": "HTTP 404 on current-state URL",
+   "consequence": "Only the 2025.01.01 state was read."
+  }
+ ]
+}
