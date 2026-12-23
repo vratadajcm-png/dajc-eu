@@ -1,0 +1,69 @@
+name: Driving Bans two-hour operational watch
+
+# Checks all 50 approved jurisdictions every two hours, including weekends and
+# public holidays. The watch records source availability, content hashes and
+# structured observations for the current and the next calendar month.
+# It never writes canonical.json, never refreshes legal verification dates and
+# never treats an unavailable source as confirmation that no restriction exists.
+
+on:
+  schedule:
+    - cron: '11 */2 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: driving-bans-two-hour
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Load previous two-hour watch state
+        run: node scripts/automation-data.mjs load driving-bans-two-hour
+
+      - name: Watch official sources for all 50 jurisdictions
+        id: watch
+        continue-on-error: true
+        run: node scripts/driving-bans-two-hour-monitor.mjs --previous data/driving-bans-two-hour/latest.json --state-dir data/driving-bans-two-hour
+
+      - name: Upload watch evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: driving-bans-two-hour-${{ github.run_id }}
+          path: |
+            artifacts/driving-bans/two-hour-monitor.json
+            artifacts/driving-bans/two-hour-monitor.md
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Persist watch history (main only)
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' && (steps.watch.outcome == 'success' || steps.watch.outcome == 'failure') && hashFiles('data/driving-bans-two-hour/latest.json') != '' }}
+        run: node scripts/automation-data.mjs save driving-bans-two-hour
+
+      - name: Fail visibly when retrieval is degraded
+        if: ${{ steps.watch.outcome == 'failure' }}
+        run: |
+          echo "::error::Driving Bans two-hour watch needs attention. The legal registry was not changed."
+          exit 1

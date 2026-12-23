@@ -12,6 +12,8 @@ export const DATA_BRANCHES = {
   linkedin: { branch: 'automation/linkedin-publications', prefix: 'data/linkedin-publications.json', pattern: /^data\/linkedin-publications\.json$/ },
   // Driving Bans source-monitor history: hashes/states only, never registry data.
   'driving-bans-monitor': { branch: 'automation/driving-bans-monitor', prefix: 'data/driving-bans-monitor/', pattern: /^data\/driving-bans-monitor\/(?:latest|history\/\d{4}-\d{2}-\d{2}T\d{4}Z)\.json$/ },
+  // Two-hour operational watch: hashes/states only, never registry data.
+  'driving-bans-two-hour': { branch: 'automation/driving-bans-two-hour', prefix: 'data/driving-bans-two-hour/', pattern: /^data\/driving-bans-two-hour\/(?:latest|history\/\d{8}T\d{6}Z)\.json$/ },
 };
 
 function git(root, args) {
@@ -42,7 +44,7 @@ function validateJson(content, kind) {
     throw new Error('Invalid X publication ledger (fail closed)');
   }
   if (kind === 'findings') return JSON.stringify(scopeMonitoringDocument(value).value, null, 2) + '\n';
-  if (kind === 'driving-bans-monitor' && (value.schema_version !== 1 || !Array.isArray(value.results) || value.results.some((r) => !r || typeof r.source_id !== 'string' || typeof r.state !== 'string'))) {
+  if ((kind === 'driving-bans-monitor' || kind === 'driving-bans-two-hour') && (value.schema_version !== 1 || !Array.isArray(value.results) || value.results.some((r) => !r || typeof r.source_id !== 'string' || typeof r.state !== 'string'))) {
     throw new Error('Invalid Driving Bans monitor state (fail closed)');
   }
   return content;
