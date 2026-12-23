@@ -14,7 +14,7 @@ describe('Operations Hub status (contract dajc-eu.operations-status/1)', () => {
     expect(s.schema).toBe(OPERATIONS_STATUS_SCHEMA);
     expect(s.legal_review_performed).toBe(false);
     const d = s.driving_bans;
-    expect(d.dataset_version).toBe('2026-12-08.r10-jan-feb-2027.geo50');
+    expect(d.dataset_version).toBe('2026-12-10.r11-thursday-sweep.geo50');
     expect(d.current_month).toMatchObject({ month: '2026-12', state: 'PARTIAL' });
     expect(d.next_month).toMatchObject({ month: '2027-01', state: 'PARTIAL', review_due: [] });
     expect(d.verified_jurisdictions).toEqual(['CH', 'CZ', 'HR', 'HU', 'LI', 'LU', 'PL', 'SI', 'SK']);
@@ -23,6 +23,15 @@ describe('Operations Hub status (contract dajc-eu.operations-status/1)', () => {
     expect(d.last_recorded_review).toMatchObject({ review_id: '2026-12-08.r10-jan-feb-2027' });
     expect(d.unknown_jurisdictions.length).toBeGreaterThan(0);
     expect(s.pending_owner_decisions.items.map((i: any) => i.id)).toContain('merge-driving-bans-r10');
+  });
+
+  it('the 10 Dec 2026 Thursday sweep counts only from its own time and never refreshes verification', () => {
+    const before = operationsStatus({ data: canonicalDrivingBans, coverage: dajcEuropeCoverage, editions: [W50], ownerDecisions, now: new Date('2026-12-10T05:00:00Z') });
+    expect(before.driving_bans.data_age.last_full_registry_sweep).toMatchObject({ review_id: '2026-12-03.thursday-sweep' });
+    const after = operationsStatus({ data: canonicalDrivingBans, coverage: dajcEuropeCoverage, editions: [W50], ownerDecisions, now: new Date('2026-12-10T10:00:00Z') });
+    expect(after.driving_bans.data_age.last_full_registry_sweep).toMatchObject({ review_id: '2026-12-10.r11-thursday-sweep', result: 'PARTIAL' });
+    expect(after.driving_bans.verified_jurisdictions).toEqual(['CH', 'CZ', 'HR', 'HU', 'LI', 'LU', 'PL', 'SI', 'SK']);
+    expect(after.driving_bans.verified_through.CZ).toBe('2027-02-28');
   });
 
   it('a stale registry is reported as STALE, never as verified', () => {

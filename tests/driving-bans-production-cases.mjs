@@ -12,6 +12,9 @@ const R10 = JSON.parse(readFileSync(new URL('../data/driving-bans/source-reviews
 const R10_AT = R10.reviewed_at;
 const R10_NEW = new Set(R10.new_rules.map(r => r.ban_id));
 const R10_REREAD = new Set([...R10_NEW, ...R10.rule_changes.map(r => r.ban_id)]);
+// Each full Thursday sweep records a per-jurisdiction check time; only those (and full-scope priority reviews) refresh last_checked.
+const FULL_SWEEPS = new Set(current.review_log.filter(r => r.full_registry_sweep).map(r => r.review_id));
+const lastSweepCheck = code => current.jurisdiction_reviews[code].review_log.filter(r => FULL_SWEEPS.has(r.review_id)).map(r => r.reviewed_at).sort().at(-1);
 const FULL_SCOPE = ['CH', 'CZ', 'HR', 'HU', 'LI', 'LU', 'PL', 'SI', 'SK'];
 const ruleEndOf = e => e.valid_to ?? '9999-12-31';
 const at = (clock = SWEEP) => snapshot(structuredClone(current), coverage, clock);
@@ -324,8 +327,10 @@ export function registerProductionDrivingBanTests(test, a) {
     a.deepEqual(current.window, {from: '2026-09-01', to: '2027-02-28'});
     a.ok(Object.values(current.jurisdiction_reviews).every(j => j.reviewed_through), 'every jurisdiction states its own reviewed span');
     const last = current.review_log.at(-1);
-    a.equal(last.full_registry_sweep, false);
-    a.deepEqual(current.review_log.filter(r => r.full_registry_sweep).map(r => r.review_id), ['2026-12-03.thursday-sweep']);
+    a.equal(current.review_log.find(r => r.review_id === '2026-11-19.r6-thursday-hu-fr-gr').full_registry_sweep, false);
+    a.deepEqual([...FULL_SWEEPS], ['2026-12-03.thursday-sweep', '2026-12-10.r11-thursday-sweep']);
+    a.equal(last.review_id, '2026-12-10.r11-thursday-sweep');
+    a.deepEqual(last.individual_rule_jurisdictions, [], 'the 10 Dec sweep re-checked sources but changed no rule');
     a.equal(current.jurisdiction_reviews.HU.last_verified, R10_AT, 'full-scope Jan-Feb 2027 review');
     a.equal(current.jurisdiction_reviews.FR.last_verified, '2026-10-27T11:20:00.000Z', 'individual-rule reviews never refresh verification');
     a.equal(current.jurisdiction_reviews.GR.last_verified, null);
@@ -398,7 +403,8 @@ export function registerProductionDrivingBanTests(test, a) {
     a.ok(!es.coverage_failures.includes('ES_DECEMBER_2026_ANNEX_II_AND_REGIONAL_ROWS_NOT_ENCODED'));
     for (const gap of ['ES_ANNEX_V_EXCEPTIONAL_ADR_RESTRICTIONS_NOT_EVENT_ENCODED', 'ES_BASQUE_ADR_AND_SPECIAL_TRANSPORT_RESTRICTIONS_NOT_ENCODED', 'ES_CATALONIA_EUROMODULAR_SPECIAL_AND_ADR_RESTRICTIONS_NOT_ENCODED']) a.ok(es.coverage_failures.includes(gap), gap);
     a.equal(one(v, 'es-a7-n-340-957-997-mma-7500', '2026-12-15').verified_at, R10_AT, 'Annex VII re-read on 8 Dec 2026 (prorogation)');
-    a.equal(current.jurisdiction_reviews.ES.last_checked, '2026-12-03T05:56:33.000Z', 'only the 3 Dec full sweep, never a targeted review, refreshes the full-sweep age');
+    a.equal(current.jurisdiction_reviews.ES.last_checked, lastSweepCheck('ES'), 'only a full Thursday sweep, never a targeted review, refreshes the full-sweep age');
+    a.notEqual(current.jurisdiction_reviews.ES.last_checked, R10_AT, 'the 8 Dec individual-rule review did not refresh ES');
     a.equal(current.jurisdiction_reviews.ES.reviewed_through, '2026-12-31');
     const log = JSON.parse(readFileSync(new URL('../data/driving-bans/source-reviews/2026-11-20-es-december.json', import.meta.url), 'utf8'));
     a.equal(log.full_registry_sweep, false);
@@ -421,8 +427,9 @@ export function registerProductionDrivingBanTests(test, a) {
     a.ok(!v.events.some(e => e.date > '2027-02-28'), 'nothing is published after the reviewed span');
     a.ok(!vci.includes('2027-01-01'), 'New Year 2027 is a holiday');
     for (const j of ['HU', 'HR', 'LU', 'PT']) a.notEqual(v.jurisdictions.find(x => x.jurisdiction === j)?.ban_state, 'NO_BAN');
-    a.equal(current.jurisdiction_reviews.HU.last_checked, R10_AT, 'full-scope review of Jan-Feb 2027');
-    a.equal(current.jurisdiction_reviews.PT.last_checked, '2026-12-03T05:54:07.000Z', 'targeted reviews never refresh the full-sweep date');
+    a.ok(current.jurisdiction_reviews.HU.last_checked >= R10_AT, 'full-scope review of Jan-Feb 2027 or a later full sweep');
+    a.equal(current.jurisdiction_reviews.HU.last_checked, [lastSweepCheck('HU'), R10_AT].sort().at(-1));
+    a.equal(current.jurisdiction_reviews.PT.last_checked, lastSweepCheck('PT'), 'targeted reviews never refresh the full-sweep date');
     const log = JSON.parse(readFileSync(new URL('../data/driving-bans/source-reviews/2026-11-28-new-year-eves-pt.json', import.meta.url), 'utf8'));
     const sources = new Map(current.sources.map(s => [s.source_id, s]));
     for (const r of log.retrievals) a.equal(sources.get(r.source_id)?.content_sha256, r.sha256, r.source_id);
