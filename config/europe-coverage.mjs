@@ -126,9 +126,10 @@ export const dajcCoverageMpz = Object.freeze({
   SE: ['S'],
   SI: ['SLO'],
   SK: ['SK'],
+  SM: ['RSM'],
   TR: ['TR'],
   UA: ['UA'],
-  UK: ['GB','UK'],
+  UK: ['UK'],
   XK: ['RKS'],
  });
 
