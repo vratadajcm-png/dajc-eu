@@ -1,0 +1,374 @@
+jurisdiction	name	retrieved_utc	http	sha256	bytes	url	same_sha_as_previous	error
+AD	ad-govern.html	2026-12-24T05:50:07Z	200	bcf54c279fb9446edd29d3a44f00affac7ec8981b69a5d3c26cd1e306be168ef	902675	https://www.govern.ad/	no	
+AD	ad-mobilitat.html	2026-12-24T05:50:07Z	200	9646290d802d79165c4ac9d07ef6b84abc96b15d7206e302e1942416e7678738	126779	https://www.mobilitat.ad/	no	
+AL	al-arrsh.html	2026-12-24T05:50:07Z	500	4b9443d1fac58409ab0efe11dba4dbcd7b18b65f8de36412511c5edeaad0332a	2482	https://www.arrsh.gov.al/	no	
+AL	al-infrastruktura.html	2026-12-24T05:50:07Z	200	d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d	212	https://www.infrastruktura.gov.al/	yes	
+AL	al-qbz.html	2026-12-24T05:50:07Z	200	d1660390e42c38808a3b4ef4ee19af18e214205e6c92f9431827ed8b4738ed0f	758	https://qbz.gov.al/	no	
+AL	al-qbz2.html	2026-12-24T05:50:07Z	200	4fe298428d79408e0b5aad7a4746e1d4980a6a012b3af91646c92f69785023fc	1521	https://qbz.gov.al/share	no	
+AM	am-mtad.html	2026-12-24T05:50:07Z	200	c856dd14c486aa3132c1189b2b48a70b62460890bf52d8dbf15ce965f7cfccf3	332857	https://www.mtad.am/	no	
+AM	am-police.html	2026-12-24T05:50:07Z	200	b6ff54a9dc753a7314b66f4c5039d3c4ecf109681112929b4613d19d097f0ab0	124673	https://www.police.am/	no	
+AT	at_LTI40042511.html	2026-12-24T05:50:07Z	200	c12c0d402869f9ab30d0960b3f7218af4cc7b5da46dde2fd45c409a01a2d76b7	48336	https://ogd.ris.bka.gv.at/Dokumente/Landesnormen/LTI40042511/LTI40042511.html	yes	
+AT	at_LTI40045051.html	2026-12-24T05:50:07Z	200	3befbb2a4a245b9d7aa006dbc8a40d7e208b455c3f47c0daec2889bb1dad49cc	45210	https://ogd.ris.bka.gv.at/Dokumente/Landesnormen/LTI40045051/LTI40045051.html	yes	
+AT	at_NOR40213432.html	2026-12-24T05:50:07Z	200	3c3c14866beb3d3d7e50ad9790aa17421061a8f5aae6f3a8552415143fb1f382	44418	https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40213432/NOR40213432.html	yes	
+AT	at_NOR40224238.html	2026-12-24T05:50:08Z	200	87f5c235dd11fdfd445928854f2b9b991754380740c5cfadf506cb087c7c109f	42981	https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40224238/NOR40224238.html	yes	
+AT	at_NOR40224239.html	2026-12-24T05:50:08Z	200	4a435b2e17c7335385801a26e45799190049de8fd7b6159baed2ba433534aedc	43066	https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40224239/NOR40224239.html	yes	
+AT	at_NOR40224241.html	2026-12-24T05:50:08Z	200	f1de1150359fcac92e32763ebdc11f1fe2de1a72d233fd1edea1a4d264fb5fc2	43022	https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40224241/NOR40224241.html	yes	
+AT	at_NOR40224242.html	2026-12-24T05:50:08Z	200	b4e886dfa84b37c9dd83d766297a0a15b34fdfad9545c8038c9489e31eebe557	43428	https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40224242/NOR40224242.html	yes	
+AT	at_NOR40276795.html	2026-12-24T05:50:08Z	200	8479bc65b91c421970c1307e94fdea4b7d5b095f176ab109b3ce6536ab0fe6d3	46428	https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276795/NOR40276795.html	yes	
+AT	at_NOR40276924.html	2026-12-24T05:50:08Z	200	0fa7bca2633b5f92cbf63a2e5971b12048ba350b5183458b2af4ae8bbeda8121	47210	https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276924/NOR40276924.html	yes	
+AT	at_NOR40276972.html	2026-12-24T05:50:09Z	200	6c3f427351b7d0934dcad2676dcc55b165079385b4bad234e900d03daf220f29	57116	https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40276972/NOR40276972.html	yes	
+AT	at_NOR40277822.html	2026-12-24T05:50:09Z	200	e8eecfe63ce84d418bf7dca537df2471c0732774796db71f9f1d77c1e763ae68	43388	https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40277822/NOR40277822.html	yes	
+AT	at_NOR40279329.html	2026-12-24T05:50:09Z	200	59b93750fd82033f9b1aa58c7b516a18312a414f79730210e482de6cd2515deb	44376	https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40279329/NOR40279329.html	yes	
+AT	at_bgbl_brenner.json	2026-12-24T05:50:07Z	200	adcc4f4f8d067b3ca6f67dbf246909a614de06fc041d9cc229a60cfdd7b1a036	60772	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Brennerautobahn&DokumenteProSeite=OneHundred	yes	
+AT	at_bgbl_fahrverbot.json	2026-12-24T05:50:07Z	200	173d6838ede2cb0d2120abcd88eb897455aa01977347d34c8e1a6e55acee7fbd	92318	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Titel=Fahrverbot&DokumenteProSeite=OneHundred	no	
+AT	at_bgbl_ferien.json	2026-12-24T05:50:07Z	200	dba2b01f90d21a6ecae214a3b89d2feeab07e9c735973e728a943877a4075d85	101	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Ferienreiseverkehr&DokumenteProSeite=OneHundred	yes	
+AT	at_bgbl_fvk.json	2026-12-24T05:50:08Z	200	0b917909e6369ad47c85ef14fb29d30fb37f5b4b0e75549da136a1e7522d7748	46954	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Fahrverbotskalender&DokumenteProSeite=OneHundred	yes	
+AT	at_bgbl_lueg.json	2026-12-24T05:50:08Z	200	5b3d1a717ad128a19a68682b84ff7e51eface3af3eb2d864745c22aa27be5e64	73382	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Lueg&DokumenteProSeite=OneHundred	yes	
+AT	at_bgbl_luegbruecke.json	2026-12-24T05:50:08Z	200	aba4a213d930bb3448bb145502204da39613da563b0193b49ea97abea7f0e843	10494	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Luegbr%C3%BCcke&DokumenteProSeite=OneHundred	no	
+AT	at_bgbl_luftguete.json	2026-12-24T05:50:08Z	200	db4beab512922b2a30808d80ca60c2a2b31911fe2d441b51feae484c340a41ed	1336167	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Lastkraftfahrzeuge&DokumenteProSeite=OneHundred	no	
+AT	at_bgbl_recent_2weeks.json	2026-12-24T05:50:09Z	200	b012e533861836aac1ac974edb91b4b9f6941139899d52d69e59ef62816c0a8e	409257	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&ImRisSeit=ZweiWochen&DokumenteProSeite=OneHundred	no	
+AT	at_bgbl_recent_week.json	2026-12-24T05:50:09Z	200	b012e533861836aac1ac974edb91b4b9f6941139899d52d69e59ef62816c0a8e	409257	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&ImRisSeit=EinerWoche&DokumenteProSeite=OneHundred	no	
+AT	at_bgbl_stvo.json	2026-12-24T05:50:10Z	200	374ef51278004caabc20f48a49ad487e66476cc9e57c06ee0e1b0f4de0d57cff	78148	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Titel=Stra%C3%9Fenverkehrsordnung&DokumenteProSeite=OneHundred	yes	
+AT	at_bgbl_tauern.json	2026-12-24T05:50:10Z	200	2bdbed36d80c1c5fd4f92c8312a19d80301966a6dbc56368960311711f6ef7f8	75021	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Tauernautobahn&DokumenteProSeite=OneHundred	yes	
+AT	at_bgbl_wochenend.json	2026-12-24T05:50:11Z	200	dba2b01f90d21a6ecae214a3b89d2feeab07e9c735973e728a943877a4075d85	101	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth&Suchworte=Wochenendfahrverbot&DokumenteProSeite=OneHundred	yes	
+AT	at_brkons_fahrverbot.json	2026-12-24T05:50:11Z	200	7dae79e631f26469437558d263ef69dcdd731ac6b8701284d0a7627561c9f3f5	18127	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Titel=Fahrverbot&Fassung.FassungVom=2026-12-24&DokumenteProSeite=OneHundred	yes	
+AT	at_brkons_fahrverbot_2027.json	2026-12-24T05:50:11Z	200	36c6b0e542d5beb5834151a5f697ffb423775e14974051d30ceedb890c137f2e	10158	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Titel=Fahrverbot&Fassung.FassungVom=2027-01-15&DokumenteProSeite=OneHundred	yes	
+AT	at_brkons_fahrverbot_2027mar.json	2026-12-24T05:50:11Z	200	36c6b0e542d5beb5834151a5f697ffb423775e14974051d30ceedb890c137f2e	10158	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Titel=Fahrverbot&Fassung.FassungVom=2027-03-31&DokumenteProSeite=OneHundred	yes	
+AT	at_ftrg_q.json	2026-12-24T05:50:11Z	200	800f334a1c40a5dd7141e08ab1479d358578b6538e79bdcf3b5869cdfd54b947	11890	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10008168&Fassung.FassungVom=2026-12-24	yes	
+AT	at_ftrg_q2027mar.json	2026-12-24T05:50:11Z	200	800f334a1c40a5dd7141e08ab1479d358578b6538e79bdcf3b5869cdfd54b947	11890	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10008168&Fassung.FassungVom=2027-03-31	yes	
+AT	at_g20011207.json	2026-12-24T05:50:11Z	200	61f7ed0268e0228efe7221a7764476151729f79a4cc93409e8545ea559296862	5125	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=20011207&Fassung.FassungVom=2026-12-24	yes	
+AT	at_g20011208.json	2026-12-24T05:50:12Z	200	7c83efd769f43864755bca95aec50a2c5437268d3b1ad95b24c3046c25201c49	5157	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=20011208&Fassung.FassungVom=2026-12-24	yes	
+AT	at_lgbl_t.json	2026-12-24T05:50:12Z	200	198cf87a08bf41d988be7924eaa61bb04835167592aa4e5dccca1c792a9e0f7b	33785	https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LgblAuth&Bundesland=Tirol&Titel=Fahrverbot&DokumenteProSeite=OneHundred	yes	
+AT	at_lgbl_tirol_recent.json	2026-12-24T05:50:12Z	200	6683a6df5284454574a8b14c3bd4fb8bf10ad96d31c4cf7b10d1707f2d494d46	176275	https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LgblAuth&Bundesland=Tirol&ImRisSeit=EinemMonat&DokumenteProSeite=OneHundred	no	
+AT	at_lr_igl_q.json	2026-12-24T05:50:13Z	200	55006199ba6cf5426658df2f96b860876cb70e381d8a82cfc37d54e00b894697	32719	https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LrKons&Gesetzesnummer=20000313&Fassung.FassungVom=2026-12-24	yes	
+AT	at_lr_igl_q2027mar.json	2026-12-24T05:50:13Z	200	55006199ba6cf5426658df2f96b860876cb70e381d8a82cfc37d54e00b894697	32719	https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LrKons&Gesetzesnummer=20000313&Fassung.FassungVom=2027-03-31	yes	
+AT	at_lr_tirol_fahrverbot.json	2026-12-24T05:50:13Z	200	482b826a8f591b95248ebc56852cd1759ebb49e7b07d9ddec2fd585c8d91b61d	34550	https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LrKons&Bundesland.SucheInTirol=true&Titel=Fahrverbot&Fassung.FassungVom=2026-12-24&DokumenteProSeite=OneHundred	yes	
+AT	at_lr_tirol_fahrverbot_2027.json	2026-12-24T05:50:13Z	200	482b826a8f591b95248ebc56852cd1759ebb49e7b07d9ddec2fd585c8d91b61d	34550	https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LrKons&Bundesland.SucheInTirol=true&Titel=Fahrverbot&Fassung.FassungVom=2027-03-31&DokumenteProSeite=OneHundred	yes	
+AT	at_stvo42_q.json	2026-12-24T05:50:14Z	200	c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286	1848	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2026-12-24	yes	
+AT	at_stvo42_q2027.json	2026-12-24T05:50:14Z	200	c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286	1848	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2027-01-31	yes	
+AT	at_stvo42_q2027dec.json	2026-12-24T05:50:14Z	200	c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286	1848	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2027-12-10	yes	
+AT	at_stvo42_q2027mar.json	2026-12-24T05:50:14Z	200	c60eb85d96691b0b747b5e00ed5caef8d12affbbfc11fee746ac6fa06bdd8286	1848	https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Gesetzesnummer=10011336&Abschnitt.Typ=Paragraph&Abschnitt.Von=42&Abschnitt.Bis=42&Fassung.FassungVom=2027-03-31	yes	
+AZ	az-aayda.html	2026-12-24T05:50:10Z	200	79f20b7225f02a87cb2109ee95dfaf8bbcda71603150e6e45eee807f061c7a7a	201244	https://aayda.gov.az/	yes	
+AZ	az-e-qanun.html	2026-12-24T05:50:10Z	200	8d3fefa51c6ecbeee2660a3a8c9a643ca9243c741841da1b6fd502db96301c07	2702	https://e-qanun.az/	yes	
+AZ	az-mincom.html	2026-12-24T05:50:10Z	200	cba0555b0964c09d10e67d51b75920ef263db599106ff9ad2668f1c328bfc874	220026	https://mincom.gov.az/	no	
+BA	ba-sllist.html	2026-12-24T05:50:11Z	200	7de0e99112d35c082dd226b866ab304a72e9888f12f417cd763aa22aa1858865	33442	https://www.sluzbenilist.ba/	yes	
+BE	be-awv-feestdagen.pdf	2026-12-24T05:50:11Z	200	90992ee1eaf1ee50c7c51f119060adb215c6eb86a3eb7c7a79e4deb79f0ca612	120745	https://wegenenverkeer.be/sites/default/files/uploads/documenten/uitzonderlijk%20vervoer/20221220_Afwijking%20rijtijden_%20feestdagen.pdf	yes	
+BE	be-awv-uv.html	2026-12-24T05:50:11Z	200	395019f11faa417ebe36aa98cb795ad967dc99d0816d00ffb582e4b7b0393e6c	53787	https://wegenenverkeer.be/zakelijk/uitzonderlijk-vervoer	no	
+BE	be-bxl-marchandises.html	2026-12-24T05:50:11Z	000		0	https://mobilite-mobiliteit.brussels/fr/transport-mobilite/transport-de-marchandises	no	curl: (28) SSL connection timeout
+BE	be-bxl-te.html	2026-12-24T05:50:11Z	000		0	https://mobilite-mobiliteit.brussels/fr/transport-exceptionnel	no	curl: (28) SSL connection timeout
+BE	be-kb-2010-justel.html	2026-12-24T05:50:11Z	200	651e296292150998622457dfdf6e25c4308c38615e46c8d58e6a1d2e25489a54	119364	https://www.ejustice.just.fgov.be/eli/besluit/2010/06/02/2010014111/justel	yes	
+BE	be-wal-agw-te-2026-2027.pdf	2026-12-24T05:50:11Z	000		0	https://wallex.wallonie.be/files/pdfs/22/106334_Arr%C3%AAt%C3%A9_du_Gouvernement_wallon_relatif_%C3%A0_la_circulation_routi%C3%A8re_des_v%C3%A9hicules_exceptionnels_et_fixant_les_modalit%C3%A9s_et_conditions_de_d%C3%A9livrance_d'autorisation_pour_le_transport_exceptionnel_13-02-2026-31-12-2027.pdf	no	curl: (28) SSL connection timeout
+BG	bg-dv.html	2026-12-24T05:50:11Z	200	e7af3640c73335b735a5fdbac571501464cdde978b3ca35bf739d118dde82f5e	87	https://dv.parliament.bg/	yes	
+BG	bg-gov-news.html	2026-12-24T05:50:11Z	200	2a89537f021b2543b233c3ec8203c1e21f9a8d4ad86e4e333e883ec6ee14c384	39230	https://www.gov.bg/bg/prestsentar/novini	no	
+BG	bg-mrrb-home.html	2026-12-24T05:50:12Z	200	3c03adf6614c9214229d28152ef813bb12dcebab998c4576980b865897bcdee4	182036	https://www.mrrb.bg/	no	
+BG	bg-mrrb-search.html	2026-12-24T05:50:12Z	200	7a1e679cd318ba6a741d9a8024ef937212f697ef50f6c67b45d15bfb68e78d58	1107	https://www.mrrb.bg/bg/search/?q=%D1%82%D0%B5%D0%B6%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8%202027	no	
+BG	bg-mvr-traffic.html	2026-12-24T05:50:12Z	200	15d8cd97f12471d16ff6d5207132f4d6b77b57ffe0c707f202c37f0db65e7b4d	215807	https://www.mvr.bg/	no	
+BG	bg-traffic-api.html	2026-12-24T05:50:12Z	200	92a2c1924702cfc7f6ae282e217fb0fadc72108a6b84a7ce4f41f9510b5effe8	21380	https://traffic.api.bg/road-status/	no	
+BY	by-mintrans.html	2026-12-24T05:50:12Z	200	f21b595edfa20598d07079627199d2cbd711519aacef183c071e45ee121ba4d3	68058	https://www.mintrans.gov.by/	no	
+BY	by-pravo.html	2026-12-24T05:50:12Z	200	bb4046cdac1a760b46bc24dd17a7b7f8bbe4e16c9315ab23603fcc0e464b9f69	65287	https://pravo.by/	no	
+CH	ch_sparql_amending_acts.json	2026-12-24T05:50:12Z	200	bfc9bcfff6c3a7ce16bcef57e4d13a2012a7d4a1502afc622e5130583f3cd23a	128	https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX%20jolux%3A%20%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E%20SELECT%20%3Fact%20%3Fd%20%3Ftitle%20WHERE%20%7B%20%3Fact%20jolux%3Aimpacts%20%3Fimp%20.%20%3Fimp%20jolux%3AimpactToLegalResource%20%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F1962%2F1364_1409_1420%3E%20.%20%3Fact%20jolux%3AdateDocument%20%3Fd%20.%20OPTIONAL%20%7B%20%3Fact%20jolux%3AisRealizedBy%20%3Fe%20.%20%3Fe%20jolux%3Alanguage%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Flanguage%2FDEU%3E%20.%20%3Fe%20jolux%3Atitle%20%3Ftitle%20%7D%20FILTER%28%3Fd%20%3E%3D%20%222026-01-01%22%5E%5E%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23date%3E%29%20%7D%20ORDER%20BY%20%3Fd&format=json	yes	
+CH	ch_sparql_consolidations.json	2026-12-24T05:50:12Z	200	5a746c0238f5a1e1f26cde38035e84776e3bb7a25e42d68ca13b209cfad46ac9	968	https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX%20jolux%3A%20%3Chttp%3A//data.legilux.public.lu/resource/ontology/jolux%23%3E%20SELECT%20%3Fc%20%3Fd%20WHERE%20%7B%20%3Fc%20jolux%3AisMemberOf%20%3Chttps%3A//fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420%3E%20.%20%3Fc%20jolux%3AdateApplicability%20%3Fd%20.%20FILTER%28%3Fd%20%3E%3D%20%222026-01-01%22%5E%5E%3Chttp%3A//www.w3.org/2001/XMLSchema%23date%3E%29%20%7D%20ORDER%20BY%20%3Fd&format=json	yes	
+CH	ch_sparql_impacts.json	2026-12-24T05:50:13Z	200	a610ae5f56e45fbabb0f140ad9deaa91c6e682be929d82068918c4a5a045f3f3	119	https://fedlex.data.admin.ch/sparqlendpoint?query=PREFIX%20jolux%3A%20%3Chttp%3A%2F%2Fdata.legilux.public.lu%2Fresource%2Fontology%2Fjolux%23%3E%20SELECT%20DISTINCT%20%3Fact%20%3Fd%20WHERE%20%7B%20%3Fimp%20jolux%3AimpactToLegalResource%20%3Chttps%3A%2F%2Ffedlex.data.admin.ch%2Feli%2Fcc%2F1962%2F1364_1409_1420%3E%20.%20%3Fimp%20jolux%3AimpactFromLegalResource%20%3Fact%20.%20OPTIONAL%20%7B%20%3Fact%20jolux%3AdateDocument%20%3Fd%20%7D%20FILTER%28%21BOUND%28%3Fd%29%20%7C%7C%20%3Fd%20%3E%3D%20%222026-01-01%22%5E%5E%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23date%3E%29%20%7D%20ORDER%20BY%20%3Fd&format=json	yes	
+CH	ch_vrv_20261001.html	2026-12-24T05:50:13Z	200	d8772688f6736f3fd393c14e5cc4bafe0609f081717369345db25cd290544139	368964	https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de/html/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20261001-de-html.html	yes	
+CZ	cz-245-esb-2027.json	2026-12-24T05:50:13Z	000		0	https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F245%2F2027-01-01	no	curl: (35) Recv failure: Connection reset by peer
+CZ	cz-245-zpl.html	2026-12-24T05:50:13Z	200	6e059547f3e9d7b9813984293b5942e12f58bdbca79ff86a20abdfc7ce4797c5	49406	https://www.zakonyprolidi.cz/cs/2000-245	no	
+CZ	cz-361-2027.html	2026-12-24T05:50:13Z	200	569996d25a15645cbef1ae5cb3b264028c2519f03eaf7d509773d545786f7954	652370	https://www.zakonyprolidi.cz/cs/2000-361/zneni-20270101	no	
+CZ	cz-361-esb-20261231.json	2026-12-24T05:50:13Z	000		0	https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F361%2F2026-12-31	no	curl: (35) Recv failure: Connection reset by peer
+CZ	cz-361-esb-2027.json	2026-12-24T05:50:13Z	000		0	https://www.e-sbirka.cz/sbr-cache/dokumenty-sbirky/%2Fsb%2F2000%2F361%2F2027-01-01	no	curl: (35) Recv failure: Connection reset by peer
+CZ	cz-361-historie.html	2026-12-24T05:50:13Z	200	0cad76b02b5c571250bf9edfa2e647e6d0d76833197b414beb88a96d880f7e87	70086	https://www.zakonyprolidi.cz/cs/2000-361/historie	no	
+CZ	cz-361-zpl.html	2026-12-24T05:50:13Z	200	7e4ea7b31c4928ecdc6ff88270b204d42aa7c9d7ff2a50c0453cdd2a1c548666	650876	https://www.zakonyprolidi.cz/cs/2000-361	no	
+DE	de_bw_pm.html	2026-12-24T05:50:13Z	200	dc1df7a47740bfead8291753c6bdb8c3198e738d8e9bbbbb2a57a996941beeed	652660	https://vm.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/baden-wuerttemberg-verlaengert-erleichterungen-fuer-lkw-transporte	yes	
+DE	de_bw_presse.html	2026-12-24T05:50:13Z	200	cb7d9055442372a163c29155ffe2a304a5c233b2fb161b1482bff28c486bde3b	698249	https://vm.baden-wuerttemberg.de/de/service/presse	yes	
+DE	de_he_presse.html	2026-12-24T05:50:13Z	200	1eb74bf4d0cfee5577820229336b9750243d9a73ce12fd6dd818f32056440d62	446273	https://wirtschaft.hessen.de/presse	no	
+DE	de_lbm_presse.html	2026-12-24T05:50:13Z	200	fe4df7a80ffb14918c5d9e42cbcdb213cdb8c19648dc6eb974a21ca9ade20e9a	233189	https://lbm.rlp.de/service/presse-aktuelles	no	
+DE	de_neuris_ferreisev.html	2026-12-24T05:50:13Z	200	33bae904c61b5145cc2a2dbf5354e1f2dc1f4a92abb180c98a06afc2aaa76441	40528	https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1985/s774/2026-06-17/1/deu/2026-06-23/regelungstext-1.html	no	
+DE	de_neuris_ferreisev_search.json	2026-12-24T05:50:14Z	200	a312e0af5e7ba069767eb7460491562e91a63f85bafff2f758514e2b5b7ae051	11514	https://testphase.rechtsinformationen.bund.de/v1/legislation?searchTerm=Ferienreiseverordnung&size=10	yes	
+DE	de_neuris_stvo.html	2026-12-24T05:50:14Z	200	dff153e12eca16348ab38806914c9dbffe7052e537a8c8b93ab4cfbcd36bfdab	788875	https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2013/s367/2024-12-11/1/deu/2026-04-01/regelungstext-1.html	no	
+DE	de_neuris_stvo_search.json	2026-12-24T05:50:14Z	200	1c259774f25cebf616e69464fc983d0306d209f9a2a35b62f5253a3be2a17c6d	23685	https://testphase.rechtsinformationen.bund.de/v1/legislation?searchTerm=Stra%C3%9Fenverkehrs-Ordnung&size=10	yes	
+DE	de_nrw_aktuell.html	2026-12-24T05:50:14Z	000		0	https://www.umwelt.nrw.de/presse/aktuelle-meldungen	no	curl: (28) SSL connection timeout
+DE	de_nrw_gv.html	2026-12-24T05:50:14Z	000		0	https://www.umwelt.nrw.de/themen/verkehr/strasse/strassenverkehr/gueterverkehr	no	curl: (28) SSL connection timeout
+DE	de_nrw_search2.html	2026-12-24T05:50:14Z	000		0	https://www.umwelt.nrw.de/presse/aktuelle-meldungen?volltext=Niedrigwasser	no	curl: (28) SSL connection timeout
+DE	de_rp_presse.html	2026-12-24T05:50:14Z	200	654b778c06af3d687b8fb9fd1826fe1ce19ccfa05a39753dec33bd3e5d21b314	117062	https://mdi.rlp.de/service/pressemitteilungen	yes	
+DE	de_rp_presse2.html	2026-12-24T05:50:14Z	200	f5c760a905c01ef027b15045e354fbacd75090d8c189bc65b8c0d71668dbaf44	118232	https://mdi.rlp.de/service/pressemitteilungen/seite-2	yes	
+DK	dk-retsinfo.html	2026-12-24T05:50:14Z	200	3a35c910d44c8dbe4cc6a42cd655d4f4001dd540ee86d15b227f645198d57e57	4667	https://www.retsinformation.dk/	no	
+DK	dk-vejdirektoratet.html	2026-12-24T05:50:15Z	200	0849be564c56e16fab7f755a771ee21a93483ca72481381eca0e1acece694ab9	144549	https://www.vejdirektoratet.dk/	yes	
+EE	ee-riigiteataja.html	2026-12-24T05:50:15Z	200	9177318c66f98a1e537e6156420a10e39e6ef777e361197d8ae4e8e051a2ccff	190146	https://www.riigiteataja.ee/	no	
+EE	ee-transpordiamet.html	2026-12-24T05:50:15Z	200	c88570c0700a22a796a0e253d2bbaa311cfe0b71e0a37949b00d91a23d17ee2e	228370	https://www.transpordiamet.ee/	no	
+ES	es_boe_1255.html	2026-12-24T05:50:15Z	200	15c4c06f5694b30de8b13ceaf5d8ea6a5efe65bbf01e14d05d56199a0804553a	515172	https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1255	yes	
+ES	es_boe_1255.xml	2026-12-24T05:50:15Z	200	289b6eec1baaf35dca00b9becb01894748175a5036c7955337f92897cda4412d	505309	https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-1255	yes	
+ES	es_cat_16758.html	2026-12-24T05:50:15Z	200	b3f58a469f5237adbba3033ecf248383bf1e7905276a81f0e5c27e1e7f66bfb8	31422	https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16758	yes	
+ES	es_cat_6095.html	2026-12-24T05:50:15Z	200	a78de69c053889b3ac3731b822a0ea39f2f7770bb3a1b04696f8c68dbd43e08a	151103	https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6095	yes	
+ES	es_cat_6095.xml	2026-12-24T05:50:16Z	200	607662fe2cc5f5bb0713655fb638ee0490b0b3f9bccc75a1cb7a079885e3efa1	127793	https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-6095	yes	
+ES	es_cat_cal2026.pdf	2026-12-24T05:50:15Z	200	973095a27837a82d4268cae36710a07420ee2c41e2c247b30c03bf87bd7c505e	248401	https://transit.gencat.cat/web/.content/documents/informacio-viaria/d-2026-calendari-operacions-especials-proves-esportives-i-esdeveniments.pdf	yes	
+ES	es_cat_sct_cr.html	2026-12-24T05:50:15Z	200	0b11ad4eaa4bce486eb5c11562546879659aa5ceab61c437e00e3e628241e232	250160	https://transit.gencat.cat/ca/informacio-viaria/professionals-transport/mesures-especials/consulta-restriccions/	no	
+ES	es_cat_sct_me.html	2026-12-24T05:50:15Z	200	94c086d19fc51bfd64a4a92a09451af9043d8397ebbce973c214fab4a0742e91	264596	https://transit.gencat.cat/ca/informacio-viaria/professionals-transport/mesures-especials/	no	
+ES	es_dgt_dec_jan.xlsx	2026-12-24T05:50:15Z	200	bab910b75e6b302edf4990f8329c909df328388987a928a3fc43279401a8a5c4	23538	https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/estado-del-trafico/restricciones/2026/Restricciones_Diciembre-2026_Enero-2027.xlsx	yes	
+ES	es_dgt_restr.html	2026-12-24T05:50:15Z	200	624755e3c50e607f9169e31c31fb6c0e2ebdf8f57990689d17ef53b3fec720ed	256426	https://www.dgt.es/conoce-el-estado-del-trafico/restricciones-a-la-circulacion/	no	
+ES	es_na_2147.html	2026-12-24T05:50:16Z	200	662c0fe2dd2f3f0ffc284169ab682563c2cadbfc2483d15e8963faedbfe3d4b0	80522	https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2147	yes	
+ES	es_na_2147.xml	2026-12-24T05:50:16Z	200	a3c333ea3a549a0c674c13f1db5481a0eb7a8263ece04329241db364a56d48e5	61404	https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-2147	yes	
+ES	es_pv_2625.html	2026-12-24T05:50:16Z	200	0d5117bf4b26b550d3c28b4f149a0a942e7e22e02d426948a2791ab2bb5aa098	94924	https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2625	yes	
+ES	es_pv_2625.xml	2026-12-24T05:50:16Z	200	62f38b575d06bed04e051bead7081d4bdab3d87956c3d782ac10ab18c72888f6	76413	https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-2625	yes	
+ES	es_pv_leaflet26.pdf	2026-12-24T05:50:15Z	200	97c6ffe40e45d4d544161444c19f2c5b63bd42fd5e6161e928e885ca3d98c6a2	262283	https://www.euskadi.eus/contenidos/informacion/fechas_restringidas/es_def/adjuntos/2026/7500kg_es_26.pdf	yes	
+FI	fi-finlex.html	2026-12-24T05:50:15Z	200	48631ddb3f74e4be44b75d2626e2a83c4113a58041b88be707e5f2d1c41db353	179248	https://www.finlex.fi/	no	
+FI	fi-traficom.html	2026-12-24T05:50:15Z	200	29976f95683146beb7cf0c4aa8f098443e299e65aeed971ede738c35d811b314	589959	https://www.traficom.fi/	no	
+FR	fr_arrete2021.pdf	2026-12-24T05:50:15Z	200	7e9a0a0c19f06e8721367681c9289c03eac6be1181d023237a9a22acf954d26c	182436	https://www.bison-fute.gouv.fr/IMG/pdf/Arrete_joe_20210424_0097_0037.pdf	yes	
+FR	fr_arrete2026.pdf	2026-12-24T05:50:16Z	200	ba7ed529d2dafb414bfbc12c8aa2238730ed6f7be883ee68894fa7b40525db54	145747	https://www.bison-fute.gouv.fr/IMG/pdf/joe_arrete_interdictions_complementaires_TRM_2026.pdf	yes	
+FR	fr_bf_home.html	2026-12-24T05:50:16Z	200	4de909c2391d3164e354d00df58587e44fed65443da305f85a2bfe0036cc7720	325546	https://www.bison-fute.gouv.fr/	yes	
+FR	fr_dila_jorf_list.html	2026-12-24T05:50:16Z	200	d2ca50f8074893e416020db1c2a55b81a52bb14f864323fc22a0f6cbc571c8a4	16058	https://echanges.dila.gouv.fr/OPENDATA/JORF/	no	
+FR	fr_regime.html	2026-12-24T05:50:16Z	200	b04c820f64f59d25bfd88b6639130769c223fe34b6ea17dae0fe2318f783ecbb	60309	https://www.bison-fute.gouv.fr/regime-general,10852.html	yes	
+GE	ge-matsne.html	2026-12-24T05:50:16Z	200	c2e6416028eae2d75f5e6fa6f278eec4cda022f9c1b05bae56c1be4307ab0707	1297916	https://matsne.gov.ge/	no	
+GR	gr-diavgeia-2027.json	2026-12-24T05:50:16Z	200	e14b49ad802420ee0911b43c19ef6c7cb8b81dd95c753f5e82d00bef4953b8bb	7790	https://diavgeia.gov.gr/opendata/search.json?subject=%CE%AD%CF%84%CE%BF%CF%85%CF%82%202027%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD&from_issue_date=2026-10-01&to_issue_date=2026-12-10&size=50	no	
+GR	gr-diavgeia-search.json	2026-12-24T05:50:16Z	200	c729900bb8b988b5bab6a2724c355e04d17a3a64f81f47e9aaa275d090eb1808	65221	https://diavgeia.gov.gr/opendata/search.json?q=%22%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%BF%CF%8D%20%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD%22&from_issue_date=2026-09-01&size=50	no	
+GR	gr-diavgeia-subj-2026h1.json	2026-12-24T05:50:16Z	200	2939e8053ab487aad0f7586464b75ae8dcbfc434a20bf690417a203624ebeaa8	1563	https://diavgeia.gov.gr/opendata/search.json?subject=%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%BF%CF%8D%20%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD&from_issue_date=2026-01-01&to_issue_date=2026-06-30&size=50	no	
+GR	gr-diavgeia-subj-2026h2-d10.json	2026-12-24T05:50:17Z	200	288990f779f1733d36f4a4ef8469356484bf954ede5a13665c5b0edebf21875c	375	https://diavgeia.gov.gr/opendata/search.json?subject=%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%BF%CF%8D%20%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD&from_issue_date=2026-07-01&to_issue_date=2026-12-10&size=50	no	
+GR	gr-diavgeia-subj-2026h2.json	2026-12-24T05:50:17Z	200	85e14296dc50f5d6846c58c5f6986e0c401b38dddce06544e999bbcc32eb6fc7	375	https://diavgeia.gov.gr/opendata/search.json?subject=%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%BF%CF%8D%20%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD&from_issue_date=2026-07-01&to_issue_date=2026-12-03&size=50	no	
+GR	gr-diavgeia-subj.json	2026-12-24T05:50:18Z	200	1d3aff7a6a8373a786ecee0e3ef1c153ebf0038831bb04dda7dd4d21f17cab68	1651	https://diavgeia.gov.gr/opendata/search.json?subject=%CE%9C%CE%AD%CF%84%CF%81%CE%B1%20%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%BF%CF%8D%20%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD&from_issue_date=2025-01-01&size=50	no	
+GR	gr-diavgeia-xmas.json	2026-12-24T05:50:18Z	200	d495bae632403d6e92217498c96da4aff751a3166d668ce5213397d9e1aacef4	128548	https://diavgeia.gov.gr/opendata/search.json?subject=%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD&from_issue_date=2026-11-01&to_issue_date=2026-12-10&size=100	no	
+GR	gr-et-fek-912b-portal.html	2026-12-24T05:50:16Z	200	5939cd57083d1ca72515506f60ac45085c82e1ea467eab63670813c258e7855e	206921	https://www.et.gr/	no	
+GR	gr-fek-1218b-2017.pdf	2026-12-24T05:50:17Z	200	2e163fadcc345f4fa771104f95fe93cdcd5a302e041aa31ff0d4fc7b724d8eee	178398	https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2017/20170201218.pdf	yes	
+GR	gr-fek-3769b-2017.pdf	2026-12-24T05:50:17Z	200	26253a2ce24da6940fb15fb18faddddb05045b250812c9e23630e090b9993159	106659840	https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2017/20170203769.pdf	no	curl: (28) Operation timed out after 25000 milliseconds with 106659840 out of 160500679 bytes received
+GR	gr-fek-912b-2026.pdf	2026-12-24T05:50:17Z	200	31404788b69181136c1e4715dfb53aec864bc2e3d36fd502ddc6e3301ee150b3	739347	https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2026/20260200912.pdf	yes	
+GR	gr-search-et-2026b.html	2026-12-24T05:50:17Z	200	8e8a857a16645cd305330dec06f813767d5ebb9e4a44a3859d702445b8de7b83	128502	https://search.et.gr/el/search-legislation/?legislationCatalogues=2&selectYear=2026&textSearch=%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD%20%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%AD%CE%BD%CE%BD%CF%89%CE%BD	no	
+GR	gr-search-et.html	2026-12-24T05:50:17Z	200	744373e0bf9fa18bf552a41da66a40175e3e23b0275184b6461482080de080fa	128904	https://search.et.gr/el/search-legislation/?legislationCatalogues=2&selectYear=2026&documentNumber=&textSearch=%22%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%BF%CF%8D%20%CE%BA%CF%85%CE%BA%CE%BB%CE%BF%CF%86%CE%BF%CF%81%CE%AF%CE%B1%CF%82%20%CF%86%CE%BF%CF%81%CF%84%CE%B7%CE%B3%CF%8E%CE%BD%22	no	
+GR	gr-yme-fortiga.html	2026-12-24T05:50:17Z	200	0836ac3da0f94eb6bcf1807ce0ac4e9ec575b661975cbab0efec840ec15921e4	225314	https://www.yme.gov.gr/metafores/odiki-kykloforia-kai-asfaleia/perioristika-metra-kykloforias-fortigon-se-tmimata-ethnikon-odon	no	
+GR	gr-yme-home.html	2026-12-24T05:50:17Z	200	aef5e069aa81a4404fa2362933d8827d83c3d1c15a1441f5ef3e9eb41672bf4d	314077	https://www.yme.gov.gr/	no	
+HR	hr-blagdani.html	2026-12-24T05:50:17Z	200	0595db59751f5837c2be18d68c5808e158fd52b360596bb9c55dce33bcdb4df3	65701	https://narodne-novine.nn.hr/clanci/sluzbeni/2019_11_110_2212.html	no	
+HR	hr-naredba.html	2026-12-24T05:50:18Z	200	4239571b94b76a134f2226916a7f04b52cded465bf94ce6d3d5dea69438257e0	30458	https://narodne-novine.nn.hr/clanci/sluzbeni/2009_06_64_1440.html	no	
+HU	hu-190.html	2026-12-24T05:50:18Z	200	2070e993f4db10e5f42159d673a3d668d2213e6ce8bc2d0e87ae14ad906c43f3	85075	https://njt.jog.gov.hu/jogszabaly/2008-190-20-22	yes	
+HU	hu-mt.html	2026-12-24T05:50:18Z	200	c87bc7ac37180fc72f9c6a640041add7ba798df0c9f240ea26c601dd73e06de9	766413	https://njt.jog.gov.hu/jogszabaly/2012-1-00-00	yes	
+IE	ie-gov-transport.html	2026-12-24T05:50:18Z	200	c41ae4b8ce417a19c68b1be7a4899516d97540bbeefeac74a3e6b46d0be9cda6	393025	https://www.gov.ie/en/department-of-transport/	yes	
+IS	is-vegagerdin.html	2026-12-24T05:50:18Z	200	18b07e21d434c4a74cebccca9341fc616f7fc6e13a6b788d668198add07f4940	174812	https://www.vegagerdin.is/	no	
+IT	it_cal2026.pdf	2026-12-24T05:50:18Z	200	c9b15eed82e1adc047af7e70d26976064aba48bfce88aa8c032f4cfa618118fd	599655	https://prefettura.interno.gov.it/sites/default/files/26/2025-12/calendario-circolazione-anno-2026_firmato.pdf	yes	
+IT	it_gu_dm325.html	2026-12-24T05:50:18Z	200	dbfed1a63de72c9adcbdfbba1916b5ad0275f8ec24c02900d9fbddac8d7bb914	17372	https://www.gazzettaufficiale.it/eli/id/2025/12/31/25A07055/sg	yes	
+IT	it_mit.html	2026-12-24T05:50:19Z	200	76175cee0128282d964b9865016768217369679652b89aee5917d80bad387fd0	113407	https://www.mit.gov.it/	no	
+IT	it_mit_news2026.html	2026-12-24T05:50:19Z	200	de7edfef0dce7a1558ecbbc2b3cbed09096cb91fb020e821d73851d7a4de8abf	85002	https://www.mit.gov.it/comunicazione/news/mezzi-pesanti-calendario-2026-dei-divieti-di-circolazione-stradale	no	
+KZ	kz-gov.html	2026-12-24T05:50:19Z	200	674fd1a5c4080ef2d96a035ff4054e1fd92672b52caac4b83695f990cf934cc7	215713	https://www.gov.kz/	no	
+LI	li_vrv_current.html	2026-12-24T05:50:19Z	200	3b79a5ef0eaf1206c0f627207a26123df237789eb6aa956965935f792bc338fe	18387	https://www.gesetze.li/konso/1978019000	no	
+LI	li_vrv_v59.pdf	2026-12-24T05:50:19Z	200	36e39da89f51f671d8fda03f98e7529b392e1be356b31c5ec0defac9b1432338	681221	https://www.gesetze.li/konso/pdf/1978019000?version=59	yes	
+LT	lt-vialietuva.html	2026-12-24T05:50:19Z	200	cbf597a9a23ac5183681547011c01e607efd82cb43d206bd92767133f83814cd	108741	https://vialietuva.lt/	no	
+LU	lu-legilux-rgd1997.html	2026-12-24T05:50:19Z	200	e9fbabca3d151b638b355d6bb7a218c4c7dc1fdba9cf7ece6b686e06f18adbd3	2503	https://legilux.public.lu/eli/etat/leg/rgd/1997/07/19/n1/jo	no	
+LU	lu-police-fr.html	2026-12-24T05:50:19Z	200	6ab587b10165b90376e5964d2d11d4586bd734a3f009eda1fae6d590303a861b	64388	https://police.public.lu/fr/legislation/code-de-la-route/routiers-poids-lourds1.html	no	
+LU	lu-police.html	2026-12-24T05:50:20Z	200	278bbd751927c3ae6ecb7905a366b38e0c56fcc7ad99112e791f4e23c280c088	64459	https://police.public.lu/en/legislation/code-de-la-route/routiers-poids-lourds1.html	no	
+LV	lv-likumi.html	2026-12-24T05:50:20Z	200	5b51154db0750578ac5cd62f3e1a964e414012f088e651c557055031c3ec8d27	45450	https://likumi.lv/	no	
+LV	lv-lvceli.html	2026-12-24T05:50:20Z	200	c60b9837140a4daf7992c175b2bf60a5c106ce0a3c9e94215a9cf8412b0d3bf4	64315	https://lvceli.lv/	yes	
+MC	mc-gouv.html	2026-12-24T05:50:20Z	200	93db372cf99df75076b9ca3a13da8b4c44373e21a513104a308d80af8a6f1cfb	444985	https://www.gouv.mc/	no	
+MC	mc-legimonaco.html	2026-12-24T05:50:20Z	200	678467537d665c7e3d50d752c6928167ec3683d3f342859be1df9cbc0f1fb02f	17772	https://www.legimonaco.mc/	no	
+MD	md-asd.html	2026-12-24T05:50:20Z	200	8bfa5ec2384c2360d6a518ecafde42e1d8594fd7321ad731fa97b8b04f2694f9	12063	https://asd.md/	no	
+ME	me-amscg.html	2026-12-24T05:50:20Z	200	a1632bad40667e2da37df2057d022fdcc649d6c187b32af1dee7bb7fd7130b6a	56979	https://www.amscg.org/	no	
+ME	me-policija.html	2026-12-24T05:50:20Z	200	804c60c7183ff950fc14027907bd83a81f6506374bac2b5ecf2581297ed767d7	660	https://www.policija.me/	yes	
+ME	me-sl-propisi.html	2026-12-24T05:50:20Z	200	624c3fba7d83aaa2e916191f336c04c5c6831ca29bd5c132196f9e134572748f	80746	https://www.sluzbenilist.me/propisi?search=saobra%C4%87aja	no	
+ME	me-sluzbeni.html	2026-12-24T05:50:20Z	200	f8a3dde6050e59bea64c63b88050709a09909fd1ae2da47973f1fbe75c61ece0	38251	https://www.sluzbenilist.me/	yes	
+ME	me-sluzbenilist-propisi2.html	2026-12-24T05:50:20Z	200	f790b221b46c706f8a2f95e933c4e5c56a11266527c3d95e5ef7ab314401540b	80676	https://www.sluzbenilist.me/propisi?search=teretnih	no	
+ME	me-sluzbenilist-reg.html	2026-12-24T05:50:21Z	200	b5ea1fd6213feb8f499919fb12b4cc2870cd7a8b557846c2368cd1cdd090fd05	33242	https://www.sluzbenilist.me/registri	yes	
+MK	mk-mvr.html	2026-12-24T05:50:20Z	200	c3cba0e38adef21e42f7e71df577138e4a4484659620e26ffb141fbcfe16d25b	324806	https://mvr.gov.mk/	no	
+MK	mk-roads.html	2026-12-24T05:50:21Z	200	6f6b028ecf69eba40c135a0046e5bf049b2bb64f5b7c187a57775934e946b586	161190	https://www.roads.org.mk/	no	
+MT	mt-legislation.html	2026-12-24T05:50:21Z	200	79ec038893af660e5e40515f14755fdcbac8790481a4b3f9fb5348fc372bacfb	31591	https://legislation.mt/	no	
+NL	nl-rdw-actueel.html	2026-12-24T05:50:21Z	200	3a1455d2f3f8a66089e85729372b2a52f9d09492e8aaf0aed2fbdf094f60941b	35042	https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/actuele-onderwerpen	no	
+NL	nl-rdw-rijtijden.html	2026-12-24T05:50:21Z	200	7b2a11be08bfbff8d677c78cf4bff429b890fe675950dd0c7dbc4e29cd4f8407	53440	https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/zorgen-voor-een-veilige-rit/aanhouden-rijtijden-en-regelen-begeleiding	no	
+NL	nl-rdw-voordat-rijden.html	2026-12-24T05:50:21Z	200	0a6513f54455ace662e5a0c67d099b00a366050d03187ab8d1d65746e2f570a2	45790	https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/zorgen-voor-een-veilige-rit/voordat-u-gaat-rijden-met-uw-ontheffing	no	
+NL	nl-rdw-voordat.html	2026-12-24T05:50:21Z	200	c10f87c088372db7de807892b13b0b7a0a4a6d27b65cd15993659beae8b77bc7	39160	https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/actuele-onderwerpen/voordat-u-de-weg-op-gaat	no	
+NL	nl-rdw-wetregel.html	2026-12-24T05:50:22Z	200	0bb8d67054445af1e89f20d9edd3ffa893782138243c23cff750cf236758076e	41156	https://www.rdw.nl/zakelijke-partners/exceptioneel-transport/voor-wegbeheerders/wet--en-regelgeving	no	
+NL	nl-rvv1990.html	2026-12-24T05:50:21Z	200	f9044f03c4bc582e59cff6a0fb83fdd8686cf95f7b3a55b0e0849082cb65d17b	7861	https://wetten.overheid.nl/BWBR0004825/	no	
+NL	nl-stcrt-2010-1020.pdf	2026-12-24T05:50:21Z	200	f178872e5c15ff428053122aa593fcf2f03a8eb9586d7416548f2348ba0c813c	1133117	https://zoek.officielebekendmakingen.nl/stcrt-2010-1020.pdf	yes	
+NO	no-lovdata-trafikkregler.html	2026-12-24T05:50:21Z	200	e151b58b89536099a42b4f09207309ed08fe0367251951125abf77fa498eb95a	125324	https://lovdata.no/dokument/SF/forskrift/1986-03-21-747	yes	
+NO	no-lovdata.html	2026-12-24T05:50:21Z	200	f079d683fd7cb9243822ac61d49666c0f0a9a2f788a1da64330921bc3a5c73bd	27541	https://lovdata.no/	no	
+NO	no-vegvesen.html	2026-12-24T05:50:21Z	200	36454c9e788ec4c9e0fbbcfb79f5a44b241d66c725e26ba15bb08ef9d2d581e5	45202	https://www.vegvesen.no/	no	
+PL	pl-1040-refs.json	2026-12-24T05:50:22Z	200	f5671a8bfce16f7e78c78fbc1e31df48a997f3bd3ea079a689013565be533f4f	8684	https://api.sejm.gov.pl/eli/acts/DU/2007/1040/references	no	
+PL	pl-1110-text.pdf	2026-12-24T05:50:22Z	200	9d42c6528bcd6b1d08055ba7c1a7de218193bf9110ef6cc967244d6501032d39	159231	https://api.sejm.gov.pl/eli/acts/DU/2026/1110/text.pdf	yes	
+PL	pl-2423-refs.json	2026-12-24T05:50:22Z	200	c32b2453abaa711298a23dcab79d91dc97fb5803e40fb78643a9b08ab1688194	1743	https://api.sejm.gov.pl/eli/acts/DU/2023/2423/references	no	
+PL	pl-2423-text.pdf	2026-12-24T05:50:22Z	200	9721dda73d1b45b6300f3e636b9db37504908cd8d4c54c2f5092b6bdb3f5457a	209905	https://api.sejm.gov.pl/eli/acts/DU/2023/2423/text.pdf	yes	
+PL	pl-school-1603-refs.json	2026-12-24T05:50:22Z	200	21f638c762a27218af209614b80b6be64d838e5f36cde835c561a2b7e1d92007	2508	https://api.sejm.gov.pl/eli/acts/DU/2017/1603/references	yes	
+PL	pl-school-1603.json	2026-12-24T05:50:23Z	200	9ad61bd228ca0490a960d703108a2afd584ccc6d4a4625b5ec27df3c3299f632	1149	https://api.sejm.gov.pl/eli/acts/DU/2017/1603	yes	
+PL	pl-school-2023-1211.pdf	2026-12-24T05:50:23Z	200	fa8dbd7d26528c1fb19c92619a2683135b33df3db361653bef9c6044cc472606	214370	https://api.sejm.gov.pl/eli/acts/DU/2023/1211/text.pdf	yes	
+PT	pt_ansr.html	2026-12-24T05:50:22Z	200	3b717f2d5a8d329ca86926d9faf35962fef2ae087ac512d766da3366fad9d12f	442930	https://www.ansr.pt/	no	
+PT	pt_dl155a.pdf	2026-12-24T05:50:22Z	200	466c269ef65fcc7a32fec367922cb0d334503b267e43f8868f0c774742698f84	118245	https://files.diariodarepublica.pt/1s/2026/07/14703/0000200005.pdf	yes	
+PT	pt_dre_home.html	2026-12-24T05:50:22Z	200	31689fc10ce32f74275b82a0d02dbb1ca3f5dd820d1ab40882c302bf73dcdb22	2346	https://diariodarepublica.pt/dr/home	yes	
+PT	pt_imt.html	2026-12-24T05:50:22Z	200	d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d	212	https://www.imt-ip.pt/	yes	
+PT	pt_port281.pdf	2026-12-24T05:50:22Z	200	57c0b8f60fb55e8f5039091e30b7f784c4f9c620687d2fbf326c7b892e6176f1	473580	https://files.diariodarepublica.pt/1s/2019/08/16600/0007000073.pdf	yes	
+RO	ro-andnet-home2.html	2026-12-24T05:50:22Z	200	e7e77aceb5330a157fa69e8bc6771a842ce28d356ae9e4e19b64dd6768db32f4	42157	https://andnet.ro/	yes	
+RO	ro-andnet-restrictii.html	2026-12-24T05:50:22Z	200	670794cf8fce50ae95116ca2b61a668582adc576c324bde28a6a7fc4fc182bb2	7712	https://andnet.ro/restrictii/	yes	
+RO	ro-andnet.html	2026-12-24T05:50:22Z	200	e7e77aceb5330a157fa69e8bc6771a842ce28d356ae9e4e19b64dd6768db32f4	42157	https://www.andnet.ro/	yes	
+RO	ro-cestrin-acte.html	2026-12-24T05:50:22Z	200	7413dca217d64266a18bddc665579826a026f04c0e696718242e1de03f7f692c	13816	https://www.cestrin.ro/acte%20normative.html	yes	
+RO	ro-cestrin-masa-nov2026.htm	2026-12-24T05:50:23Z	200	2a6d4a2f691f4dfe580b3c7296d56ae4907b4ba021760351b58a4c621941d0b4	738084	https://www.cestrin.ro/restrictii/restrictii/2026/Centralizator/Masa%20maxima%20admisa/11%20Noiembrie/Centralizator%20restrictii%20privind%20masa%20totala%20noiembrie%202026.htm	yes	
+RO	ro-cestrin-og43-dec2026.htm	2026-12-24T05:50:23Z	200	186a13bfbc3dbcbcbca053919a83d78dfbc4bf02bc5510e10cb46f8d9ab20ea9	734285	https://www.cestrin.ro/restrictii/restrictii/2026/OG43/12%20Decembrie/Restrictii%20decembrie%202026_OG43.htm	yes	
+RO	ro-cestrin-perm-2026.htm	2026-12-24T05:50:24Z	200	bdb38fdd70c730373299da55e66dfed8e703bc1ee07eff8fbfe720660e5d3ea4	12107102	https://www.cestrin.ro/restrictii/restrictii/2026/Centralizator/Permanente/Centralizator%202026.htm	yes	
+RO	ro-cestrin-restrictii.html	2026-12-24T05:50:24Z	200	d1d90139ae7765e89eb578131a1360884574372bcf057670ea34b8a50c32fd7b	3467	https://www.cestrin.ro/restrictii/	yes	
+RO	ro-cestrin-temp-dec2026.htm	2026-12-24T05:50:24Z	200	916e49ffb9230094825694f65d26eb355b8d658e287bc4097753cedceed1eb93	1101441	https://www.cestrin.ro/restrictii/restrictii/2026/Centralizator/Temporare/12%20Decembrie/Centralizator%20decembrie%202026.htm	yes	
+RO	ro-cestrin.html	2026-12-24T05:50:25Z	200	1c2e9e4dfeac6728767658d8ce32b3aa50f554870e70869de663fc02230f7d2d	25915	https://www.cestrin.ro/	yes	
+RO	ro-cnair-home.html	2026-12-24T05:50:23Z	200	96c55423e6ae7d7af658846224894e76f0e479a8805dee29f726bce2faf1e395	40308	https://www.cnair.ro/	no	
+RO	ro-mai.html	2026-12-24T05:50:23Z	200	9f92044ca61f669b5895a104372d837a158d74803ca2a9b42e87fabacaf85f38	554718	https://www.mai.gov.ro/	no	
+RS	rs-mup.html	2026-12-24T05:50:24Z	000		0	https://www.mup.gov.rs/	no	curl: (28) SSL connection timeout
+RS	rs-putevi.html	2026-12-24T05:50:24Z	200	6c9b15f4b4d9818ad18d51a031c26b38951562fcf2297cc1a16d64cb5c5bf77e	192775	https://www.putevi-srbije.rs/	no	
+RU	ru-pravo.html	2026-12-24T05:50:24Z	200	fcc929622ca6dff2689f18afc06aac334fbae227000a40826ada7c281a90c4c5	27965	http://publication.pravo.gov.ru/	no	
+RU	ru-pravo2.html	2026-12-24T05:50:24Z	200	8337cf14aa1ef2396139ed441efefbfa13ba5b0d210ad2a890ba88ee10c8dd33	1962515	http://publication.pravo.gov.ru/search?q=%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%B2%D1%8B%D1%85	no	
+SE	se-riksdagen-trafikfo.html	2026-12-24T05:50:24Z	200	322f1eb226321ff49bf17e6b5e5affebd3be7a1b5e3e1cc711ce82d2fded01df	867694	https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/trafikforordning-19981276_sfs-1998-1276/	yes	
+SE	se-trafikverket.html	2026-12-24T05:50:24Z	200	dc7dded79326b14cd1342351471fe70c020550b89b0ab6720bf701e095fe0c02	67483	https://www.trafikverket.se/	no	
+SI	si-ul-2005-112.pdf	2026-12-24T05:50:24Z	200	f708f61b149a334b4dfe1eb9bcd1ff09c9e4ef8995fe91ce8a03d170bd07ceed	1838816	https://pisrs.si/api/uradni-list/objava/u2005112.pdf	yes	
+SI	si-ul-2011-075.pdf	2026-12-24T05:50:24Z	200	6e5ba06ca07d57c8f5e2c3bb1bec3ca44846e1c6aa740246e06ac7554c036a35	1541684	https://pisrs.si/api/uradni-list/objava/u2011075.pdf	yes	
+SI	si-ul-2016-083.pdf	2026-12-24T05:50:24Z	000		0	https://pisrs.si/api/uradni-list/objava/u2016083.pdf	no	curl: (28) SSL connection timeout
+SI	si-ul-2021-195.pdf	2026-12-24T05:50:25Z	200	82610c38e1bfb7c8014eaf9c066e97d3d6ec806c6955c1dadb9a3fbe496bfb4d	4052375	https://pisrs.si/api/uradni-list/objava/u2021195.pdf	yes	
+SI	si-ul-2025-067.pdf	2026-12-24T05:50:34Z	000		0	https://pisrs.si/api/uradni-list/objava/u2025067.pdf	no	curl: (28) SSL connection timeout
+SI	si-zpdpd-i.pdf	2026-12-24T05:50:34Z	200	e9b77caa3961e54775dd00485f6a71ede2e7661c275be7b81ee9927a58775a76	154413	https://pisrs.si/api/uradni-list/objava/u20261567.pdf	yes	
+SK	sk-241-20261029.html	2026-12-24T05:50:25Z	200	fcbc7050cd2121800e71ec6813c9a42860e71703b89d42854a457f287506bbc5	46274	https://static.slov-lex.sk/static/SK/ZZ/1993/241/20261029.html	yes	
+SK	sk-241-index.html	2026-12-24T05:50:25Z	200	e57abba6cd3bc73d6f17d9a816d4f78f076a16fcec1d8d67fc3129e95055063e	11203	https://static.slov-lex.sk/static/SK/ZZ/1993/241/	yes	
+SK	sk-8-20261201.html	2026-12-24T05:50:25Z	200	0164303c88da2075fe95c86e880706a5c5bbb5762a350eb143992049da23fa88	2095993	https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261201.html	yes	
+SK	sk-8-20270101.html	2026-12-24T05:50:25Z	200	c47dc0af305a8dde7ee92265b0f51fd8dd419c759ad4e96542f29bc751016ea5	2095921	https://static.slov-lex.sk/static/SK/ZZ/2009/8/20270101.html	yes	
+SK	sk-8-20270401.html	2026-12-24T05:50:26Z	200	2812746bfd829785ddd9e2c4197b87d1c2c7db21bc2b835845f8e78562deacff	2098666	https://static.slov-lex.sk/static/SK/ZZ/2009/8/20270401.html	yes	
+SK	sk-8-20270901.html	2026-12-24T05:50:26Z	200	a99d83db959a92feac1befd5c6241c90f60928696717753685e2297c0c804d32	2117262	https://static.slov-lex.sk/static/SK/ZZ/2009/8/20270901.html	yes	
+SK	sk-8-index.html	2026-12-24T05:50:26Z	200	63a57057cc9428a43ccd5cb6c411a4e5f6b5833e2e2fa6f71f6b3a859afdc909	27249	https://static.slov-lex.sk/static/SK/ZZ/2009/8/	yes	
+SM	sm-consiglio.html	2026-12-24T05:50:26Z	200	9a9d8dacf73258d30849e85a9912d6cba1c49f8cd603b5a34131d3eeb6d9f52c	12503	https://www.consigliograndeegenerale.sm/	yes	
+SM	sm-consiglio2.html	2026-12-24T05:50:26Z	200	9a9d8dacf73258d30849e85a9912d6cba1c49f8cd603b5a34131d3eeb6d9f52c	12503	https://www.consigliograndeegenerale.sm/on-line/home.html	yes	
+TR	tr-egm-trafik.html	2026-12-24T05:50:26Z	200	a0912ff09818436164ecacb74138b7e1ea529e34c122391bb2523c56603b6443	96583	https://www.trafik.gov.tr/	no	
+TR	tr-egm.html	2026-12-24T05:50:26Z	200	e0eea055296db593cd1673dafeaa5f066dcd68c2f416af28ecf4a61c274f3094	240112	https://www.egm.gov.tr/	no	
+TR	tr-kgm-kisitlamalar.html	2026-12-24T05:50:26Z	000		0	https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/KisitlamalarKanunlar.aspx	no	curl: (28) SSL connection timeout
+TR	tr-kgm-otoyol.html	2026-12-24T05:50:26Z	000		0	https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Otoyollar/Otoyollar.aspx	no	curl: (28) SSL connection timeout
+TR	tr-kgm.html	2026-12-24T05:50:27Z	000		0	https://www.kgm.gov.tr/	no	curl: (28) SSL connection timeout
+TR	tr-mevzuat.html	2026-12-24T05:50:27Z	200	c543f6b16b27c1916c97b8fd9a90334fc898a4c78e0b3225347b5b0b872f1f9d	549140	https://www.mevzuat.gov.tr/	no	
+TR	tr-resmigazete.html	2026-12-24T05:50:27Z	200	34f40b8656cb81bd633da1669a9406615ecf1a911a7548fd460c0d45ff853297	205343	https://www.resmigazete.gov.tr/	no	
+UA	ua-kmu.html	2026-12-24T05:50:27Z	200	5e7a3a86e0bfca020c5149a1ac95a991ff8633f4508e3eac25cf17c53c50c20a	468095	https://www.kmu.gov.ua/	no	
+UA	ua-rada.html	2026-12-24T05:50:27Z	200	f77c053c46f2738ef8ae0328407de329ea22f16d6319cfbdbbc9214e475d3840	209	https://zakon.rada.gov.ua/	yes	
+UK	uk-govuk-search.json	2026-12-24T05:50:27Z	200	f2ce3db07df73bb44ac9a07f78cd5c3ff87cd662152c7463133500a34b8b93dd	61273	https://www.gov.uk/api/search.json?q=abnormal%20load%20christmas%20embargo&count=20	no	
+UK	uk-mygov-al.html	2026-12-24T05:50:27Z	200	2d33bd10a088ee753476c0ca2641e324e9d7bf29c32cf2451b0852126134cf65	16216	https://www.mygov.scot/abnormal-loads	no	
+UK	uk-nh-hauliers.html	2026-12-24T05:50:28Z	200	0685efcd1063c36565ca37a6e10fe69140f5f8bb62967935ca70ca480399197c	50308	https://nationalhighways.co.uk/roads-and-travel/freight-and-professional-drivers/abnormal-loads-and-the-esdal-system/advice-for-hauliers/	yes	
+UK	uk-polscot-al.html	2026-12-24T05:50:28Z	200	64cdd3ff1b07c8c2e77ce26f196fda5c5f0085951bcdcdeff4e2aa6acccb9df9	45194	https://www.scotland.police.uk/contact-us/moving-an-abnormal-load/	no	
+UK	uk-stgo-sch5.html	2026-12-24T05:50:28Z	200	596b7d44461a1b2f3731a8f517db927f98a3b7fd708f6dce0f1192d58be939b2	44354	https://www.legislation.gov.uk/uksi/2003/1998/schedule/5	yes	
+XK	xk-gzk.html	2026-12-24T05:50:28Z	200	aa5334347755405a046e66908200d8275b4d0781493f09d7e25001a3185d8513	265999	https://gzk.rks-gov.net/	no	
+XK	xk-mmphi.html	2026-12-24T05:50:28Z	200	9ba28aa1e7b1b72cc3807d75c8f398de423f05a6b955cd515b2552061810d184	32317	https://mmphi.rks-gov.net/	no	
+ES	boe_search	2026-12-24T05:50:28Z	200	d677a09471c26621d2ef6f9f0c2570d6390a3412541ad741a8d7fb36a92a60a7	8589	https://www.boe.es/buscar/boe.php?campo%5B0%5D=TIT&dato%5B0%5D=medidas+especiales+regulaci%C3%B3n+tr%C3%A1fico+2027&operador%5B0%5D=and&accion=Buscar	yes	
+IT	gu_293.html	2026-12-24T05:50:28Z	200	d3d1f3243337e47bc60a72345491ef2d822272c5f6251771f5eec6f29f9057f7	49151	https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-17&numeroGazzetta=293&elenco30giorni=true	yes	
+IT	gu_294.html	2026-12-24T05:50:28Z	200	179c51a2d82ef3db756f6fedf384d14fa74a6765df47f26a1833e4532763b11f	33781	https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-18&numeroGazzetta=294&elenco30giorni=true	yes	
+IT	gu_295.html	2026-12-24T05:50:28Z	200	404669492bd430de9459d2e6757daccc3928ee3870b910cb3abad4fb7af0659e	39020	https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-19&numeroGazzetta=295&elenco30giorni=true	yes	
+IT	gu_296.html	2026-12-24T05:50:29Z	200	0c6c73e051ac200ab95c1ae9c3b2b9ea0911e98973a754509ffa9600bb5fccc7	41628	https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-21&numeroGazzetta=296&elenco30giorni=true	yes	
+IT	gu_297.html	2026-12-24T05:50:29Z	200	b5e1f22ed98de9397aca36cbe0328f9f31bcfa7ca17b6731f9baba9eca09fc85	54127	https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-22&numeroGazzetta=297&elenco30giorni=true	yes	
+IT	mit_2027	2026-12-24T05:50:28Z	404	fcac6699bb515560b8c0586b0636e5e4867db92611ac7985c8ccf2428d88b0f8	81634	https://www.mit.gov.it/comunicazione/news/mezzi-pesanti-calendario-2027-dei-divieti-di-circolazione-stradale	no	
+FR	fr_bf_2027.pdf	2026-12-24T05:50:29Z	404	cc0b4e42510d49c6decd464123ecf3b14ae9b47f9b4ed2ee64893e2d6520a264	355	https://www.bison-fute.gouv.fr/IMG/pdf/joe_arrete_interdictions_complementaires_TRM_2027.pdf	yes	
+BG	bg_api	2026-12-24T05:50:29Z	000		0	https://www.api.bg/	n/a	curl: (28) SSL connection timeout
+BG	bg_bta	2026-12-24T05:50:29Z	403	308923e5560b862b867d291b05d28abb6c3c51762a64eacc82ca15e5d4e58c7f	5045	https://www.bta.bg/bg/news/bulgaria/oficial-messages	no	
+DE	de_stvo30.html	2026-12-24T05:50:29Z	000		0	https://www.gesetze-im-internet.de/stvo_2013/__30.html	n/a	curl: (28) SSL connection timeout
+DE	de_ferreisev1.html	2026-12-24T05:50:29Z	000		0	https://www.gesetze-im-internet.de/ferreisev_1985/__1.html	n/a	curl: (28) SSL connection timeout
+DE	de_saar.html	2026-12-24T05:50:29Z	403	8f5c30a33e2b2d382d221c5547e11b54c90cde5a3fc55d9706cfca3f118eeca0	1182	https://www.saarland.de/mwide/DE/home/home_node.html	no	
+LI	li_vrv_v60.pdf	2026-12-24T05:50:29Z	500	de1bea28e52568c9899cd4527abf290ef7b1c3944cafedc65ec088c4fb03622e	7621	https://www.gesetze.li/konso/pdf/1978019000?version=60	no	
+ES	es_cat_cal2027.pdf	2026-12-24T05:50:30Z	404	6df42c9118cd7641ed524daad82a21263700fb01352bc16d525d084a681e121b	7813	https://transit.gencat.cat/web/.content/documents/informacio-viaria/d-2027-calendari-operacions-especials-proves-esportives-i-esdeveniments.pdf	yes	
+ES	es_pv_leaflet27.pdf	2026-12-24T05:50:30Z	400	a5c402fa795aa7b38c40559c9d1e2904c1e049580e216b292466d6c0634e9ab6	226	https://www.euskadi.eus/contenidos/informacion/fechas_restringidas/es_def/adjuntos/2027/7500kg_es_27.pdf	no	
+ES	es_pv_fechas.html	2026-12-24T05:50:30Z	404	435de768e94931ae4f2d938ad11634d78e36d4755eebdcf5ca5364036ff2debb	21299	https://www.euskadi.eus/informacion/fechas-restringidas/web01-a2trafik/es/	no	
+ES	es_cat_dogc_search.html	2026-12-24T05:50:30Z	404	0807a128891e9ab387a6fa2506eb892c35e830991e459b34c0e927822de8e2ee	7813	https://dogc.gencat.cat/ca/inici/resultats-cerca/?searchKey=restriccions+circulaci%C3%B3+2027	yes	
+ES	es_na_tr_fico.html	2026-12-24T05:50:30Z	000		0	https://www.navarra.es/es/tramites/on/-/line/restricciones-a-la-circulacion	n/a	curl: (28) SSL connection timeout
+FR	fr_legifrance.html	2026-12-24T05:50:30Z	403	e770536d32944e13103b527e6312125fc0e88101b290fb0ad3011c344ea2b204	5440	https://www.legifrance.gouv.fr/search/jorf?query=interdictions%20compl%C3%A9mentaires%20de%20circulation%202027	no	
+IT	it_gu_sg_home.html	2026-12-24T05:50:30Z	200	d51d66d129ef0871afcdbb4b0c2a3681e9513949fb1fa3540d1db7617e3dcf7b	60416	https://www.gazzettaufficiale.it/30giorni/serie_generale	n/a	
+PL	pl-2423-meta.json	2026-12-24T05:50:30Z	200	303149793914e105d28a942a8bbea0c7ab0be12c7ce0590eeea371336195ff90	1146	https://api.sejm.gov.pl/eli/acts/DU/2023/2423	n/a	
+SI	si-ul-search.html	2026-12-24T05:50:30Z	000		0	https://www.uradni-list.si/_pdf/2005/Ur/u2005112.pdf	n/a	curl: (60) SSL certificate problem: self-signed certificate in certificate chain More details here: https://curl.se/docs
+SI	si-promet.html	2026-12-24T05:50:30Z	000		0	https://www.promet.si/sl/splosne-omejitve	n/a	curl: (28) SSL connection timeout
+PL	pl-school-search.json	2026-12-24T05:50:30Z	200	7a41698a8d078ca5fd586f6abdb9361cb99b071a9c271a69ca199a3bd5b890c1	33897	https://api.sejm.gov.pl/eli/acts/search?publisher=DU&title=organizacji%20roku%20szkolnego&limit=30	n/a	
+HU	hu-190-current.html	2026-12-24T05:50:31Z	404	11b64d0f968c20ffdd1c615e37a2bb9f6dee86915bdc69814deba5becad4166d	50	https://njt.jog.gov.hu/jogszabaly/2008-190-00-00	yes	
+UK	uk-psni-al.html	2026-12-24T05:50:31Z	404	9e373fa57fcdbd68d8b1db20ecaed04519ab399dba3dd92117b9bf57dacbc121	251068	https://www.psni.police.uk/request-or-apply/abnormal-loads	no	
+RO	ro-legis.html	2026-12-24T05:50:31Z	520	faa1d320670e0d70ba51dfc7c6af16b92c5990285b4d7f842b3b58de2cbc0681	7355	https://legislatie.just.ro/	n/a	
+BG	bg-bta-search-2.html	2026-12-24T05:50:31Z	403	1746581ef25a3580cebd96062ceedc60f8c202161f32698efddc030df6927237	5747	https://www.bta.bg/bg/search?q=%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B0%D0%B2%D0%B0%20%D0%B4%D0%B2%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%D1%82%D0%BE%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%B6%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8%D1%82%D0%B5	no	
+BG	bg-bta-search-1.html	2026-12-24T05:50:31Z	403	924f9fef667689adeeb801be5392be4c591de3d274cc4cd408a6efe87b633906	5447	https://www.bta.bg/bg/search?q=%D0%90%D0%9F%D0%98%20%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%B8%20%D0%BF%D1%80%D0%B0%D0%B7%D0%BD%D0%B8%D1%86%D0%B8%202027	no	
+BG	bg-bta-search-3.html	2026-12-24T05:50:31Z	403	e0b4c0b473b0ff6d6bc37fc568c175b5f12c0eac7da38d4b3728b29d86f118a1	5359	https://www.bta.bg/bg/search?q=%D1%82%D0%B5%D0%B6%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8%20%D0%BD%D0%B0%D0%B4%2012%20%D1%82	no	
+BG	bg-api-draft2026.html	2026-12-24T05:50:31Z	403	ae77d6d7cbc2f312f56290170673b16bdb5575ab677bf5d8f0ec45ffdfe9f0cf	5403	https://www.bta.bg/bg/news/bulgaria/oficial-messages/1005565-api-pri-ofitsialni-praznitsi-prez-2026-g-v-pikovite-chasove-se-predvizhda-vrem	no	
+BG	bg-bta-search-4.html	2026-12-24T05:50:31Z	403	b398947d94596a9f1c846a9744b1c5c3cfbef9d38df8e2760ee6207539590e61	5441	https://www.bta.bg/bg/search?q=%D0%90%D0%9F%D0%98%20%D0%9A%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0%20%D1%82%D0%B5%D0%B6%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B8	no	
+BG	bg-bta-om-p2.html	2026-12-24T05:50:31Z	403	39e4732ac9276704762534b075fb7495b4fa82f43dd54f6e4ba7b032d28f6eae	5089	https://www.bta.bg/bg/news/bulgaria/oficial-messages?page=2	no	
+RO	ro-politia-infotrafic.html	2026-12-24T05:50:31Z	000		0	https://www.politiaromana.ro/ro/info-trafic	n/a	curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslce
+BG	bg-bta-1255826.html	2026-12-24T05:50:31Z	403	8577366a23b76c57507ca46db8c6aa4be7f8a5e76e4ffef487f3fb0a3e9b491e	5414	https://www.bta.bg/bg/news/bulgaria/oficial-messages/1255826-api-ogranichava-se-dvizhenieto-na-tezhkotovarni-avtomobili-s-remarketa-i-polure	no	
+BG	bg-bta-1256721.html	2026-12-24T05:50:31Z	403	01e79977417978d7b07ab9c0c08f497b5f7c456972408657e5cfb78be97164b7	5413	https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256721-api-poetapno-shte-se-ogranichava-dvizhenieto-na-kamioni-nad-12-t-po-patni-uchas	no	
+BG	bg-bta-1259031.html	2026-12-24T05:50:31Z	403	c0919b44e6bdf5c8ac4eb811c41484005397c87eb48bd9c4397e657cc3df6bd3	5405	https://www.bta.bg/bg/news/bulgaria/oficial-messages/1259031-api-patnata-obstanovka-v-stranata-se-normalizira-zhalt-kod-za-niski-temperatur	no	
+BG	bg-bta-1251031.html	2026-12-24T05:50:32Z	403	5b9d620e20cd2725ce15ce1058a9fd0ed52ac1f2997a893739ff814dca2eaa6c	5404	https://www.bta.bg/bg/news/bulgaria/oficial-messages/1251031-api-v-petak-nedelya-i-ponedelnik-za-povishavane-na-bezopasnostta-na-dvizhenie	no	
+BG	bg-bta-1256500.html	2026-12-24T05:50:32Z	403	6e162993c9e8ebd691b8fb74bfc06fe431f125ec6031dea605d4ad64a9d4d59d	5406	https://www.bta.bg/bg/news/bulgaria/oficial-messages/1256500-api-ot-dnes-28-noemvri-do-11-yanuari-se-puska-dvizhenieto-v-trabata-za-sofiya	no	
+BA	ba-mkt.html	2026-12-24T05:50:32Z	000		0	https://www.mkt.gov.ba/	n/a	curl: (28) SSL connection timeout
+CY	cy-police.html	2026-12-24T05:50:32Z	403	3e6e1a1c108100c82d123e26064a542e948ade4ae44b0c215b46f8d92f22b70a	7911	https://www.police.gov.cy/	no	
+IE	ie-rsa.html	2026-12-24T05:50:32Z	403	a7d0b16d1c9c41bdda80ed61ff054b708b5ed5f2f6955109ef00c04b72df8647	5025	https://www.rsa.ie/	no	
+KZ	kz-adilet.html	2026-12-24T05:50:32Z	000		0	https://adilet.zan.kz/	n/a	curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslce
+MT	mt-transport.html	2026-12-24T05:50:32Z	403	dd1e8f34a9fb03cd3daf7b24d4d37ee23bcad36aac4f48487690b762059d1390	5064	https://www.transport.gov.mt/	no	
+LT	lt-etar.html	2026-12-24T05:50:32Z	403	a5e806a91dcbf6834188c29939951d4dda1e8c72625be5858e47c0fc9b409fd7	5039	https://www.e-tar.lt/	no	
+MD	md-legis.html	2026-12-24T05:50:32Z	403	47bc1728a698c0abb3068d5e454cb2bf976abc464e50d3ebc35285496f54c72b	5004	https://www.legis.md/	no	
+UA	ua-ukravtodor.html	2026-12-24T05:50:32Z	000		0	https://ukravtodor.gov.ua/	n/a	curl: (56) CONNECT tunnel failed, response 502
+BA	ba-autoceste.html	2026-12-24T05:50:32Z	000		0	https://www.autoceste.ba/	n/a	curl: (60) SSL certificate problem: self-signed certificate More details here: https://curl.se/docs/sslcerts.html  curl 
+GE	ge-roads.html	2026-12-24T05:50:32Z	000		0	https://www.roads.gov.ge/	n/a	curl: (28) Proxy CONNECT aborted due to timeout
+BA	ba-msb.html	2026-12-24T05:50:32Z	000		0	https://www.msb.gov.ba/	n/a	curl: (28) SSL connection timeout
+SE	se-transportstyrelsen.html	2026-12-24T05:50:32Z	200	4548fbd2213c29528966702c9e7b6e946389cfe2d51f9de95b4e6eeb30705855	86334	https://www.transportstyrelsen.se/	n/a	
+BG	bg-bta-1247240.html	2026-12-24T05:50:33Z	403	3045178d91cb749323972552e2354d23cc00c6460bbb06fc143fc9e4c0446499	5416	https://www.bta.bg/bg/news/bulgaria/oficial-messages/1247240-api-dnes-obhodniyat-marshrut-za-tezhkotovarni-avtomobili-nad-12-t-prez-prohoda-	no	
+CY	cy-rtd.html	2026-12-24T05:50:33Z	404	4949059194f094222ff95f6fa30216d7ce162c62c32a3e6dd6012d2e705e4269	222	https://www.mcw.gov.cy/mcw/rtd/rtd.nsf/home_gr/home_gr	yes	
+GE	ge-police.html	2026-12-24T05:50:33Z	000		0	https://police.ge/	n/a	curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslce
+CY	cy-mcw.html	2026-12-24T05:50:33Z	403	b2fe020cf4d54125aaa6ff784ca16e889f3dfe07e47e5e4f40578560537fa6ed	7865	https://www.mcw.gov.cy/	n/a	
+SM	sm-gov.html	2026-12-24T05:50:33Z	200	3623c7b251279d2f6bc4a019632edee2d9062cd0e65dc73cc632668292744988	26686	https://www.gov.sm/	n/a	
+RU	ru-rosavtodor.html	2026-12-24T05:50:33Z	000		0	https://rosavtodor.gov.ru/	n/a	curl: (28) SSL connection timeout
+ME	me-sluzbeni-search.html	2026-12-24T05:50:34Z	404	8cbc10ee9755ef972000f666711a5c4d0e025d3cedf53079ba3bfd8f2b19a968	6603	https://www.sluzbenilist.me/pretraga?q=zabrana+saobra%C4%87aja	yes	
+ME	me-gov-nowww.html	2026-12-24T05:50:34Z	200	f255fcd27b3fe6dbb72b6149849900f365e1540cb42768d2b39a0a0ec1f7f3e2	718251	https://gov.me/	n/a	
+ME	me-gov.html	2026-12-24T05:50:34Z	200	f5cb36a57bc5502d83a138d46442a3aeafedba4ffba8304e620aea255ea37988	718251	https://www.gov.me/	n/a	
+BG	bg-api-nowww.html	2026-12-24T05:50:36Z	000		0	https://api.bg/	n/a	curl: (28) SSL connection timeout
+RO	ro-cnadnr-nowww.html	2026-12-24T05:50:36Z	000		0	https://cnadnr.ro/	n/a	curl: (28) SSL connection timeout
+RO	ro-cnadnr.html	2026-12-24T05:50:36Z	000		0	https://www.cnadnr.ro/	n/a	curl: (28) SSL connection timeout
+RO	ro-mt.html	2026-12-24T05:50:36Z	000		0	https://www.mt.ro/	n/a	curl: (28) SSL connection timeout
+RO	ro-cnadnr-http.html	2026-12-24T05:50:36Z	503	bf979f8e946d90de52c7c561b82ea1e5ae0f3fcf9b0fdb9a4370bca5b77d49de	114	http://www.cnadnr.ro/	yes	
+ME	me-gov-http.html	2026-12-24T05:50:36Z	200	ac8dadb2d0b79a36540b693022200161f8f7df9d8fad32608e265c05acf26624	718251	http://www.gov.me/	no	
+BG	bg-api-http.html	2026-12-24T05:50:38Z	503	bf979f8e946d90de52c7c561b82ea1e5ae0f3fcf9b0fdb9a4370bca5b77d49de	114	http://www.api.bg/	yes	
+RO	ro-politia-home.html	2026-12-24T05:50:40Z	000		0	https://www.politiaromana.ro/	n/a	curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslce
+GR	gr-astynomia-home.html	2026-12-24T05:50:40Z	403	02b7aa97c011792a2b5288f12e3796753ec05f4c66c5bd992ffaf3b510a1ed92	370	https://www.astynomia.gr/	no	
+TR	tr-kgm-trafik.html	2026-12-24T05:50:42Z	000		0	https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Trafik/TrafikDuzenlemeleri.aspx	no	curl: (28) SSL connection timeout
+BG	bg-mrrb-news.html	2026-12-24T05:50:41Z	404	e3d9e4c81f8afa2359c88fb1e985914b72456d0a21bc8475e26d77310c361afd	144241	https://www.mrrb.bg/bg/novini/	no	
+ME	me-gov2.html	2026-12-24T05:50:42Z	200	b6a15f9c5e6feafa14df19b64309e1e3cd6b0870f38099d4319dcd2a9af159b5	839388	https://www.gov.me/mup	n/a	
+BG	bg-api-alt.html	2026-12-24T05:50:42Z	000		0	https://www.api.bg/index.php/bg/	n/a	curl: (28) SSL connection timeout
+RO	ro-monitoruloficial.html	2026-12-24T05:50:43Z	200	c4d10a2d5e8ba977da6248add15da95570bdc2cd930c81b5fa761348b8b8ee93	470814	https://www.monitoruloficial.ro/	n/a	
+RO	ro-mt-gov.html	2026-12-24T05:50:43Z	000		0	https://www.mt.gov.ro/	n/a	curl: (28) SSL connection timeout
+BG	bg-api-road-closures.json	2026-12-24T05:50:43Z	403	32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864	146	https://traffic.api.bg/EsriBg.RIA.Public.WebApi/api/road-closures/newsletter	yes	
+BG	bg-bta-en.html	2026-12-24T05:50:43Z	403	7641b2bffa6d2668a2610e9c6c2801d4487234bcc86278d9897da1725290f07a	4974	https://www.bta.bg/en/news/bulgaria	no	
+RO	ro-legis-search-h11.html	2026-12-24T05:50:44Z	520	833a00c7555a08871285becdecbf5fe77e01947d0caf3da10adf548f5bf97071	7355	https://legislatie.just.ro/Public/RezultateCautare?titlu=restrictii%20circulatie&an=2026	n/a	
+TR	tr-kgm-duyuru.html	2026-12-24T05:50:44Z	000		0	https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Duyurular/Duyurular.aspx	no	curl: (28) SSL connection timeout
+BG	bg-mrrb-api.html	2026-12-24T05:50:45Z	404	d637dc02dba076391d1afec9afcf7c147e31bb64a908548a823c5af7cc2334d8	144241	https://www.mrrb.bg/bg/agenciya-patna-infrastruktura/	no	
+ME	me-gov-saobracaj.html	2026-12-24T05:50:45Z	404	fc61ac7fba18d84bb27d8383467642c78947801db60ca989daf15d99cae5f0b0	435825	https://www.gov.me/clanak/zabrana-saobracaja-teretnih-vozila	n/a	
+RO	ro-gov.html	2026-12-24T05:50:45Z	000		0	https://gov.ro/	n/a	curl: (28) SSL connection timeout
+RO	ro-cnair-restr.html	2026-12-24T05:50:45Z	000		0	https://www.cnadnr.ro/ro/restrictii-de-circulatie	n/a	curl: (28) SSL connection timeout
+KZ	kz-adilet2.html	2026-12-24T05:50:46Z	000		0	https://adilet.zan.kz/rus	n/a	curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslce
+ES	boe_sum_20261217.json	2026-12-24T05:50:07Z	400	63f6ae03b56b29ca1624f44515a6074997ee6adc6f728e9fb86662855ccf6fdd	187	https://www.boe.es/datosabiertos/api/boe/sumario/20261217	n/a	
+ES	boe_sum_20261218.json	2026-12-24T05:50:07Z	400	63f6ae03b56b29ca1624f44515a6074997ee6adc6f728e9fb86662855ccf6fdd	187	https://www.boe.es/datosabiertos/api/boe/sumario/20261218	n/a	
+ES	boe_sum_20261219.json	2026-12-24T05:50:07Z	400	63f6ae03b56b29ca1624f44515a6074997ee6adc6f728e9fb86662855ccf6fdd	187	https://www.boe.es/datosabiertos/api/boe/sumario/20261219	n/a	
+ES	boe_sum_20261221.json	2026-12-24T05:50:08Z	400	63f6ae03b56b29ca1624f44515a6074997ee6adc6f728e9fb86662855ccf6fdd	187	https://www.boe.es/datosabiertos/api/boe/sumario/20261221	n/a	
+ES	boe_sum_20261222.json	2026-12-24T05:50:08Z	400	63f6ae03b56b29ca1624f44515a6074997ee6adc6f728e9fb86662855ccf6fdd	187	https://www.boe.es/datosabiertos/api/boe/sumario/20261222	n/a	
+ES	boe_sum_20261223.json	2026-12-24T05:50:08Z	400	63f6ae03b56b29ca1624f44515a6074997ee6adc6f728e9fb86662855ccf6fdd	187	https://www.boe.es/datosabiertos/api/boe/sumario/20261223	n/a	
+ES	boe_sum_20261224.json	2026-12-24T05:50:08Z	400	63f6ae03b56b29ca1624f44515a6074997ee6adc6f728e9fb86662855ccf6fdd	187	https://www.boe.es/datosabiertos/api/boe/sumario/20261224	n/a	
+IT	it_gu_297.html	2026-12-24T05:50:07Z	200	daaddb832b5d5022cb03557771d93c5c91b9516f2de729dd174c239a714d551a	54071	https://www.gazzettaufficiale.it/eli/gu/2026/12/22/297/sg/html	n/a	
+IT	it_gu_298.html	2026-12-24T05:50:07Z	200	876bd4b85d59b2c26491593354a78e1d5a80c72130f54f3bc215d5e8f23d5f3e	38624	https://www.gazzettaufficiale.it/eli/gu/2026/12/23/298/sg/html	n/a	
+IT	it_gu_299.html	2026-12-24T05:50:07Z	200	7dc5699b2157905d7a4b67bae59dcd6c0c448300d7e957d8f36acc128a8aee07	11485	https://www.gazzettaufficiale.it/eli/gu/2026/12/24/299/sg/html	n/a	
+IT	it_gu_300.html	2026-12-24T05:50:08Z	200	64fdd8f2fb0631396474076c606b490cac223350bc34d752e29c6cc9dfddfed6	11485	https://www.gazzettaufficiale.it/eli/gu/2026/12/25/300/sg/html	n/a	
+IT	it_gu_301.html	2026-12-24T05:50:08Z	200	4b82ff2c026af1a7e4a09a47c12b03f141e6ed744cf32d48cc1ef2a405669512	11485	https://www.gazzettaufficiale.it/eli/gu/2026/12/26/301/sg/html	n/a	
+FR	fr_dila_list.html	2026-12-24T05:50:07Z	200	d2ca50f8074893e416020db1c2a55b81a52bb14f864323fc22a0f6cbc571c8a4	16058	https://echanges.dila.gouv.fr/OPENDATA/JORF/	n/a	
+FR	fr_trm2027.pdf	2026-12-24T05:50:07Z	404	cc0b4e42510d49c6decd464123ecf3b14ae9b47f9b4ed2ee64893e2d6520a264	355	https://www.bison-fute.gouv.fr/IMG/pdf/TRM_2027.pdf	n/a	
+ES	es_na_26791.html	2026-12-24T05:50:08Z	200	fdf0f16234352fa44ddefd722fcc1305c88916ba575058f9ef9418640bb544ee	42248	https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26791	n/a	
+ES	boe_sum_20261224.xml	2026-12-24T05:51:21Z	404	af8a60024ae378ae0f96e823639c937abe9f147b4446f362d95211ad85dc2bc6	170	https://www.boe.es/datosabiertos/api/boe/sumario/20261224	n/a	
+ES	boe_sum_20261219.xml	2026-12-24T05:51:21Z	200	6d6466702e272bd354cdf93e55c601b619a77f29507a8532b3c2adca641a3c69	139647	https://www.boe.es/datosabiertos/api/boe/sumario/20261219	n/a	
+ES	boe_sum_20261223.xml	2026-12-24T05:51:21Z	200	935e7338625fafebc27d3c16da3a2540ef3b3409be036a53e91252cfc19a5f22	232314	https://www.boe.es/datosabiertos/api/boe/sumario/20261223	n/a	
+ES	boe_sum_20261222.xml	2026-12-24T05:51:21Z	200	258d4506ace580083cceb55c2795d63b85e946630141d30a1ab16aee09a57123	233617	https://www.boe.es/datosabiertos/api/boe/sumario/20261222	n/a	
+ES	boe_sum_20261221.xml	2026-12-24T05:51:21Z	200	5f7e57afa77bd6c78dc6485f72cafefc3f2853cb7904135e8ec012116f6b20ab	234629	https://www.boe.es/datosabiertos/api/boe/sumario/20261221	n/a	
+ES	boe_sum_20261217.xml	2026-12-24T05:51:21Z	200	dd9b5791b3863c0ad407cf77c31eaa05473a33e01e4dbaab71e624fc5fc365c1	185961	https://www.boe.es/datosabiertos/api/boe/sumario/20261217	n/a	
+ES	boe_sum_20261218.xml	2026-12-24T05:51:21Z	200	8eaa610a6f8cf4258619d884f739aa6c76a02d1c112ed5b547a0315f29edb7d0	184817	https://www.boe.es/datosabiertos/api/boe/sumario/20261218	n/a	
+FR	fr_dila_JORF_20261222-012835.tar.gz	2026-12-24T05:51:24Z	200	77e8571e2d3b7419691e496f42029dcfc4292e6bd6cf11b76f232bcb7678eecc	186324	https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261222-012835.tar.gz	n/a	
+FR	fr_dila_JORF_20261223-095133.tar.gz	2026-12-24T05:51:24Z	200	228132ec380c7f43cabe8d765839e94bbf5de784506ec09e5ea5e8362ba9f180	242685	https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261223-095133.tar.gz	n/a	
+FR	fr_dila_JORF_20261224-010723.tar.gz	2026-12-24T05:51:25Z	200	8e4fd8e1148e92e6d04f5f880f1c8ec06df782b243430d1446879f61eb20f373	348773	https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261224-010723.tar.gz	n/a	
+FR	fr_dila_JORF_20261222-213619.tar.gz	2026-12-24T05:51:24Z	200	505795557bc8899dfe9da0c542ac6518a6e13a9ddf63e372667fb0c656787cb7	4518636	https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261222-213619.tar.gz	n/a	
+FR	fr_dila_JORF_20261223-220122.tar.gz	2026-12-24T05:51:24Z	200	0fa980f49b97168fdd349563d7e063abbd7efac2faef67e4effc41ee5f6f361b	7439123	https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261223-220122.tar.gz	n/a	
+AT	at_bgbl_385_2026.html	2026-12-24T05:52:24Z	200	9e4c902ccc1baf89d01a64f7a6dec67b0050d0584cfee4f8f647e9c0923129a4	51803	https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_385/BGBLA_2026_II_385.html	n/a	
+AT	at_ogd_385_2026.html	2026-12-24T05:52:24Z	200	9e4c902ccc1baf89d01a64f7a6dec67b0050d0584cfee4f8f647e9c0923129a4	51803	https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_385/BGBLA_2026_II_385.html	n/a	
+AT	at_ogd_385_2026.pdf	2026-12-24T05:52:24Z	200	45906b9a43f6e4a1a142d2a86cdaa8bcb85fc58328076775fe8e457c2282f233	144142	https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_385/BGBLA_2026_II_385.pdf	n/a	
+AT	at_ogd_338_2025.html	2026-12-24T05:52:24Z	200	8f95f4c27326d14347ad2782ef70066d66a3897a69e430493a1137b7dd41dbce	51542	https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2025_II_338/BGBLA_2025_II_338.html	n/a	
+IT	it_dm282_fai.pdf	2026-12-24T05:52:24Z	000		0	https://www.faiferrara.it/wp-content/uploads/2026/12/DM_282.11-12-2026-divieti-circolazione-2027.pdf	n/a	curl: (28) SSL connection timeout
+IT	it_dm282_mit.pdf	2026-12-24T05:52:24Z	404		0	https://www.mit.gov.it/nfsmitgov/files/media/notizia/2026-12/DM_282.11-12-2026%20calendario%20mezzi%20pesanti%202027.pdf	n/a	
+IT	it_mit_news2027.html	2026-12-24T05:52:24Z	404	fcac6699bb515560b8c0586b0636e5e4867db92611ac7985c8ccf2428d88b0f8	81634	https://www.mit.gov.it/comunicazione/news/mezzi-pesanti-calendario-2027-dei-divieti-di-circolazione-stradale	n/a	
+IT	it_mit_newslist.html	2026-12-24T05:52:24Z	200	5afb929e131d348b097e471fc38bd7bfe32db1b36d804a95ab252fe786c82357	100550	https://www.mit.gov.it/comunicazione/news	n/a	
+ES	es_pinguinos.pdf	2026-12-24T05:52:24Z	200	ec2868995ca26ac4818759fcb2bc144a09a37bf4e5d87a8ba768b0f1200c6f59	693442	https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/estado-del-trafico/restricciones/2026/report_Resolucion_Pinguinos_2027.pdf	n/a	
+ES	es_a11.pdf	2026-12-24T05:52:24Z	200	7fedc6c283f48a9f62605dfca0f0d05b47e708edc6e61c87629c3197bfb00c9a	485043	https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/estado-del-trafico/restricciones/2026/report_Resolucion-restricciones-A-11_VFINAL2.pdf	n/a	
+DE	de_nrw_erlass.html	2026-12-24T05:52:24Z	000		0	https://www.umwelt.nrw.de/presse	n/a	curl: (28) SSL connection timeout
+DE	de_bw_vm.html	2026-12-24T05:52:24Z	200	cb7d9055442372a163c29155ffe2a304a5c233b2fb161b1482bff28c486bde3b	698249	https://vm.baden-wuerttemberg.de/de/service/presse	n/a	
+FR	fr_regime2.html	2026-12-24T05:52:24Z	200	b04c820f64f59d25bfd88b6639130769c223fe34b6ea17dae0fe2318f783ecbb	60309	https://www.bison-fute.gouv.fr/regime-general,10852.html	n/a	
+CZ	cz_361_esb.json	2026-12-24T05:52:24Z	000		0	https://www.e-sbirka.cz/sb/2000/361	n/a	curl: (35) Recv failure: Connection reset by peer
+TR	tr_kgm2.html	2026-12-24T05:52:24Z	000		0	https://www.kgm.gov.tr/	n/a	curl: (28) SSL connection timeout
+IT	it_dm282_confart.pdf	2026-12-24T05:53:47Z	200	50eb09a1ad12cc2f7e4cdc68fbccb95405a310ed8a02de99af6703ea412f1810	449484	https://confartigianatotrasporti.it/wp-content/uploads/2026/12/MIT_DM282_11dic2026_calendario_divieti.pdf	n/a	
+IT	it_gu_299b.html	2026-12-24T05:53:47Z	200	a7a1d2e32093bcd1502f262903a9b46b105fd8fee5a1477aa0d77fe517b64652	11725	https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-24&numeroGazzetta=299&elenco30giorni=true	n/a	
+IT	it_gu_298b.html	2026-12-24T05:53:47Z	200	dbfc8b84ab6fd0704c0ef85c49bd8878d9ddf8c2afb343c74abf3999fd842e7c	38704	https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-23&numeroGazzetta=298&elenco30giorni=true	n/a	
+ES	es_mitms_a11.html	2026-12-24T05:55:12Z	200	17439876246c7f7303de3a190e8ad3b5c2638dbd8fb697d00f565fee3b8d8176	128952	https://www.transportes.gob.es/ministerio/comunicacion/sala-prensa/lun-24082026-1351	n/a	
+BY	by_virtualbrest.html	2026-12-24T05:55:12Z	403	8cf1f065575a2314b72f5666407192e21ef2d4311baa6d6ccded4ced6c35b971	5665	https://virtualbrest.ru/news197774.php	n/a	
+BY	by_mvd.html	2026-12-24T05:55:12Z	000		0	https://www.mvd.gov.by/	n/a	curl: (56) Failure when receiving data from the peer
+BY	by_gai.html	2026-12-24T05:55:12Z	000		0	https://gai.gov.by/	n/a	curl: (56) CONNECT tunnel failed, response 502
+BY	by_minsk.html	2026-12-24T05:55:12Z	403	55365da15966aa198b1aa70d49da7ddaaf089549928c2929476919ff5cb6c781	94	https://minsk.gov.by/	n/a	
+BY	by_nashaniva.html	2026-12-24T05:55:12Z	200	06709adadbf1dfe798a711e954f5f600ffec183d848c7c12e02151704f16d657	197429	https://nashaniva.com/ru/411672	n/a	
+GR	gr_fek_3769b_full.pdf	2026-12-24T05:55:12Z	200	a7390fd5f31a00efa6853b55f96bb4f2da1d3304302c07bcba9c59d5b28b0b6c	160500679	https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2017/20170203769.pdf	n/a	
+ES	boe_sum_20261224b.json	2026-12-24T05:55:12Z	400	63f6ae03b56b29ca1624f44515a6074997ee6adc6f728e9fb86662855ccf6fdd	187	https://www.boe.es/datosabiertos/api/boe/sumario/20261224	n/a	

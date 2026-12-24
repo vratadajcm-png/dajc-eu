@@ -1,0 +1,181 @@
+{
+ "review_id": "2026-12-24.r12-thursday-sweep",
+ "reviewed_at": "2026-12-24T05:57:50.000Z",
+ "kind": "THURSDAY_FULL_SWEEP",
+ "result": "PARTIAL",
+ "base_main_sha": "fcf45a9b905990c38398a89202dda7c054310ca5",
+ "base_dataset_version": "2026-12-10.r11-thursday-sweep.geo50",
+ "base_canonical_sha256": "66e500e1ae6bbab70fb7fc14ac89d91d31aca62a03d589d7723d56a5d1be3196",
+ "new_rules": [
+  "at-lueg-south-saturdays-2027",
+  "at-lueg-north-saturdays-2027",
+  "es-na-n-121-a-belate-transit-4-axles",
+  "es-dgt-vp-3001-va-101-gt7500"
+ ],
+ "changed_rules": [
+  "fr-weekend",
+  "fr-holiday-2026-12-25",
+  "fr-holiday-2027-01-01"
+ ],
+ "registry_sources": [
+  {
+   "source_id": "at-lueg-2027",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_385/BGBLA_2026_II_385.html",
+   "sha256": "9e4c902ccc1baf89d01a64f7a6dec67b0050d0584cfee4f8f647e9c0923129a4",
+   "checked_at": "2026-12-24T05:52:24.000Z"
+  },
+  {
+   "source_id": "es-na-6302e-2026",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26791",
+   "sha256": "fdf0f16234352fa44ddefd722fcc1305c88916ba575058f9ef9418640bb544ee",
+   "checked_at": "2026-12-24T05:50:08.000Z"
+  },
+  {
+   "source_id": "es-dgt-a11-2026-07-23",
+   "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/estado-del-trafico/restricciones/2026/report_Resolucion-restricciones-A-11_VFINAL2.pdf",
+   "sha256": "7fedc6c283f48a9f62605dfca0f0d05b47e708edc6e61c87629c3197bfb00c9a",
+   "checked_at": "2026-12-24T05:52:24.000Z"
+  },
+  {
+   "source_id": "es-mitms-a11-2026-08-24",
+   "url": "https://www.transportes.gob.es/ministerio/comunicacion/sala-prensa/lun-24082026-1351",
+   "sha256": "17439876246c7f7303de3a190e8ad3b5c2638dbd8fb697d00f565fee3b8d8176",
+   "checked_at": "2026-12-24T05:55:12.000Z"
+  },
+  {
+   "source_id": "fr-arrete-volailles-20261218",
+   "url": "https://www.legifrance.gouv.fr/eli/arrete/2026/12/18/TRAT2634221A/jo/texte",
+   "sha256": "505795557bc8899dfe9da0c542ac6518a6e13a9ddf63e372667fb0c656787cb7",
+   "checked_at": "2026-12-24T05:51:24.000Z"
+  }
+ ],
+ "encoded_findings": [
+  {
+   "id": "R12-AT-01",
+   "jurisdiction": "AT",
+   "type": "NEW_BAN",
+   "role": "PRIMARY",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_385/BGBLA_2026_II_385.html",
+   "retrieved": "2026-12-24T05:52:24Z",
+   "sha256": "9e4c902ccc1baf89d01a64f7a6dec67b0050d0584cfee4f8f647e9c0923129a4",
+   "finding": "BGBl. II 385/2026. Full 2027 dates. Southbound (A12, A13, A14; destination via Nößlach-Brenner Nord): 07-15 on 9,16,23,30 Jan, 6,13,20,27 Feb, 13,20 Mar, 15,22,29 May, 19 Jun, every Saturday 3 Jul-25 Sep, 2 Oct; 07-22 on 25,26 Mar, 5,14,26 May. Northbound (A13 state border-Nößlach): 07-15 on every Saturday 9 Jan-13 Mar, 27 Mar, 3,24 Apr, 22,29 May, every Saturday 3 Jul-28 Aug; 07-22 on 2 Apr, 28 May.",
+   "encoded": "January-February only (dataset window). March-October to be encoded with the window extension."
+  },
+  {
+   "id": "R12-ES-01",
+   "jurisdiction": "ES",
+   "region": "Navarra",
+   "type": "NEW_BAN",
+   "role": "PRIMARY",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26791",
+   "retrieved": "2026-12-24T05:50:08Z",
+   "sha256": "fdf0f16234352fa44ddefd722fcc1305c88916ba575058f9ef9418640bb544ee",
+   "finding": "Resolución 6302E/2026, in force 18 Dec 2026 until the tunnels reopen. Daily 06-22, 4+ axles and >7,500 kg in transit. NA-1210 24 h ADR and special-vehicle bans recorded as a coverage gap, not events.",
+   "encoded": "yes"
+  },
+  {
+   "id": "R12-ES-02",
+   "jurisdiction": "ES",
+   "region": "Castilla y León",
+   "type": "BAN_PREVIOUSLY_MISSED",
+   "role": "PRIMARY",
+   "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/estado-del-trafico/restricciones/2026/report_Resolucion-restricciones-A-11_VFINAL2.pdf",
+   "retrieved": "2026-12-24T05:52:24Z",
+   "sha256": "7fedc6c283f48a9f62605dfca0f0d05b47e708edc6e61c87629c3197bfb00c9a",
+   "finding": "VP-3001 km 32+860-41+720 and VA-101 km 0-6+860, >7,500 kg and ADR, 24 h daily since the A-11 opening on 24 Aug 2026 (Ministry press release) until San Bernardo-Quintanilla de Arriba opens.",
+   "encoded": "yes"
+  },
+  {
+   "id": "R12-FR-01",
+   "jurisdiction": "FR",
+   "type": "EXCEPTION_ADDED",
+   "role": "PRIMARY",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261222-213619.tar.gz",
+   "retrieved": "2026-12-24T05:51:24Z",
+   "sha256": "505795557bc8899dfe9da0c542ac6518a6e13a9ddf63e372667fb0c656787cb7",
+   "finding": "Art. 4 I 15° and 16° (poultry) from 23 Dec 2026. No date or time change. Not applicable to the Île-de-France art. 3 bans.",
+   "encoded": "yes"
+  }
+ ],
+ "evidence_only_findings": [
+  {
+   "id": "R12-IT-01",
+   "jurisdiction": "IT",
+   "type": "SIGNED_NOT_PROMULGATED",
+   "role": "PRIMARY_TEXT_ON_SECONDARY_HOST",
+   "url": "https://confartigianatotrasporti.it/wp-content/uploads/2026/12/MIT_DM282_11dic2026_calendario_divieti.pdf",
+   "retrieved": "2026-12-24T05:53:47Z",
+   "sha256": "50eb09a1ad12cc2f7e4cdc68fbccb95405a310ed8a02de99af6703ea412f1810",
+   "finding": "DM MIT 282 of 11 Dec 2026. Art. 13(4): in force on the day of GU publication. GU SG 297 and 298 do not contain it; GU SG 299 (24 Dec) was still loading. Annex A January: 1, 3, 6, 10, 17, 24, 31 Jan 09-22; February: 7, 14, 21, 28 Feb 09-22; March: 7, 14, 21, 28, 29 Mar 09-22, 26 Mar 14-22, 27 Mar 09-16, 30 Mar 09-14. State stays AWAITING_OFFICIAL_PUBLICATION."
+  },
+  {
+   "id": "R12-BG-01",
+   "jurisdiction": "BG",
+   "type": "REPORTED",
+   "role": "SECONDARY",
+   "url": "https://stolica.bg/trafik/patna-obstanovka/kamionite-nad-12-tona-nyama-da-izlizat-ot-sofiya-po-magistralite-na-23-i-24-dekemvri",
+   "finding": ">12 t on AM Trakia, AM Hemus km 0-87, AM Struma and I-1 Simitli-Kresna: 23 Dec 15-20 and 24 Dec 09-14 leaving Sofia, 28 Dec 12-20 towards Sofia. BTA 403, api.bg unreachable."
+  },
+  {
+   "id": "R12-RO-01",
+   "jurisdiction": "RO",
+   "type": "REPORTED",
+   "role": "SECONDARY",
+   "url": "https://sibiunews.net/restrictii-dn7-valea-oltului-craciun-2026/",
+   "finding": "DN7 Pitesti-Râmnicu Vâlcea-Vestem, >7.5 t: 24 Dec 18-22, 25 and 26 Dec 06-22 (press relaying CNAIR, Order MT-MAI 1249-132/2018). cnadnr.ro unreachable. No notice found for New Year."
+  },
+  {
+   "id": "R12-BY-01",
+   "jurisdiction": "BY",
+   "type": "REPORTED",
+   "role": "SECONDARY",
+   "url": "https://minsknews.by/postroena-doroga-iz-promzony-kolyadichi-na-mkad-2/",
+   "finding": "Minsk ring road (MKAD): lorries with trailers or semi-trailers and tractors banned daily 06-21 from 1 Jan 2027, pilot mode, by road signs. No official act retrieved (gai.gov.by, mvd.gov.by, minsk.gov.by unreachable or 403)."
+  },
+  {
+   "id": "R12-DE-01",
+   "jurisdiction": "DE",
+   "type": "REPORTED",
+   "role": "SECONDARY",
+   "url": "https://www.ihk.de/karlsruhe/fachthemen/verkehr/verkehr-aktuelles/ausnahme-von-sonn-und-feiertagsfahrverbot-verlaengert-7247258",
+   "finding": "BW and NRW low-water exemptions reported until 20 Dec 2026; no further extension found. The federal §30 StVO text was re-read unchanged. Primary confirmation is still missing."
+  },
+  {
+   "id": "R12-ES-03",
+   "jurisdiction": "ES",
+   "type": "ROAD_CLOSURE_NOT_HGV_BAN",
+   "role": "PRIMARY",
+   "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/estado-del-trafico/restricciones/2026/report_Resolucion_Pinguinos_2027.pdf",
+   "retrieved": "2026-12-24T05:52:24Z",
+   "sha256": "ec2868995ca26ac4818759fcb2bc144a09a37bf4e5d87a8ba768b0f1200c6f59",
+   "finding": "CL-610 km 4+000-9+800 closed to all but motorcycles, public transport and authorised vehicles, 15 Jan 2027 14:00 - 17 Jan 2027 14:00. General closure, not an HGV ban."
+  },
+  {
+   "id": "R12-AWAIT",
+   "jurisdiction": [
+    "FR",
+    "ES",
+    "BG",
+    "GR",
+    "AT"
+   ],
+   "type": "AWAITING_PUBLICATION",
+   "role": "PRIMARY",
+   "finding": "FR complementary calendar 2027: not in 5 JORF packages of 22-24 Dec. ES 2027 resolutions: not in BOE summaries of 17-23 Dec (24 Dec: HTTP 404, not yet issued). GR 2027 KYA: not on Diavgeia. AT Fahrverbotskalender and A10 calendars 2027: not in RIS."
+  }
+ ],
+ "reread_unchanged": {
+  "AT": "StVO §42, FTRG, IG-L A12 responses byte-identical",
+  "DE": "StVO §30(3), FerienreiseV §1 text re-read",
+  "ES": "BOE-A-2026-1255, Catalan and Basque texts",
+  "CZ": "361/2000 §43 (current and 2027), 245/2000",
+  "HR": "NN 64/2009 II-IV",
+  "LU": "police page: days, times, exceptions",
+  "LI": "VRV version 01.11.2026",
+  "GR": "ΦΕΚ B 912/2026, B 3769/2017, B 1218/2017 byte-identical",
+  "PL": "Dz.U. 2023 poz. 2423 in force, last amendment 2026/1110",
+  "UK": "Police Scotland peak-hour restriction (06:30-09:30, 15:30-18:30 Mon-Fri)",
+  "CH_SI_SK_PT_BE": "compared by SHA-256; see fetchlog"
+ },
+ "limitations": "The quick pass (all other jurisdictions) is an official-page retrieval plus a web search. It proves no ban and no absence of a ban; status stays UNKNOWN. CY: every official page returned 403 or 404."
+}
