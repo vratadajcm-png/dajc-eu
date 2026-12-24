@@ -39,12 +39,12 @@ describe('Thursday gate: current and next month separately', () => {
     expect(maintainedJurisdictions(d, dec).has('NL')).toBe(true);
   });
 
-  it('10 Dec 2026 after a fresh sweep: December and January PARTIAL, January awaits FR IT ES BG and AT Lueg (PASS)', () => {
+  it('10 Dec 2026 after a fresh sweep: December and January PARTIAL, January awaits FR IT ES BG; AT Lueg 2027 is encoded (PASS)', () => {
     const g = gateAt('2026-12-10T09:40:00Z', {}, withChecks('2026-12-10T06:00:00.000Z'));
     expect(g.current_month).toMatchObject({ month: '2026-12', state: 'PARTIAL' });
     expect(g.current_month.verified).toEqual(expect.arrayContaining(['CH', 'CZ', 'FR', 'HR', 'HU', 'IT', 'LI', 'LU', 'PL', 'SI', 'SK']));
     expect(g.next_month).toMatchObject({ month: '2027-01', state: 'PARTIAL', days_until_start: 22, stale: [] });
-    expect(g.next_month.awaiting_official_publication).toEqual(['AT', 'BG', 'ES', 'FR', 'IT']);
+    expect(g.next_month.awaiting_official_publication).toEqual(['BG', 'ES', 'FR', 'IT']);
     expect(g.following_month).toMatchObject({ month: '2027-02', state: 'PARTIAL', days_until_boundary: 22, due: false, warn: false, stale: [] });
     expect(g.result).toBe('PASS');
     expect(g.sweep.stale).toBe(false);

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "dataset_version": "2026-12-10.r11-thursday-sweep.geo50",
+ "dataset_version": "2026-12-24.r12-thursday-sweep.geo50",
  "window": {
   "from": "2026-09-01",
   "to": "2027-02-28"
@@ -11,7 +11,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:51:26.000Z",
+   "last_checked": "2026-12-24T05:52:24.000Z",
    "last_verified": null,
    "source_ids": [
     "at-stvo42",
@@ -30,7 +30,8 @@
     "at-stvo42-2026-12-08",
     "at-stvo42-ris-api-2027-01-31",
     "at-ftrg-2026-12-08",
-    "at-igl-a12-2026-12-08"
+    "at-igl-a12-2026-12-08",
+    "at-lueg-2027"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [
@@ -134,7 +135,7 @@
      "note": "Special-transport permit conditions (KFG §101(5)) are permit-specific; not reviewed."
     }
    },
-   "notes": "Corrected in this sweep: missing 26 October national-holiday ban; Tyrol A12 IG-L night ban (summer and winter regime) added. Review 2026-10-27: §42 StVO (BGBl. I 17/2026), Feiertagsruhegesetz, IG-L A12 §3 and BGBl II 77/2026 re-read via RIS open data; weekend, holiday, night and A12 winter rules extended through 31 Dec. The weekend/night rules had published windows ending 31 Oct. 2026-12-08.r10: §42 StVO (version in force 31 Jan 2027), Feiertagsruhegesetz and IG-L A12 re-read; weekend/night rules made open-ended, 1 and 6 Jan 2027 added, A12 winter holiday exclusions fixed for 1 Jan, 6 Jan and 29 Mar 2027. Lueg 2027 winter ordinance not yet published (AWAITING), so January-March 2027 stay incomplete.",
+   "notes": "Corrected in this sweep: missing 26 October national-holiday ban; Tyrol A12 IG-L night ban (summer and winter regime) added. Review 2026-10-27: §42 StVO (BGBl. I 17/2026), Feiertagsruhegesetz, IG-L A12 §3 and BGBl II 77/2026 re-read via RIS open data; weekend, holiday, night and A12 winter rules extended through 31 Dec. The weekend/night rules had published windows ending 31 Oct. 2026-12-08.r10: §42 StVO (version in force 31 Jan 2027), Feiertagsruhegesetz and IG-L A12 re-read; weekend/night rules made open-ended, 1 and 6 Jan 2027 added, A12 winter holiday exclusions fixed for 1 Jan, 6 Jan and 29 Mar 2027. Lueg 2027 winter ordinance not yet published (AWAITING), so January-March 2027 stay incomplete. 2026-12-24.r12: Lueg ordinance 2027 (BGBl. II 385/2026, 23 Dec 2026) read in full; January-February Saturdays encoded for both directions. January-February individual rules are now reviewed; the jurisdiction stays incomplete.",
    "review_log": [
     {
      "review_id": "2026-10-27.r4-nov-dec-priority",
@@ -159,14 +160,19 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:51:26.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:52:24.000Z",
+     "scope": "THURSDAY_FULL_SWEEP_WITH_RULE_CHANGES"
     }
    ],
-   "reviewed_through": "2026-12-31",
+   "reviewed_through": "2027-02-28",
    "awaiting_publication": [
     {
-     "from": "2027-01-01",
-     "to": "2027-03-31",
-     "instrument": "A13 Lueg-Brücke (Brenner corridor A12/A13/A14) Saturday ordinance 2027 (2026: BGBl. II 338/2025 as amended, Saturdays 10 Jan - 14 Mar; regime ran until 3 Oct 2026)"
+     "from": "2027-03-01",
+     "to": "2027-12-31",
+     "instrument": "Fahrverbotskalender 2027 and A10 calendars 2027 (2026: BGBl. II 77/2026, 121/2026, 190/2026)"
     }
    ]
   },
@@ -174,7 +180,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-10T05:53:20.000Z",
+   "last_checked": "2026-12-24T05:50:29.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "li-vrv",
@@ -306,6 +312,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:53:20.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:29.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -314,7 +325,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-10T05:55:06.000Z",
+   "last_checked": "2026-12-24T05:50:20.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "lu-police",
@@ -455,6 +466,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:55:06.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:20.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -463,7 +479,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:53:26.000Z",
+   "last_checked": "2026-12-24T05:50:45.000Z",
    "last_verified": null,
    "source_ids": [
     "me-police",
@@ -557,6 +573,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:53:26.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:45.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -564,7 +585,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:53:26.000Z",
+   "last_checked": "2026-12-24T05:50:45.000Z",
    "last_verified": null,
    "source_ids": [
     "bg-api",
@@ -581,7 +602,8 @@
     "BG_HEAT_RESTRICTIONS_CONDITION_TRIGGERED",
     "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED",
     "BG_WINTER_WEATHER_HGV_RESTRICTIONS_ACTIVE_FROM_2026_11_28_NO_END_TIME_NOT_EVENT_ENCODED",
-    "BG_III_801_TRAILER_BAN_TO_2027_04_30_NOT_ENCODED"
+    "BG_III_801_TRAILER_BAN_TO_2027_04_30_NOT_ENCODED",
+    "BG_CHRISTMAS_2026_GT12T_RESTRICTIONS_SECONDARY_ONLY_NOT_ENCODED"
    ],
    "scope_checks": {
     "weekend": {
@@ -673,6 +695,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:53:26.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:45.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -680,7 +707,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:51:02.000Z",
+   "last_checked": "2026-12-24T05:55:12.000Z",
    "last_verified": null,
    "source_ids": [
     "es-boe",
@@ -700,7 +727,10 @@
     "es-dgt-restricciones-2026-12-2027-01",
     "es-cat-isp-300-2026-2026-12-08",
     "es-cat-sct-2026-12-08",
-    "es-bas-2026-2026-12-08"
+    "es-bas-2026-2026-12-08",
+    "es-na-6302e-2026",
+    "es-dgt-a11-2026-07-23",
+    "es-mitms-a11-2026-08-24"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [
@@ -713,7 +743,8 @@
     "ES_PV_JANUARY_2027_DATED_ROWS_UNKNOWN_PROROGATION_EXCLUDES_CONCRETE_DATES",
     "ES_CAT_PYRENEES_ARAN_JANUARY_2027_ANALOGOUS_APPLICATION_NOT_DETERMINABLE",
     "ES_NAVARRA_RESOLUTION_24E_2025_NOT_ENCODED",
-    "ES_ANNEX_V_ADR_JANUARY_2027_DAYS_NOT_EVENT_ENCODED"
+    "ES_ANNEX_V_ADR_JANUARY_2027_DAYS_NOT_EVENT_ENCODED",
+    "ES_NAVARRA_NA_1210_ADR_AND_SPECIAL_VEHICLES_24H_NOT_EVENT_ENCODED"
    ],
    "scope_checks": {
     "weekend": {
@@ -808,7 +839,7 @@
      "note": "Annex V restrictions for complementary-authorisation vehicles not encoded as events."
     }
    },
-   "notes": "Corrected in this sweep: previous data held only 14 October rows; the full Annex II tables (6 Sep, 8-12 Oct, 30 Oct-2 Nov, 27-29 Nov) are now encoded and the 14 legacy rows are SUPERSEDED. Review 2026-11-02.r5-es-de-targeted: BOE-A-2026-1255 Annex II November rows re-read and matched 44/44; Annex VII, Catalonia (ISP/300/2026) and Basque Country (BOE-A-2026-2625) November general-goods restrictions added. December 2026 not reviewed. Review 2026-11-20.r7-es-dec-cat-bas: December 2026 Annex II (72 row-dates, 63 rules), Catalonia (Annex A La Inmaculada, Pyrenees winter Sundays/holidays, Aran 7.1) and Basque Country (Annex II items 1-2) general-goods rows encoded; Annex VII and Catalan permanent rules re-read. 2026-12-08.r10: BOE-A-2026-1255 prorogation clause and DGT January 2027 list re-read: Annex VII and Catalan permanent/N-II rows continue (open-ended, published through 31 Jan 2027), N-230 January rows added. Basque dated January rows and Catalan Pyrenees/Aran January rows are UNKNOWN (concrete-date rows excluded from the prorogation; analogous application not determinable) and are NOT encoded - UNKNOWN is not \"no ban\".",
+   "notes": "Corrected in this sweep: previous data held only 14 October rows; the full Annex II tables (6 Sep, 8-12 Oct, 30 Oct-2 Nov, 27-29 Nov) are now encoded and the 14 legacy rows are SUPERSEDED. Review 2026-11-02.r5-es-de-targeted: BOE-A-2026-1255 Annex II November rows re-read and matched 44/44; Annex VII, Catalonia (ISP/300/2026) and Basque Country (BOE-A-2026-2625) November general-goods restrictions added. December 2026 not reviewed. Review 2026-11-20.r7-es-dec-cat-bas: December 2026 Annex II (72 row-dates, 63 rules), Catalonia (Annex A La Inmaculada, Pyrenees winter Sundays/holidays, Aran 7.1) and Basque Country (Annex II items 1-2) general-goods rows encoded; Annex VII and Catalan permanent rules re-read. 2026-12-08.r10: BOE-A-2026-1255 prorogation clause and DGT January 2027 list re-read: Annex VII and Catalan permanent/N-II rows continue (open-ended, published through 31 Jan 2027), N-230 January rows added. Basque dated January rows and Catalan Pyrenees/Aran January rows are UNKNOWN (concrete-date rows excluded from the prorogation; analogous application not determinable) and are NOT encoded - UNKNOWN is not \"no ban\". 2026-12-24.r12: Navarra Belate/Almandoz transit ban (in force 18 Dec 2026) and the Valladolid A-11 detour ban on VP-3001/VA-101 (in force since 24 Aug 2026, previously missed) encoded.",
    "review_log": [
     {
      "review_id": "2026-11-02.r5-es-de-targeted",
@@ -842,6 +873,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:51:02.000Z",
      "scope": "THURSDAY_FULL_SWEEP (Feb 2027 N-230 prorogued Annex II rows recorded as evidence only: February awaits the 2027 DGT resolution)"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:55:12.000Z",
+     "scope": "THURSDAY_FULL_SWEEP_WITH_RULE_CHANGES"
     }
    ],
    "reviewed_through": "2026-12-31",
@@ -857,7 +893,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:52:46.000Z",
+   "last_checked": "2026-12-24T05:52:24.000Z",
    "last_verified": null,
    "source_ids": [
     "de-stvo30",
@@ -1009,6 +1045,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:52:46.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:52:24.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -1017,7 +1058,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-10T05:53:30.000Z",
+   "last_checked": "2026-12-24T05:52:24.000Z",
    "last_verified": "2026-10-27T11:20:00.000Z",
    "source_ids": [
     "fr-arrete-2021",
@@ -1025,7 +1066,8 @@
     "fr-bison-fute",
     "fr-arrete-hydrocarbures-20260924",
     "fr-arrete-2021-2026-12-08",
-    "fr-arrete-2026-2026-12-08"
+    "fr-arrete-2026-2026-12-08",
+    "fr-arrete-volailles-20261218"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -1116,7 +1158,7 @@
      "note": "Convois exceptionnels: additionally prohibited from Saturday/eve 12:00 to Monday/day-after 06:00 (Bison Futé; permit conditions prevail). Not encoded as separate events. Temporary hydrocarbon-delivery derogation until 12 Oct 2026 10:00 (NOR TRAT2625304A) encoded as an exception; ban events unchanged."
     }
    },
-   "notes": "Metropolitan France. Overseas territories are outside active monitoring and do not inherit metropolitan rules. 2026-12-08.r10: arrêté 2021 re-read; weekend and Île-de-France rules open-ended; 1-2 Jan 2027 IdF holiday rules added. The 2027 complementary arrêté is not yet published, so January 2027 onwards is AWAITING_OFFICIAL_PUBLICATION.",
+   "notes": "Metropolitan France. Overseas territories are outside active monitoring and do not inherit metropolitan rules. 2026-12-08.r10: arrêté 2021 re-read; weekend and Île-de-France rules open-ended; 1-2 Jan 2027 IdF holiday rules added. The 2027 complementary arrêté is not yet published, so January 2027 onwards is AWAITING_OFFICIAL_PUBLICATION. 2026-12-24.r12: poultry exceptions of the arrêté of 18 December 2026 added.",
    "review_log": [
     {
      "review_id": "2026-10-27.r4-nov-dec-priority",
@@ -1141,6 +1183,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:53:30.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:52:24.000Z",
+     "scope": "THURSDAY_FULL_SWEEP_WITH_RULE_CHANGES"
     }
    ],
    "reviewed_through": "2026-12-31",
@@ -1156,7 +1203,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-10T05:55:25.000Z",
+   "last_checked": "2026-12-24T05:53:47.000Z",
    "last_verified": "2026-10-27T11:20:00.000Z",
    "source_ids": [
     "it-calendar-asti",
@@ -1261,7 +1308,7 @@
      "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
     }
    },
-   "notes": "San Marino and Vatican traffic is assimilated to domestic Italian traffic under art.3(4); those jurisdictions are reviewed separately. 2026-12-08.r10: only the 2026 calendar (DM 325/2025) is published; the 2027 decree is awaited. No 2027 date is published or inferred.",
+   "notes": "San Marino and Vatican traffic is assimilated to domestic Italian traffic under art.3(4); those jurisdictions are reviewed separately. 2026-12-08.r10: only the 2026 calendar (DM 325/2025) is published; the 2027 decree is awaited. No 2027 date is published or inferred. 2026-12-24.r12: DM 282/2026 read from an association copy (secondary host); not in GU SG 297-298, GU 299 still loading. Not encoded until published.",
    "review_log": [
     {
      "review_id": "2026-10-27.r4-nov-dec-priority",
@@ -1286,6 +1333,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:55:25.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:53:47.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2026-12-31",
@@ -1293,7 +1345,7 @@
     {
      "from": "2027-01-01",
      "to": "2027-12-31",
-     "instrument": "Decreto MIT sul calendario 2027 delle limitazioni alla circolazione fuori dai centri abitati dei veicoli >7,5 t"
+     "instrument": "Decreto MIT n. 282 of 11 December 2026 (calendar 2027): signed, enters into force on publication in the Gazzetta Ufficiale, not yet published on 24 Dec 2026"
     }
    ]
   },
@@ -1301,7 +1353,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-10T05:53:10.000Z",
+   "last_checked": "2026-12-24T05:50:13.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "ch-vrv",
@@ -1432,6 +1484,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:53:10.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:13.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -1440,7 +1497,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-10T05:50:34.000Z",
+   "last_checked": "2026-12-24T05:52:24.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "cz-361",
@@ -1594,6 +1651,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:34.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:52:24.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -1602,7 +1664,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-10T05:51:55.000Z",
+   "last_checked": "2026-12-24T05:50:26.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "sk-8",
@@ -1757,6 +1819,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:51:55.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:26.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -1765,7 +1832,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-10T05:55:14.000Z",
+   "last_checked": "2026-12-24T05:50:30.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "pl-2423",
@@ -1910,6 +1977,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:55:14.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:30.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -1918,7 +1990,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-10T05:52:53.000Z",
+   "last_checked": "2026-12-24T05:50:31.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "hu-190",
@@ -2074,6 +2146,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:52:53.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:31.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -2082,7 +2159,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-10T05:53:26.000Z",
+   "last_checked": "2026-12-24T05:50:34.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "si-odredba-2011",
@@ -2296,6 +2373,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:53:26.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:34.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -2304,7 +2386,7 @@
    "verification_state": "PRIMARY_VERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": true,
-   "last_checked": "2026-12-10T05:50:24.000Z",
+   "last_checked": "2026-12-24T05:50:18.000Z",
    "last_verified": "2026-12-08T01:00:00.000Z",
    "source_ids": [
     "hr-naredba",
@@ -2463,6 +2545,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:24.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:18.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -2471,7 +2558,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:51:34.000Z",
+   "last_checked": "2026-12-24T05:50:22.000Z",
    "last_verified": null,
    "source_ids": [
     "pt-dl-155a-2026",
@@ -2576,6 +2663,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:51:34.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:22.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -2584,7 +2676,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "HAS_BAN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:54:30.000Z",
+   "last_checked": "2026-12-24T05:55:12.000Z",
    "last_verified": null,
    "source_ids": [
     "gr-fek-912b-2026",
@@ -2703,6 +2795,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:54:30.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:55:12.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -2710,7 +2807,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:54:30.000Z",
+   "last_checked": "2026-12-24T05:50:07.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2792,6 +2889,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:54:30.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:07.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -2799,7 +2901,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:24.000Z",
+   "last_checked": "2026-12-24T05:50:07.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2880,6 +2982,11 @@
     {
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:24.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:07.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
@@ -2888,7 +2995,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:24.000Z",
+   "last_checked": "2026-12-24T05:50:07.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -2970,6 +3077,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:24.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:07.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -2977,7 +3089,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:33.000Z",
+   "last_checked": "2026-12-24T05:50:10.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3059,6 +3171,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:33.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:10.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3066,13 +3183,14 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:24.000Z",
+   "last_checked": "2026-12-24T05:55:12.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
    "coverage_failures": [
     "FULL_SCOPE_PRIMARY_REVIEW_NOT_COMPLETED",
-    "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED"
+    "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED",
+    "BY_MINSK_MKAD_TRAILER_BAN_FROM_2027_01_01_SECONDARY_ONLY_NOT_ENCODED"
    ],
    "scope_checks": {
     "weekend": {
@@ -3148,6 +3266,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:24.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:55:12.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3155,7 +3278,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:54:19.000Z",
+   "last_checked": "2026-12-24T05:50:11.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3237,6 +3360,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:54:19.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:11.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3244,7 +3372,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:34.000Z",
+   "last_checked": "2026-12-24T05:50:32.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3326,6 +3454,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:34.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:32.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3333,7 +3466,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:34.000Z",
+   "last_checked": "2026-12-24T05:50:33.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3415,6 +3548,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:34.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:33.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3422,7 +3560,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:23.000Z",
+   "last_checked": "2026-12-24T05:50:15.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3504,6 +3642,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:23.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:15.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3511,7 +3654,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:24.000Z",
+   "last_checked": "2026-12-24T05:50:15.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3593,6 +3736,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:24.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:15.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3600,7 +3748,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:25.000Z",
+   "last_checked": "2026-12-24T05:50:15.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3682,6 +3830,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:25.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:15.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3689,7 +3842,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:34.000Z",
+   "last_checked": "2026-12-24T05:50:33.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3771,6 +3924,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:34.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:33.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3778,7 +3936,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:26.000Z",
+   "last_checked": "2026-12-24T05:50:18.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3860,6 +4018,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:26.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:18.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3867,7 +4030,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:25.000Z",
+   "last_checked": "2026-12-24T05:50:32.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -3949,6 +4112,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:25.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:32.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -3956,7 +4124,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:54:30.000Z",
+   "last_checked": "2026-12-24T05:50:46.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4038,6 +4206,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:54:30.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:46.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4045,7 +4218,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:28.000Z",
+   "last_checked": "2026-12-24T05:50:28.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4127,6 +4300,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:28.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:28.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4134,7 +4312,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:27.000Z",
+   "last_checked": "2026-12-24T05:50:20.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4216,6 +4394,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:27.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:20.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4223,7 +4406,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:28.000Z",
+   "last_checked": "2026-12-24T05:50:32.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4304,6 +4487,11 @@
     {
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:28.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:32.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
@@ -4312,7 +4500,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:28.000Z",
+   "last_checked": "2026-12-24T05:50:32.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4394,6 +4582,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:28.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:32.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4401,7 +4594,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:29.000Z",
+   "last_checked": "2026-12-24T05:50:32.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4482,6 +4675,11 @@
     {
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:29.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:32.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
@@ -4490,7 +4688,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:29.000Z",
+   "last_checked": "2026-12-24T05:50:20.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4572,6 +4770,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:29.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:20.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4579,7 +4782,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:54:19.000Z",
+   "last_checked": "2026-12-24T05:50:22.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4661,6 +4864,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:54:19.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:22.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4668,7 +4876,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:32.000Z",
+   "last_checked": "2026-12-24T05:50:21.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4750,6 +4958,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:32.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:21.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4757,7 +4970,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:54:30.000Z",
+   "last_checked": "2026-12-24T05:50:21.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -4839,6 +5052,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:54:30.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:21.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4846,7 +5064,7 @@
    "verification_state": "SOURCE_UNAVAILABLE",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:53:45.000Z",
+   "last_checked": "2026-12-24T05:50:45.000Z",
    "last_verified": null,
    "source_ids": [
     "ro-cnair-note",
@@ -4861,7 +5079,8 @@
     "NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED",
     "RO_CNAIR_AND_LEGISLATIE_JUST_RO_UNREACHABLE_2026_11_29",
     "RO_DN7_2026_11_29_12_01_SECONDARY_EVIDENCE_ONLY_NOT_EVENT_ENCODED",
-    "RO_ORDER_1249_132_2018_ANNEX_2_EXEMPTIONS_NOT_RETRIEVED"
+    "RO_ORDER_1249_132_2018_ANNEX_2_EXEMPTIONS_NOT_RETRIEVED",
+    "RO_DN7_CHRISTMAS_2026_GT7500_SECONDARY_ONLY_NOT_ENCODED"
    ],
    "scope_checks": {
     "weekend": {
@@ -4937,6 +5156,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:53:45.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:45.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -4944,7 +5168,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:54:30.000Z",
+   "last_checked": "2026-12-24T05:50:33.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -5026,6 +5250,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:54:30.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:33.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -5033,7 +5262,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:54:30.000Z",
+   "last_checked": "2026-12-24T05:50:33.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -5115,6 +5344,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:54:30.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:33.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -5122,7 +5356,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:31.000Z",
+   "last_checked": "2026-12-24T05:50:24.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -5204,6 +5438,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:31.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:24.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -5211,7 +5450,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:54:30.000Z",
+   "last_checked": "2026-12-24T05:50:32.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -5293,6 +5532,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:54:30.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:32.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -5300,7 +5544,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:53:26.000Z",
+   "last_checked": "2026-12-24T05:52:24.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -5382,6 +5626,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:53:26.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:52:24.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -5389,7 +5638,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:50:33.000Z",
+   "last_checked": "2026-12-24T05:50:32.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -5471,6 +5720,11 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:50:33.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:32.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
   },
@@ -5478,7 +5732,7 @@
    "verification_state": "UNVERIFIED",
    "ban_state": "UNKNOWN",
    "coverage_complete": false,
-   "last_checked": "2026-12-10T05:54:19.000Z",
+   "last_checked": "2026-12-24T05:50:31.000Z",
    "last_verified": null,
    "source_ids": [],
    "no_ban_evidence": [],
@@ -5559,6 +5813,11 @@
     {
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:54:19.000Z",
+     "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-24.r12-thursday-sweep",
+     "reviewed_at": "2026-12-24T05:50:31.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
     }
    ]
@@ -6831,6 +7090,61 @@
    "retrieval_method": "direct-retrieval",
    "content_sha256": "31404788b69181136c1e4715dfb53aec864bc2e3d36fd502ddc6e3301ee150b3",
    "findings": "B8(δ) Fri 1 Jan 2027 16:00-22:00 Chapter A1; B8(ε) Sun 3 Jan 2027 15:00-21:00 Chapter A2; B8(στ) Wed 6 Jan 2027 15:00-21:00 Chapter A2 (>3.5 t)."
+  },
+  {
+   "source_id": "at-lueg-2027",
+   "url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_385/BGBLA_2026_II_385.html",
+   "authority": "RIS / Bundesgesetzblatt für die Republik Österreich",
+   "role": "PRIMARY",
+   "version": "BGBl. II Nr. 385/2026 of 23 Dec 2026; retrieved 2026-12-24T05:52:24Z",
+   "checked_at": "2026-12-24T05:52:24.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "9e4c902ccc1baf89d01a64f7a6dec67b0050d0584cfee4f8f647e9c0923129a4",
+   "findings": "§1(1) southbound: Saturdays 9 Jan-27 Feb, 13 and 20 Mar, 15-29 May, 19 Jun, 3 Jul-25 Sep, 2 Oct 2027 07-15; 25 and 26 Mar, 5, 14 and 26 May 07-22. §1(2) northbound: Saturdays 9 Jan-13 Mar, 27 Mar, 3 and 24 Apr, 22 and 29 May, 3 Jul-28 Aug 07-15; 2 Apr and 28 May 07-22. §2 exceptions."
+  },
+  {
+   "source_id": "es-na-6302e-2026",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26791",
+   "authority": "Comunidad Foral de Navarra, Servicio de Tráfico (BOE)",
+   "role": "PRIMARY",
+   "version": "Resolución 6302E/2026, BOE-A-2026-26791 (BOE 316, 22 Dec 2026); effects from 18 Dec 2026; retrieved 2026-12-24T05:50:08Z",
+   "checked_at": "2026-12-24T05:50:08.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "fdf0f16234352fa44ddefd722fcc1305c88916ba575058f9ef9418640bb544ee",
+   "findings": "Transit goods vehicles with 4+ axles and >7,500 kg prohibited daily 06:00-22:00 on N-121-A km 5+400-66+000, NA-1210 km 26+950-34+950 and N-121-B until the Belate and Almandoz tunnels fully reopen. ADR prohibited 24 h on NA-1210 with local-supply exceptions."
+  },
+  {
+   "source_id": "es-dgt-a11-2026-07-23",
+   "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/estado-del-trafico/restricciones/2026/report_Resolucion-restricciones-A-11_VFINAL2.pdf",
+   "authority": "Jefatura Provincial de Tráfico de Valladolid (DGT)",
+   "role": "PRIMARY",
+   "version": "Resolución of 23 Jul 2026 extending Annex VIII of the DGT 2026 resolution; retrieved 2026-12-24T05:52:24Z",
+   "checked_at": "2026-12-24T05:52:24.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "7fedc6c283f48a9f62605dfca0f0d05b47e708edc6e61c87629c3197bfb00c9a",
+   "findings": "Goods vehicles >7,500 kg and ADR vehicles prohibited on VP-3001 km 32+860-41+720 and VA-101 km 0+000-6+860 from the opening of the A-11 section Tudela de Duero-San Bernardo until the San Bernardo-Quintanilla de Arriba section opens."
+  },
+  {
+   "source_id": "es-mitms-a11-2026-08-24",
+   "url": "https://www.transportes.gob.es/ministerio/comunicacion/sala-prensa/lun-24082026-1351",
+   "authority": "Ministerio de Transportes y Movilidad Sostenible",
+   "role": "PRIMARY",
+   "version": "Press release of 24 Aug 2026; retrieved 2026-12-24T05:55:12Z",
+   "checked_at": "2026-12-24T05:55:12.000Z",
+   "retrieval_method": "direct-retrieval",
+   "content_sha256": "17439876246c7f7303de3a190e8ad3b5c2638dbd8fb697d00f565fee3b8d8176",
+   "findings": "A-11 section San Bernardo (Valbuena de Duero)-Tudela de Duero opened on 24 Aug 2026; works Quintanilla de Arriba-San Bernardo continue."
+  },
+  {
+   "source_id": "fr-arrete-volailles-20261218",
+   "url": "https://www.legifrance.gouv.fr/eli/arrete/2026/12/18/TRAT2634221A/jo/texte",
+   "authority": "JORF / Ministère des transports, Ministère de l'intérieur",
+   "role": "PRIMARY",
+   "version": "Arrêté du 18 décembre 2026, NOR TRAT2634221A, JORF 0298 of 22 Dec 2026; retrieved 2026-12-24T05:51:24Z",
+   "checked_at": "2026-12-24T05:51:24.000Z",
+   "retrieval_method": "DILA open data package https://echanges.dila.gouv.fr/OPENDATA/JORF/JORF_20261222-213619.tar.gz",
+   "content_sha256": "505795557bc8899dfe9da0c542ac6518a6e13a9ddf63e372667fb0c656787cb7",
+   "findings": "Art. 4 I of the arrêté of 16 April 2021 gains 15° and 16° (poultry-collection equipment; poultry depopulation against epizootics), in force the day after publication (23 Dec 2026). Ban periods unchanged."
   }
  ],
  "rule_profiles": {
@@ -8290,6 +8604,165 @@
     "applies_to": "maximum authorised mass of goods vehicle / combination"
    },
    "legal_nature": "REGIONAL_RULE"
+  },
+  "at-lueg-2027": {
+   "verification_state": "PRIMARY_VERIFIED",
+   "verified_at": "2026-12-24T05:57:50.000Z",
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "status": "ACTIVE",
+   "sequence": 0,
+   "restriction_types": [
+    "general",
+    "exceptional"
+   ],
+   "supersedes": [],
+   "exceptions": [
+    "Section 2(1): journeys exclusively for slaughter livestock, post and periodicals, drinks supply in excursion areas, urgent supply of filling stations, catering and events, refrigeration repair, towing and breakdown service, disaster relief, medical supply, road operators, road or rail construction, public security, fire service, refuse collection and waste disposal, sewage plants, continuity of scheduled passenger services; fairground vehicles (KFG §2(1) no. 42), lighting and sound trades, journeys under StVO §42(3a), urgent journeys of the Austrian army or foreign troops, and aid transports of recognised organisations.",
+    "Section 2(2): goods to or from airports (or military airfields used for civil aviation).",
+    "Section 2(3): combined rail-road transport to/from the nearest technically suitable terminal with a fully completed document; combined water-road transport accordingly."
+   ],
+   "regions": [],
+   "direction": "Destination reached via A13 Nosslach to Brenner Nord toward the Italian state border",
+   "adr_relevance": "Check the applicable ADR regime and any route-specific exemption separately.",
+   "exceptional_relevance": "Also relevant to exceptional/oversize goods vehicles within the stated category; the individual transport permit and route conditions remain mandatory.",
+   "notes": "Dates after 28 February 2027 (to 2 October 2027) are in the same promulgated ordinance and recorded in the review evidence; they are published only when the dataset window is extended.",
+   "jurisdiction": "AT",
+   "source_id": "at-lueg-2027",
+   "evidence_ids": [
+    "at-lueg-2027"
+   ],
+   "timezone": "Europe/Vienna",
+   "legal_basis": "BGBl. II Nr. 385/2026 (Lkw-Fahrverbote Generalerneuerung Luegbrücke 2027), section 1",
+   "vehicle_scope": "Goods/articulated vehicles >7.5t; truck/trailer combined MAM >7.5t.",
+   "weight_threshold": {
+    "operator": ">",
+    "value": 7500,
+    "unit": "kg",
+    "applies_to": "maximum authorised mass of goods vehicle / combination"
+   },
+   "roads": [
+    "A12 Inntal",
+    "A13 Brenner",
+    "A14 Rheintal/Walgau"
+   ],
+   "legal_nature": "TEMPORARY_RESTRICTION",
+   "source_version": "BGBl. II Nr. 385/2026, sections 1 and 2"
+  },
+  "es-na-belate-2026": {
+   "verification_state": "PRIMARY_VERIFIED",
+   "verified_at": "2026-12-24T05:57:50.000Z",
+   "status": "ACTIVE",
+   "sequence": 0,
+   "restriction_types": [
+    "general"
+   ],
+   "supersedes": [],
+   "jurisdiction": "ES",
+   "timezone": "Europe/Madrid",
+   "exceptional_relevance": "NA-1210: special vehicles (vehículos especiales) are prohibited 24 hours a day, except for the works or agriculture.",
+   "review_window": {
+    "from": "2026-12-18",
+    "to": "2027-01-31"
+   },
+   "legal_nature": "REGIONAL_RULE",
+   "source_id": "es-na-6302e-2026",
+   "evidence_ids": [
+    "es-na-6302e-2026"
+   ],
+   "regions": [
+    "Navarra"
+   ],
+   "direction": "Both directions (transit)",
+   "legal_basis": "Resolución 6302E/2026, Annex, section 2",
+   "vehicle_scope": "Goods vehicles and combinations with 4 or more axles and maximum mass above 7,500 kg, in transit only.",
+   "weight_threshold": {
+    "all_of": [
+     {
+      "operator": ">=",
+      "value": 4,
+      "unit": "axles",
+      "applies_to": "number of axles of the goods vehicle / combination"
+     },
+     {
+      "operator": ">",
+      "value": 7500,
+      "unit": "kg",
+      "applies_to": "maximum mass of the vehicle / combination (MMC and MMA)"
+     }
+    ]
+   },
+   "roads": [
+    "N-121-A km 5+400 (PA-30) - km 66+000 (Gipuzkoa boundary)",
+    "NA-1210 Puerto de Belate km 26+950 - km 34+950",
+    "N-121-B Oronoz-Mugairi - Dantxarinea, whole length"
+   ],
+   "exceptions": [
+    "Origin or destination in Ultzama, Baztan, Malerreka, Bertizarana, Bortziriak or Xareta, or at companies directly on the N-121-A/N-121-B, proven by DeCA, CMR or delivery note.",
+    "Roadside assistance, road maintenance, winter service, emergency and security vehicles, passenger transport.",
+    "Vehicles whose driver or company is resident in the affected areas."
+   ],
+   "adr_relevance": "NA-1210: dangerous goods (ADR) are additionally prohibited 24 hours a day, except fuel for filling stations and medical gases for local health centres and companies (preferably 22:00-06:00). Not encoded as a separate event.",
+   "notes": "Closed tunnels section since 11 Dec 2026 15:00. 22:00-06:00: regulated passage only if weather and the alert level allow it. Recommended alternative: AP-15, A-15, A-1. The end depends on the reopening of the tunnels; re-check every review."
+  },
+  "es-a11-detour-2026": {
+   "verification_state": "PRIMARY_VERIFIED",
+   "verified_at": "2026-12-24T05:57:50.000Z",
+   "status": "ACTIVE",
+   "sequence": 0,
+   "restriction_types": [
+    "general"
+   ],
+   "supersedes": [],
+   "jurisdiction": "ES",
+   "timezone": "Europe/Madrid",
+   "exceptional_relevance": "Vehicles with a special circulation authorisation whose itinerary includes the section are exempt.",
+   "review_window": {
+    "from": "2026-12-01",
+    "to": "2027-01-31"
+   },
+   "legal_nature": "REGIONAL_RULE",
+   "source_id": "es-dgt-a11-2026-07-23",
+   "evidence_ids": [
+    "es-dgt-a11-2026-07-23",
+    "es-mitms-a11-2026-08-24",
+    "es-boe-2026-12-08"
+   ],
+   "regions": [
+    "Castilla y León (Valladolid)"
+   ],
+   "direction": "Both directions",
+   "legal_basis": "Resolución of 23 July 2026 (Jefatura Provincial de Tráfico de Valladolid), extension of Annex VIII, section D.1.2 of the DGT 2026 resolution",
+   "vehicle_scope": "Goods vehicles/combinations above 7,500 kg MAM; also all vehicles that must carry orange ADR panels.",
+   "weight_threshold": {
+    "any_of": [
+     {
+      "operator": ">",
+      "value": 7500,
+      "unit": "kg",
+      "applies_to": "maximum authorised mass of goods vehicle / combination"
+     },
+     {
+      "operator": "any",
+      "applies_to": "vehicles required to carry orange ADR panels (no mass threshold)"
+     }
+    ]
+   },
+   "roads": [
+    "VP-3001 km 32+860 - km 41+720 (Valbuena de Duero - Pesquera de Duero)",
+    "VA-101 km 0+000 - km 6+860 (Pesquera de Duero - Peñafiel)"
+   ],
+   "exceptions": [
+    "Origin or destination in places reachable only from the restricted sections (minimum justified route).",
+    "Roadside assistance in service.",
+    "Vehicles with a special circulation authorisation whose itinerary includes the section.",
+    "Minimum justified trips to the driver residence, vehicle base, rest, repair, maintenance or refuelling.",
+    "Officers may allow circulation in exceptional, emergency or public-service situations."
+   ],
+   "adr_relevance": "Vehicles with orange ADR panels are covered regardless of mass.",
+   "notes": "Starts with the opening of the A-11 section Tudela de Duero - San Bernardo (24 Aug 2026 per the Ministry) and ends when San Bernardo - Quintanilla de Arriba opens. January 2027 follows the prorogation of the DGT 2026 resolution (condition-based, not a concrete-date restriction)."
   }
  },
  "rules": [
@@ -9589,8 +10062,23 @@
     "from": "2026-09-01",
     "to": "2027-02-28"
    },
-   "sequence": 2,
-   "verified_at": "2026-12-08T01:00:00.000Z"
+   "sequence": 3,
+   "verified_at": "2026-12-08T01:00:00.000Z",
+   "exceptions": [
+    "Art.4: livestock/perishables (>= half load), harvest collection, event/fair/market vehicles, press, removals of offices/factories, air freight under AWB, and other listed categories; prefectoral temporary derogations (Art.5).",
+    "Art.4 exemptions do NOT apply to the Ile-de-France Art.3 restrictions.",
+    "Temporary national derogation (Arrêté du 24 septembre 2026, NOR TRAT2625304A): until Monday 12 October 2026 10:00 the bans of articles 1-3 of the 16 April 2021 arrêté (incl. Île-de-France) do not apply to goods vehicles >7.5t carrying hydrocarbon products to service stations, nor to their empty return; transport documents must be on board or immediately accessible. All other traffic remains banned.",
+    "From 23 December 2026 (Arrêté du 18 décembre 2026, NOR TRAT2634221A), Art. 4 I 15° and 16°: vehicles carrying equipment for collecting poultry for slaughter when the collection falls in a ban period, and vehicles depopulating poultry flocks to control epizootics."
+   ],
+   "evidence_ids": [
+    "fr-arrete-2021",
+    "fr-arrete-2026",
+    "fr-arrete-hydrocarbures-20260924",
+    "fr-arrete-2021-2026-12-08",
+    "fr-arrete-2026-2026-12-08",
+    "fr-arrete-volailles-20261218"
+   ],
+   "notes": "2026-12-24.r12-thursday-sweep: exception added; ban dates and times unchanged."
   },
   {
    "ban_id": "fr-holiday-2026-11-11",
@@ -9630,7 +10118,22 @@
      }
     ]
    },
-   "notes": "Holiday eve 22:00 to holiday 22:00. The weekend ban follows from Saturday 26 December 22:00."
+   "notes": "Holiday eve 22:00 to holiday 22:00. The weekend ban follows from Saturday 26 December 22:00. 2026-12-24.r12-thursday-sweep: exception added; ban dates and times unchanged.",
+   "exceptions": [
+    "Art.4: livestock/perishables (>= half load), harvest collection, event/fair/market vehicles, press, removals of offices/factories, air freight under AWB, and other listed categories; prefectoral temporary derogations (Art.5).",
+    "Art.4 exemptions do NOT apply to the Ile-de-France Art.3 restrictions.",
+    "Temporary national derogation (Arrêté du 24 septembre 2026, NOR TRAT2625304A): until Monday 12 October 2026 10:00 the bans of articles 1-3 of the 16 April 2021 arrêté (incl. Île-de-France) do not apply to goods vehicles >7.5t carrying hydrocarbon products to service stations, nor to their empty return; transport documents must be on board or immediately accessible. All other traffic remains banned.",
+    "From 23 December 2026 (Arrêté du 18 décembre 2026, NOR TRAT2634221A), Art. 4 I 15° and 16°: vehicles carrying equipment for collecting poultry for slaughter when the collection falls in a ban period, and vehicles depopulating poultry flocks to control epizootics."
+   ],
+   "evidence_ids": [
+    "fr-arrete-2021",
+    "fr-arrete-2026",
+    "fr-arrete-hydrocarbures-20260924",
+    "fr-arrete-2021-2026-12-08",
+    "fr-arrete-2026-2026-12-08",
+    "fr-arrete-volailles-20261218"
+   ],
+   "sequence": 2
   },
   {
    "ban_id": "fr-idf-out-friday",
@@ -13735,13 +14238,27 @@
      }
     ]
    },
-   "sequence": 0,
+   "sequence": 1,
    "verified_at": "2026-11-19T11:25:00.000Z",
    "review_window": {
     "from": "2026-09-01",
     "to": "2026-12-31"
    },
-   "notes": "Added 2026-11-19.r6-thursday-hu-fr-gr: omitted from the 27 Oct priority review. Holiday eve Thursday 31 Dec 2026 22:00 to Friday 1 Jan 2027 22:00 (Arrêté du 16 avril 2021, art. 1). The weekend ban follows from Saturday 2 Jan 22:00 (outside the reviewed span)."
+   "notes": "Added 2026-11-19.r6-thursday-hu-fr-gr: omitted from the 27 Oct priority review. Holiday eve Thursday 31 Dec 2026 22:00 to Friday 1 Jan 2027 22:00 (Arrêté du 16 avril 2021, art. 1). The weekend ban follows from Saturday 2 Jan 22:00 (outside the reviewed span). 2026-12-24.r12-thursday-sweep: exception added; ban dates and times unchanged.",
+   "exceptions": [
+    "Art.4: livestock/perishables (>= half load), harvest collection, event/fair/market vehicles, press, removals of offices/factories, air freight under AWB, and other listed categories; prefectoral temporary derogations (Art.5).",
+    "Art.4 exemptions do NOT apply to the Ile-de-France Art.3 restrictions.",
+    "Temporary national derogation (Arrêté du 24 septembre 2026, NOR TRAT2625304A): until Monday 12 October 2026 10:00 the bans of articles 1-3 of the 16 April 2021 arrêté (incl. Île-de-France) do not apply to goods vehicles >7.5t carrying hydrocarbon products to service stations, nor to their empty return; transport documents must be on board or immediately accessible. All other traffic remains banned.",
+    "From 23 December 2026 (Arrêté du 18 décembre 2026, NOR TRAT2634221A), Art. 4 I 15° and 16°: vehicles carrying equipment for collecting poultry for slaughter when the collection falls in a ban period, and vehicles depopulating poultry flocks to control epizootics."
+   ],
+   "evidence_ids": [
+    "fr-arrete-2021",
+    "fr-arrete-2026",
+    "fr-arrete-hydrocarbures-20260924",
+    "fr-arrete-2021-2026-12-08",
+    "fr-arrete-2026-2026-12-08",
+    "fr-arrete-volailles-20261218"
+   ]
   },
   {
    "ban_id": "fr-idf-out-eve-2026-12-31",
@@ -17702,6 +18219,153 @@
    "sequence": 0,
    "verified_at": "2026-12-08T01:00:00.000Z",
    "supersedes": []
+  },
+  {
+   "sequence": 0,
+   "verified_at": "2026-12-24T05:57:50.000Z",
+   "supersedes": [],
+   "ban_id": "at-lueg-south-saturdays-2027",
+   "profile": "at-lueg-2027",
+   "title": "Lueg/Brenner corridor southbound restriction (Saturdays 2027)",
+   "valid_from": "2027-01-09",
+   "valid_to": "2027-10-02",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "07:00",
+    "end_time": "15:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-09",
+      "occurrence_id": "2027-01-09"
+     },
+     {
+      "date": "2027-01-16",
+      "occurrence_id": "2027-01-16"
+     },
+     {
+      "date": "2027-01-23",
+      "occurrence_id": "2027-01-23"
+     },
+     {
+      "date": "2027-01-30",
+      "occurrence_id": "2027-01-30"
+     },
+     {
+      "date": "2027-02-06",
+      "occurrence_id": "2027-02-06"
+     },
+     {
+      "date": "2027-02-13",
+      "occurrence_id": "2027-02-13"
+     },
+     {
+      "date": "2027-02-20",
+      "occurrence_id": "2027-02-20"
+     },
+     {
+      "date": "2027-02-27",
+      "occurrence_id": "2027-02-27"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "direction": "Destination reached via A13 Nößlach to Brenner Nord toward the Italian state border"
+  },
+  {
+   "sequence": 0,
+   "verified_at": "2026-12-24T05:57:50.000Z",
+   "supersedes": [],
+   "ban_id": "at-lueg-north-saturdays-2027",
+   "profile": "at-lueg-2027",
+   "title": "Lueg/Brenner corridor northbound restriction (Saturdays 2027)",
+   "valid_from": "2027-01-09",
+   "valid_to": "2027-08-28",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "07:00",
+    "end_time": "15:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2027-01-09",
+      "occurrence_id": "2027-01-09"
+     },
+     {
+      "date": "2027-01-16",
+      "occurrence_id": "2027-01-16"
+     },
+     {
+      "date": "2027-01-23",
+      "occurrence_id": "2027-01-23"
+     },
+     {
+      "date": "2027-01-30",
+      "occurrence_id": "2027-01-30"
+     },
+     {
+      "date": "2027-02-06",
+      "occurrence_id": "2027-02-06"
+     },
+     {
+      "date": "2027-02-13",
+      "occurrence_id": "2027-02-13"
+     },
+     {
+      "date": "2027-02-20",
+      "occurrence_id": "2027-02-20"
+     },
+     {
+      "date": "2027-02-27",
+      "occurrence_id": "2027-02-27"
+     }
+    ]
+   },
+   "review_window": {
+    "from": "2027-01-01",
+    "to": "2027-02-28"
+   },
+   "roads": [
+    "A13 Brenner: Italian state border - Nößlach junction"
+   ],
+   "direction": "Destination reached via A13 Brenner Nord to Nößlach toward Innsbruck"
+  },
+  {
+   "sequence": 0,
+   "verified_at": "2026-12-24T05:57:50.000Z",
+   "supersedes": [],
+   "ban_id": "es-na-n-121-a-belate-transit-4-axles",
+   "profile": "es-na-belate-2026",
+   "title": "Navarra: N-121-A, NA-1210 and N-121-B daytime ban on transit lorries (4+ axles, >7.5 t)",
+   "valid_from": "2026-12-18",
+   "valid_to": null,
+   "validity_basis": "Resolución 6302E/2026, point 2: effective until traffic is fully restored through the Belate and Almandoz tunnels; no end date is set.",
+   "schedule": {
+    "kind": "daily",
+    "start_time": "06:00",
+    "end_time": "22:00",
+    "end_day_offset": 0
+   }
+  },
+  {
+   "sequence": 0,
+   "verified_at": "2026-12-24T05:57:50.000Z",
+   "supersedes": [],
+   "ban_id": "es-dgt-vp-3001-va-101-gt7500",
+   "profile": "es-a11-detour-2026",
+   "title": "Valladolid: VP-3001 and VA-101 ban for lorries >7.5 t and ADR (A-11 detour, every day)",
+   "valid_from": "2026-08-24",
+   "valid_to": null,
+   "validity_basis": "Resolución of 23 July 2026: applies until the A-11 section San Bernardo - Quintanilla de Arriba opens; no end date is set.",
+   "schedule": {
+    "kind": "daily",
+    "start_time": "00:00",
+    "end_time": "24:00",
+    "end_day_offset": 0
+   }
   }
  ],
  "coverage_version": "2026-10-22.50",
@@ -18111,6 +18775,140 @@
    "last_checked_policy": "Full Thursday sweep: last_checked refreshed for all 50 identities from actual retrieval times; last_verified and reviewed_through unchanged (no new period fully re-verified).",
    "evidence_log": "data/driving-bans/source-reviews/2026-12-10-thursday/",
    "notes": "Thursday 10 Dec 2026: 365 logged retrievals in four groups (A 64, B 84, C 60, D 157). Dec 2026-Feb 2027 primary texts unchanged (SHA-256 identical or re-read) for AT, DE, CH, LI, ES, PT, FR, IT, CZ, SK, PL, HU, SI, HR, LU, GR. No rule added or changed: the February 2027 N-230 prorogued Annex II rows (B10-ES-01) stay evidence only because February awaits the 2027 DGT resolution (r10 policy). AT awaiting_publication label corrected (Lueg bridge is on the A13). window.to stays 2027-02-28; March 2027 determinations kept as evidence only. Unreachable sources stay SOURCE_UNAVAILABLE/UNKNOWN, never NO_BAN."
+  },
+  {
+   "review_id": "2026-12-24.r12-thursday-sweep",
+   "reviewed_at": "2026-12-24T05:57:50.000Z",
+   "kind": "THURSDAY_FULL_SWEEP",
+   "full_registry_sweep": true,
+   "sweep_result": "PARTIAL",
+   "period": {
+    "from": "2026-12-24",
+    "to": "2027-12-24"
+   },
+   "full_scope_jurisdictions": [],
+   "individual_rule_jurisdictions": [
+    "AT",
+    "ES",
+    "FR"
+   ],
+   "checked_jurisdictions": [
+    "AT",
+    "LI",
+    "LU",
+    "ME",
+    "BG",
+    "ES",
+    "DE",
+    "FR",
+    "IT",
+    "CH",
+    "CZ",
+    "SK",
+    "PL",
+    "HU",
+    "SI",
+    "HR",
+    "PT",
+    "GR",
+    "AL",
+    "AD",
+    "AM",
+    "AZ",
+    "BY",
+    "BE",
+    "BA",
+    "CY",
+    "DK",
+    "EE",
+    "FI",
+    "GE",
+    "IS",
+    "IE",
+    "KZ",
+    "XK",
+    "LV",
+    "LT",
+    "MT",
+    "MD",
+    "MC",
+    "NL",
+    "MK",
+    "NO",
+    "RO",
+    "RU",
+    "SM",
+    "RS",
+    "SE",
+    "TR",
+    "UA",
+    "UK"
+   ],
+   "deep_review_jurisdictions": [
+    "AT",
+    "DE",
+    "ES",
+    "FR",
+    "IT",
+    "CZ",
+    "HR",
+    "LU",
+    "PT",
+    "BE",
+    "UK",
+    "GR",
+    "PL",
+    "CH",
+    "LI",
+    "SI",
+    "SK",
+    "HU"
+   ],
+   "quick_pass_jurisdictions": [
+    "ME",
+    "BG",
+    "AL",
+    "AD",
+    "AM",
+    "AZ",
+    "BY",
+    "BA",
+    "CY",
+    "DK",
+    "EE",
+    "FI",
+    "GE",
+    "IS",
+    "IE",
+    "KZ",
+    "XK",
+    "LV",
+    "LT",
+    "MT",
+    "MD",
+    "MC",
+    "NL",
+    "MK",
+    "NO",
+    "RO",
+    "RU",
+    "SM",
+    "RS",
+    "SE",
+    "TR",
+    "UA"
+   ],
+   "awaiting_publication_jurisdictions": [
+    "AT",
+    "BG",
+    "ES",
+    "FR",
+    "IT",
+    "GR"
+   ],
+   "last_checked_policy": "Full Thursday sweep: last_checked refreshed for all 50 identities from actual retrieval times; last_verified unchanged. AT reviewed_through moved to 2027-02-28 after the Lueg 2027 ordinance was read; coverage stays incomplete.",
+   "evidence_log": "data/driving-bans/source-reviews/2026-12-24-thursday/",
+   "notes": "New rules: AT Lueg 2027 (2), ES Navarra N-121-A/NA-1210/N-121-B, ES Valladolid VP-3001/VA-101. FR exceptions added. IT decree 2027 signed but not in the Gazzetta Ufficiale. BG, RO and BY findings are secondary evidence only. window.to stays 2027-02-28."
   }
  ]
 }

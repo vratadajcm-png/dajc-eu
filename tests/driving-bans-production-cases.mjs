@@ -15,6 +15,9 @@ const R10_REREAD = new Set([...R10_NEW, ...R10.rule_changes.map(r => r.ban_id)])
 // Each full Thursday sweep records a per-jurisdiction check time; only those (and full-scope priority reviews) refresh last_checked.
 const FULL_SWEEPS = new Set(current.review_log.filter(r => r.full_registry_sweep).map(r => r.review_id));
 const lastSweepCheck = code => current.jurisdiction_reviews[code].review_log.filter(r => FULL_SWEEPS.has(r.review_id)).map(r => r.reviewed_at).sort().at(-1);
+// 24 Dec 2026 Thursday sweep: rules added from primary texts (data/driving-bans/source-reviews/2026-12-24-thursday/evidence.json).
+const R12 = JSON.parse(readFileSync(new URL('../data/driving-bans/source-reviews/2026-12-24-thursday/evidence.json', import.meta.url), 'utf8'));
+const R12_NEW = new Set(R12.new_rules);
 const FULL_SCOPE = ['CH', 'CZ', 'HR', 'HU', 'LI', 'LU', 'PL', 'SI', 'SK'];
 const ruleEndOf = e => e.valid_to ?? '9999-12-31';
 const at = (clock = SWEEP) => snapshot(structuredClone(current), coverage, clock);
@@ -279,8 +282,8 @@ export function registerProductionDrivingBanTests(test, a) {
     const esDec = new Set(JSON.parse(readFileSync(new URL('../data/driving-bans/source-reviews/2026-11-20-es-december.json', import.meta.url), 'utf8')).december_rules);
     // 28 Nov 2026: Porto VCI December re-read (review 2026-11-28.r8-new-year-eves-pt).
     const ptDec = new Set(['pt-vci-porto']);
-    // 8 Dec 2026: rules re-read for January-February 2027 (review 2026-12-08.r10-jan-feb-2027).
-    a.ok(!v.events.some(e => !reviewed.has(e.jurisdiction) && e.date >= '2026-12-01' && !grB8.has(e.ban_id) && !esDec.has(e.ban_id) && !ptDec.has(e.ban_id) && !R10_REREAD.has(e.ban_id)));
+    // 8 Dec 2026: rules re-read for January-February 2027 (review 2026-12-08.r10-jan-feb-2027); 24 Dec 2026: new ES rules (r12).
+    a.ok(!v.events.some(e => !reviewed.has(e.jurisdiction) && e.date >= '2026-12-01' && !grB8.has(e.ban_id) && !esDec.has(e.ban_id) && !ptDec.has(e.ban_id) && !R10_REREAD.has(e.ban_id) && !R12_NEW.has(e.ban_id)));
     for (const j of v.jurisdictions.filter(row => !reviewed.has(row.jurisdiction))) a.ok(j.coverage_failures.includes('NOV_DEC_2026_PRIORITY_REVIEW_NOT_PERFORMED'), j.jurisdiction);
     const log = JSON.parse(readFileSync(new URL('../data/driving-bans/source-reviews/2026-10-27-nov-dec.json', import.meta.url), 'utf8'));
     a.equal(log.full_registry_sweep, false);
@@ -328,9 +331,10 @@ export function registerProductionDrivingBanTests(test, a) {
     a.ok(Object.values(current.jurisdiction_reviews).every(j => j.reviewed_through), 'every jurisdiction states its own reviewed span');
     const last = current.review_log.at(-1);
     a.equal(current.review_log.find(r => r.review_id === '2026-11-19.r6-thursday-hu-fr-gr').full_registry_sweep, false);
-    a.deepEqual([...FULL_SWEEPS], ['2026-12-03.thursday-sweep', '2026-12-10.r11-thursday-sweep']);
-    a.equal(last.review_id, '2026-12-10.r11-thursday-sweep');
-    a.deepEqual(last.individual_rule_jurisdictions, [], 'the 10 Dec sweep re-checked sources but changed no rule');
+    a.deepEqual([...FULL_SWEEPS], ['2026-12-03.thursday-sweep', '2026-12-10.r11-thursday-sweep', '2026-12-24.r12-thursday-sweep']);
+    a.equal(last.review_id, '2026-12-24.r12-thursday-sweep');
+    a.deepEqual(last.full_scope_jurisdictions, [], 'the 24 Dec sweep fully re-verified no jurisdiction');
+    a.deepEqual(last.individual_rule_jurisdictions, ['AT', 'ES', 'FR']);
     a.equal(current.jurisdiction_reviews.HU.last_verified, R10_AT, 'full-scope Jan-Feb 2027 review');
     a.equal(current.jurisdiction_reviews.FR.last_verified, '2026-10-27T11:20:00.000Z', 'individual-rule reviews never refresh verification');
     a.equal(current.jurisdiction_reviews.GR.last_verified, null);
@@ -380,7 +384,7 @@ export function registerProductionDrivingBanTests(test, a) {
     a.ok(ev(v, 'es-cat-aran-2026-12-france-fridays')[0].exceptions.some(x => /7\.2 b\)/.test(x)));
     for (const id of ['es-cat-aran-2026-12-france-24-31-dec', 'es-cat-aran-2026-12-lleida']) a.ok(!ev(v, id)[0].exceptions.some(x => /7\.2 b\)/.test(x)), id);
     a.ok(ev(v, 'es-cat-aran-2026-12-lleida')[0].exceptions.some(x => /at least half of the vehicle's load capacity/.test(x)), '7.2 c) half-load condition');
-    a.ok(v.events.filter(e => e.jurisdiction === 'ES' && e.date >= '2026-12-01' && e.date <= '2026-12-31').every(e => esDecRules.has(e.ban_id)), 'only the explicitly reviewed rules publish December events');
+    a.ok(v.events.filter(e => e.jurisdiction === 'ES' && e.date >= '2026-12-01' && e.date <= '2026-12-31').every(e => esDecRules.has(e.ban_id) || R12_NEW.has(e.ban_id)), 'only the explicitly reviewed rules publish December events');
     for (const id of esDecRules) {
       const rule = current.rules.find(r => r.ban_id === id);
       a.ok(rule && rule.review_window.to >= '2026-12-31' && ['2026-11-20T12:30:00.000Z', R10_AT].includes(rule.verified_at), `${id} carries its own December re-read`);
@@ -396,7 +400,7 @@ export function registerProductionDrivingBanTests(test, a) {
     a.deepEqual(ev(v, 'es-cat-pyrenees-winter-saturdays-2026-11-12').map(e => e.date), ['2026-11-28', '2026-12-05', '2026-12-12', '2026-12-19', '2026-12-26']);
     // January 2027: only rows re-read on 8 Dec 2026 under the prorogation; Basque and Catalan dated rows stay UNKNOWN.
     const esJan = v.events.filter(e => e.jurisdiction === 'ES' && e.date > '2026-12-31');
-    a.ok(esJan.length && esJan.every(e => R10_REREAD.has(e.ban_id) && e.date <= '2027-01-31'), 'only re-read January rows');
+    a.ok(esJan.length && esJan.every(e => (R10_REREAD.has(e.ban_id) || R12_NEW.has(e.ban_id)) && e.date <= '2027-01-31'), 'only re-read January rows');
     a.ok(!esJan.some(e => /^es-(bas|cat-aran|cat-pyrenees|cat-inmaculada)/.test(e.ban_id)), 'dated regional January rows are not published');
     const es = v.jurisdictions.find(j => j.jurisdiction === 'ES');
     a.equal(es.coverage_complete, false); a.notEqual(es.ban_state, 'NO_BAN'); a.equal(es.verification_state, 'UNVERIFIED');
@@ -489,10 +493,10 @@ export function registerProductionDrivingBanTests(test, a) {
     a.equal(es.monthly_coverage.find(m => m.from === '2027-01-01').status, 'AWAITING_OFFICIAL_PUBLICATION');
     a.ok(R10.unknown_not_encoded.some(u => u.region === 'País Vasco') && R10.unknown_not_encoded.some(u => u.region === 'Catalunya'));
   });
-  test('8 Dec 2026 — awaited 2027 instruments: IT, FR, BG, ES, AT Lueg and GR February are never VERIFIED or NO_BAN', () => {
+  test('8 Dec 2026 — awaited 2027 instruments: IT, FR, BG, ES, AT spring calendars and GR February are never VERIFIED or NO_BAN', () => {
     const v = at(new Date('2026-12-28T09:00:00Z'));
     const month = (code, from) => v.jurisdictions.find(j => j.jurisdiction === code).monthly_coverage.find(m => m.from === from);
-    for (const [code, from] of [['IT', '2027-01-01'], ['FR', '2027-01-01'], ['BG', '2027-01-01'], ['ES', '2027-02-01'], ['AT', '2027-01-01'], ['GR', '2027-02-01']]) {
+    for (const [code, from] of [['IT', '2027-01-01'], ['FR', '2027-01-01'], ['BG', '2027-01-01'], ['ES', '2027-02-01'], ['AT', '2027-03-01'], ['GR', '2027-02-01']]) {
       a.equal(month(code, from).status, 'AWAITING_OFFICIAL_PUBLICATION', `${code} ${from}`);
       a.equal(month(code, from).coverage_complete, false);
     }
@@ -506,6 +510,40 @@ export function registerProductionDrivingBanTests(test, a) {
     a.equal(sources.length, R10.new_sources.length);
     for (const src of sources) { a.equal(src.role, 'PRIMARY'); a.equal(src.content_sha256, byUrl.get(src.url)?.sha256, src.source_id); }
     a.ok(R10.retrievals.every(r => r.http_status === 200));
+  });
+  // 24 Dec 2026 Thursday sweep (r12).
+  test('24 Dec 2026 — AT Lueg 2027 (BGBl. II 385/2026): both directions, January-February Saturdays 07-15; AT stays incomplete', () => {
+    const v = at(new Date('2026-12-24T09:00:00Z'));
+    const sats = ['2027-01-09', '2027-01-16', '2027-01-23', '2027-01-30', '2027-02-06', '2027-02-13', '2027-02-20', '2027-02-27'];
+    for (const id of ['at-lueg-south-saturdays-2027', 'at-lueg-north-saturdays-2027']) {
+      a.deepEqual(ev(v, id).map(e => [e.date, e.start_time, e.end_time]), sats.map(d => [d, '07:00', '15:00']), id);
+      a.equal(ev(v, id)[0].starts_at, '2027-01-09T06:00:00.000Z');
+      a.equal(ev(v, id)[0].weight_threshold.value, 7500);
+    }
+    a.ok(/Italian state border/.test(ev(v, 'at-lueg-south-saturdays-2027')[0].direction) && /toward Innsbruck/.test(ev(v, 'at-lueg-north-saturdays-2027')[0].direction));
+    a.ok(ev(v, 'at-lueg-north-saturdays-2027')[0].roads.every(r => !/A12|A14/.test(r)), 'northbound applies on the A13 only');
+    const at_ = v.jurisdictions.find(j => j.jurisdiction === 'AT');
+    a.equal(at_.coverage_complete, false); a.equal(at_.monthly_coverage.find(m => m.from === '2027-01-01').status, 'PARTIAL');
+  });
+  test('24 Dec 2026 — ES Navarra transit ban and Valladolid A-11 detour: exact thresholds, open legal end, bounded publication', () => {
+    const v = at(new Date('2026-12-24T09:00:00Z'));
+    const na = ev(v, 'es-na-n-121-a-belate-transit-4-axles'), va = ev(v, 'es-dgt-vp-3001-va-101-gt7500');
+    a.deepEqual([na[0].date, na[0].start_time, na[0].end_time, na.at(-1).date], ['2026-12-24', '06:00', '22:00', '2027-01-31']);
+    a.deepEqual(na[0].weight_threshold.all_of.map(x => [x.operator, x.value, x.unit]), [['>=', 4, 'axles'], ['>', 7500, 'kg']]);
+    a.ok(/transit only/.test(na[0].vehicle_scope) && na[0].exceptions.some(x => /Baztan/.test(x)));
+    a.ok(!at(new Date('2026-12-01T09:00:00Z')).events.some(e => e.ban_id === 'es-na-n-121-a-belate-transit-4-axles' && e.date < '2026-12-18'), 'not before it took effect');
+    a.equal(hours(va[0]), 24); a.equal(va[0].roads.length, 2);
+    for (const id of R12_NEW) a.equal(current.rules.find(r => r.ban_id === id).verified_at, R12.reviewed_at, id);
+  });
+  test('24 Dec 2026 — FR poultry exceptions raise the sequence without changing any ban time; signed Italian decree is not published early', () => {
+    const v = at(new Date('2026-12-24T09:00:00Z'));
+    for (const [id, seq] of [['fr-weekend', 3], ['fr-holiday-2026-12-25', 2], ['fr-holiday-2027-01-01', 1]]) {
+      const r = current.rules.find(x => x.ban_id === id);
+      a.equal(r.sequence, seq, id); a.ok(r.exceptions.some(x => /TRAT2634221A/.test(x)), id);
+    }
+    a.ok(current.rules.filter(r => /^fr-idf/.test(r.ban_id)).every(r => !r.exceptions.some(x => /TRAT2634221A/.test(x))), 'Art. 4 exceptions do not apply to Île-de-France');
+    a.ok(!v.events.some(e => e.jurisdiction === 'IT' && e.date > '2026-12-31'), 'DM 282/2026 enters into force only on publication in the GU');
+    for (const r of R12.registry_sources) a.equal(current.sources.find(s => s.source_id === r.source_id)?.content_sha256, r.sha256, r.source_id);
   });
   // Date simulations around the year change: the public calendar never goes dark and never over-claims.
   for (const [label, clock, horizonTo, complete] of [
