@@ -242,17 +242,41 @@ export function registerProductionDrivingBanTests(test, a) {
     a.deepEqual(ev(v, 'lu-germany-christmas-2026').map(e => e.date), ['2026-12-24', '2026-12-25']);
     a.deepEqual(ev(v, 'lu-france-christmas-2026').map(e => e.date), ['2026-12-24']);
   });
-  test('19 Nov 2026 — Hungary: 24 Dec is a public holiday (Act LXXII of 2026), continuous ban 23 Dec 22:00 to 27 Dec 22:00', () => {
+  test('24 Dec 2026 — Hungary amendment splits Christmas into daytime windows, preserving prior history and calendar UIDs', () => {
     const v = at(NOVDEC);
     const hu = v.events.filter(e => e.jurisdiction === 'HU' && e.ends_at > '2026-12-23T00:00:00Z' && e.starts_at < '2026-12-28T00:00:00Z').sort((x, y) => x.starts_at.localeCompare(y.starts_at));
-    a.equal(hu[0].starts_at, '2026-12-23T21:00:00.000Z');
+    a.deepEqual(hu.map(e => [e.starts_at,e.ends_at]), [
+      ['2026-12-23T21:00:00.000Z','2026-12-23T23:00:00.000Z'],
+      ...['24','25','26','27'].map(day => [`2026-12-${day}T05:00:00.000Z`,`2026-12-${day}T21:00:00.000Z`]),
+    ]);
     const block = ev(v, 'hu-holiday-2026-12-25-26');
-    a.equal(block.length, 1);
-    a.equal(block[0].uid, 'hu-holiday-2026-12-25-26-2026-12-24@dajc.eu', 'occurrence identity stays stable across the correction');
-    a.equal(block[0].sequence, 1, 'correction increments the revision sequence');
+    a.equal(block.length, 3);
+    a.equal(block[0].uid, 'hu-holiday-2026-12-25-26-2026-12-24@dajc.eu');
+    a.equal(block[0].sequence, 2);
     a.ok(block[0].evidence_ids.includes('hu-act-2026-72'));
-    a.equal(hu.at(-1).ends_at, '2026-12-27T21:00:00.000Z');
-    for (let i = 1; i < hu.length; i++) a.ok(hu[i].starts_at <= hu[i - 1].ends_at, 'no gap in the holiday block');
+    a.equal(hu.at(-1).uid, 'hu-weekend-2026-12-26@dajc.eu');
+    a.equal(hu.at(-1).sequence, 2);
+    a.ok(hu.slice(1).every(e => e.exceptions.some(x => x.includes('EURO VI')) && !e.exceptions.some(x => x.includes('class >= 7 (EURO 3)'))));
+    const historic = one(v, 'hu-weekend','2026-12-19');
+    a.equal(historic.starts_at, '2026-12-19T21:00:00.000Z');
+    a.ok(historic.exceptions.some(x => x.includes('EURO 3')));
+    const next = at(new Date('2026-12-28T09:00:00Z'));
+    const jan = next.events.filter(e => e.jurisdiction === 'HU' && e.date.startsWith('2027-01'));
+    a.deepEqual(jan.map(e=>e.date), ['2027-01-01','2027-01-03','2027-01-10','2027-01-17','2027-01-24','2027-01-31']);
+    a.ok(jan.every(e=>e.start_time==='06:00' && e.end_time==='22:00' && e.weight_threshold.value===7500 && e.weight_threshold.operator==='>'));
+    a.equal(jan[0].uid,'hu-holiday-2027-01-01-2026-12-31@dajc.eu');
+    a.equal(jan[1].uid,'hu-weekend-2027-01-02@dajc.eu');
+    const ics = toIcs(next,{countries:['HU']}).replace(/\r\n[ \t]/g,'');
+    a.match(ics,/UID:hu-weekend-2027-01-02@dajc.eu\r\nDTSTAMP:.*\r\nLAST-MODIFIED:.*\r\nSEQUENCE:2\r\nDTSTART:20270103T050000Z\r\nDTEND:20270103T210000Z/);
+    a.ok(!ics.includes('DTSTART:20270102T210000Z'));
+    a.equal(next.events.filter(e => e.jurisdiction==='HU' && e.date>'2027-02-28').length,0);
+  });
+  test('calendar UID series rejects cross-jurisdiction and overlapping replacements', () => {
+    for (const bad of [{uid_series:'cz-sunday'},{valid_from:'2026-12-23'},{sequence:1}]) {
+      const clone = structuredClone(current);
+      Object.assign(clone.rules.find(r=>r.ban_id==='hu-weekend-766-2026'),bad);
+      a.throws(()=>validateCanonical(clone,coverage),/Invalid calendar UID series/);
+    }
   });
   test('27 Oct 2026 — LI, LU and AT standing rules no longer stop at the 31 Oct published window', () => {
     const v = at(NOVDEC);
@@ -326,10 +350,13 @@ export function registerProductionDrivingBanTests(test, a) {
     // The 8 Dec 2026 review moved the dataset window; each jurisdiction keeps its own reviewed_through.
     a.deepEqual(current.window, {from: '2026-09-01', to: '2027-02-28'});
     a.ok(Object.values(current.jurisdiction_reviews).every(j => j.reviewed_through), 'every jurisdiction states its own reviewed span');
-    const last = current.review_log.at(-1);
+    const last = current.review_log.filter(r => r.full_registry_sweep).at(-1);
     a.equal(current.review_log.find(r => r.review_id === '2026-11-19.r6-thursday-hu-fr-gr').full_registry_sweep, false);
     a.deepEqual([...FULL_SWEEPS], ['2026-12-03.thursday-sweep', '2026-12-10.r11-thursday-sweep']);
     a.equal(last.review_id, '2026-12-10.r11-thursday-sweep');
+    a.equal(current.review_log.at(-1).review_id,'2026-12-28.r12-hu-766-urgent');
+    a.equal(current.review_log.at(-1).full_registry_sweep,false);
+    a.deepEqual(current.review_log.at(-1).individual_rule_jurisdictions,['HU']);
     a.deepEqual(last.individual_rule_jurisdictions, [], 'the 10 Dec sweep re-checked sources but changed no rule');
     a.equal(current.jurisdiction_reviews.HU.last_verified, R10_AT, 'full-scope Jan-Feb 2027 review');
     a.equal(current.jurisdiction_reviews.FR.last_verified, '2026-10-27T11:20:00.000Z', 'individual-rule reviews never refresh verification');
@@ -416,7 +443,7 @@ export function registerProductionDrivingBanTests(test, a) {
   test('28 Nov 2026 — New Year eve bans starting 31 Dec (HU, HR, LU) and Porto VCI December holidays', () => {
     const v = at(new Date('2026-11-28T12:00:00Z'));
     const hu = ev(v, 'hu-holiday-2027-01-01');
-    a.deepEqual(hu.map(e => [e.starts_at, e.ends_at]), [['2026-12-31T21:00:00.000Z', '2027-01-01T21:00:00.000Z']]);
+    a.deepEqual(hu.map(e => [e.starts_at, e.ends_at]), [['2027-01-01T05:00:00.000Z', '2027-01-01T21:00:00.000Z']]);
     a.deepEqual(ev(v, 'hr-holiday-eve-2026-12-31').map(e => [e.starts_at, e.ends_at]), [['2026-12-31T14:00:00.000Z', '2026-12-31T22:00:00.000Z']]);
     a.deepEqual(ev(v, 'lu-france-new-year-2027').map(e => [e.starts_at, e.ends_at, e.direction]), [['2026-12-31T20:30:00.000Z', '2027-01-01T20:45:00.000Z', 'Transit toward France']]);
     a.deepEqual(ev(v, 'lu-germany-new-year-2027').map(e => [e.starts_at, e.ends_at, e.direction]), [['2026-12-31T22:30:00.000Z', '2027-01-01T20:45:00.000Z', 'Transit toward Germany']]);

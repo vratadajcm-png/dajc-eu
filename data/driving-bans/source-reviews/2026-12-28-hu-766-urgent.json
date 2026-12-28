@@ -1,0 +1,35 @@
+{
+ "review_id": "2026-12-28.r12-hu-766-urgent",
+ "reviewed_at": "2026-12-28T11:47:00.000Z",
+ "full_registry_sweep": false,
+ "jurisdictions": [
+  "HU"
+ ],
+ "effective_from": "2026-12-24",
+ "retrievals": [
+  {
+   "source_id": "hu-766-2026-s24",
+   "url": "https://magyarkozlony.hu/dokumentumok/f3c0aa5f48877812b8824aa2cebb538c9997835b/letoltes#page=51",
+   "retrieved_at": "2026-12-28T11:47:00.000Z",
+   "retrieval_method": "indexed official gazette text",
+   "finding": "§24 replaces §2(1): Sundays and public holidays 06:00–22:00; non-working Saturdays July–August 15:00–22:00."
+  },
+  {
+   "source_id": "hu-766-2026-s25-28",
+   "url": "https://magyarkozlony.hu/dokumentumok/f3c0aa5f48877812b8824aa2cebb538c9997835b/letoltes#page=52",
+   "retrieved_at": "2026-12-28T11:47:00.000Z",
+   "retrieval_method": "indexed official gazette text",
+   "finding": "§25 revises ministerial suspension/extension; §26 inserts national level III heat-alert exemption and replaces §5(2)(9); §27 changes winter and specified exemptions to EURO VI, updates Annex 3 route r and summer references; §28 repeals §2(2), old combined transport exemption and Annex 3 route s; humanitarian exemption no longer has the previous class threshold."
+  },
+  {
+   "source_id": "hu-766-2026-s139",
+   "url": "https://magyarkozlony.hu/dokumentumok/f3c0aa5f48877812b8824aa2cebb538c9997835b/letoltes#page=76",
+   "retrieved_at": "2026-12-28T11:47:00.000Z",
+   "retrieval_method": "indexed official gazette text",
+   "finding": "§139(1) effective the day after promulgation, 2026-12-24; §§24–28 are outside postponed provisions."
+  }
+ ],
+ "direct_pdf": "HTTP 503; no PDF hash claimed",
+ "crosscheck": "https://www.mkfe.hu/hu/mediamenu/hirek/belf%C3%B6ldi-h%C3%ADrek/16112-kihirdett%C3%A9k-a-kamionstop-rendelet-m%C3%B3dos%C3%ADt%C3%A1s%C3%A1t.html",
+ "scope": "Statutory delta only, existing reviewed span unchanged; do not infer permit, road clearance or future summer calendar."
+}

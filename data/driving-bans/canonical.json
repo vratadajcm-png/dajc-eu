@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "dataset_version": "2026-12-10.r11-thursday-sweep.geo50",
+ "dataset_version": "2026-12-28.r12-hu-766-urgent.geo50",
  "window": {
   "from": "2026-09-01",
   "to": "2027-02-28"
@@ -1926,7 +1926,10 @@
     "hu-mt",
     "hu-190-2026-11-28",
     "hu-mt-2026-11-28",
-    "hu-190-2026-12-08"
+    "hu-190-2026-12-08",
+    "hu-766-2026-s24",
+    "hu-766-2026-s25-28",
+    "hu-766-2026-s139"
    ],
    "no_ban_evidence": [],
    "coverage_failures": [],
@@ -1936,9 +1939,12 @@
      "evidence_ids": [
       "hu-190",
       "hu-mt",
-      "hu-190-2026-12-08"
+      "hu-190-2026-12-08",
+      "hu-766-2026-s24",
+      "hu-766-2026-s25-28",
+      "hu-766-2026-s139"
      ],
-     "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
+     "note": "Targeted statutory amendment review 2026-12-28: §§24–28 and 139 replace old timing and exemption provisions only; see hu-766-2026 source findings and review evidence. Existing reviewed span remains unchanged."
     },
     "holidays": {
      "state": "PRIMARY_VERIFIED",
@@ -1946,53 +1952,71 @@
       "hu-190",
       "hu-mt",
       "hu-act-2026-72",
-      "hu-190-2026-12-08"
+      "hu-190-2026-12-08",
+      "hu-766-2026-s24",
+      "hu-766-2026-s25-28",
+      "hu-766-2026-s139"
      ],
-     "note": "Reviewed 2026-10-27.r4-nov-dec-priority for 1 Nov-31 Dec 2026; corrected 2026-11-19.r6-thursday-hu-fr-gr (2026-11-19): 1 Nov (Sunday); 24, 25 and 26 Dec are public holidays (24 Dec since Act LXXII of 2026, in force 14 Nov 2026) -> continuous ban 23 Dec 22:00 to 27 Dec 22:00. 2026-12-08: Jan-Feb 2027 reviewed: 31 Dec 22:00 - 1 Jan 22:00 (already encoded); no February holiday."
+     "note": "Targeted statutory amendment review 2026-12-28: §§24–28 and 139 replace old timing and exemption provisions only; see hu-766-2026 source findings and review evidence. Existing reviewed span remains unchanged."
     },
     "holiday_eves": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
       "hu-mt",
-      "hu-190-2026-12-08"
+      "hu-190-2026-12-08",
+      "hu-766-2026-s24",
+      "hu-766-2026-s25-28",
+      "hu-766-2026-s139"
      ],
-     "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
+     "note": "Targeted statutory amendment review 2026-12-28: §§24–28 and 139 replace old timing and exemption provisions only; see hu-766-2026 source findings and review evidence. Existing reviewed span remains unchanged."
     },
     "seasonal": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
-      "hu-190-2026-12-08"
+      "hu-190-2026-12-08",
+      "hu-766-2026-s24",
+      "hu-766-2026-s25-28",
+      "hu-766-2026-s139"
      ],
-     "note": "Summer regime (Sat 15:00) ended 31 Aug; winter EURO3+ international exemption from 4 Nov noted."
+     "note": "Targeted statutory amendment review 2026-12-28: §§24–28 and 139 replace old timing and exemption provisions only; see hu-766-2026 source findings and review evidence. Existing reviewed span remains unchanged."
     },
     "summer_winter": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
       "hu-mt",
-      "hu-190-2026-12-08"
+      "hu-190-2026-12-08",
+      "hu-766-2026-s24",
+      "hu-766-2026-s25-28",
+      "hu-766-2026-s139"
      ],
-     "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
+     "note": "Targeted statutory amendment review 2026-12-28: §§24–28 and 139 replace old timing and exemption provisions only; see hu-766-2026 source findings and review evidence. Existing reviewed span remains unchanged."
     },
     "regional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
       "hu-mt",
-      "hu-190-2026-12-08"
+      "hu-190-2026-12-08",
+      "hu-766-2026-s24",
+      "hu-766-2026-s25-28",
+      "hu-766-2026-s139"
      ],
-     "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
+     "note": "Targeted statutory amendment review 2026-12-28: §§24–28 and 139 replace old timing and exemption provisions only; see hu-766-2026 source findings and review evidence. Existing reviewed span remains unchanged."
     },
     "corridors": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
       "hu-mt",
-      "hu-190-2026-12-08"
+      "hu-190-2026-12-08",
+      "hu-766-2026-s24",
+      "hu-766-2026-s25-28",
+      "hu-766-2026-s139"
      ],
-     "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
+     "note": "Targeted statutory amendment review 2026-12-28: §§24–28 and 139 replace old timing and exemption provisions only; see hu-766-2026 source findings and review evidence. Existing reviewed span remains unchanged."
     },
     "directional": {
      "state": "PRIMARY_VERIFIED",
@@ -2008,9 +2032,12 @@
      "evidence_ids": [
       "hu-190",
       "hu-mt",
-      "hu-190-2026-12-08"
+      "hu-190-2026-12-08",
+      "hu-766-2026-s24",
+      "hu-766-2026-s25-28",
+      "hu-766-2026-s139"
      ],
-     "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
+     "note": "Targeted statutory amendment review 2026-12-28: §§24–28 and 139 replace old timing and exemption provisions only; see hu-766-2026 source findings and review evidence. Existing reviewed span remains unchanged."
     },
     "weight_specific": {
      "state": "PRIMARY_VERIFIED",
@@ -2026,21 +2053,27 @@
      "evidence_ids": [
       "hu-190",
       "hu-mt",
-      "hu-190-2026-12-08"
+      "hu-190-2026-12-08",
+      "hu-766-2026-s24",
+      "hu-766-2026-s25-28",
+      "hu-766-2026-s139"
      ],
-     "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
+     "note": "Targeted statutory amendment review 2026-12-28: §§24–28 and 139 replace old timing and exemption provisions only; see hu-766-2026 source findings and review evidence. Existing reviewed span remains unchanged."
     },
     "exceptional": {
      "state": "PRIMARY_VERIFIED",
      "evidence_ids": [
       "hu-190",
       "hu-mt",
-      "hu-190-2026-12-08"
+      "hu-190-2026-12-08",
+      "hu-766-2026-s24",
+      "hu-766-2026-s25-28",
+      "hu-766-2026-s139"
      ],
-     "note": "Reviewed in the primary instrument(s); no additional restriction of this type found for the window."
+     "note": "Targeted statutory amendment review 2026-12-28: §§24–28 and 139 replace old timing and exemption provisions only; see hu-766-2026 source findings and review evidence. Existing reviewed span remains unchanged."
     }
    },
-   "notes": "Review 2026-11-28.r8-new-year-eves-pt: New Year's Day ban from 31 Dec 22:00 added.",
+   "notes": "Targeted urgent correction applies 766/2026 from 24 December. Full-sweep and full-scope dates preserved; no new full review or summer events beyond verified window.",
    "review_log": [
     {
      "review_id": "2026-10-27.r4-nov-dec-priority",
@@ -2074,6 +2107,15 @@
      "review_id": "2026-12-10.r11-thursday-sweep",
      "reviewed_at": "2026-12-10T05:52:53.000Z",
      "scope": "THURSDAY_FULL_SWEEP"
+    },
+    {
+     "review_id": "2026-12-28.r12-hu-766-urgent",
+     "reviewed_at": "2026-12-28T11:47:00.000Z",
+     "period": {
+      "from": "2026-12-24",
+      "to": "2027-02-28"
+     },
+     "scope": "INDIVIDUAL_RULES_ONLY"
     }
    ],
    "reviewed_through": "2027-02-28"
@@ -6831,6 +6873,36 @@
    "retrieval_method": "direct-retrieval",
    "content_sha256": "31404788b69181136c1e4715dfb53aec864bc2e3d36fd502ddc6e3301ee150b3",
    "findings": "B8(δ) Fri 1 Jan 2027 16:00-22:00 Chapter A1; B8(ε) Sun 3 Jan 2027 15:00-21:00 Chapter A2; B8(στ) Wed 6 Jan 2027 15:00-21:00 Chapter A2 (>3.5 t)."
+  },
+  {
+   "source_id": "hu-766-2026-s24",
+   "url": "https://magyarkozlony.hu/dokumentumok/f3c0aa5f48877812b8824aa2cebb538c9997835b/letoltes#page=51",
+   "authority": "Magyar Közlöny / Government Decree 766/2026 (XII.23.), issue 202",
+   "role": "PRIMARY",
+   "version": "Promulgated 2026-12-23; effective 2026-12-24",
+   "checked_at": "2026-12-28T11:47:00.000Z",
+   "retrieval_method": "indexed official gazette page text (full PDF retrieval returned HTTP 503)",
+   "findings": "§24 replaces §2(1): Sundays and public holidays 06:00–22:00; non-working Saturdays July–August 15:00–22:00."
+  },
+  {
+   "source_id": "hu-766-2026-s25-28",
+   "url": "https://magyarkozlony.hu/dokumentumok/f3c0aa5f48877812b8824aa2cebb538c9997835b/letoltes#page=52",
+   "authority": "Magyar Közlöny / Government Decree 766/2026 (XII.23.), issue 202",
+   "role": "PRIMARY",
+   "version": "Promulgated 2026-12-23; effective 2026-12-24",
+   "checked_at": "2026-12-28T11:47:00.000Z",
+   "retrieval_method": "indexed official gazette page text (full PDF retrieval returned HTTP 503)",
+   "findings": "§25 revises ministerial suspension/extension; §26 inserts national level III heat-alert exemption and replaces §5(2)(9); §27 changes winter and specified exemptions to EURO VI, updates Annex 3 route r and summer references; §28 repeals §2(2), old combined transport exemption and Annex 3 route s; humanitarian exemption no longer has the previous class threshold."
+  },
+  {
+   "source_id": "hu-766-2026-s139",
+   "url": "https://magyarkozlony.hu/dokumentumok/f3c0aa5f48877812b8824aa2cebb538c9997835b/letoltes#page=76",
+   "authority": "Magyar Közlöny / Government Decree 766/2026 (XII.23.), issue 202",
+   "role": "PRIMARY",
+   "version": "Promulgated 2026-12-23; effective 2026-12-24",
+   "checked_at": "2026-12-28T11:47:00.000Z",
+   "retrieval_method": "indexed official gazette page text (full PDF retrieval returned HTTP 503)",
+   "findings": "§139(1) effective the day after promulgation, 2026-12-24; §§24–28 are outside postponed provisions."
   }
  ],
  "rule_profiles": {
@@ -8290,6 +8362,56 @@
     "applies_to": "maximum authorised mass of goods vehicle / combination"
    },
    "legal_nature": "REGIONAL_RULE"
+  },
+  "hu-standing-766-2026": {
+   "verification_state": "PRIMARY_VERIFIED",
+   "verified_at": "2026-12-28T11:47:00.000Z",
+   "review_window": {
+    "from": "2026-12-24",
+    "to": "2027-02-28"
+   },
+   "status": "ACTIVE",
+   "sequence": 0,
+   "restriction_types": [
+    "general",
+    "exceptional"
+   ],
+   "supersedes": [],
+   "regions": [],
+   "adr_relevance": "No ADR-specific rule is encoded here; check the national ADR regime separately.",
+   "exceptional_relevance": "General ban applies within weight/category; §5(2)(11) permit-based exception requires EURO VI and exact statutory conditions; oversize permit and route authorization remain mandatory.",
+   "jurisdiction": "HU",
+   "timezone": "Europe/Budapest",
+   "source_id": "hu-766-2026-s24",
+   "evidence_ids": [
+    "hu-766-2026-s24",
+    "hu-766-2026-s25-28",
+    "hu-766-2026-s139",
+    "hu-mt",
+    "hu-act-2026-72",
+    "hu-190"
+   ],
+   "legal_basis": "Govt. Decree 190/2008 §§1, 2(1)(a), 2(3), 3–6 as amended by Decree 766/2026 §§24–28, 139",
+   "vehicle_scope": "Trucks, tractors, slow vehicles and combinations with MAM >7.5t.",
+   "weight_threshold": {
+    "operator": ">",
+    "value": 7500,
+    "unit": "kg",
+    "applies_to": "MAM of truck / combination"
+   },
+   "roads": [
+    "All public roads in Hungary"
+   ],
+   "direction": "Both directions",
+   "exceptions": [
+    "§2(3): 4 November to 1 March, international-traffic trucks with environmental class >=16 (EURO VI) are exempt; domestic transport and EURO III–V do not qualify for this winter exemption.",
+    "§5(1): listed public/emergency/recovery/municipal services, flowers, agricultural harvest/feed, live animals and specified fresh foods, event equipment, training, related empty runs and qualifying critical-entity services; national level III heat alert declared by Chief Medical Officer.",
+    "§4: individual exemption permits require at least EURO VI, with statutory conditions and Annex 3 routes excluded; carry the prescribed proof (§6).",
+    "§5(2): humanitarian transport (no former EURO III threshold), postal activity, qualifying fuel/medical gas, public-interest infrastructure work, moves, unladen qualifying tractor units and exceptional transport subject to the revised EURO VI requirement where §5(2)(4),(5),(8),(10),(11) apply; specific border parking, summer return and related empty runs remain conditional.",
+    "§5(2)(9): carriage to/from seaport or airport or intermodal hub within 70 km of border crossing; previous §5(2)(1) combined transport exemption repealed. In summer non-working Saturday period Annex 3 exclusions apply; route 37 now Bodrogkeresztúr–Sátoraljaújhely, former route 38 entry removed. Check exact eligible route and §6 documents; no automatic permit.",
+    "§3: minister may suspend for serious exceptional weather/environmental conditions and extend for serious exceptional circumstances or high-traffic cultural, sporting or diplomatic events up to two days, limited by area. Check current announcements; no assumed suspension."
+   ],
+   "legal_nature": "PERMANENT_LAW"
   }
  },
  "rules": [
@@ -10294,7 +10416,7 @@
    "profile": "hu-standing",
    "title": "Weekend driving ban (Saturday 22:00 - Sunday 22:00)",
    "valid_from": "2026-09-01",
-   "valid_to": null,
+   "valid_to": "2026-12-23",
    "schedule": {
     "kind": "weekly",
     "start_time": "22:00",
@@ -10304,10 +10426,10 @@
      6
     ]
    },
-   "validity_basis": "Govt. Decree 190/2008 §2 is standing law without an expiry date (re-read 2026-12-08).",
+   "validity_basis": "Pre-amendment recurring law, superseded in substance from 2026-12-24 by Decree 766/2026 §§24,28,139; historical events retained.",
    "review_window": {
     "from": "2026-09-01",
-    "to": "2027-02-28"
+    "to": "2026-12-23"
    },
    "sequence": 1,
    "verified_at": "2026-12-08T01:00:00.000Z"
@@ -10333,33 +10455,44 @@
   },
   {
    "ban_id": "hu-holiday-2026-12-25-26",
-   "profile": "hu-standing",
-   "title": "Public-holiday driving ban (24-26 December)",
-   "valid_from": "2026-12-23",
+   "profile": "hu-standing-766-2026",
+   "title": "Public-holiday driving ban (24–26 December, 06:00–22:00)",
+   "valid_from": "2026-12-24",
    "valid_to": "2026-12-26",
    "schedule": {
     "kind": "dates",
-    "start_time": "22:00",
+    "start_time": "06:00",
     "end_time": "22:00",
-    "end_day_offset": 4,
+    "end_day_offset": 0,
     "dates": [
      {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "occurrence_id": "2026-12-24"
+     },
+     {
+      "date": "2026-12-25",
+      "occurrence_id": "2026-12-25"
+     },
+     {
+      "date": "2026-12-26",
+      "occurrence_id": "2026-12-26"
      }
     ]
    },
-   "notes": "Correction 2026-11-19.r6-thursday-hu-fr-gr: Act LXXII of 2026 (in force 14 Nov 2026) makes 24 December a public holiday. Govt. Decree 190/2008 §2(1)(b): ban from 23 December 22:00 continuously to Sunday 27 December 22:00 (24, 25, 26 December holidays, 27 December Sunday; §2(2)). §2(3) EURO 3+ international-traffic exemption applies (4 Nov-1 Mar). Ban and occurrence IDs kept stable; previous start 24 December 22:00 (sequence 0).",
-   "sequence": 1,
-   "verified_at": "2026-11-19T11:25:00.000Z",
+   "notes": "Effective 24 Dec 2026: replace continuous ban with separate daytime holiday intervals; original Dec 24 UID kept at increased sequence. Sunday encoded separately.",
+   "sequence": 2,
+   "verified_at": "2026-12-28T11:47:00.000Z",
    "evidence_ids": [
-    "hu-190",
+    "hu-766-2026-s24",
+    "hu-766-2026-s25-28",
+    "hu-766-2026-s139",
     "hu-mt",
-    "hu-act-2026-72"
+    "hu-act-2026-72",
+    "hu-190"
    ],
    "review_window": {
-    "from": "2026-09-01",
-    "to": "2026-12-31"
+    "from": "2026-12-24",
+    "to": "2026-12-26"
    }
   },
   {
@@ -16867,34 +17000,37 @@
   },
   {
    "ban_id": "hu-holiday-2027-01-01",
-   "profile": "hu-standing",
+   "profile": "hu-standing-766-2026",
    "title": "Public-holiday driving ban (New Year's Day)",
-   "valid_from": "2026-12-31",
+   "valid_from": "2027-01-01",
    "valid_to": "2027-01-01",
    "schedule": {
     "kind": "dates",
-    "start_time": "22:00",
+    "start_time": "06:00",
     "end_time": "22:00",
-    "end_day_offset": 1,
+    "end_day_offset": 0,
     "dates": [
      {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "occurrence_id": "2026-12-31"
      }
     ]
    },
-   "sequence": 0,
-   "verified_at": "2026-11-28T10:00:00.000Z",
+   "sequence": 1,
+   "verified_at": "2026-12-28T11:47:00.000Z",
    "review_window": {
-    "from": "2026-12-01",
-    "to": "2026-12-31"
+    "from": "2027-01-01",
+    "to": "2027-01-01"
    },
    "evidence_ids": [
-    "hu-190-2026-11-28",
-    "hu-mt-2026-11-28"
+    "hu-766-2026-s24",
+    "hu-766-2026-s25-28",
+    "hu-766-2026-s139",
+    "hu-mt-2026-11-28",
+    "hu-190"
    ],
-   "source_id": "hu-190-2026-11-28",
-   "notes": "Added 2026-11-28.r8-new-year-eves-pt: 1 January is a public holiday (Mt. §102(1)); Govt. Decree 190/2008 §2(1)(b): from 22:00 on the preceding day to 22:00 on the holiday -> Thursday 31 Dec 2026 22:00 to Friday 1 Jan 2027 22:00. §2(2) does not apply (1 Jan is not the day before a Sunday). §2(3) EURO 3+ international-traffic exemption applies (4 Nov-1 Mar). Omitted by the 27 Oct and 19 Nov reviews although it starts inside the reviewed span."
+   "source_id": "hu-766-2026-s24",
+   "notes": "The prior eve-to-holiday interval is replaced by the Jan 1 daytime ban; preserve original calendar UID and increment sequence."
   },
   {
    "ban_id": "hr-holiday-eve-2026-12-31",
@@ -17702,6 +17838,96 @@
    "sequence": 0,
    "verified_at": "2026-12-08T01:00:00.000Z",
    "supersedes": []
+  },
+  {
+   "ban_id": "hu-holiday-2026-12-23-pre-effective",
+   "profile": "hu-standing",
+   "title": "Historical public-holiday eve ban before the amendment took effect",
+   "valid_from": "2026-12-23",
+   "valid_to": "2026-12-23",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "22:00",
+    "end_time": "24:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2026-12-23",
+      "occurrence_id": "2026-12-23"
+     }
+    ]
+   },
+   "notes": "Only pre-effective portion of the formerly continuous Christmas interval retained; amended law applies from 24 December local time.",
+   "sequence": 2,
+   "verified_at": "2026-11-19T11:25:00.000Z",
+   "evidence_ids": [
+    "hu-190",
+    "hu-mt",
+    "hu-act-2026-72"
+   ],
+   "review_window": {
+    "from": "2026-09-01",
+    "to": "2026-12-31"
+   }
+  },
+  {
+   "ban_id": "hu-weekend-766-2026",
+   "uid_series": "hu-weekend",
+   "profile": "hu-standing-766-2026",
+   "title": "Sunday driving ban (06:00–22:00)",
+   "valid_from": "2026-12-24",
+   "valid_to": null,
+   "validity_basis": "Standing law under 190/2008 §2(1)(a), amended by 766/2026 §§24,139; no statutory end. Publish only verified dates through Feb 2027.",
+   "schedule": {
+    "kind": "dates",
+    "start_time": "06:00",
+    "end_time": "22:00",
+    "end_day_offset": 0,
+    "dates": [
+     {
+      "date": "2026-12-27",
+      "occurrence_id": "2026-12-26"
+     },
+     {
+      "date": "2027-01-03",
+      "occurrence_id": "2027-01-02"
+     },
+     {
+      "date": "2027-01-10",
+      "occurrence_id": "2027-01-09"
+     },
+     {
+      "date": "2027-01-17",
+      "occurrence_id": "2027-01-16"
+     },
+     {
+      "date": "2027-01-24",
+      "occurrence_id": "2027-01-23"
+     },
+     {
+      "date": "2027-01-31",
+      "occurrence_id": "2027-01-30"
+     },
+     {
+      "date": "2027-02-07",
+      "occurrence_id": "2027-02-06"
+     },
+     {
+      "date": "2027-02-14",
+      "occurrence_id": "2027-02-13"
+     },
+     {
+      "date": "2027-02-21",
+      "occurrence_id": "2027-02-20"
+     },
+     {
+      "date": "2027-02-28",
+      "occurrence_id": "2027-02-27"
+     }
+    ]
+   },
+   "sequence": 2,
+   "notes": "New Sunday daytime window. Explicit dates reuse the previous Saturday-based occurrence identity; do not extend beyond reviewed span without new review."
   }
  ],
  "coverage_version": "2026-10-22.50",
@@ -18111,6 +18337,25 @@
    "last_checked_policy": "Full Thursday sweep: last_checked refreshed for all 50 identities from actual retrieval times; last_verified and reviewed_through unchanged (no new period fully re-verified).",
    "evidence_log": "data/driving-bans/source-reviews/2026-12-10-thursday/",
    "notes": "Thursday 10 Dec 2026: 365 logged retrievals in four groups (A 64, B 84, C 60, D 157). Dec 2026-Feb 2027 primary texts unchanged (SHA-256 identical or re-read) for AT, DE, CH, LI, ES, PT, FR, IT, CZ, SK, PL, HU, SI, HR, LU, GR. No rule added or changed: the February 2027 N-230 prorogued Annex II rows (B10-ES-01) stay evidence only because February awaits the 2027 DGT resolution (r10 policy). AT awaiting_publication label corrected (Lueg bridge is on the A13). window.to stays 2027-02-28; March 2027 determinations kept as evidence only. Unreachable sources stay SOURCE_UNAVAILABLE/UNKNOWN, never NO_BAN."
+  },
+  {
+   "review_id": "2026-12-28.r12-hu-766-urgent",
+   "reviewed_at": "2026-12-28T11:47:00.000Z",
+   "kind": "URGENT_TARGETED_REVIEW",
+   "full_registry_sweep": false,
+   "period": {
+    "from": "2026-12-24",
+    "to": "2027-02-28"
+   },
+   "full_scope_jurisdictions": [],
+   "individual_rule_jurisdictions": [
+    "HU"
+   ],
+   "checked_jurisdictions": [
+    "HU"
+   ],
+   "notes": "Primary gazette §§24–28,139 indexed text, corroborated by MKFE update. HU timing and exemptions corrected. Preserve prior reviewed span and timestamps; no other jurisdiction touched. No full registry sweep.",
+   "evidence_log": "data/driving-bans/source-reviews/2026-12-28-hu-766-urgent.json"
   }
  ]
 }

@@ -14,7 +14,7 @@ describe('Operations Hub status (contract dajc-eu.operations-status/1)', () => {
     expect(s.schema).toBe(OPERATIONS_STATUS_SCHEMA);
     expect(s.legal_review_performed).toBe(false);
     const d = s.driving_bans;
-    expect(d.dataset_version).toBe('2026-12-10.r11-thursday-sweep.geo50');
+    expect(d.dataset_version).toBe('2026-12-28.r12-hu-766-urgent.geo50');
     expect(d.current_month).toMatchObject({ month: '2026-12', state: 'PARTIAL' });
     expect(d.next_month).toMatchObject({ month: '2027-01', state: 'PARTIAL', review_due: [] });
     expect(d.verified_jurisdictions).toEqual(['CH', 'CZ', 'HR', 'HU', 'LI', 'LU', 'PL', 'SI', 'SK']);
