@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1792916466475,
+      "tag": "0000_dajc_ask_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1792916471706,
+      "tag": "0001_dajc_ask_security",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795880793873,
+      "tag": "0002_review_queue_url_topic",
+      "breakpoints": true
+    }
+  ]
+}

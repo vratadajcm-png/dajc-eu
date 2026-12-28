@@ -19,6 +19,7 @@
     "driving-bans:evidence": "node scripts/driving-bans-evidence.mjs",
     "driving-bans:evidence:demo": "node scripts/driving-bans-evidence-demo.mjs",
     "driving-bans:changes": "node scripts/driving-bans-changes.mjs",
+    "driving-bans:web-leads": "node scripts/driving-bans-web-leads.mjs",
     "oversize:monitor": "node scripts/oversize-monitor.mjs",
     "oversize:publish": "node scripts/generate-weekly-article.mjs",
     "lint:geographic-coverage": "node scripts/audit-geographic-coverage.mjs",
@@ -36,6 +37,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.4",
+    "@electric-sql/pglite": "0.5.10",
     "drizzle-kit": "^0.31.10",
     "typescript": "^5.7.3",
     "vitest": "^4.1.11"
