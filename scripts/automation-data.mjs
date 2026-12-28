@@ -3,7 +3,7 @@ import { loadAutomationData, saveAutomationData } from './lib/automation-data.mj
 
 try {
   const [action, kind, extra] = process.argv.slice(2);
-  if (!['load', 'save'].includes(action) || !['findings', 'x', 'linkedin', 'driving-bans-monitor'].includes(kind) || extra) throw new Error('Usage: node scripts/automation-data.mjs load|save findings|x|linkedin|driving-bans-monitor');
+  if (!['load', 'save'].includes(action) || !['findings', 'x', 'linkedin', 'driving-bans-monitor', 'driving-bans-two-hour'].includes(kind) || extra) throw new Error('Usage: node scripts/automation-data.mjs load|save findings|x|linkedin|driving-bans-monitor|driving-bans-two-hour');
   if (action === 'load') loadAutomationData(kind);
   else saveAutomationData(kind);
 } catch (error) {
