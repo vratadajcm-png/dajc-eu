@@ -164,6 +164,12 @@ export function validateCanonical(data, identities) {
     if (schedule.kind === 'dates') assert(schedule.dates?.length && new Set(schedule.dates.map(d => d.occurrence_id)).size === schedule.dates.length && schedule.dates.every(d => isDate(d.date) && /^[a-zA-Z0-9_-]+$/.test(d.occurrence_id)), 'Invalid dated occurrences');
   }
   for (const rule of data.rules) assert(rule.supersedes.every(id => ruleIds.has(id) && id !== rule.ban_id), 'Dangling supersession');
+  // Preserve published calendar identities across an effective-dated replacement,
+  // without rewriting the prior legal regime or permitting cross-country aliases.
+  for (const rule of data.rules.filter(r => r.uid_series !== undefined)) {
+    const prior = data.rules.find(r => r.ban_id === rule.uid_series);
+    assert(prior && prior.ban_id !== rule.ban_id && prior.jurisdiction === rule.jurisdiction && prior.uid_series === undefined && prior.valid_to && prior.valid_to < rule.valid_from && rule.sequence > prior.sequence && rule.schedule.kind === 'dates', `Invalid calendar UID series ${rule.ban_id}`);
+  }
   const visit = (id, trail = new Set()) => {
     assert(!trail.has(id), 'Cyclic supersession');
     const next = new Set([...trail, id]);
@@ -217,7 +223,7 @@ export function expandRules(data, window) {
       const end = localToUtc(endDate, endTime, rule.timezone, s.disambiguation || 'reject');
       assert(end > start, `Non-positive ban duration ${rule.ban_id}`);
       if (end <= startBoundary || start >= endBoundary) continue;
-      const uid = `${rule.ban_id}-${occurrence.occurrence_id}@dajc.eu`;
+      const uid = `${rule.uid_series || rule.ban_id}-${occurrence.occurrence_id}@dajc.eu`;
       assert(!ids.has(uid), `Duplicate event UID ${uid}`); ids.add(uid);
       const signature = JSON.stringify([rule.jurisdiction, rule.source_url, rule.legal_basis, start, end, rule.weight_threshold, rule.vehicle_scope, [...rule.roads].sort(), [...rule.regions].sort(), rule.direction, [...rule.exceptions].sort()]);
       assert(!signatures.has(signature), `Duplicate semantic event ${uid}`); signatures.add(signature);
