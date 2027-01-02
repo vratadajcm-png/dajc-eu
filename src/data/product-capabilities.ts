@@ -9,20 +9,35 @@ const entry = (title: string, problem: string, solution: string, systems: string
 
 export const platformGroups: Group[] = [
   {
-    title: 'Transport orchestration and commercial workflow',
-    summary: 'A shipment becomes one controlled process instead of an email thread and disconnected applications.',
+    title: "D-ID & Transport Management",
+    summary: "One D-ID links orders, quotations, approvals, milestones and exceptions across authorised organisations.",
     features: [
+      entry("Advanced TMS, order lifecycle and controlled changes", "Fragmented workflows and data make d-id & transport management difficult to coordinate.", "One D-ID links orders, quotations, approvals, milestones and exceptions across authorised organisations.", 'Existing specialist systems remain in place; external connections require authorisation and verification.'),
       entry('D-ID: one transport identity', 'The shipper, carrier, permit specialist and driver often work with different reference numbers and document versions.', 'Each transport has one D-ID linking cargo, route, organisations, vehicle combinations, documents, decisions and live execution events. The record preserves who approved each change.', 'Existing TMS and customer order IDs stay intact. DAJC creates the shared reference and permissioned handovers between systems.'),
       entry('Request, quotation and acceptance', 'Transport enquiries, technical clarifications, quotations and commercial approvals can become separated across inboxes and spreadsheets.', 'The complete transport workflow collects the request and cargo requirements, builds a structured quotation, tracks revisions and records acceptance before a controlled order lock.', 'DAJC coordinates the commercial milestone; ERP, CRM and TMS retain their specialist customer and accounting records.'),
-      entry('Contract, legal pack and payment verification', 'A confirmed transport can still lack a signed document, verified advance payment or an agreed risk responsibility.', 'The transport has an explicit readiness checklist: accepted terms, documents, approvals, 70/30 payment milestones where contracted, exceptions and activation controls.', 'Payment and finance providers process real transactions. DAJC records verified outcomes and never treats an unverified transfer as received.'),
       entry('Controlled changes and audit', 'After a route or loading time changes, different parties can act on different versions without a clear owner.', 'Every material change is versioned, sent to the right participants, linked to affected obligations and confirmed under role-based permissions.', 'DAJC complements existing systems with a cross-company decision log rather than rewriting their internal audit histories.'),
       entry('Multi-company roles and customer visibility', 'A customer needs progress, but should not see a carrier’s private costs, subcontractor rates or unrelated orders.', 'Carriers, shippers, dispatchers, permit agents, escorts and drivers work in purpose-specific views with strict organisation and record access.', 'Current company systems remain the source of their own private data; DAJC exchanges only the authorised operational subset.'),
     ],
   },
   {
-    title: 'Permits, rules and authority coordination',
-    summary: 'From checking requirements to managing issued permit conditions, with a transparent legal boundary.',
+    title: "Freight & Cargo",
+    summary: "Plan ordinary road freight, full and partial loads and multi-stop shipments using shared transport engines.",
     features: [
+      entry("FTL, LTL and consolidation", "Fragmented workflows and data make freight & cargo difficult to coordinate.", "Plan ordinary road freight, full and partial loads and multi-stop shipments using shared transport engines.", 'Existing specialist systems remain in place; external connections require authorisation and verification.'),
+    ],
+  },
+  {
+    title: "Heavy & Oversized Transport",
+    summary: "Coordinate modular combinations, escorts, cargo envelopes and specialist requirements with qualified verification.",
+    features: [
+      entry("Special transport configurations", "Fragmented workflows and data make heavy & oversized transport difficult to coordinate.", "Coordinate modular combinations, escorts, cargo envelopes and specialist requirements with qualified verification.", 'Existing specialist systems remain in place; external connections require authorisation and verification.'),
+    ],
+  },
+  {
+    title: "Permit Intelligence",
+    summary: "Track applications, conditions, validity and verified restrictions; only competent authorities issue permits.",
+    features: [
+      entry("Permit Hub and historical matching", "Fragmented workflows and data make permit intelligence difficult to coordinate.", "Track applications, conditions, validity and verified restrictions; only competent authorities issue permits.", 'Existing specialist systems remain in place; external connections require authorisation and verification.'),
       entry('Permit Hub across jurisdictions', 'Requirements, applications, validity dates and permit conditions differ between countries and are stored in disconnected files or local portals.', 'A transport-linked permit workspace tracks each jurisdiction, required documents, permit status, expiry, restrictions, responsible applicant and supporting evidence.', 'Public authorities and authorised agencies continue to decide and issue permits. DAJC orchestrates applications and stores verified status.'),
       entry('Historical Permit Matching', 'A company may have arranged a similar movement before but cannot easily reuse the right technical facts or supporting documentation.', 'DAJC compares authorised prior permit records against a new load, route, axle configuration, dates and conditions, showing matches and meaningful differences.', 'Historical similarity never makes a prior permit valid for a new movement. Any new issuance requires the competent authority’s rules and authorisation.'),
       entry('Authority-approved automated permit issuance', 'Manual re-entry slows repeatable applications even where a road authority could support structured digital requests.', 'Where an authority explicitly supports it, DAJC can assemble a validated application and use an approved interface to request, receive and attach an issued permit to its D-ID.', 'No private platform grants itself permit-issuing powers. Unsupported jurisdictions follow the normal official process.'),
@@ -31,34 +46,73 @@ export const platformGroups: Group[] = [
     ],
   },
   {
-    title: 'Cargo, fleet and route intelligence',
-    summary: 'Technical suitability and permitted movement assessed together, not in separate planning silos.',
+    title: "Fleet & Asset Management",
+    summary: "Manage branches, fleets, assignments, availability and equipment records with source and confidence information.",
     features: [
-      entry('Cargo and transport-geometry profile', 'A few missing centimetres or incorrect mass assumptions can invalidate a preliminary route or equipment choice.', 'The load profile stores dimensions, mass, centre-of-gravity information where available, handling requirements and the resulting transport envelope.', 'Engineering calculations and manufacturer specifications stay with the competent specialist; DAJC links approved inputs to the shipment.'),
+      entry("Fleet structure and dispatch capacity", "Fragmented workflows and data make fleet & asset management difficult to coordinate.", "Manage branches, fleets, assignments, availability and equipment records with source and confidence information.", 'Existing specialist systems remain in place; external connections require authorisation and verification.'),
       entry('Trucks, trailers and modular combinations', 'Fleet systems know the vehicle but may not connect its exact axle, trailer and equipment configuration to this particular oversize job.', 'Carriers configure the truck, trailer, modular axle lines, attachments and capacity constraints, then assign the combination with a history of changes.', 'Existing fleet-management and asset systems keep their master records; DAJC references the effective configuration for the transport.'),
+    ],
+  },
+  {
+    title: "Engineering & Digital Twin",
+    summary: "Model individual vehicles and equipment, geometry and engineering constraints; qualified specialists validate results.",
+    features: [
+      entry("Parametric engineering and 3D assets", "Fragmented workflows and data make engineering & digital twin difficult to coordinate.", "Model individual vehicles and equipment, geometry and engineering constraints; qualified specialists validate results.", 'Existing specialist systems remain in place; external connections require authorisation and verification.'),
+      entry('Cargo and transport-geometry profile', 'A few missing centimetres or incorrect mass assumptions can invalidate a preliminary route or equipment choice.', 'The load profile stores dimensions, mass, centre-of-gravity information where available, handling requirements and the resulting transport envelope.', 'Engineering calculations and manufacturer specifications stay with the competent specialist; DAJC links approved inputs to the shipment.'),
+    ],
+  },
+  {
+    title: "Load Planning, ADR & Cargo Securing",
+    summary: "Assess axle reactions, centre of gravity, intermediate loading states, coils, drums, ADR compatibility and securing with human verification.",
+    features: [
+      entry("2D/3D load planning", "Fragmented workflows and data make load planning, adr & cargo securing difficult to coordinate.", "Assess axle reactions, centre of gravity, intermediate loading states, coils, drums, ADR compatibility and securing with human verification.", 'Existing specialist systems remain in place; external connections require authorisation and verification.'),
+    ],
+  },
+  {
+    title: "Route & European Transport Intelligence",
+    summary: "Combine licensed, sourced infrastructure and traffic data, bridges, tunnels, parking, borders and private route experience; no guarantee of passage.",
+    features: [
+      entry("Transport Data Fabric and Route Memory", "Fragmented workflows and data make route & european transport intelligence difficult to coordinate.", "Combine licensed, sourced infrastructure and traffic data, bridges, tunnels, parking, borders and private route experience; no guarantee of passage.", 'Existing specialist systems remain in place; external connections require authorisation and verification.'),
       entry('Route planning and infrastructure clearance', 'A short route can fail because of clearance, bridge constraints, roadworks, axle-load limits or locally restricted hours.', 'The route workspace compares the effective vehicle dimensions and permit conditions with licensed routing and infrastructure data to identify conflicts before approval.', 'Specialist route engines, infrastructure owners and qualified route surveys remain authoritative where required.'),
       entry('Traffic, roadworks and operational risk', 'New restrictions and incidents often reach dispatch through different tools after a route has already been agreed.', 'Relevant DATEX/NAP traffic events and other licensed feeds can be linked to the active route, highlighting affected segments, source age and necessary replanning.', 'DAJC coordinates and prioritises external data; it does not claim to replace official traffic feeds or guarantee that every event is known.'),
       entry('Driving hours, breaks and suitable stopping points', 'A technically passable heavy-haulage route may still be impractical under the crew’s driving/rest obligations and suitable parking options.', 'Scheduling links the journey plan with tachograph-related driving/rest requirements, transport windows and candidate suitable stops.', 'The responsible carrier remains accountable for legal compliance, actual crew records and parking confirmation.'),
     ],
   },
   {
-    title: 'Dispatch, execution and driver workflow',
-    summary: 'One approved plan reaches the people executing the transport and returns traceable field evidence.',
+    title: "Dispatch & Driver",
+    summary: "Coordinate assignments, tracking, notifications, defects, incidents and proof of delivery with controlled offline synchronisation.",
     features: [
+      entry("Operational execution and offline driver workspace", "Fragmented workflows and data make dispatch & driver difficult to coordinate.", "Coordinate assignments, tracking, notifications, defects, incidents and proof of delivery with controlled offline synchronisation.", 'Existing specialist systems remain in place; external connections require authorisation and verification.'),
       entry('Dispatcher workspace and milestone management', 'One dispatcher may coordinate loading, escorts, authorities, driver location, documents and customer updates through separate screens.', 'A unified operational board shows the D-ID, current stage, responsible party, exceptions and decisions awaiting action.', 'Existing TMS dispatch operations can remain in use while DAJC presents shared cross-system milestones.'),
       entry('Driver app with approved route and offline documents', 'A driver may receive the latest permit as a late attachment and have no connectivity at a critical point.', 'The mobile workspace carries the approved assignment, route, required documents, checks and incident reporting, with controlled offline access and synchronisation.', 'It supplements rather than replaces the vehicle navigation device or certified legal documents.'),
       entry('Vehicle defects, incident reports and digital logbook', 'Defects and unexpected issues noted during a journey may remain in calls or informal chat, making follow-up difficult.', 'The driver records a defect, photo or event against the vehicle and transport. Dispatch sees the same structured case and can assign action and resolution.', 'Maintenance and fleet systems can receive the authorised defect record without duplicating the entire workshop workflow.'),
       entry('Live progress and geo-events', 'The customer asks for ETA while dispatch looks in telematics and the driver reports a separate time.', 'With consented and licensed telematics, DAJC links location-based events, approved milestones and exceptions to a transport status view.', 'Tracking providers remain the location source. DAJC controls which location detail each participant is allowed to see.'),
-      entry('Delivery confirmation, e-CMR and final settlement', 'Proof of delivery, damage notes, additional costs and invoices often travel through different approval chains.', 'The closeout record joins delivery evidence, signatures, exceptions, e-CMR/eFTI references where supported, and the final commercial reconciliation.', 'Legally recognised e-document providers and accounting tools perform their respective regulated and financial functions.'),
     ],
   },
   {
-    title: 'Interoperability, intelligence and specialist workflows',
-    summary: 'DAJC operates as a provider-neutral coordination layer, never a forced replacement of tools that already work.',
+    title: "Collaboration, Documents & Compliance",
+    summary: "Support permissioned collaboration, critical-change verification, eCMR, customs references and eFTI readiness without claiming certification.",
     features: [
+      entry("Partner verification and Secure Document Vault", "Fragmented workflows and data make collaboration, documents & compliance difficult to coordinate.", "Support permissioned collaboration, critical-change verification, eCMR, customs references and eFTI readiness without claiming certification.", 'Existing specialist systems remain in place; external connections require authorisation and verification.'),
+      entry('Delivery confirmation, e-CMR and final settlement', 'Proof of delivery, damage notes, additional costs and invoices often travel through different approval chains.', 'The closeout record joins delivery evidence, signatures, exceptions, e-CMR/eFTI references where supported, and the final commercial reconciliation.', 'Legally recognised e-document providers and accounting tools perform their respective regulated and financial functions.'),
+      entry('Cross-border customs and regulated documents', 'International heavy transport can require customs references, transit records and transport documents kept outside the operational plan.', 'DAJC links NCTS, AES, ICS2, TIR or eTIR references and evidence to a shipment where applicable, keeping filing status and responsibility visible.', 'Customs systems and authorised declarants remain the systems of record. DAJC does not submit declarations without approved integration and authority.'),
+    ],
+  },
+  {
+    title: "Commercial, Finance & Billing",
+    summary: "Track costs, revenue, margin, invoices and verified payment milestones through authorised providers; no custody of funds.",
+    features: [
+      entry("Transport economics and settlement", "Fragmented workflows and data make commercial, finance & billing difficult to coordinate.", "Track costs, revenue, margin, invoices and verified payment milestones through authorised providers; no custody of funds.", 'Existing specialist systems remain in place; external connections require authorisation and verification.'),
+      entry('Contract, legal pack and payment verification', 'A confirmed transport can still lack a signed document, verified advance payment or an agreed risk responsibility.', 'The transport has an explicit readiness checklist: accepted terms, documents, approvals, contracted payment milestones, exceptions and activation controls.', 'Payment and finance providers process real transactions. DAJC records verified outcomes and never treats an unverified transfer as received.'),
+    ],
+  },
+  {
+    title: "AI, Integrations & Data Intelligence",
+    summary: "Provider-neutral AI supports cargo intake, document analysis, driver briefings, engineering research and exceptions within D-ID. Scoped APIs, webhooks, enterprise identity and multilingual interfaces preserve existing systems. AI never replaces responsible decisions.",
+    features: [
+      entry("Integrated AI orchestration and open interfaces", "Fragmented workflows and data make ai, integrations & data intelligence difficult to coordinate.", "Provider-neutral AI supports cargo intake, document analysis, driver briefings, engineering research and exceptions within D-ID. Scoped APIs, webhooks, enterprise identity and multilingual interfaces preserve existing systems. AI never replaces responsible decisions.", 'Existing specialist systems remain in place; external connections require authorisation and verification.'),
       entry('Existing-system preservation and Connector Hub', 'The cost and disruption of replacing TMS, ERP, telematics or document software can be greater than the benefit of adopting a new system.', 'DAJC exposes controlled APIs, webhooks, EDI/file exchange and connector patterns that map existing orders and events into the shared workflow.', 'Companies retain their chosen systems and data ownership; every production connector requires permission, contract and technical validation.'),
       entry('Telematics aggregation', 'Different carriers and subcontractors use different fleet portals, so a transport coordinator has no consistent event model.', 'The hub normalises authorised milestone and vehicle-status events from connected providers into a transport-facing view.', 'Original telematics systems continue to manage devices, raw telemetry and their proprietary functions.'),
-      entry('Cross-border customs and regulated documents', 'International heavy transport can require customs references, transit records and transport documents kept outside the operational plan.', 'DAJC links NCTS, AES, ICS2, TIR or eTIR references and evidence to a shipment where applicable, keeping filing status and responsibility visible.', 'Customs systems and authorised declarants remain the systems of record. DAJC does not submit declarations without approved integration and authority.'),
       entry('AI operational guidance with cited evidence', 'Planners spend time searching technical rules, manuals, official publications and earlier decisions while uncertainty remains.', 'A sourced assistant helps locate relevant evidence, explain possible options, identify missing information and prepare a reviewable next action.', 'DAJC AI is a separate product; no AI response silently overrides an operator, regulator, engineer or verified source.'),
       entry('Permissioned analytics and quality metrics', 'Transport delays and avoidable manual work are difficult to measure across companies when each system records a different part of the process.', 'DAJC aggregates authorised milestones, exceptions, wait times and missing evidence to reveal process bottlenecks and integration gaps.', 'Commercially sensitive cross-tenant data stays isolated; reports do not expose another company’s private operational records.'),
     ],
